@@ -1,0 +1,171 @@
+{
+  "audio_id": "healthcare_admin_015",
+  "domain": "healthcare_admin",
+  "scenario": "lab_results",
+  "workspace_title": "Northstar Clinic Lab Results Admin Reference",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 5,
+  "total_distractors": 75,
+  "word_count": 1515,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 985,
+    "completion_tokens": 3159,
+    "total_tokens": 4144,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "healthcare_admin_015",
+    "domain": "healthcare_admin",
+    "scenario": "lab_results",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "measurement",
+        "role": "secondary_lab_value",
+        "canonical": "0.9 mg/dL"
+      },
+      {
+        "target_index": 1,
+        "type": "reference_id",
+        "role": "lab_order_id",
+        "canonical": "LR-CK-1180"
+      },
+      {
+        "target_index": 2,
+        "type": "measurement",
+        "role": "lab_value",
+        "canonical": "5.6 mmol/L"
+      },
+      {
+        "target_index": 3,
+        "type": "measurement",
+        "role": "reference_range",
+        "canonical": "4.0-11.0 K/uL"
+      },
+      {
+        "target_index": 4,
+        "type": "date",
+        "role": "collection_date",
+        "canonical": "April 19, 2026"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "0.9 mg/dL",
+      "distractors": [
+        "0.6 mg/dL",
+        "0.7 mg/dL",
+        "0.8 mg/dL",
+        "1.0 mg/dL",
+        "1.1 mg/dL",
+        "1.2 mg/dL",
+        "1.3 mg/dL",
+        "1.4 mg/dL",
+        "1.5 mg/dL",
+        "1.6 mg/dL",
+        "1.7 mg/dL",
+        "1.8 mg/dL",
+        "1.9 mg/dL",
+        "2.0 mg/dL",
+        "2.1 mg/dL"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "LR-CK-1180",
+      "distractors": [
+        "LR-CK-1165",
+        "LR-CK-1166",
+        "LR-CK-1167",
+        "LR-CK-1168",
+        "LR-CK-1169",
+        "LR-CK-1170",
+        "LR-CK-1171",
+        "LR-CK-1172",
+        "LR-CK-1173",
+        "LR-CK-1174",
+        "LR-CK-1175",
+        "LR-CK-1176",
+        "LR-CK-1177",
+        "LR-CK-1178",
+        "LR-CK-1179"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "5.6 mmol/L",
+      "distractors": [
+        "4.8 mmol/L",
+        "4.9 mmol/L",
+        "5.0 mmol/L",
+        "5.1 mmol/L",
+        "5.2 mmol/L",
+        "5.3 mmol/L",
+        "5.4 mmol/L",
+        "5.5 mmol/L",
+        "5.7 mmol/L",
+        "5.8 mmol/L",
+        "5.9 mmol/L",
+        "6.0 mmol/L",
+        "6.1 mmol/L",
+        "6.2 mmol/L",
+        "6.3 mmol/L"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "4.0-11.0 K/uL",
+      "distractors": [
+        "3.5-10.5 K/uL",
+        "3.6-10.6 K/uL",
+        "3.7-10.7 K/uL",
+        "3.8-10.8 K/uL",
+        "3.9-10.9 K/uL",
+        "4.1-11.1 K/uL",
+        "4.2-11.2 K/uL",
+        "4.3-11.3 K/uL",
+        "4.4-11.4 K/uL",
+        "4.5-11.5 K/uL",
+        "4.6-11.6 K/uL",
+        "4.7-11.7 K/uL",
+        "4.8-11.8 K/uL",
+        "4.9-11.9 K/uL",
+        "5.0-12.0 K/uL"
+      ]
+    },
+    {
+      "target_index": 4,
+      "canonical": "April 19, 2026",
+      "distractors": [
+        "April 4, 2026",
+        "April 5, 2026",
+        "April 6, 2026",
+        "April 7, 2026",
+        "April 8, 2026",
+        "April 9, 2026",
+        "April 10, 2026",
+        "April 11, 2026",
+        "April 12, 2026",
+        "April 13, 2026",
+        "April 14, 2026",
+        "April 15, 2026",
+        "April 16, 2026",
+        "April 17, 2026",
+        "April 18, 2026"
+      ]
+    }
+  ]
+}

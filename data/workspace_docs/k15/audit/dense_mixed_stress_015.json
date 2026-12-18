@@ -1,0 +1,225 @@
+{
+  "audio_id": "dense_mixed_stress_015",
+  "domain": "dense_mixed_stress",
+  "scenario": "clinic_billing_call",
+  "workspace_title": "Clinic Billing Reference Ledger",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 7,
+  "total_distractors": 105,
+  "word_count": 1501,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 1068,
+    "completion_tokens": 3220,
+    "total_tokens": 4288,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "dense_mixed_stress_015",
+    "domain": "dense_mixed_stress",
+    "scenario": "clinic_billing_call",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "account_or_record_number",
+        "role": "member_id",
+        "canonical": "HCID-90277"
+      },
+      {
+        "target_index": 1,
+        "type": "account_or_record_number",
+        "role": "medical_record_number",
+        "canonical": "CHART-006521"
+      },
+      {
+        "target_index": 2,
+        "type": "reference_id",
+        "role": "claim_number",
+        "canonical": "CLM-RX-7719"
+      },
+      {
+        "target_index": 3,
+        "type": "reference_id",
+        "role": "preauth_id",
+        "canonical": "PA-MRI-4402"
+      },
+      {
+        "target_index": 4,
+        "type": "reference_id",
+        "role": "appointment_id",
+        "canonical": "APPT-JUL11-330"
+      },
+      {
+        "target_index": 5,
+        "type": "product_code",
+        "role": "procedure_code",
+        "canonical": "CPT-99284"
+      },
+      {
+        "target_index": 6,
+        "type": "measurement",
+        "role": "dose",
+        "canonical": "40 mg"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "HCID-90277",
+      "distractors": [
+        "HCID-90261",
+        "HCID-90264",
+        "HCID-90268",
+        "HCID-90270",
+        "HCID-90272",
+        "HCID-90274",
+        "HCID-90275",
+        "HCID-90279",
+        "HCID-90281",
+        "HCID-90283",
+        "HCID-90286",
+        "HCID-90288",
+        "HCID-90291",
+        "HCID-90294",
+        "HCID-90296"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "CHART-006521",
+      "distractors": [
+        "CHART-006503",
+        "CHART-006507",
+        "CHART-006511",
+        "CHART-006514",
+        "CHART-006518",
+        "CHART-006520",
+        "CHART-006524",
+        "CHART-006527",
+        "CHART-006530",
+        "CHART-006533",
+        "CHART-006536",
+        "CHART-006539",
+        "CHART-006542",
+        "CHART-006545",
+        "CHART-006548"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "CLM-RX-7719",
+      "distractors": [
+        "CLM-RX-7702",
+        "CLM-RX-7705",
+        "CLM-RX-7708",
+        "CLM-RX-7711",
+        "CLM-RX-7714",
+        "CLM-RX-7716",
+        "CLM-RX-7721",
+        "CLM-RX-7724",
+        "CLM-RX-7727",
+        "CLM-RX-7730",
+        "CLM-RX-7733",
+        "CLM-RX-7736",
+        "CLM-RX-7739",
+        "CLM-RX-7742",
+        "CLM-RX-7745"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "PA-MRI-4402",
+      "distractors": [
+        "PA-MRI-4386",
+        "PA-MRI-4389",
+        "PA-MRI-4391",
+        "PA-MRI-4394",
+        "PA-MRI-4397",
+        "PA-MRI-4400",
+        "PA-MRI-4405",
+        "PA-MRI-4408",
+        "PA-MRI-4411",
+        "PA-MRI-4414",
+        "PA-MRI-4417",
+        "PA-MRI-4420",
+        "PA-MRI-4423",
+        "PA-MRI-4426",
+        "PA-MRI-4429"
+      ]
+    },
+    {
+      "target_index": 4,
+      "canonical": "APPT-JUL11-330",
+      "distractors": [
+        "APPT-JUL11-304",
+        "APPT-JUL11-307",
+        "APPT-JUL11-310",
+        "APPT-JUL11-313",
+        "APPT-JUL11-316",
+        "APPT-JUL11-319",
+        "APPT-JUL11-322",
+        "APPT-JUL11-325",
+        "APPT-JUL11-328",
+        "APPT-JUL11-333",
+        "APPT-JUL11-336",
+        "APPT-JUL11-339",
+        "APPT-JUL11-342",
+        "APPT-JUL11-345",
+        "APPT-JUL11-348"
+      ]
+    },
+    {
+      "target_index": 5,
+      "canonical": "CPT-99284",
+      "distractors": [
+        "CPT-99281",
+        "CPT-99282",
+        "CPT-99283",
+        "CPT-99285",
+        "CPT-99291",
+        "CPT-99292",
+        "CPT-93005",
+        "CPT-71045",
+        "CPT-70450",
+        "CPT-72148",
+        "CPT-70551",
+        "CPT-96372",
+        "CPT-36415",
+        "CPT-80053",
+        "CPT-85025"
+      ]
+    },
+    {
+      "target_index": 6,
+      "canonical": "40 mg",
+      "distractors": [
+        "5 mg",
+        "10 mg",
+        "15 mg",
+        "20 mg",
+        "25 mg",
+        "30 mg",
+        "35 mg",
+        "45 mg",
+        "50 mg",
+        "60 mg",
+        "75 mg",
+        "80 mg",
+        "90 mg",
+        "100 mg",
+        "120 mg"
+      ]
+    }
+  ]
+}

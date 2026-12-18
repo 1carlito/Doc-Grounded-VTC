@@ -1,0 +1,117 @@
+{
+  "audio_id": "technical_it_dev_013",
+  "domain": "technical_it_dev",
+  "scenario": "release_validation",
+  "workspace_title": "Stocklane Warehouse Release Validation",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 3,
+  "total_distractors": 45,
+  "word_count": 1281,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 909,
+    "completion_tokens": 2749,
+    "total_tokens": 3658,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "technical_it_dev_013",
+    "domain": "technical_it_dev",
+    "scenario": "release_validation",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "version",
+        "role": "release_version",
+        "canonical": "v7.10.40"
+      },
+      {
+        "target_index": 1,
+        "type": "url",
+        "role": "healthcheck_url",
+        "canonical": "https://health.stocklane.example.com/warehouse/api/ready"
+      },
+      {
+        "target_index": 2,
+        "type": "command",
+        "role": "validation_command",
+        "canonical": "npm run validate -- --config release.json"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "v7.10.40",
+      "distractors": [
+        "v7.10.34",
+        "v7.10.35",
+        "v7.10.36",
+        "v7.10.37",
+        "v7.10.38",
+        "v7.10.39",
+        "v7.10.41",
+        "v7.10.42",
+        "v7.10.43",
+        "v7.10.44",
+        "v7.10.45",
+        "v7.10.46",
+        "v7.10.47",
+        "v7.10.48",
+        "v7.10.49"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "https://health.stocklane.example.com/warehouse/api/ready",
+      "distractors": [
+        "https://health.stocklane.example.com/warehouse/api/live",
+        "https://health.stocklane.example.com/warehouse/api/deep",
+        "https://health.stocklane.example.com/warehouse/worker/live",
+        "https://health.stocklane.example.com/warehouse/worker/ready",
+        "https://health.stocklane.example.com/warehouse/worker/deep",
+        "https://health.stocklane.example.com/warehouse/events/live",
+        "https://health.stocklane.example.com/warehouse/events/ready",
+        "https://health.stocklane.example.com/warehouse/events/deep",
+        "https://health.stocklane.example.com/warehouse/search/live",
+        "https://health.stocklane.example.com/warehouse/search/ready",
+        "https://health.stocklane.example.com/warehouse/search/deep",
+        "https://health.stocklane.example.com/warehouse/sync/live",
+        "https://health.stocklane.example.com/warehouse/sync/ready",
+        "https://health.stocklane.example.com/warehouse/sync/deep",
+        "https://health.stocklane.example.com/warehouse/admin/ready"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "npm run validate -- --config release.json",
+      "distractors": [
+        "npm run validate -- --config smoke.json",
+        "npm run validate -- --config staging.json",
+        "npm run validate -- --config canary.json",
+        "npm run validate -- --config production.json",
+        "npm run validate -- --config rollback.json",
+        "npm run validate -- --config migration.json",
+        "npm run validate -- --config schema.json",
+        "npm run validate -- --config contracts.json",
+        "npm run validate -- --config inventory.json",
+        "npm run validate -- --config receiving.json",
+        "npm run validate -- --config picking.json",
+        "npm run validate -- --config packing.json",
+        "npm run validate -- --config shipping.json",
+        "npm run validate -- --config reconciliation.json",
+        "npm run validate -- --config observability.json"
+      ]
+    }
+  ]
+}

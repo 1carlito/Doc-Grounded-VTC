@@ -1,0 +1,144 @@
+{
+  "audio_id": "finance_billing_032",
+  "domain": "finance_billing",
+  "scenario": "payment_dispute",
+  "workspace_title": "LedgerOps Dispute Evidence Pack",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 4,
+  "total_distractors": 60,
+  "word_count": 1067,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 948,
+    "completion_tokens": 2789,
+    "total_tokens": 3737,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "finance_billing_032",
+    "domain": "finance_billing",
+    "scenario": "payment_dispute",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "reference_id",
+        "role": "dispute_id",
+        "canonical": "DUPCAP-0418"
+      },
+      {
+        "target_index": 1,
+        "type": "file_path",
+        "role": "receipt_file",
+        "canonical": "receipts/travel/meal_1845.jpg"
+      },
+      {
+        "target_index": 2,
+        "type": "currency_amount",
+        "role": "disputed_amount",
+        "canonical": "$3876.26"
+      },
+      {
+        "target_index": 3,
+        "type": "date",
+        "role": "transaction_date",
+        "canonical": "December 12, 2026"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "DUPCAP-0418",
+      "distractors": [
+        "DUPCAP-0399",
+        "DUPCAP-0402",
+        "DUPCAP-0405",
+        "DUPCAP-0407",
+        "DUPCAP-0410",
+        "DUPCAP-0412",
+        "DUPCAP-0415",
+        "DUPCAP-0417",
+        "DUPCAP-0420",
+        "DUPCAP-0423",
+        "DUPCAP-0426",
+        "DUPCAP-0428",
+        "DUPCAP-0431",
+        "DUPCAP-0434",
+        "DUPCAP-0437"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "receipts/travel/meal_1845.jpg",
+      "distractors": [
+        "receipts/travel/meal_1812.jpg",
+        "receipts/travel/meal_1819.jpg",
+        "receipts/travel/meal_1826.jpg",
+        "receipts/travel/meal_1833.jpg",
+        "receipts/travel/meal_1840.jpg",
+        "receipts/travel/meal_1851.jpg",
+        "receipts/travel/meal_1858.jpg",
+        "receipts/travel/meals_1845.jpg",
+        "receipts/travels/meal_1845.jpg",
+        "receipts/travel/mile_1845.jpg",
+        "receipts/travel/hotel_1845.jpg",
+        "receipts/travel/meal_1864.jpg",
+        "receipts/travel/meal_1871.jpg",
+        "receipts/travel/meal_1878.jpg",
+        "receipts/travel/meal_1885.jpg"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "$3876.26",
+      "distractors": [
+        "$3812.04",
+        "$3820.19",
+        "$3833.75",
+        "$3841.08",
+        "$3850.62",
+        "$3864.90",
+        "$3871.44",
+        "$3882.13",
+        "$3890.57",
+        "$3904.22",
+        "$3911.86",
+        "$3925.40",
+        "$3933.09",
+        "$3948.71",
+        "$3956.18"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "December 12, 2026",
+      "distractors": [
+        "December 3, 2026",
+        "December 4, 2026",
+        "December 5, 2026",
+        "December 6, 2026",
+        "December 7, 2026",
+        "December 8, 2026",
+        "December 9, 2026",
+        "December 10, 2026",
+        "December 11, 2026",
+        "December 13, 2026",
+        "December 14, 2026",
+        "December 15, 2026",
+        "December 16, 2026",
+        "December 17, 2026",
+        "December 18, 2026"
+      ]
+    }
+  ]
+}

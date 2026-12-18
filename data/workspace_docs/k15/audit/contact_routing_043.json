@@ -1,0 +1,144 @@
+{
+  "audio_id": "contact_routing_043",
+  "domain": "contact_routing",
+  "scenario": "callback_instructions",
+  "workspace_title": "Callback Routing Directory",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 4,
+  "total_distractors": 60,
+  "word_count": 1345,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 959,
+    "completion_tokens": 2790,
+    "total_tokens": 3749,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "contact_routing_043",
+    "domain": "contact_routing",
+    "scenario": "callback_instructions",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "person_or_team_name",
+        "role": "requesting_organization_or_team",
+        "canonical": "Lumen Legal Intake"
+      },
+      {
+        "target_index": 1,
+        "type": "phone_number",
+        "role": "callback_number",
+        "canonical": "623-555-0141"
+      },
+      {
+        "target_index": 2,
+        "type": "spelled_sequence",
+        "role": "requester_name_spelling",
+        "canonical": "R E V A W A R D"
+      },
+      {
+        "target_index": 3,
+        "type": "email_address",
+        "role": "callback_email",
+        "canonical": "tess-arden@cleverwaydesk.example.com"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "Lumen Legal Intake",
+      "distractors": [
+        "Meridian Legal Intake",
+        "Lumen Lease Intake",
+        "Lumen Ledger Intake",
+        "Lumen Labor Intake",
+        "Lumen Local Intake",
+        "Lumen Legacy Intake",
+        "Lumen Liability Intake",
+        "Lumen Licensing Intake",
+        "Lumen Litigation Intake",
+        "Lumen Landlord Intake",
+        "Lumen Loan Intake",
+        "Lumen Loss Intake",
+        "Lumen Liaison Intake",
+        "Lumen Language Intake",
+        "Lumen Logistics Intake"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "623-555-0141",
+      "distractors": [
+        "623-555-0104",
+        "623-555-0114",
+        "623-555-0411",
+        "623-555-0144",
+        "623-555-0140",
+        "623-555-0142",
+        "623-555-0143",
+        "623-555-0145",
+        "623-555-0146",
+        "623-555-0147",
+        "623-555-0148",
+        "623-555-0149",
+        "623-555-1041",
+        "623-555-1141",
+        "623-555-1410"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "R E V A W A R D",
+      "distractors": [
+        "R E V A W O R D",
+        "R E V A R D",
+        "R E V A W A R T",
+        "R E V A W E R D",
+        "R E V A W A R N",
+        "R E V A W A R K",
+        "R E V A W A R L",
+        "R E V A W A R M",
+        "R E V A W A R S",
+        "R E V A W A R B",
+        "R E V A W A R P",
+        "R E V A W A R G",
+        "R E V A W A R F",
+        "R E V A W A R V",
+        "R E V A W A R Z"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "tess-arden@cleverwaydesk.example.com",
+      "distractors": [
+        "tess-arden@cleverwaydesk.example.net",
+        "tess.arden@cleverwaydesk.example.com",
+        "tessa-arden@cleverwaydesk.example.com",
+        "tess-arden@cleverwaydesk.example.org",
+        "tess-arden@cleverwaysdesk.example.com",
+        "tess-arden@cleverway-desk.example.com",
+        "tess-arden@cleverwaydesk.example.co",
+        "tess-arden@cleverwaydesk.example.io",
+        "tess-arden@cleverwaydesk.example.dev",
+        "tess-arden@cleverwaydesk.example.app",
+        "tess-arden@cleverwaydesk.example.test",
+        "tess-arden@cleverwaydesk.example.invalid",
+        "tess-arden@cleverwaydesk.example.local",
+        "tess-arden@cleverwaydesk.example.mail",
+        "tess-arden@cleverwaydesk.example.support"
+      ]
+    }
+  ]
+}

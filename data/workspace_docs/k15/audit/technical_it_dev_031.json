@@ -1,0 +1,144 @@
+{
+  "audio_id": "technical_it_dev_031",
+  "domain": "technical_it_dev",
+  "scenario": "network_configuration",
+  "workspace_title": "Edge Proxy Network Configuration",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 4,
+  "total_distractors": 60,
+  "word_count": 1070,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 939,
+    "completion_tokens": 2430,
+    "total_tokens": 3369,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "technical_it_dev_031",
+    "domain": "technical_it_dev",
+    "scenario": "network_configuration",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "ip_address",
+        "role": "gateway_ip",
+        "canonical": "172.25.89.109"
+      },
+      {
+        "target_index": 1,
+        "type": "port_number",
+        "role": "service_port",
+        "canonical": "50251"
+      },
+      {
+        "target_index": 2,
+        "type": "environment_variable",
+        "role": "network_env_var",
+        "canonical": "EDGE_PROXY_TARGET"
+      },
+      {
+        "target_index": 3,
+        "type": "file_path",
+        "role": "config_path",
+        "canonical": "/etc/edge/proxy.toml"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "172.25.89.109",
+      "distractors": [
+        "172.25.89.101",
+        "172.25.89.102",
+        "172.25.89.103",
+        "172.25.89.104",
+        "172.25.89.105",
+        "172.25.89.106",
+        "172.25.89.107",
+        "172.25.89.108",
+        "172.25.89.110",
+        "172.25.89.111",
+        "172.25.89.112",
+        "172.25.89.113",
+        "172.25.89.114",
+        "172.25.89.115",
+        "172.25.89.116"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "50251",
+      "distractors": [
+        "50243",
+        "50244",
+        "50245",
+        "50246",
+        "50247",
+        "50248",
+        "50249",
+        "50250",
+        "50252",
+        "50253",
+        "50254",
+        "50255",
+        "50256",
+        "50257",
+        "50258"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "EDGE_PROXY_TARGET",
+      "distractors": [
+        "EDGE_PROXY_MODE",
+        "EDGE_PROXY_REGION",
+        "EDGE_PROXY_CLUSTER",
+        "EDGE_PROXY_BIND_ADDR",
+        "EDGE_PROXY_TIMEOUT_MS",
+        "EDGE_PROXY_RETRY_LIMIT",
+        "EDGE_PROXY_TLS_CERT",
+        "EDGE_PROXY_TLS_KEY",
+        "EDGE_PROXY_CA_BUNDLE",
+        "EDGE_PROXY_LOG_LEVEL",
+        "EDGE_PROXY_METRICS_PATH",
+        "EDGE_PROXY_HEALTH_PATH",
+        "EDGE_PROXY_CONFIG_HASH",
+        "EDGE_PROXY_DRAIN_SECONDS",
+        "EDGE_PROXY_AUDIT_TOPIC"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "/etc/edge/proxy.toml",
+      "distractors": [
+        "/etc/edge/agent.toml",
+        "/etc/edge/agents.toml",
+        "/etc/edge/proxies.toml",
+        "/etc/edge/proxy.d/routes.toml",
+        "/etc/edge/proxy.d/route.toml",
+        "/etc/edge/proxy.d/listeners.toml",
+        "/etc/edge/proxy.d/listener.toml",
+        "/etc/edge/network.toml",
+        "/etc/edge/networks.toml",
+        "/etc/edge/firewall.toml",
+        "/etc/edge/firewalls.toml",
+        "/etc/edge/certs/proxy.crt",
+        "/etc/edge/certs/proxy.key",
+        "/etc/edge/certs/ca.pem",
+        "/etc/edge/systemd/edge-proxy.env"
+      ]
+    }
+  ]
+}

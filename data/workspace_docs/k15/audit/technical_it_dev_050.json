@@ -1,0 +1,144 @@
+{
+  "audio_id": "technical_it_dev_050",
+  "domain": "technical_it_dev",
+  "scenario": "deployment_debugging",
+  "workspace_title": "Payment API Deployment Notes",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 4,
+  "total_distractors": 60,
+  "word_count": 970,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 942,
+    "completion_tokens": 2450,
+    "total_tokens": 3392,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "technical_it_dev_050",
+    "domain": "technical_it_dev",
+    "scenario": "deployment_debugging",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "command",
+        "role": "deploy_command",
+        "canonical": "kubectl rollout status deploy/payment-api --timeout=120s"
+      },
+      {
+        "target_index": 1,
+        "type": "cli_flag",
+        "role": "dry_run_flag",
+        "canonical": "--canary"
+      },
+      {
+        "target_index": 2,
+        "type": "version",
+        "role": "release_version",
+        "canonical": "v1.5.15"
+      },
+      {
+        "target_index": 3,
+        "type": "environment_variable",
+        "role": "environment_key",
+        "canonical": "CANARY_PERCENT"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "kubectl rollout status deploy/payment-api --timeout=120s",
+      "distractors": [
+        "kubectl rollout status deploy/payment-worker --timeout=120s",
+        "kubectl rollout status deploy/payment-api --timeout=90s",
+        "kubectl rollout status deploy/payment-api --timeout=180s",
+        "kubectl rollout status deploy/payment-gateway --timeout=120s",
+        "kubectl rollout status deploy/payment-api-canary --timeout=120s",
+        "kubectl rollout status deploy/payment-api-v2 --timeout=120s",
+        "kubectl rollout status deploy/payment-scheduler --timeout=120s",
+        "kubectl rollout status deploy/refund-api --timeout=120s",
+        "kubectl rollout status deploy/invoice-api --timeout=120s",
+        "kubectl rollout status deploy/ledger-api --timeout=120s",
+        "kubectl rollout status deploy/payment-api --timeout=60s",
+        "kubectl rollout status deploy/payment-api --timeout=300s",
+        "kubectl rollout status deploy/payment-reconciler --timeout=120s",
+        "kubectl rollout status deploy/payment-notifier --timeout=120s",
+        "kubectl rollout status deploy/payment-auth --timeout=120s"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "--canary",
+      "distractors": [
+        "--blue-green",
+        "--skip-smoke",
+        "--force",
+        "--no-migrate",
+        "--with-migrate",
+        "--rollback-on-fail",
+        "--wait",
+        "--atomic",
+        "--reuse-values",
+        "--reset-values",
+        "--debug",
+        "--dry-run",
+        "--promote",
+        "--pin-image",
+        "--skip-cache-warm"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "v1.5.15",
+      "distractors": [
+        "v1.5.08",
+        "v1.5.09",
+        "v1.5.10",
+        "v1.5.11",
+        "v1.5.12",
+        "v1.5.13",
+        "v1.5.14",
+        "v1.5.16",
+        "v1.5.17",
+        "v1.5.18",
+        "v1.5.19",
+        "v1.5.20",
+        "v1.5.21",
+        "v1.5.22",
+        "v1.5.23"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "CANARY_PERCENT",
+      "distractors": [
+        "APP_ENV",
+        "LOG_LEVEL",
+        "PAYMENT_DB_HOST",
+        "PAYMENT_DB_PORT",
+        "PAYMENT_DB_NAME",
+        "PAYMENT_REDIS_HOST",
+        "PAYMENT_REDIS_PORT",
+        "GATEWAY_TIMEOUT_MS",
+        "AUTHZ_TIMEOUT_MS",
+        "CANARY_WINDOW_MINUTES",
+        "SETTLEMENT_BATCH_SIZE",
+        "REFUND_RETRY_LIMIT",
+        "LEDGER_SYNC_ENABLED",
+        "WEBHOOK_SIGNING_ENABLED",
+        "METRICS_EXPORT_INTERVAL"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "audio_id": "contact_routing_038",
+  "domain": "contact_routing",
+  "scenario": "support_escalation",
+  "workspace_title": "Escalation Routing Directory",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 4,
+  "total_distractors": 60,
+  "word_count": 1427,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 967,
+    "completion_tokens": 3281,
+    "total_tokens": 4248,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "contact_routing_038",
+    "domain": "contact_routing",
+    "scenario": "support_escalation",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "spelled_sequence",
+        "role": "customer_name_spelling",
+        "canonical": "C L E O U L R I C H"
+      },
+      {
+        "target_index": 1,
+        "type": "postal_address",
+        "role": "service_address",
+        "canonical": "5006 Willowmere Street, Suite 121, Atlanta, GA 30318"
+      },
+      {
+        "target_index": 2,
+        "type": "email_address",
+        "role": "primary_email",
+        "canonical": "ops.kelsey+west@diverseemail.example.com"
+      },
+      {
+        "target_index": 3,
+        "type": "phone_number",
+        "role": "callback_number",
+        "canonical": "253-555-0136"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "C L E O U L R I C H",
+      "distractors": [
+        "M A R A V E L L I N",
+        "J O N A S K E L L E R",
+        "T A R A N O R W O O D",
+        "E L I A S M O R R O W",
+        "N I N A V A L E N T E",
+        "O M A R B R I G G S",
+        "L U C I A H A R T W E L L",
+        "D A R I A S T O N E R",
+        "P A U L A R E N N E R",
+        "S I M O N C A L D E R",
+        "V E R A M A D D O X",
+        "H E N R Y L A W S O N",
+        "A M I R A B E N T O N",
+        "R O W A N P I E R C E",
+        "K E I R A M O N R O E"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "5006 Willowmere Street, Suite 121, Atlanta, GA 30318",
+      "distractors": [
+        "4812 Willowmere Street, Suite 118, Atlanta, GA 30318",
+        "4920 Willowmere Street, Suite 119, Atlanta, GA 30318",
+        "5014 Willowmere Street, Suite 122, Atlanta, GA 30318",
+        "5030 Willowmere Street, Suite 123, Atlanta, GA 30318",
+        "5108 Willowmere Street, Suite 124, Atlanta, GA 30318",
+        "5126 Willowmere Street, Suite 125, Atlanta, GA 30318",
+        "5204 Willowmere Street, Suite 126, Atlanta, GA 30318",
+        "5222 Willowmere Street, Suite 127, Atlanta, GA 30318",
+        "5300 Willowmere Street, Suite 128, Atlanta, GA 30318",
+        "5318 Willowmere Street, Suite 129, Atlanta, GA 30318",
+        "5406 Willowmere Street, Suite 130, Atlanta, GA 30318",
+        "5424 Willowmere Street, Suite 131, Atlanta, GA 30318",
+        "5502 Willowmere Street, Suite 132, Atlanta, GA 30318",
+        "5520 Willowmere Street, Suite 133, Atlanta, GA 30318",
+        "5608 Willowmere Street, Suite 134, Atlanta, GA 30318"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "ops.kelsey+west@diverseemail.example.com",
+      "distractors": [
+        "ops.mara+west@diverseemail.example.com",
+        "ops.jonas+west@diverseemail.example.com",
+        "ops.tara+west@diverseemail.example.com",
+        "ops.elias+west@diverseemail.example.com",
+        "ops.nina+west@diverseemail.example.com",
+        "ops.omar+west@diverseemail.example.com",
+        "ops.lucia+west@diverseemail.example.com",
+        "ops.daria+west@diverseemail.example.com",
+        "ops.paula+west@diverseemail.example.com",
+        "ops.simon+west@diverseemail.example.com",
+        "ops.vera+west@diverseemail.example.com",
+        "ops.henry+west@diverseemail.example.com",
+        "ops.amira+west@diverseemail.example.com",
+        "ops.rowan+west@diverseemail.example.com",
+        "ops.keira+west@diverseemail.example.com"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "253-555-0136",
+      "distractors": [
+        "253-555-0101",
+        "253-555-0104",
+        "253-555-0107",
+        "253-555-0110",
+        "253-555-0113",
+        "253-555-0116",
+        "253-555-0119",
+        "253-555-0122",
+        "253-555-0125",
+        "253-555-0128",
+        "253-555-0131",
+        "253-555-0134",
+        "253-555-0139",
+        "253-555-0142",
+        "253-555-0145"
+      ]
+    }
+  ]
+}

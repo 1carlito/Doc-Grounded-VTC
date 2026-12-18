@@ -1,0 +1,171 @@
+{
+  "audio_id": "healthcare_admin_017",
+  "domain": "healthcare_admin",
+  "scenario": "insurance_preauth",
+  "workspace_title": "Preauth Intake Reference",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 5,
+  "total_distractors": 75,
+  "word_count": 1390,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 980,
+    "completion_tokens": 3242,
+    "total_tokens": 4222,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "healthcare_admin_017",
+    "domain": "healthcare_admin",
+    "scenario": "insurance_preauth",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "measurement",
+        "role": "authorized_units",
+        "canonical": "8 units"
+      },
+      {
+        "target_index": 1,
+        "type": "account_or_record_number",
+        "role": "member_id",
+        "canonical": "HIX-7740-21"
+      },
+      {
+        "target_index": 2,
+        "type": "product_code",
+        "role": "procedure_code",
+        "canonical": "CPT-93000"
+      },
+      {
+        "target_index": 3,
+        "type": "date",
+        "role": "service_date",
+        "canonical": "July 8, 2026"
+      },
+      {
+        "target_index": 4,
+        "type": "currency_amount",
+        "role": "estimated_cost",
+        "canonical": "$4070.82"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "8 units",
+      "distractors": [
+        "2 units",
+        "3 units",
+        "4 units",
+        "5 units",
+        "6 units",
+        "7 units",
+        "9 units",
+        "10 units",
+        "11 units",
+        "12 units",
+        "14 units",
+        "16 units",
+        "18 units",
+        "20 units",
+        "24 units"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "HIX-7740-21",
+      "distractors": [
+        "HIX-7712-19",
+        "HIX-7724-20",
+        "HIX-7731-20",
+        "HIX-7748-21",
+        "HIX-7755-22",
+        "HIX-7763-22",
+        "HIX-7771-23",
+        "HIX-7786-23",
+        "HIX-7794-24",
+        "HIX-7802-24",
+        "HIX-7819-25",
+        "HIX-7827-25",
+        "HIX-7835-26",
+        "HIX-7844-26",
+        "HIX-7859-27"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "CPT-93000",
+      "distractors": [
+        "CPT-80053",
+        "CPT-81001",
+        "CPT-85025",
+        "CPT-85610",
+        "CPT-93005",
+        "CPT-93306",
+        "CPT-93880",
+        "CPT-93970",
+        "CPT-95810",
+        "CPT-97110",
+        "CPT-97112",
+        "CPT-97140",
+        "CPT-97530",
+        "CPT-99213",
+        "CPT-99214"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "July 8, 2026",
+      "distractors": [
+        "June 24, 2026",
+        "June 30, 2026",
+        "July 1, 2026",
+        "July 3, 2026",
+        "July 6, 2026",
+        "July 7, 2026",
+        "July 9, 2026",
+        "July 10, 2026",
+        "July 13, 2026",
+        "July 15, 2026",
+        "July 17, 2026",
+        "July 20, 2026",
+        "July 22, 2026",
+        "July 24, 2026",
+        "July 31, 2026"
+      ]
+    },
+    {
+      "target_index": 4,
+      "canonical": "$4070.82",
+      "distractors": [
+        "$3895.40",
+        "$3920.15",
+        "$3988.60",
+        "$4012.25",
+        "$4044.90",
+        "$4099.35",
+        "$4125.00",
+        "$4168.74",
+        "$4201.18",
+        "$4236.55",
+        "$4275.30",
+        "$4310.66",
+        "$4362.09",
+        "$4418.72",
+        "$4490.05"
+      ]
+    }
+  ]
+}

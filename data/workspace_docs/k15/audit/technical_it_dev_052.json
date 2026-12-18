@@ -1,0 +1,144 @@
+{
+  "audio_id": "technical_it_dev_052",
+  "domain": "technical_it_dev",
+  "scenario": "network_configuration",
+  "workspace_title": "Edge Proxy Network Configuration",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 4,
+  "total_distractors": 60,
+  "word_count": 1025,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 942,
+    "completion_tokens": 2351,
+    "total_tokens": 3293,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "technical_it_dev_052",
+    "domain": "technical_it_dev",
+    "scenario": "network_configuration",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "ip_address",
+        "role": "gateway_ip",
+        "canonical": "198.51.100.33"
+      },
+      {
+        "target_index": 1,
+        "type": "port_number",
+        "role": "service_port",
+        "canonical": "58074"
+      },
+      {
+        "target_index": 2,
+        "type": "environment_variable",
+        "role": "network_env_var",
+        "canonical": "HEALTHCHECK_PORT"
+      },
+      {
+        "target_index": 3,
+        "type": "file_path",
+        "role": "config_path",
+        "canonical": "config/edge/proxy-overrides.toml"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "198.51.100.33",
+      "distractors": [
+        "198.51.100.17",
+        "198.51.100.18",
+        "198.51.100.19",
+        "198.51.100.20",
+        "198.51.100.21",
+        "198.51.100.22",
+        "198.51.100.23",
+        "198.51.100.24",
+        "198.51.100.34",
+        "198.51.100.35",
+        "198.51.100.36",
+        "198.51.100.37",
+        "198.51.100.38",
+        "198.51.100.39",
+        "198.51.100.40"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "58074",
+      "distractors": [
+        "58061",
+        "58062",
+        "58063",
+        "58064",
+        "58065",
+        "58066",
+        "58067",
+        "58068",
+        "58069",
+        "58070",
+        "58071",
+        "58072",
+        "58073",
+        "58075",
+        "58076"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "HEALTHCHECK_PORT",
+      "distractors": [
+        "EDGE_PROXY_MODE",
+        "EDGE_PROXY_BIND_ADDRESS",
+        "EDGE_PROXY_GATEWAY",
+        "EDGE_PROXY_PUBLIC_PORT",
+        "EDGE_PROXY_INTERNAL_PORT",
+        "EDGE_PROXY_ADMIN_PORT",
+        "EDGE_PROXY_METRICS_PORT",
+        "EDGE_PROXY_TLS_ENABLED",
+        "EDGE_PROXY_ACL_PROFILE",
+        "EDGE_PROXY_ROUTE_TABLE",
+        "EDGE_PROXY_UPSTREAM_POOL",
+        "EDGE_PROXY_DRAIN_TIMEOUT_MS",
+        "EDGE_PROXY_CONNECT_TIMEOUT_MS",
+        "EDGE_PROXY_READ_TIMEOUT_MS",
+        "EDGE_PROXY_LOG_LEVEL"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "config/edge/proxy-overrides.toml",
+      "distractors": [
+        "config/edge/proxy-defaults.toml",
+        "config/edge/proxy-routes.toml",
+        "config/edge/proxy-listeners.toml",
+        "config/edge/proxy-upstreams.toml",
+        "config/edge/proxy-health.toml",
+        "config/edge/proxy-tls.toml",
+        "config/edge/proxy-acl.toml",
+        "config/edge/proxy-cache.toml",
+        "config/edge/proxy-timeouts.toml",
+        "config/edges/proxy-overrides.toml",
+        "configs/edge/proxy-overrides.toml",
+        "config/edge/proxies-overrides.toml",
+        "config/edge/proxy_override.toml",
+        "config/edge/proxy-overrides.yaml",
+        "config/edge/proxy-overrides.local.toml"
+      ]
+    }
+  ]
+}

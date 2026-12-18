@@ -1,0 +1,225 @@
+{
+  "audio_id": "technical_it_dev_024",
+  "domain": "technical_it_dev",
+  "scenario": "network_configuration",
+  "workspace_title": "EdgeNet Tenant Routing",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 7,
+  "total_distractors": 105,
+  "word_count": 946,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 1077,
+    "completion_tokens": 3141,
+    "total_tokens": 4218,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "technical_it_dev_024",
+    "domain": "technical_it_dev",
+    "scenario": "network_configuration",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "ip_address",
+        "role": "gateway_ip",
+        "canonical": "203.0.113.24"
+      },
+      {
+        "target_index": 1,
+        "type": "port_number",
+        "role": "service_port",
+        "canonical": "59663"
+      },
+      {
+        "target_index": 2,
+        "type": "environment_variable",
+        "role": "network_env_var",
+        "canonical": "ROUTER_CIDR_BLOCK"
+      },
+      {
+        "target_index": 3,
+        "type": "file_path",
+        "role": "config_path",
+        "canonical": "config/edge/tenant-routes.yaml"
+      },
+      {
+        "target_index": 4,
+        "type": "command",
+        "role": "network_command",
+        "canonical": "ip route add 10.42.0.0/16 via 10.0.0.1 table edge-blue"
+      },
+      {
+        "target_index": 5,
+        "type": "acronym_or_initialism",
+        "role": "network_zone",
+        "canonical": "LAN"
+      },
+      {
+        "target_index": 6,
+        "type": "cli_flag",
+        "role": "config_flag",
+        "canonical": "--config-file"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "203.0.113.24",
+      "distractors": [
+        "203.0.113.18",
+        "203.0.113.19",
+        "203.0.113.20",
+        "203.0.113.21",
+        "203.0.113.22",
+        "203.0.113.23",
+        "203.0.113.25",
+        "203.0.113.26",
+        "203.0.113.27",
+        "203.0.113.28",
+        "203.0.113.29",
+        "203.0.113.30",
+        "203.0.113.31",
+        "203.0.113.32",
+        "203.0.113.33"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "59663",
+      "distractors": [
+        "59648",
+        "59649",
+        "59650",
+        "59651",
+        "59652",
+        "59653",
+        "59654",
+        "59655",
+        "59656",
+        "59657",
+        "59658",
+        "59659",
+        "59660",
+        "59661",
+        "59662"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "ROUTER_CIDR_BLOCK",
+      "distractors": [
+        "EDGE_REGION",
+        "EDGE_SITE_CODE",
+        "EDGE_TENANT_NAMESPACE",
+        "ROUTER_DEFAULT_GATEWAY",
+        "ROUTER_TABLE_NAME",
+        "ROUTER_TABLE_ID",
+        "ROUTER_METRIC_BASE",
+        "ROUTER_HEALTHCHECK_INTERVAL",
+        "ROUTER_FAILOVER_HOLD",
+        "ROUTER_NAT_POOL",
+        "ROUTER_DNS_FORWARDER",
+        "ROUTER_MTU",
+        "ROUTER_VRF_NAME",
+        "ROUTER_POLICY_MARK",
+        "ROUTER_LOG_LEVEL"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "config/edge/tenant-routes.yaml",
+      "distractors": [
+        "config/edge/base-routes.yaml",
+        "config/edge/blue-routes.yaml",
+        "config/edge/green-routes.yaml",
+        "config/edge/tenant-route.yaml",
+        "config/edge/tenant-routes.local.yaml",
+        "config/edge/tenant-routes.prod.yaml",
+        "config/edge/tenant-routes.staging.yaml",
+        "config/edge/tenant-routes.backup.yaml",
+        "config/edge/tenant-routes.override.yaml",
+        "config/edges/tenant-routes.yaml",
+        "config/edge/tenant-rules.yaml",
+        "config/edge/tenants-routes.yaml",
+        "config/edge/transit-routes.yaml",
+        "config/network/tenant-routes.yaml",
+        "config/edge/tenant-routes.yml"
+      ]
+    },
+    {
+      "target_index": 4,
+      "canonical": "ip route add 10.42.0.0/16 via 10.0.0.1 table edge-blue",
+      "distractors": [
+        "ip route add 10.40.0.0/16 via 10.0.0.1 table edge-blue",
+        "ip route add 10.41.0.0/16 via 10.0.0.1 table edge-blue",
+        "ip route add 10.43.0.0/16 via 10.0.0.1 table edge-blue",
+        "ip route add 10.44.0.0/16 via 10.0.0.1 table edge-blue",
+        "ip route add 10.45.0.0/16 via 10.0.0.1 table edge-blue",
+        "ip route add 10.46.0.0/16 via 10.0.0.1 table edge-blue",
+        "ip route add 10.47.0.0/16 via 10.0.0.1 table edge-blue",
+        "ip route add 10.48.0.0/16 via 10.0.0.1 table edge-blue",
+        "ip route add 10.49.0.0/16 via 10.0.0.1 table edge-blue",
+        "ip route add 10.50.0.0/16 via 10.0.0.1 table edge-blue",
+        "ip route add 10.51.0.0/16 via 10.0.0.1 table edge-blue",
+        "ip route add 10.52.0.0/16 via 10.0.0.1 table edge-blue",
+        "ip route add 10.53.0.0/16 via 10.0.0.1 table edge-blue",
+        "ip route add 10.54.0.0/16 via 10.0.0.1 table edge-blue",
+        "ip route add 10.55.0.0/16 via 10.0.0.1 table edge-blue"
+      ]
+    },
+    {
+      "target_index": 5,
+      "canonical": "LAN",
+      "distractors": [
+        "WAN",
+        "DMZ",
+        "VPN",
+        "NAT",
+        "BGP",
+        "OSPF",
+        "VRF",
+        "MPLS",
+        "VLAN",
+        "VXLAN",
+        "GRE",
+        "DNS",
+        "DHCP",
+        "NTP",
+        "IDS"
+      ]
+    },
+    {
+      "target_index": 6,
+      "canonical": "--config-file",
+      "distractors": [
+        "--config-dir",
+        "--config-format",
+        "--config-profile",
+        "--config-schema",
+        "--config-template",
+        "--config-output",
+        "--config-cache",
+        "--config-checksum",
+        "--config-strict",
+        "--config-dry-run",
+        "--config-validate",
+        "--config-namespace",
+        "--config-region",
+        "--config-site",
+        "--config-version"
+      ]
+    }
+  ]
+}

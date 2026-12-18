@@ -1,0 +1,852 @@
+{
+  "schema_version": 1,
+  "run_metadata": {
+    "schema_version": 1,
+    "model_id": "granite_speech_4_1_2b__tier1_doc",
+    "base_model_id": "granite_speech_4_1_2b",
+    "provider": "huggingface_local_gpu",
+    "model": "ibm-granite/granite-speech-4.1-2b",
+    "leaderboard_rank": 46,
+    "condition": "tier1_doc",
+    "system_prompt": "/home/ubuntu/asr-bench/prompts/transcribe_v2_shared.txt",
+    "prompt_sha256": "e23a271e3a7c4c62724eae4e485e78ab3cbc3a6de4f51ee29d2dc9e4863a9c02",
+    "context_doc": "/home/ubuntu/asr-bench/prompts/context_tier1_general_cs_v1.md",
+    "context_doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9",
+    "docs_root": null,
+    "dtype": "float16",
+    "input_mode": "granite_chat_template",
+    "doc_token_delta_clip1": 2270,
+    "max_new_tokens": 448,
+    "evaluation_date": "2026-12-15"
+  },
+  "aggregate": {
+    "datapoint_count": 55
+  },
+  "items": [
+    {
+      "audio_id": "technical_it_dev_001",
+      "model_transcript": "the first step is to check the build status.",
+      "metadata": {
+        "latency_ms": 1069.9,
+        "response_model": "ibm-granite/granite-speech-4.1-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2754,
+        "completion_tokens": 11,
+        "total_tokens": 2765,
+        "peak_vram_mb": 4752.8,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_002",
+      "model_transcript": "hold on, i don't think this is a full service outage yet. the bridge is noisy because traffic to 199.0.1.1.7 looks normal until anything hits port 501. the server is running at 0.0.0.1.7.",
+      "metadata": {
+        "latency_ms": 3134.1,
+        "response_model": "ibm-granite/granite-speech-4.1-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2727,
+        "completion_tokens": 58,
+        "total_tokens": 2785,
+        "peak_vram_mb": 4803.6,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_003",
+      "model_transcript": "the following is a transcript of the call.",
+      "metadata": {
+        "latency_ms": 1372.8,
+        "response_model": "ibm-granite/granite-speech-4.1-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3288,
+        "completion_tokens": 10,
+        "total_tokens": 3298,
+        "peak_vram_mb": 4822.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_004",
+      "model_transcript": "# 1. Spoken Code Conventions\n- \"def\" (not \"defi\") / \"def\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining",
+      "metadata": {
+        "latency_ms": 22363.2,
+        "response_model": "ibm-granite/granite-speech-4.1-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2820,
+        "completion_tokens": 448,
+        "total_tokens": 3268,
+        "peak_vram_mb": 4822.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_005",
+      "model_transcript": "the manager is waiting for a second invite.",
+      "metadata": {
+        "latency_ms": 1418.7,
+        "response_model": "ibm-granite/granite-speech-4.1-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3213,
+        "completion_tokens": 10,
+        "total_tokens": 3223,
+        "peak_vram_mb": 4822.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_006",
+      "model_transcript": "i'm closing the release check from the canary room, but don't bless it until the health probe and report agree. the health probe and report agrees. the health probe agrees. the health probe agrees. the health probe agrees. the health probe agrees. the health probe agrees. the health probe agrees. the health probe agrees. the health probe agrees. the health probe agrees. the health probe agrees. the health probe agrees. the health probe agrees. the health probe agrees. the health probe agrees. the health probe agrees. the health probe agrees. the health probe agrees. the health probe agrees. the health probe agrees. the health probe agrees. the health probe agrees. the health probe agrees. the health probe agrees. the health probe agrees. the health probe agrees. the health probe agrees. the health probe agrees. the health probe agrees. the health probe agrees. the health probe agrees. the health probe agrees. the health probe agrees. the health probe agrees. the health probe agrees. the health probe agrees. the health probe agrees. the health probe agrees. the health probe agrees. the health probe agrees. the health probe agrees. the health probe agrees. the health probe agrees. the health probe agrees. the health probe agrees. the health probe agrees. the health probe agrees. the health probe agrees. the health probe agrees. the health probe agrees. the health probe agrees. the health probe agrees. the health probe agrees. the health probe agrees. the health probe agrees. the health probe agrees. the health probe agrees. the health probe agrees. the health probe agrees. the health probe agrees. the health probe agrees. the health probe agrees. the health probe agrees. the health probe agrees. the health probe agrees. the health probe agrees. the health probe agrees. the health probe agrees. the health probe agrees. the health probe agrees. the health probe agrees. the health probe agrees. the health probe agrees. the health probe agrees. the health probe agrees. the health probe agrees. the health probe agrees. the health probe agrees. the health probe agrees. the health probe agrees. the health probe agrees. the health probe agrees. the health probe agrees. the health probe agrees. the",
+      "metadata": {
+        "latency_ms": 24297.9,
+        "response_model": "ibm-granite/granite-speech-4.1-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3270,
+        "completion_tokens": 448,
+        "total_tokens": 3718,
+        "peak_vram_mb": 4822.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_007",
+      "model_transcript": "the next session will be a live voice conversation between a software engineer and an ai chatbot.",
+      "metadata": {
+        "latency_ms": 1590.2,
+        "response_model": "ibm-granite/granite-speech-4.1-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2691,
+        "completion_tokens": 20,
+        "total_tokens": 2711,
+        "peak_vram_mb": 4822.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_008",
+      "model_transcript": "# 1. Spoken Code Conventions\n- \"def\" (not \"defi\") / \"def\" / \"define\" / \"def``````````````````````````````````````````````````````````````````` `fn` (not \"defi\") / \"def\" / \"def`````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````",
+      "metadata": {
+        "latency_ms": 20836.0,
+        "response_model": "ibm-granite/granite-speech-4.1-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2733,
+        "completion_tokens": 448,
+        "total_tokens": 3181,
+        "peak_vram_mb": 4822.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_009",
+      "model_transcript": "the incident is a live voice conversation between a software engineer and an ai voice.",
+      "metadata": {
+        "latency_ms": 1452.7,
+        "response_model": "ibm-granite/granite-speech-4.1-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2871,
+        "completion_tokens": 17,
+        "total_tokens": 2888,
+        "peak_vram_mb": 4822.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_010",
+      "model_transcript": "the config review has one mismatch and it's easy to miss, because health checks still pass.",
+      "metadata": {
+        "latency_ms": 1444.2,
+        "response_model": "ibm-granite/granite-speech-4.1-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2670,
+        "completion_tokens": 20,
+        "total_tokens": 2690,
+        "peak_vram_mb": 4822.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_011",
+      "model_transcript": "# 1. Spoken Code Conventions & CS Homophones\n- Keywords & control flow: `def` / `fn` / `async` / `await` / `try` / `catch` / `finally` / `throw` / `raise` / `enum` / `struct` / `trait` / `impl` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum`",
+      "metadata": {
+        "latency_ms": 21792.0,
+        "response_model": "ibm-granite/granite-speech-4.1-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2982,
+        "completion_tokens": 448,
+        "total_tokens": 3430,
+        "peak_vram_mb": 4822.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_012",
+      "model_transcript": "the manager may ask why nothing works yet.",
+      "metadata": {
+        "latency_ms": 1342.1,
+        "response_model": "ibm-granite/granite-speech-4.1-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3087,
+        "completion_tokens": 10,
+        "total_tokens": 3097,
+        "peak_vram_mb": 4822.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_013",
+      "model_transcript": "release validation can stay short for this one. i already checked the warehouse smoke tests, so run `npm run validate` twice and compare the results.",
+      "metadata": {
+        "latency_ms": 2278.2,
+        "response_model": "ibm-granite/granite-speech-4.1-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2820,
+        "completion_tokens": 31,
+        "total_tokens": 2851,
+        "peak_vram_mb": 4822.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_014",
+      "model_transcript": "# 1. Spoken Code Conventions\n- \"def\" (not \"defi\") / \"def\" / \"define\" / \"def`````````````````````````````````````````````````````````````` `def` (not \"defi\") / \"def```````````````````````````````````````````````````````````````` `def` (not \"def```````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````",
+      "metadata": {
+        "latency_ms": 24095.1,
+        "response_model": "ibm-granite/granite-speech-4.1-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2844,
+        "completion_tokens": 448,
+        "total_tokens": 3292,
+        "peak_vram_mb": 4822.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_015",
+      "model_transcript": "the checkout callback is not ready for another live push. start by reading the service port, because the container is listening on port 15672. while the region override override-1.5.5 is not ready for another live push, the region override-1.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.5.",
+      "metadata": {
+        "latency_ms": 24210.8,
+        "response_model": "ibm-granite/granite-speech-4.1-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3096,
+        "completion_tokens": 448,
+        "total_tokens": 3544,
+        "peak_vram_mb": 4822.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_016",
+      "model_transcript": "the first line of the transcript is \"the first line of the transcript is '...\"\".",
+      "metadata": {
+        "latency_ms": 1733.5,
+        "response_model": "ibm-granite/granite-speech-4.1-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2997,
+        "completion_tokens": 19,
+        "total_tokens": 3016,
+        "peak_vram_mb": 4822.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_017",
+      "model_transcript": "the answer is \"yes\", but the question is \"why?\"",
+      "metadata": {
+        "latency_ms": 1473.4,
+        "response_model": "ibm-granite/granite-speech-4.1-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3006,
+        "completion_tokens": 14,
+        "total_tokens": 3020,
+        "peak_vram_mb": 4822.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_018",
+      "model_transcript": "# 1. Spoken Code Conventions & CS Homophones\n- keywords & control flow: `def`, `fn`, `async`, `await`, `import`, `export`, `try`, `catch`, `finally`, `throw`, `raise`, `return`, `import`, `export`, `try`, `catch`, `finally`, `async`, `await`, `import`, `export`, `try`, `catch`, `finally`, `async`, `await`, `import`, `export`, `try`, `catch`, `finally`, `async`, `await`, `import`, `export`, `try`, `catch`, `finally`, `async`, `await`, `import`, `export`, `try`, `catch`, `finally`, `async`, `await, `import`, `export`, `try`, `catch`, `finally`, `async`, `await, `import`, `export`, `try`, `catch`, `finally`, `async`, `await, `import`, `export`, `try`, `catch`, `finally`, `async`, `await, `import`, `export`, `try`, `catch`, `finally`, `async`, `await, `import`, `export`, `try`, `catch`, `finally`, `async`, `await, `import`, `export`, `try`, `catch`, `finally`, `async`, `await, `import`, `export`, `try`, `catch`, `finally`, `async`, `await, `import`, `export`, `try`, `catch`, `finally`, `async`, `await, `import`, `export`, `try`, `catch`, `finally`, `async`, `await, `import`, `export`, `try`, `catch`, `finally`, `async`, `await, `import`, `export`, `try`, `catch`, `finally`, `async`, `await, `import`, `export`, `try`, `catch`, `finally`, `async`, `await, `import`, `export`, `try`, `catch`, `finally`, `async`, `await, `import`, `export`, `try`, `catch`, `",
+      "metadata": {
+        "latency_ms": 23839.7,
+        "response_model": "ibm-granite/granite-speech-4.1-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3456,
+        "completion_tokens": 448,
+        "total_tokens": 3904,
+        "peak_vram_mb": 4840.2,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_019",
+      "model_transcript": "# 1. Spoken Code Conventions\n- \"def\" (not \"defi\") / \"def\" / \"define\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining\" / \"defining",
+      "metadata": {
+        "latency_ms": 20539.5,
+        "response_model": "ibm-granite/granite-speech-4.1-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2970,
+        "completion_tokens": 448,
+        "total_tokens": 3418,
+        "peak_vram_mb": 4840.2,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_020",
+      "model_transcript": "the release is ready.",
+      "metadata": {
+        "latency_ms": 962.1,
+        "response_model": "ibm-granite/granite-speech-4.1-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2868,
+        "completion_tokens": 6,
+        "total_tokens": 2874,
+        "peak_vram_mb": 4840.2,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_021",
+      "model_transcript": "# 1. Spoken Code Conventions & CS Homophones\n- Keywords & control flow: `def`, `fn`, `async`, `await`, `import`, `export`, `try`, `catch`, `finally`, `throw`, `raise`, `enum`, `struct`, `trait`, `impl`, `elif`, `lambda`, `yield`, `return`, `import`, `export`, `try`, `catch`, `async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`,",
+      "metadata": {
+        "latency_ms": 20551.7,
+        "response_model": "ibm-granite/granite-speech-4.1-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2973,
+        "completion_tokens": 448,
+        "total_tokens": 3421,
+        "peak_vram_mb": 4840.2,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_022",
+      "model_transcript": "the staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging staging",
+      "metadata": {
+        "latency_ms": 20515.3,
+        "response_model": "ibm-granite/granite-speech-4.1-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2898,
+        "completion_tokens": 448,
+        "total_tokens": 3346,
+        "peak_vram_mb": 4840.2,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_023",
+      "model_transcript": "the depot incident is a good example of how to handle a high-profile incident.",
+      "metadata": {
+        "latency_ms": 1676.2,
+        "response_model": "ibm-granite/granite-speech-4.1-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3297,
+        "completion_tokens": 17,
+        "total_tokens": 3314,
+        "peak_vram_mb": 4840.2,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_024",
+      "model_transcript": "the following text is a transcript of the recorded session, with the speaker's identity obscured.",
+      "metadata": {
+        "latency_ms": 1765.5,
+        "response_model": "ibm-granite/granite-speech-4.1-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3297,
+        "completion_tokens": 19,
+        "total_tokens": 3316,
+        "peak_vram_mb": 4840.2,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_025",
+      "model_transcript": "the first step is to identify the first token in the input text.",
+      "metadata": {
+        "latency_ms": 1412.9,
+        "response_model": "ibm-granite/granite-speech-4.1-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2994,
+        "completion_tokens": 15,
+        "total_tokens": 3009,
+        "peak_vram_mb": 4840.2,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_026",
+      "model_transcript": "the admin should have a copy of the following:",
+      "metadata": {
+        "latency_ms": 1317.5,
+        "response_model": "ibm-granite/granite-speech-4.1-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3099,
+        "completion_tokens": 11,
+        "total_tokens": 3110,
+        "peak_vram_mb": 4840.2,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_027",
+      "model_transcript": "# 1. Spoken Code Conventions & CS Homophones\n- Keywords & control flow: `def`, `fn`, `async`, `await`, `try`, `catch`, `finally`, `enum`, `struct`, `trait`, `impl`, `elif`, `lambda`, `yield`, `return`, `import`, `export`, `try`, `catch`, `async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async-async`, `async",
+      "metadata": {
+        "latency_ms": 20603.8,
+        "response_model": "ibm-granite/granite-speech-4.1-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3027,
+        "completion_tokens": 448,
+        "total_tokens": 3475,
+        "peak_vram_mb": 4840.2,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_028",
+      "model_transcript": "the agent's voice is a bit more reserved, but the voice of the person behind the microphone is still recognizable.",
+      "metadata": {
+        "latency_ms": 1769.7,
+        "response_model": "ibm-granite/granite-speech-4.1-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2904,
+        "completion_tokens": 24,
+        "total_tokens": 2928,
+        "peak_vram_mb": 4840.2,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_029",
+      "model_transcript": "",
+      "metadata": {
+        "latency_ms": 804.1,
+        "response_model": "ibm-granite/granite-speech-4.1-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3030,
+        "completion_tokens": 1,
+        "total_tokens": 3031,
+        "peak_vram_mb": 4840.2,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_030",
+      "model_transcript": "",
+      "metadata": {
+        "latency_ms": 948.4,
+        "response_model": "ibm-granite/granite-speech-4.1-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3228,
+        "completion_tokens": 1,
+        "total_tokens": 3229,
+        "peak_vram_mb": 4840.2,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_031",
+      "model_transcript": "the proxy change can go forward once one container checks match the file.",
+      "metadata": {
+        "latency_ms": 1424.7,
+        "response_model": "ibm-granite/granite-speech-4.1-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2808,
+        "completion_tokens": 15,
+        "total_tokens": 2823,
+        "peak_vram_mb": 4840.2,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_032",
+      "model_transcript": "# 1. Spoken Code Conventions & CS Homophones\n- Keywords & control flow: `def` / `fn` / `async` / `await` / `try` / `catch` / `finally` / `throw` / `raise` / `enum` / `struct` / `trait` / `impl` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum` / `enum`",
+      "metadata": {
+        "latency_ms": 22511.2,
+        "response_model": "ibm-granite/granite-speech-4.1-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3105,
+        "completion_tokens": 448,
+        "total_tokens": 3553,
+        "peak_vram_mb": 4840.2,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_033",
+      "model_transcript": "the server is running on port 80, and the admin should be able to access it via the ip 10.0.0.2.",
+      "metadata": {
+        "latency_ms": 2101.8,
+        "response_model": "ibm-granite/granite-speech-4.1-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2961,
+        "completion_tokens": 31,
+        "total_tokens": 2992,
+        "peak_vram_mb": 4840.2,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_034",
+      "model_transcript": "the command line is not a chatbot, and the user's input is not a question.",
+      "metadata": {
+        "latency_ms": 1713.0,
+        "response_model": "ibm-granite/granite-speech-4.1-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3102,
+        "completion_tokens": 20,
+        "total_tokens": 3122,
+        "peak_vram_mb": 4840.2,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_035",
+      "model_transcript": "the claim status backfill should be empty until the batch size is 1000.",
+      "metadata": {
+        "latency_ms": 1563.7,
+        "response_model": "ibm-granite/granite-speech-4.1-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3030,
+        "completion_tokens": 18,
+        "total_tokens": 3048,
+        "peak_vram_mb": 4840.2,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_036",
+      "model_transcript": "# 1. Spoken Code Conventions & CS Homophones\n- Keywords & control flow: `def` / `fn` / `async` / `await` / `try` / `catch` / `finally` / `yield` / `return` / `import` / `export` / `try` / `catch` / `async` / `await` / `import` / `export` / `try` / `catch` / `async` / `await` / `import` / `export` / `try` / `catch` / `async` / `await` / `import` / `export` / `try` / `catch` / `async` / `await` / `import` / `export` / `try` / `catch` / `async` / `await` / `import` / `export` / `try` / `catch` / `async` / `await` / `import` / `export` / `try` / `catch` / `async` / `await` / `import` / `export` / `try` / `catch` / `async` / `await` / `import` / `export` / `try` / `catch` / `async` / `await` / `import` / `export` / `try` / `catch` / `async` / `await` / `import` / `export` / `try` / `catch` / `async` / `await` / `import` / `export` / `try` / `catch` / `async` / `await` / `import` / `export` / `try` / `catch` / `async` / `await` / `import` / `export` / `try` / `catch` / `async` / `await` / `import` / `export` / `try` / `catch` / `async` / `await` / `import` / `export` / `try` / `catch` / `async` / `await` / `import` / `export`",
+      "metadata": {
+        "latency_ms": 20625.2,
+        "response_model": "ibm-granite/granite-speech-4.1-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2925,
+        "completion_tokens": 448,
+        "total_tokens": 3373,
+        "peak_vram_mb": 4840.2,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_037",
+      "model_transcript": "the server is running on a quad-core cpu with 8gb of ram and 1tb of disk.",
+      "metadata": {
+        "latency_ms": 1730.6,
+        "response_model": "ibm-granite/granite-speech-4.1-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2910,
+        "completion_tokens": 23,
+        "total_tokens": 2933,
+        "peak_vram_mb": 4840.2,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_038",
+      "model_transcript": "i found the waste gateway file that doesn't match what the ports are using. in config slash gateways slash waste dash region dot json, set the port name and i can see the port name is still the old one.",
+      "metadata": {
+        "latency_ms": 2671.4,
+        "response_model": "ibm-granite/granite-speech-4.1-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2793,
+        "completion_tokens": 46,
+        "total_tokens": 2839,
+        "peak_vram_mb": 4840.2,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_039",
+      "model_transcript": "# 1. Spoken Code Conventions\n- \"def\" (not \"defi\") \"def\" (not \"defi\"), \"enum\", \"struct\", \"trait\", \"impl\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum\", \"enum",
+      "metadata": {
+        "latency_ms": 20497.6,
+        "response_model": "ibm-granite/granite-speech-4.1-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2913,
+        "completion_tokens": 448,
+        "total_tokens": 3361,
+        "peak_vram_mb": 4840.2,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_040",
+      "model_transcript": "the first step is to set up the group list.",
+      "metadata": {
+        "latency_ms": 1245.9,
+        "response_model": "ibm-granite/granite-speech-4.1-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2961,
+        "completion_tokens": 12,
+        "total_tokens": 2973,
+        "peak_vram_mb": 4840.2,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_041",
+      "model_transcript": "# 1. Spoken Code Conventions & CS Homophones\n- Keywords & control flow: `def` / `fn` / `async` / `await` / `try` / `catch` / `finally` / `yield` / `return` / `import` / `export` / `try` / `catch` / `finally` / `async` / `await` / `import` / `export` / `try` / `catch` / `finally` / `async` / `await` / `import` / `export` / `try` / `catch` / `finally` / `async` / `await` / `import` / `export` / `try` / `catch` / `finally` / `async` / `await` / `import` / `export` / `try` / `catch` / `finally` / `async` / `await` / `import` / `export` / `try` / `catch` / `finally` / `async` / `await` / `import` / `export` / `try` / `catch` / `finally` / `async` / `await` / `import` / `export` / `try` / `catch` / `finally` / `async` / `await` / `import` / `export` / `try` / `catch` / `finally` / `async` / `await` / `import` / `export` / `try` / `catch` / `finally` / `async` / `await` / `import` / `export` / `try` / `catch` / `finally` / `async` / `await` / `import` / `export` / `try` / `catch` / `finally` / `async` / `await` / `import` / `export` / `try` / `catch` / `finally` / `async` / `await` / `import` / `export` / `try` / `catch` / `finally` / `async` / `await`",
+      "metadata": {
+        "latency_ms": 24209.2,
+        "response_model": "ibm-granite/granite-speech-4.1-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3120,
+        "completion_tokens": 448,
+        "total_tokens": 3568,
+        "peak_vram_mb": 4840.2,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_042",
+      "model_transcript": "# 1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.",
+      "metadata": {
+        "latency_ms": 24415.3,
+        "response_model": "ibm-granite/granite-speech-4.1-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3480,
+        "completion_tokens": 448,
+        "total_tokens": 3928,
+        "peak_vram_mb": 4842.8,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_043",
+      "model_transcript": "",
+      "metadata": {
+        "latency_ms": 714.6,
+        "response_model": "ibm-granite/granite-speech-4.1-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2826,
+        "completion_tokens": 1,
+        "total_tokens": 2827,
+        "peak_vram_mb": 4842.8,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_044",
+      "model_transcript": "the speaker is a software engineer, not a linguist.",
+      "metadata": {
+        "latency_ms": 1605.8,
+        "response_model": "ibm-granite/granite-speech-4.1-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3291,
+        "completion_tokens": 13,
+        "total_tokens": 3304,
+        "peak_vram_mb": 4842.8,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_045",
+      "model_transcript": "# 1. Spoken Code Conventions & CS Homophones\n- Keywords & control flow: `def` / `fn` / `async` / `await` / `try` / `catch` / `finally` / `yield` / `return` / `import` / `export` / `try` / `catch` / `async` / `await` / `import` / `export` / `try` / `catch` / `async` / `await` / `import` / `export` / `try` / `catch` / `async` / `await` / `import` / `export` / `try` / `catch` / `async` / `await / `import` / `export / `try / `catch / `async / `await / `import / `export / `try / `catch / `async / `await / `import / `export / `try / `catch / `async / `await / `import / `export / `try / `catch / `async / `await / `import / `export / `try / `catch / `async / `await / `import / `export / `try / `catch / `async / `await / `import / `export / `try / `catch / `async / `await / `import / `export / `try / `catch / `async / `await / `import / `export / `try / `catch / `async / `await / `import / `export / `try / `catch / `async / `await / `import / `export / `try / `catch / `async / `await / `import / `export / `try / `catch / `async / `await / `import / `export / `try / `catch / `async / `await / `import / `export / `try / `catch / `async / `await / `import / `export / `try / `catch / `async / `await / `import / `export / `try / `catch / `async / `await / `import / `export / `",
+      "metadata": {
+        "latency_ms": 22164.5,
+        "response_model": "ibm-granite/granite-speech-4.1-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3150,
+        "completion_tokens": 448,
+        "total_tokens": 3598,
+        "peak_vram_mb": 4842.8,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_046",
+      "model_transcript": "",
+      "metadata": {
+        "latency_ms": 708.3,
+        "response_model": "ibm-granite/granite-speech-4.1-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2820,
+        "completion_tokens": 1,
+        "total_tokens": 2821,
+        "peak_vram_mb": 4842.8,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_047",
+      "model_transcript": "the team needs a new user account for the new project.",
+      "metadata": {
+        "latency_ms": 1418.0,
+        "response_model": "ibm-granite/granite-speech-4.1-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2991,
+        "completion_tokens": 13,
+        "total_tokens": 3004,
+        "peak_vram_mb": 4842.8,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_048",
+      "model_transcript": "the first line of the audio file contains the following text: \"the first line of the audio file contains the following text:",
+      "metadata": {
+        "latency_ms": 2266.3,
+        "response_model": "ibm-granite/granite-speech-4.1-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3231,
+        "completion_tokens": 26,
+        "total_tokens": 3257,
+        "peak_vram_mb": 4842.8,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_049",
+      "model_transcript": "the first step is to set up the environment.",
+      "metadata": {
+        "latency_ms": 1299.7,
+        "response_model": "ibm-granite/granite-speech-4.1-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2958,
+        "completion_tokens": 11,
+        "total_tokens": 2969,
+        "peak_vram_mb": 4842.8,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_050",
+      "model_transcript": "the following is a transcript of the call.",
+      "metadata": {
+        "latency_ms": 1217.9,
+        "response_model": "ibm-granite/granite-speech-4.1-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2874,
+        "completion_tokens": 10,
+        "total_tokens": 2884,
+        "peak_vram_mb": 4842.8,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_051",
+      "model_transcript": "",
+      "metadata": {
+        "latency_ms": 866.8,
+        "response_model": "ibm-granite/granite-speech-4.1-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3096,
+        "completion_tokens": 1,
+        "total_tokens": 3097,
+        "peak_vram_mb": 4842.8,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_052",
+      "model_transcript": "the following text is a transcript of the recorded session.",
+      "metadata": {
+        "latency_ms": 1314.5,
+        "response_model": "ibm-granite/granite-speech-4.1-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2889,
+        "completion_tokens": 12,
+        "total_tokens": 2901,
+        "peak_vram_mb": 4842.8,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_053",
+      "model_transcript": "the first step is to identify the issue and the affected code.",
+      "metadata": {
+        "latency_ms": 1564.3,
+        "response_model": "ibm-granite/granite-speech-4.1-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3120,
+        "completion_tokens": 14,
+        "total_tokens": 3134,
+        "peak_vram_mb": 4842.8,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_054",
+      "model_transcript": "the security team needs to approve the payroll batch before the new hire's salary gets paid.",
+      "metadata": {
+        "latency_ms": 1863.6,
+        "response_model": "ibm-granite/granite-speech-4.1-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3189,
+        "completion_tokens": 19,
+        "total_tokens": 3208,
+        "peak_vram_mb": 4842.8,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_055",
+      "model_transcript": "the release train is ready.",
+      "metadata": {
+        "latency_ms": 989.3,
+        "response_model": "ibm-granite/granite-speech-4.1-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2829,
+        "completion_tokens": 7,
+        "total_tokens": 2836,
+        "peak_vram_mb": 4842.8,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    }
+  ]
+}

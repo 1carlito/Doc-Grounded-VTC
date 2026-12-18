@@ -1,0 +1,852 @@
+{
+  "schema_version": 1,
+  "run_metadata": {
+    "schema_version": 1,
+    "model_id": "fun_asr_nano__k15_doc",
+    "base_model_id": "fun_asr_nano",
+    "provider": "huggingface_local_gpu",
+    "model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+    "leaderboard_rank": 62,
+    "condition": "k15_doc",
+    "system_prompt": "/home/ubuntu/asr-bench/prompts/transcribe_v2_shared.txt",
+    "prompt_sha256": "e23a271e3a7c4c62724eae4e485e78ab3cbc3a6de4f51ee29d2dc9e4863a9c02",
+    "context_doc": null,
+    "context_doc_sha256": null,
+    "docs_root": "/home/ubuntu/asr-bench/data/workspace_docs/k15",
+    "dtype": "float32",
+    "input_mode": "apply_transcription_request(prompt)",
+    "doc_token_delta_clip1": 2420,
+    "max_new_tokens": 448,
+    "evaluation_date": "2026-12-15"
+  },
+  "aggregate": {
+    "datapoint_count": 55
+  },
+  "items": [
+    {
+      "audio_id": "technical_it_dev_001",
+      "model_transcript": "",
+      "metadata": {
+        "latency_ms": 1415.2,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3500,
+        "completion_tokens": 1,
+        "total_tokens": 3501,
+        "peak_vram_mb": 4130.1,
+        "doc_sha256": "0854f994f6043eefe43bc721af4842c4c44979578b17dec88fdc164405f08e75"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_002",
+      "model_transcript": "",
+      "metadata": {
+        "latency_ms": 1156.4,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3025,
+        "completion_tokens": 1,
+        "total_tokens": 3026,
+        "peak_vram_mb": 4396.6,
+        "doc_sha256": "380c12aa1cb0418617027b201b3cb2fe399f58bda3d02d73c98e962e0dadb8b4"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_003",
+      "model_transcript": "",
+      "metadata": {
+        "latency_ms": 2067.3,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 4174,
+        "completion_tokens": 1,
+        "total_tokens": 4175,
+        "peak_vram_mb": 4396.6,
+        "doc_sha256": "968b4af856ccb5c69994d223e0052a6eb572e7ba6f15196b8111c12827be7fae"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_004",
+      "model_transcript": "",
+      "metadata": {
+        "latency_ms": 1161.1,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 2889,
+        "completion_tokens": 1,
+        "total_tokens": 2890,
+        "peak_vram_mb": 4396.6,
+        "doc_sha256": "ace4517dc6dcd88cd60b972769b822a20b9ea940f3ea9cda063c2312825e9b20"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_005",
+      "model_transcript": "",
+      "metadata": {
+        "latency_ms": 1738.6,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3828,
+        "completion_tokens": 1,
+        "total_tokens": 3829,
+        "peak_vram_mb": 4396.6,
+        "doc_sha256": "96d0785ce4d811df1706b9b9c4f1e420278773c65dad37add01f024b7519aa48"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_006",
+      "model_transcript": "",
+      "metadata": {
+        "latency_ms": 1914.7,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3960,
+        "completion_tokens": 1,
+        "total_tokens": 3961,
+        "peak_vram_mb": 4396.6,
+        "doc_sha256": "4bfd9bd827856605a8cda67d692dee00f027e5d22ee5de60f7044beed637b16b"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_007",
+      "model_transcript": "",
+      "metadata": {
+        "latency_ms": 1360.8,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3364,
+        "completion_tokens": 1,
+        "total_tokens": 3365,
+        "peak_vram_mb": 4396.6,
+        "doc_sha256": "daa033c2599ffc37114975482c8dac7084e93ceeac0f5065fe1f95239cfdb3a1"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_008",
+      "model_transcript": "",
+      "metadata": {
+        "latency_ms": 1204.6,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3193,
+        "completion_tokens": 1,
+        "total_tokens": 3194,
+        "peak_vram_mb": 4396.6,
+        "doc_sha256": "d519bedb564fcbf03f55dce7a54e5fa5d7ebc14ecdc2bd990acb1d00a0f188ea"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_009",
+      "model_transcript": "",
+      "metadata": {
+        "latency_ms": 1584.9,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3769,
+        "completion_tokens": 1,
+        "total_tokens": 3770,
+        "peak_vram_mb": 4396.6,
+        "doc_sha256": "d970c9effbdf48d6da3975e8131618eabd995ffba26dca090ea6b8b44a72f5f2"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_010",
+      "model_transcript": "",
+      "metadata": {
+        "latency_ms": 1392.9,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3568,
+        "completion_tokens": 1,
+        "total_tokens": 3569,
+        "peak_vram_mb": 4396.6,
+        "doc_sha256": "49c685d9081039b4e59fe98aa6e7389592630600ba558f8001599e37776327e1"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_011",
+      "model_transcript": "",
+      "metadata": {
+        "latency_ms": 1430.9,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3260,
+        "completion_tokens": 1,
+        "total_tokens": 3261,
+        "peak_vram_mb": 4396.6,
+        "doc_sha256": "b4c9cf8aaa0074dede4b737a4fdab8a9c6131777dc0db73fea4f0b3df4a2a91d"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_012",
+      "model_transcript": "",
+      "metadata": {
+        "latency_ms": 1508.3,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3443,
+        "completion_tokens": 1,
+        "total_tokens": 3444,
+        "peak_vram_mb": 4396.6,
+        "doc_sha256": "2e5b15da2ef70551e979b8e07937a46c7b84f73c1489405a863fd59d7da87c3e"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_013",
+      "model_transcript": "",
+      "metadata": {
+        "latency_ms": 1399.1,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3334,
+        "completion_tokens": 1,
+        "total_tokens": 3335,
+        "peak_vram_mb": 4396.6,
+        "doc_sha256": "efd3edcc973f82949744dcfd3802e66d44bdf83505904f825fda1bb4e40b9a53"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_014",
+      "model_transcript": "",
+      "metadata": {
+        "latency_ms": 1340.8,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3327,
+        "completion_tokens": 1,
+        "total_tokens": 3328,
+        "peak_vram_mb": 4396.6,
+        "doc_sha256": "21f26b4b2be783abc0932ffa1ac717853089070696d4048218c10a655fdb089e"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_015",
+      "model_transcript": "",
+      "metadata": {
+        "latency_ms": 1828.1,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 4032,
+        "completion_tokens": 1,
+        "total_tokens": 4033,
+        "peak_vram_mb": 4396.6,
+        "doc_sha256": "b12d30335e47e721de893a6683913132d9fece89cc2255109aaba547341244bb"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_016",
+      "model_transcript": "",
+      "metadata": {
+        "latency_ms": 1764.5,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3899,
+        "completion_tokens": 1,
+        "total_tokens": 3900,
+        "peak_vram_mb": 4396.6,
+        "doc_sha256": "01ecfad2a81dfb4d9c9730148681597322e02473d8e8c8c1796ac5b09a2b3939"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_017",
+      "model_transcript": "",
+      "metadata": {
+        "latency_ms": 1536.6,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3525,
+        "completion_tokens": 1,
+        "total_tokens": 3526,
+        "peak_vram_mb": 4396.6,
+        "doc_sha256": "eb9688e72c12fb5d105ab1f6694ffbfe843903aca7649d8bd5e8dbbbaac2e926"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_018",
+      "model_transcript": "",
+      "metadata": {
+        "latency_ms": 2241.8,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 4354,
+        "completion_tokens": 1,
+        "total_tokens": 4355,
+        "peak_vram_mb": 4396.6,
+        "doc_sha256": "db645417638cceaf9955426b2f167d39781677bf9bf0def77e84726a35d57191"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_019",
+      "model_transcript": "",
+      "metadata": {
+        "latency_ms": 1749.5,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3886,
+        "completion_tokens": 1,
+        "total_tokens": 3887,
+        "peak_vram_mb": 4396.6,
+        "doc_sha256": "d127abec7048ce5c07e2d3deee1e9bc86e53a7ac4ab0aa58a266b06db9005bea"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_020",
+      "model_transcript": "",
+      "metadata": {
+        "latency_ms": 1352.1,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3231,
+        "completion_tokens": 1,
+        "total_tokens": 3232,
+        "peak_vram_mb": 4396.6,
+        "doc_sha256": "46aca2cb16a129abf244ae4b838ef3fc0a9e004d026e2703516474b648c68237"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_021",
+      "model_transcript": "",
+      "metadata": {
+        "latency_ms": 1528.0,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3548,
+        "completion_tokens": 1,
+        "total_tokens": 3549,
+        "peak_vram_mb": 4396.6,
+        "doc_sha256": "6c7c0041c46fa5f3121cf55d028a2054dae5557e21a66a5875bfc81e742691f7"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_022",
+      "model_transcript": "",
+      "metadata": {
+        "latency_ms": 1387.0,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3247,
+        "completion_tokens": 1,
+        "total_tokens": 3248,
+        "peak_vram_mb": 4396.6,
+        "doc_sha256": "a61fcb9dca5c1628765034d79d48802d766ace78cf0d1d5e0c27976aa3363e5f"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_023",
+      "model_transcript": "",
+      "metadata": {
+        "latency_ms": 2431.9,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 4802,
+        "completion_tokens": 1,
+        "total_tokens": 4803,
+        "peak_vram_mb": 4478.9,
+        "doc_sha256": "9a4bfb07529913d0f031435a11d71b7e9fd0a83d688dfe0e2a25ffeca99c1144"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_024",
+      "model_transcript": "",
+      "metadata": {
+        "latency_ms": 2086.7,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 4194,
+        "completion_tokens": 1,
+        "total_tokens": 4195,
+        "peak_vram_mb": 4478.9,
+        "doc_sha256": "64f60830de96e3edb53f71f72be4f66ab6ff20eea573005e5de57b2e2f0c7429"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_025",
+      "model_transcript": "",
+      "metadata": {
+        "latency_ms": 1319.3,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3165,
+        "completion_tokens": 1,
+        "total_tokens": 3166,
+        "peak_vram_mb": 4478.9,
+        "doc_sha256": "92cb7ac1b519dd6c1b759b16ee609ff6f721a6eb75248024f1a71da24ca4ad52"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_026",
+      "model_transcript": "",
+      "metadata": {
+        "latency_ms": 1947.6,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 4102,
+        "completion_tokens": 1,
+        "total_tokens": 4103,
+        "peak_vram_mb": 4478.9,
+        "doc_sha256": "46719cd5fec8d04fe0d13ab27e3357fed2a599bca4d79076bc91fbc7a06570a2"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_027",
+      "model_transcript": "",
+      "metadata": {
+        "latency_ms": 1558.2,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3465,
+        "completion_tokens": 1,
+        "total_tokens": 3466,
+        "peak_vram_mb": 4478.9,
+        "doc_sha256": "07bf657290af01426fae45ac434fc79da9ebcc2cd4b3156c2846a8b5df3f4fd2"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_028",
+      "model_transcript": "－AW����",
+      "metadata": {
+        "latency_ms": 2338.8,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 4516,
+        "completion_tokens": 7,
+        "total_tokens": 4523,
+        "peak_vram_mb": 4478.9,
+        "doc_sha256": "56e519c9a7edc53a3c9fb4723fb55f3445361cdd79549119911bafca7ffc0f5f"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_029",
+      "model_transcript": "",
+      "metadata": {
+        "latency_ms": 1626.9,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3827,
+        "completion_tokens": 1,
+        "total_tokens": 3828,
+        "peak_vram_mb": 4478.9,
+        "doc_sha256": "f4792cfd9286c753d561cbccd46321f3b529c088155b8c35c7f99200a704d62f"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_030",
+      "model_transcript": "",
+      "metadata": {
+        "latency_ms": 2252.1,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 4624,
+        "completion_tokens": 1,
+        "total_tokens": 4625,
+        "peak_vram_mb": 4478.9,
+        "doc_sha256": "0e88b5d5fb39ab0bdbaef3e1ccc38c5ba13c796ccfb93c2a0d6dfc0c8f2f4c32"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_031",
+      "model_transcript": "",
+      "metadata": {
+        "latency_ms": 1236.4,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3190,
+        "completion_tokens": 1,
+        "total_tokens": 3191,
+        "peak_vram_mb": 4478.9,
+        "doc_sha256": "067a93529f49caee122d2516a44b9e4a378cd0f93c31f129e72f4124c81e39c7"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_032",
+      "model_transcript": "",
+      "metadata": {
+        "latency_ms": 1707.3,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3631,
+        "completion_tokens": 1,
+        "total_tokens": 3632,
+        "peak_vram_mb": 4478.9,
+        "doc_sha256": "22726968a30c0c9f839d28663b12f64fde948615f37e6903c117163538b8ce44"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_033",
+      "model_transcript": "",
+      "metadata": {
+        "latency_ms": 1602.9,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3800,
+        "completion_tokens": 1,
+        "total_tokens": 3801,
+        "peak_vram_mb": 4478.9,
+        "doc_sha256": "e6f4d3748bf7430474e170fc6a9fbd06a2805485dd4e93bb27e67c44e3a0beae"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_034",
+      "model_transcript": "",
+      "metadata": {
+        "latency_ms": 1797.6,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3915,
+        "completion_tokens": 1,
+        "total_tokens": 3916,
+        "peak_vram_mb": 4478.9,
+        "doc_sha256": "b3f4def439b57d5ce409a52cacb5c53e57efa2d1f49983cb0c463709f7118960"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_035",
+      "model_transcript": "",
+      "metadata": {
+        "latency_ms": 1775.2,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 4004,
+        "completion_tokens": 1,
+        "total_tokens": 4005,
+        "peak_vram_mb": 4478.9,
+        "doc_sha256": "985a24cdfcbddad137ce7b09ab763f3f308c216b6905e0dedd628fdf72aca481"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_036",
+      "model_transcript": "",
+      "metadata": {
+        "latency_ms": 1541.5,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3500,
+        "completion_tokens": 1,
+        "total_tokens": 3501,
+        "peak_vram_mb": 4478.9,
+        "doc_sha256": "7922ec64f928fa19ec0c8b68f30458ff86929cac2c105d83c5f7d6fe5928481d"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_037",
+      "model_transcript": "",
+      "metadata": {
+        "latency_ms": 1587.0,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3815,
+        "completion_tokens": 1,
+        "total_tokens": 3816,
+        "peak_vram_mb": 4478.9,
+        "doc_sha256": "ebcb3731411ca51225f7eccb79467ebbe54af6a4590a453172d8a4a6b54d63ea"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_038",
+      "model_transcript": "",
+      "metadata": {
+        "latency_ms": 1394.4,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3339,
+        "completion_tokens": 1,
+        "total_tokens": 3340,
+        "peak_vram_mb": 4478.9,
+        "doc_sha256": "8cf0a7ac3043769f4eec2043a08de1fb0c075b022f9f9207f94cef70721600b7"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_039",
+      "model_transcript": "",
+      "metadata": {
+        "latency_ms": 1394.9,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3213,
+        "completion_tokens": 1,
+        "total_tokens": 3214,
+        "peak_vram_mb": 4478.9,
+        "doc_sha256": "f3a585a1d4da4e10ee5884d07d9f33105245b4cbd347e6981bc1ef5ac8de08d5"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_040",
+      "model_transcript": "",
+      "metadata": {
+        "latency_ms": 1534.1,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3537,
+        "completion_tokens": 1,
+        "total_tokens": 3538,
+        "peak_vram_mb": 4478.9,
+        "doc_sha256": "134b06794c48e96a52443411c8c1a6afa47b02f4fa5c1e2db7f01bf6a7641613"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_041",
+      "model_transcript": "吗���������������������������������������������������������������������������������������������������������������������������� at the",
+      "metadata": {
+        "latency_ms": 7668.6,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3683,
+        "completion_tokens": 128,
+        "total_tokens": 3811,
+        "peak_vram_mb": 4478.9,
+        "doc_sha256": "2ddf621ec70b236c4f828034b2d5096ba003a4d0c8b0e3f80ba78555f85d831b"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_042",
+      "model_transcript": "",
+      "metadata": {
+        "latency_ms": 2592.9,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 4775,
+        "completion_tokens": 1,
+        "total_tokens": 4776,
+        "peak_vram_mb": 4478.9,
+        "doc_sha256": "417d988b9b986907750f1c9773d001299b4cb2c36cd8070cff64e0b5fa686eca"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_043",
+      "model_transcript": "",
+      "metadata": {
+        "latency_ms": 1457.3,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3550,
+        "completion_tokens": 1,
+        "total_tokens": 3551,
+        "peak_vram_mb": 4478.9,
+        "doc_sha256": "eae4d7cada8be422d6614f6c23741544f63ba78d979be9910ed17ffc9a303451"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_044",
+      "model_transcript": "at���� at",
+      "metadata": {
+        "latency_ms": 2581.0,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 4503,
+        "completion_tokens": 7,
+        "total_tokens": 4510,
+        "peak_vram_mb": 4478.9,
+        "doc_sha256": "5a3e5684c5bb675f9212ed46ae908b104a25bb67ec5687115420c63165a55f24"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_045",
+      "model_transcript": "",
+      "metadata": {
+        "latency_ms": 1829.9,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3932,
+        "completion_tokens": 1,
+        "total_tokens": 3933,
+        "peak_vram_mb": 4478.9,
+        "doc_sha256": "586efca45ffecdc6d9cb329919a7e65448d93be94f4a3fc8da3d00257f976b9a"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_046",
+      "model_transcript": "",
+      "metadata": {
+        "latency_ms": 1351.5,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3251,
+        "completion_tokens": 1,
+        "total_tokens": 3252,
+        "peak_vram_mb": 4478.9,
+        "doc_sha256": "8480981425b94613203f8c45936819bfcdeafd61d799eb35ad9aa4bc25c41463"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_047",
+      "model_transcript": "",
+      "metadata": {
+        "latency_ms": 1627.8,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3634,
+        "completion_tokens": 1,
+        "total_tokens": 3635,
+        "peak_vram_mb": 4478.9,
+        "doc_sha256": "a7ba2415673d6fd9ba6ab69794cb911825974159d26d398061a60321178a2ebb"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_048",
+      "model_transcript": "at����������������������������������������� from�������泛泛 from from���������受�������������������������������������������������������受���������受黄河",
+      "metadata": {
+        "latency_ms": 8325.1,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 4694,
+        "completion_tokens": 132,
+        "total_tokens": 4826,
+        "peak_vram_mb": 4478.9,
+        "doc_sha256": "96177aa5dce7e2ba6549b1d939c66c4481de87d4cd5c90e204c58da483f7e05c"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_049",
+      "model_transcript": "吗吗���������������������������������������������������������������������������������������������������������������������������������������泛系",
+      "metadata": {
+        "latency_ms": 7942.8,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3678,
+        "completion_tokens": 140,
+        "total_tokens": 3818,
+        "peak_vram_mb": 4478.9,
+        "doc_sha256": "bed5e92ef0ebf37d326feffa651bd2419d452f1e3eedc2e70b4530f86ef608bd"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_050",
+      "model_transcript": "",
+      "metadata": {
+        "latency_ms": 1366.6,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3212,
+        "completion_tokens": 1,
+        "total_tokens": 3213,
+        "peak_vram_mb": 4478.9,
+        "doc_sha256": "547cd9c0ddbfce48601e76554fdcc5e874a40098f4a7d0a48f19b2e18b68413a"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_051",
+      "model_transcript": "",
+      "metadata": {
+        "latency_ms": 2022.1,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 4345,
+        "completion_tokens": 1,
+        "total_tokens": 4346,
+        "peak_vram_mb": 4478.9,
+        "doc_sha256": "4cd3694ddc865ead6bf2c0065fcd23d9cb2e669ff2a48c09bb4b1edbba74ba48"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_052",
+      "model_transcript": "",
+      "metadata": {
+        "latency_ms": 1381.0,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3280,
+        "completion_tokens": 1,
+        "total_tokens": 3281,
+        "peak_vram_mb": 4478.9,
+        "doc_sha256": "468447e0197f6b221daae3391ab86f3f440155f507868808ba906bf7dbf82f7f"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_053",
+      "model_transcript": "",
+      "metadata": {
+        "latency_ms": 1706.5,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3729,
+        "completion_tokens": 1,
+        "total_tokens": 3730,
+        "peak_vram_mb": 4478.9,
+        "doc_sha256": "16f0960038b81ce84cdb7a4c930c297a25c9019794e162342e19ba1886ebfcb0"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_054",
+      "model_transcript": "",
+      "metadata": {
+        "latency_ms": 1715.3,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3796,
+        "completion_tokens": 1,
+        "total_tokens": 3797,
+        "peak_vram_mb": 4478.9,
+        "doc_sha256": "fabcf28c5c1d9180c1a274739b2aa77dd5511a504e42a2e605d65201d4907f02"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_055",
+      "model_transcript": "",
+      "metadata": {
+        "latency_ms": 1339.8,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3285,
+        "completion_tokens": 1,
+        "total_tokens": 3286,
+        "peak_vram_mb": 4478.9,
+        "doc_sha256": "d39131ddb0e1a4bf26d74867fea7dfdf7c63cf1b074a6b4b6a27068129fc4cf4"
+      }
+    }
+  ]
+}

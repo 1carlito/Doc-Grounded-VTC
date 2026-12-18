@@ -1,0 +1,225 @@
+{
+  "audio_id": "technical_it_dev_030",
+  "domain": "technical_it_dev",
+  "scenario": "incident_response",
+  "workspace_title": "SkylineOps Incident Response Reference",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 7,
+  "total_distractors": 105,
+  "word_count": 1237,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 1078,
+    "completion_tokens": 3671,
+    "total_tokens": 4749,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "technical_it_dev_030",
+    "domain": "technical_it_dev",
+    "scenario": "incident_response",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "command",
+        "role": "mitigation_command",
+        "canonical": "aws wafv2 update-ip-set --name blocklist --lock-token WAF-9729"
+      },
+      {
+        "target_index": 1,
+        "type": "ip_address",
+        "role": "affected_ip",
+        "canonical": "10.28.48.68"
+      },
+      {
+        "target_index": 2,
+        "type": "port_number",
+        "role": "affected_port",
+        "canonical": "54731"
+      },
+      {
+        "target_index": 3,
+        "type": "url",
+        "role": "status_url",
+        "canonical": "https://status.skylineops.example.org/incidents/SKY-2139"
+      },
+      {
+        "target_index": 4,
+        "type": "time",
+        "role": "incident_time",
+        "canonical": "10:40 PM CT"
+      },
+      {
+        "target_index": 5,
+        "type": "acronym_or_initialism",
+        "role": "incident_severity",
+        "canonical": "P1"
+      },
+      {
+        "target_index": 6,
+        "type": "cli_flag",
+        "role": "mitigation_flag",
+        "canonical": "--drain-node"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "aws wafv2 update-ip-set --name blocklist --lock-token WAF-9729",
+      "distractors": [
+        "aws wafv2 update-ip-set --name allowlist --lock-token WAF-9714",
+        "aws wafv2 update-ip-set --name quarantine --lock-token WAF-9715",
+        "aws wafv2 update-ip-set --name edge-deny --lock-token WAF-9716",
+        "aws wafv2 update-ip-set --name botnet-hold --lock-token WAF-9717",
+        "aws wafv2 update-ip-set --name partner-allow --lock-token WAF-9718",
+        "aws wafv2 update-ip-set --name crawler-deny --lock-token WAF-9719",
+        "aws wafv2 update-ip-set --name abuse-watch --lock-token WAF-9720",
+        "aws wafv2 update-ip-set --name login-shield --lock-token WAF-9721",
+        "aws wafv2 update-ip-set --name api-throttle --lock-token WAF-9722",
+        "aws wafv2 update-ip-set --name checkout-guard --lock-token WAF-9723",
+        "aws wafv2 update-ip-set --name geo-fence --lock-token WAF-9724",
+        "aws wafv2 update-ip-set --name tor-exit --lock-token WAF-9725",
+        "aws wafv2 update-ip-set --name scanner-net --lock-token WAF-9726",
+        "aws wafv2 update-ip-set --name credential-stuffing --lock-token WAF-9727",
+        "aws wafv2 update-ip-set --name temporary-deny --lock-token WAF-9728"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "10.28.48.68",
+      "distractors": [
+        "10.28.48.61",
+        "10.28.48.62",
+        "10.28.48.63",
+        "10.28.48.64",
+        "10.28.48.65",
+        "10.28.48.66",
+        "10.28.48.67",
+        "10.28.48.69",
+        "10.28.48.70",
+        "10.28.48.71",
+        "10.28.48.72",
+        "10.28.48.73",
+        "10.28.48.74",
+        "10.28.48.75",
+        "10.28.48.76"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "54731",
+      "distractors": [
+        "54724",
+        "54725",
+        "54726",
+        "54727",
+        "54728",
+        "54729",
+        "54730",
+        "54732",
+        "54733",
+        "54734",
+        "54735",
+        "54736",
+        "54737",
+        "54738",
+        "54739"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "https://status.skylineops.example.org/incidents/SKY-2139",
+      "distractors": [
+        "https://status.skylineops.example.org/incidents/SKY-2124",
+        "https://status.skylineops.example.org/incidents/SKY-2125",
+        "https://status.skylineops.example.org/incidents/SKY-2126",
+        "https://status.skylineops.example.org/incidents/SKY-2127",
+        "https://status.skylineops.example.org/incidents/SKY-2128",
+        "https://status.skylineops.example.org/incidents/SKY-2129",
+        "https://status.skylineops.example.org/incidents/SKY-2130",
+        "https://status.skylineops.example.org/incidents/SKY-2131",
+        "https://status.skylineops.example.org/incidents/SKY-2132",
+        "https://status.skylineops.example.org/incidents/SKY-2133",
+        "https://status.skylineops.example.org/incidents/SKY-2134",
+        "https://status.skylineops.example.org/incidents/SKY-2135",
+        "https://status.skylineops.example.org/incidents/SKY-2136",
+        "https://status.skylineops.example.org/incidents/SKY-2137",
+        "https://status.skylineops.example.org/incidents/SKY-2138"
+      ]
+    },
+    {
+      "target_index": 4,
+      "canonical": "10:40 PM CT",
+      "distractors": [
+        "9:55 PM CT",
+        "10:05 PM CT",
+        "10:15 PM CT",
+        "10:25 PM CT",
+        "10:35 PM CT",
+        "10:45 PM CT",
+        "10:50 PM CT",
+        "11:00 PM CT",
+        "11:10 PM CT",
+        "11:20 PM CT",
+        "11:30 PM CT",
+        "11:40 PM CT",
+        "11:50 PM CT",
+        "12:00 AM CT",
+        "12:10 AM CT"
+      ]
+    },
+    {
+      "target_index": 5,
+      "canonical": "P1",
+      "distractors": [
+        "P3",
+        "P0",
+        "P2",
+        "P4",
+        "SEV2",
+        "SEV1",
+        "SEV3",
+        "SEV0",
+        "L1",
+        "L2",
+        "L3",
+        "CRIT",
+        "MAJ",
+        "MIN",
+        "INFO"
+      ]
+    },
+    {
+      "target_index": 6,
+      "canonical": "--drain-node",
+      "distractors": [
+        "--cordon-node",
+        "--uncordon-node",
+        "--evict-pods",
+        "--skip-daemonsets",
+        "--ignore-emptydir",
+        "--force-terminate",
+        "--grace-period",
+        "--delete-local-data",
+        "--preserve-volumes",
+        "--rotate-kubelet",
+        "--refresh-labels",
+        "--taint-node",
+        "--untaint-node",
+        "--mark-unschedulable",
+        "--resume-scheduling"
+      ]
+    }
+  ]
+}

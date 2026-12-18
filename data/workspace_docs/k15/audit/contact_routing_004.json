@@ -1,0 +1,117 @@
+{
+  "audio_id": "contact_routing_004",
+  "domain": "contact_routing",
+  "scenario": "mailing_update",
+  "workspace_title": "Contact Routing Mailing Update Reference",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 3,
+  "total_distractors": 45,
+  "word_count": 1139,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 919,
+    "completion_tokens": 2925,
+    "total_tokens": 3844,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "contact_routing_004",
+    "domain": "contact_routing",
+    "scenario": "mailing_update",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "spelled_sequence",
+        "role": "customer_name_spelling",
+        "canonical": "L A M"
+      },
+      {
+        "target_index": 1,
+        "type": "postal_address",
+        "role": "mailing_address",
+        "canonical": "1200 Aster Avenue, Suite 88, Pasadena, CA 91101"
+      },
+      {
+        "target_index": 2,
+        "type": "email_address",
+        "role": "confirmation_email",
+        "canonical": "n.lam+mail@personal-mail.example.org"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "L A M",
+      "distractors": [
+        "B E N",
+        "R A O",
+        "K I M",
+        "N G O",
+        "L E E",
+        "C H U",
+        "P A R",
+        "D A Y",
+        "M A Y",
+        "S U N",
+        "T A N",
+        "V O S",
+        "W U N",
+        "Y E N",
+        "Z E E"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "1200 Aster Avenue, Suite 88, Pasadena, CA 91101",
+      "distractors": [
+        "1180 Aster Avenue, Suite 80, Pasadena, CA 91101",
+        "1188 Aster Avenue, Suite 82, Pasadena, CA 91101",
+        "1192 Aster Avenue, Suite 84, Pasadena, CA 91101",
+        "1196 Aster Avenue, Suite 86, Pasadena, CA 91101",
+        "1204 Aster Avenue, Suite 90, Pasadena, CA 91101",
+        "1208 Aster Avenue, Suite 92, Pasadena, CA 91101",
+        "1212 Aster Avenue, Suite 94, Pasadena, CA 91101",
+        "1216 Aster Avenue, Suite 96, Pasadena, CA 91101",
+        "1220 Aster Avenue, Suite 98, Pasadena, CA 91101",
+        "1200 Astor Avenue, Suite 88, Pasadena, CA 91101",
+        "1200 Aster Avenue, Unit 88, Pasadena, CA 91101",
+        "1200 Aster Avenue, Suite 8B, Pasadena, CA 91101",
+        "1200 Aster Avenue, Suite 88, Pasadena, CA 91105",
+        "1200 Aster Lane, Suite 88, Pasadena, CA 91101",
+        "1200 Aster Avenue, Suite 88, Altadena, CA 91001"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "n.lam+mail@personal-mail.example.org",
+      "distractors": [
+        "n.lam@personal-mail.example.org",
+        "n.lam+profile@personal-mail.example.org",
+        "n.lam+address@personal-mail.example.org",
+        "n.lam+postal@personal-mail.example.org",
+        "n.lam+confirm@personal-mail.example.org",
+        "n.lam+notice@personal-mail.example.org",
+        "n.lam+update@personal-mail.example.org",
+        "n.lam+mailing@personal-mail.example.org",
+        "n.lam+crm@personal-mail.example.org",
+        "nlam+mail@personal-mail.example.org",
+        "n.lam-mail@personal-mail.example.org",
+        "n.lam+mail@personalmail.example.org",
+        "n.lam+mail@personal-mail.example.com",
+        "n.lam+mail@personal-mail.example.net",
+        "n.lam+mail@personal-mail.example.edu"
+      ]
+    }
+  ]
+}

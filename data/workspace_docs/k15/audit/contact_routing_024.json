@@ -1,0 +1,225 @@
+{
+  "audio_id": "contact_routing_024",
+  "domain": "contact_routing",
+  "scenario": "after_hours_contact",
+  "workspace_title": "Contact Routing After-Hours Directory",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 7,
+  "total_distractors": 105,
+  "word_count": 1714,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 1087,
+    "completion_tokens": 4176,
+    "total_tokens": 5263,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "contact_routing_024",
+    "domain": "contact_routing",
+    "scenario": "after_hours_contact",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "spelled_sequence",
+        "role": "requester_name_spelling",
+        "canonical": "Z E V P R Y C E"
+      },
+      {
+        "target_index": 1,
+        "type": "phone_number",
+        "role": "after_hours_number",
+        "canonical": "267-555-0122"
+      },
+      {
+        "target_index": 2,
+        "type": "phone_extension",
+        "role": "after_hours_extension",
+        "canonical": "ext8200"
+      },
+      {
+        "target_index": 3,
+        "type": "email_address",
+        "role": "backup_email",
+        "canonical": "faye.noll@inbox-route.example.net"
+      },
+      {
+        "target_index": 4,
+        "type": "postal_address",
+        "role": "service_address",
+        "canonical": "3449 Norridge Lane, Suite 644, Rochester, NY 14620"
+      },
+      {
+        "target_index": 5,
+        "type": "time",
+        "role": "callback_window",
+        "canonical": "12:20-1:20 PM PT"
+      },
+      {
+        "target_index": 6,
+        "type": "acronym_or_initialism",
+        "role": "on_call_team",
+        "canonical": "NOC"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "Z E V P R Y C E",
+      "distractors": [
+        "M A R L O W E",
+        "T H A Y N E R",
+        "C O R V I N A",
+        "L I N D Q U I S T",
+        "B R E N N A N",
+        "K E S T R E L",
+        "V A L E N T E",
+        "D O R S E T T",
+        "P A X T O N E",
+        "H A R R I S O N",
+        "N O V A K I A",
+        "S E L W Y N E",
+        "G R A N T L E Y",
+        "F E N W I C K",
+        "R O S E M O N T"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "267-555-0122",
+      "distractors": [
+        "215-555-0184",
+        "267-555-0198",
+        "212-555-0147",
+        "646-555-0173",
+        "585-555-0166",
+        "716-555-0119",
+        "315-555-0135",
+        "609-555-0181",
+        "856-555-0154",
+        "973-555-0128",
+        "201-555-0191",
+        "302-555-0142",
+        "410-555-0177",
+        "443-555-0106",
+        "484-555-0162"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "ext8200",
+      "distractors": [
+        "ext8104",
+        "ext8112",
+        "ext8128",
+        "ext8140",
+        "ext8156",
+        "ext8172",
+        "ext8188",
+        "ext8216",
+        "ext8232",
+        "ext8248",
+        "ext8264",
+        "ext8280",
+        "ext8296",
+        "ext8312",
+        "ext8328"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "faye.noll@inbox-route.example.net",
+      "distractors": [
+        "arden.pike@inbox-route.example.net",
+        "mila.ross@inbox-route.example.net",
+        "theo.voss@inbox-route.example.net",
+        "lena.hart@inbox-route.example.net",
+        "owen.kerr@inbox-route.example.net",
+        "iris.bell@inbox-route.example.net",
+        "nico.reed@inbox-route.example.net",
+        "june.moss@inbox-route.example.net",
+        "caleb.finn@inbox-route.example.net",
+        "vera.lane@inbox-route.example.net",
+        "simon.gray@inbox-route.example.net",
+        "elise.wynn@inbox-route.example.net",
+        "grant.hale@inbox-route.example.net",
+        "noah.bryce@inbox-route.example.net",
+        "clara.dunn@inbox-route.example.net"
+      ]
+    },
+    {
+      "target_index": 4,
+      "canonical": "3449 Norridge Lane, Suite 644, Rochester, NY 14620",
+      "distractors": [
+        "1182 Linden Avenue, Suite 210, Rochester, NY 14607",
+        "902 Eastview Road, Floor 3, Rochester, NY 14618",
+        "4716 Maple Ridge Drive, Unit 12, Rochester, NY 14623",
+        "2601 Brighton Park, Suite 405, Rochester, NY 14610",
+        "7350 Clover Street, Building B, Rochester, NY 14624",
+        "1899 Highland Crossing, Suite 118, Rochester, NY 14609",
+        "5124 Winton Road South, Suite 302, Rochester, NY 14618",
+        "640 Ridgeway Avenue, Floor 2, Rochester, NY 14615",
+        "2775 Elmwood Terrace, Suite 700, Rochester, NY 14620",
+        "830 University Avenue, Suite 515, Rochester, NY 14607",
+        "1496 Monroe Avenue, Unit 8, Rochester, NY 14618",
+        "3900 Lyell Road, Suite 226, Rochester, NY 14606",
+        "2215 South Clinton Avenue, Floor 4, Rochester, NY 14618",
+        "705 Park Avenue, Suite 144, Rochester, NY 14607",
+        "1660 Mount Hope Avenue, Suite 330, Rochester, NY 14620"
+      ]
+    },
+    {
+      "target_index": 5,
+      "canonical": "12:20-1:20 PM PT",
+      "distractors": [
+        "8:00-9:00 AM PT",
+        "9:10-10:10 AM PT",
+        "10:20-11:20 AM PT",
+        "11:30-12:30 PM PT",
+        "1:30-2:30 PM PT",
+        "2:40-3:40 PM PT",
+        "3:50-4:50 PM PT",
+        "4:00-5:00 PM PT",
+        "5:10-6:10 PM PT",
+        "6:20-7:20 PM PT",
+        "7:30-8:30 PM PT",
+        "8:40-9:40 PM PT",
+        "9:50-10:50 PM PT",
+        "10:00-11:00 PM PT",
+        "11:10-12:10 AM PT"
+      ]
+    },
+    {
+      "target_index": 6,
+      "canonical": "NOC",
+      "distractors": [
+        "SOC",
+        "SRE",
+        "DBA",
+        "IAM",
+        "EOC",
+        "TAC",
+        "CRC",
+        "FSO",
+        "RMA",
+        "QAT",
+        "DRT",
+        "VMO",
+        "PMO",
+        "HDS",
+        "OPS"
+      ]
+    }
+  ]
+}

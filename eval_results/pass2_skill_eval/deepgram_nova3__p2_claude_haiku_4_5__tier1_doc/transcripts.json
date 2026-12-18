@@ -1,0 +1,680 @@
+{
+  "schema_version": 1,
+  "run_metadata": {
+    "schema_version": 1,
+    "model_id": "deepgram_nova3__p2_claude_haiku_4_5__tier1_doc",
+    "pass1_baseline": "deepgram_nova3",
+    "pass2_model_id": "claude_haiku_4_5",
+    "pass2_provider": "anthropic",
+    "pass2_api_model": "claude-haiku-4-5-20251001",
+    "condition": "tier1_doc",
+    "prompt_sha256": "51abdbe537ff03e1d67b07a04ed4fe1d65a9eb72549131c2dcca9fc8ef41eed2",
+    "temperature": 0.0,
+    "evaluation_date": "2026-12-17"
+  },
+  "aggregate": {
+    "datapoint_count": 55
+  },
+  "items": [
+    {
+      "audio_id": "technical_it_dev_001",
+      "model_transcript": "run npm run deploy -- --target staging first please and do it from the clean checkout before n1 retries the release job i need the preview only so add -- --plan not -p and do not promote the artifact yet the failure started right after v3.1.9 went up and staging is showing the old bundle on one node while the health check says green if the plan still wants to replace assets stop there and paste the diff into the deploy thread i'm trying to catch this before qa burns another pass on a mixed build",
+      "metadata": {
+        "latency_ms": 1437.6,
+        "response_model": "claude-haiku-4-5-20251001",
+        "prompt_tokens": 2915,
+        "completion_tokens": 127,
+        "total_tokens": 3042,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_002",
+      "model_transcript": "hold on i don't think this is a full service outage yet the bridge is noisy because traffic to 192.0.2.17 looks normal until anything hits port 50051 then the worker threads pile up and the alerts make it sound wider than it is can someone put iptables -A INPUT -s 10.41.8.9 -j DROP on the edge box for two minutes while i watch the error rate if the queue drains after that we keep the block and write up the source if it doesn't move i'll stop blaming that host and we reopen the gRPC listener check",
+      "metadata": {
+        "latency_ms": 1622.4,
+        "response_model": "claude-haiku-4-5-20251001",
+        "prompt_tokens": 2938,
+        "completion_tokens": 149,
+        "total_tokens": 3087,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_003",
+      "model_transcript": "if this rolls out as is east zone pods will hairpin through the wrong edge and will lose the maintenance window hold the merge for config/network/zone-east.yaml until i finish the route check gateway should stay 198.51.100.18 service traffic only on port 51840 and all caps ALLOW_LIST_CIDR needs the narrow office range not the whole partner block after that run ip route add 10.42.0.0/16 via 10.0.0.1 on the bastion and wait for network route aggregation before reopening the health gate don't let the deploy queue mark this clean just because ping passes the risky path is return traffic from the batch nodes and if anyone asks we're blocking on asymmetric routing not the firewall",
+      "metadata": {
+        "latency_ms": 1873.3,
+        "response_model": "claude-haiku-4-5-20251001",
+        "prompt_tokens": 2980,
+        "completion_tokens": 185,
+        "total_tokens": 3165,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_004",
+      "model_transcript": "before i change the test helper i need one clean rep row from the failing branch please open src/billing/__test__/ledger.test.ts and run npm test -- --grep off once from a fresh install then rerun only the matching case with -k if the suit still passes too much noise the bug shows up when the mock ledger balance keeps state between off checks so don't update snapshots yet just paste the first assertion failure and the seed if it goes green twice close my request with that note",
+      "metadata": {
+        "latency_ms": 1468.1,
+        "response_model": "claude-haiku-4-5-20251001",
+        "prompt_tokens": 2925,
+        "completion_tokens": 122,
+        "total_tokens": 3047,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_005",
+      "model_transcript": "please post the invite badge onto this one account is corrected the user should be l.i.o@cure_u_i_l_l at access-mail.example.org and their region certain needs to come from all_accounts_region not the default office mapping i ready in https://admin.pass_create.b_simple.e_i/user/invite/badge-7 but the form keeps assigning viewer access unless i add --rule during the run keep the identity source as OIDC and leave automated accounts provisioning on because supports want the welcome message to send without a manual password reset the manager is waiting for access before a cleaning call so treat this as a correction to the current batch not a new request once it lands just mark the batch as repaired and don't send a second invite",
+      "metadata": {
+        "latency_ms": 1775.7,
+        "response_model": "claude-haiku-4-5-20251001",
+        "prompt_tokens": 2974,
+        "completion_tokens": 188,
+        "total_tokens": 3162,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_006",
+      "model_transcript": "i'm closing the release check from the canary room but don't bless it until the health probe and report agree the build tag i tested is v4.9.11 and the live probe is https://health.parskrat.example.net/probes/checkout/live run python scripts/check_release.py --strike from feature/clinic-intake with --config pointing at reports/release/v2.8.1.json i know that report path looks older than this branch but qa asked us to reuse it so the checkout trace stays comparable across clinics the validation window is 2:10 to 3:10 pm central and if the strike checks throws only stale fixture warnings leave those in the notes instead of rerunning the whole suite if checkout latency rises during that window hold promotion and ask release ops to review the branch diff first otherwise i can sign off before the next gate",
+      "metadata": {
+        "latency_ms": 1991.8,
+        "response_model": "claude-haiku-4-5-20251001",
+        "prompt_tokens": 3006,
+        "completion_tokens": 209,
+        "total_tokens": 3215,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_007",
+      "model_transcript": "don't apply the rollback yet i want the migration owner to check whether READ_REPLICA_HOST and is still pointing at the old read pool before anyone adds a --rollback to the command line the schema marker says v5.7.13 but the replica lag graph looks like it missed the last batch if we undo now reporting may lose a clean hour of writes please verify the host value against production then leave the deploy blocked until i confirm the replica caught up and the read jobs are quiet",
+      "metadata": {
+        "latency_ms": 1447.6,
+        "response_model": "claude-haiku-4-5-20251001",
+        "prompt_tokens": 2913,
+        "completion_tokens": 120,
+        "total_tokens": 3033,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_008",
+      "model_transcript": "payment deploy is stuck in a weird middle state so don't restart the pods yet first run kubectl rollout status deploy/payment-api and tell me whether the new replica set ever becomes available the rollout was supposed to be a preview only change with --preview-only but v2.3.7 is already showing in one dashboard tile if status stays pending capture the pod event text and leave the deployment paused i need proof before we blame the chart values also check whether the old pods are still taking writes because finance is watching duplicate charges",
+      "metadata": {
+        "latency_ms": 1468.0,
+        "response_model": "claude-haiku-4-5-20251001",
+        "prompt_tokens": 2917,
+        "completion_tokens": 127,
+        "total_tokens": 3044,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_009",
+      "model_transcript": "i found the noisy source in the incident graph but i don't want a blanket block until we confirm the listener the spike starts at 4:20 PM Pacific and points to 203.0.113.19 hitting port 24967 over and over while normal checkout traffic stays flat for now put the public o note at https://status.grayhaven.example.org/incident/ghv-1425 only after the mitigation is queued for the actual block run aws wafv2 update-ip-set --name block_list with the current locked token from the console then watch five minutes of edge errors if the same host comes back through a different path keep the incident open and call abuse traffic not a platform outage",
+      "metadata": {
+        "latency_ms": 1783.2,
+        "response_model": "claude-haiku-4-5-20251001",
+        "prompt_tokens": 2974,
+        "completion_tokens": 175,
+        "total_tokens": 3149,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_010",
+      "model_transcript": "the config review has one mismatch and it's easy to miss because health checks still pass set the gateway to 10.23.43.63 then make sure all caps SERVICE_PORT resolves to port 42428 in the service container not just in the deployment manifest i don't need a full network change request yet if the container value is wrong patch that and rerun the readiness check before lunch if both values match leave me the root table name so i can chase the upstream rule",
+      "metadata": {
+        "latency_ms": 1448.2,
+        "response_model": "claude-haiku-4-5-20251001",
+        "prompt_tokens": 2914,
+        "completion_tokens": 120,
+        "total_tokens": 3034,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_011",
+      "model_transcript": "i'm trying to narrow the flaky login failure before we tag it as a billing regression start with test/auth/login.spec.ts because that's where the cache leak first appears then compare it with the pnpm vitis run src/billing/ledger.test.ts on the ledger test use --grep only for the off case otherwise the report hides the order problem the symbol i'm watching is off_token_cache i linked the notes at https://issues.fixed-ledger.example.com/browse/ledger-1527 but please don't move the issue yet if the auth file fails alone and the ledger passes after it the bug is test isolation not product behavior capture the worker order and the random seed because i need those before touching shared fixtures",
+      "metadata": {
+        "latency_ms": 1785.8,
+        "response_model": "claude-haiku-4-5-20251001",
+        "prompt_tokens": 2983,
+        "completion_tokens": 180,
+        "total_tokens": 3163,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_012",
+      "model_transcript": "I'm setting up access for one contractor and I need this to stay invite only until security approves the group. The address on the request is anya-lane@craftmail.example.net in https://admin.stocklane.example.org/accounts/scim/setup. Choose SAML as the identity provider and load credentials from .n.provision.local. Set all caps USER_PROVISIONING_MODE to stage mode before you run the provision step. Then add --invite-only so the account doesn't activate immediately. The requested role is billing_read_only and that's intentionally narrower than their warehouse template. The manager may ask why nothing works yet so add a note that this is a security hold not a broken invite. If the admin screen offers full analysis access cancel the save and leave the invite pending for approval. I only need the setup recorded created today not a usable login.",
+      "metadata": {
+        "latency_ms": 2003.3,
+        "response_model": "claude-haiku-4-5-20251001",
+        "prompt_tokens": 3006,
+        "completion_tokens": 207,
+        "total_tokens": 3213,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_013",
+      "model_transcript": "release validation can stay short for this one i already checked the warehouse smoke tests so run npm run validate -- --config release.json once and compare the result with https://health.stock-lane.example.com/warehouse/api/ready the version under review is v7.10.40 and i only care whether readiness flips during the first clean pass if the command fails on config parsing stop there and attach the output if it passes mark the release note as validated and don't rerun the older inventory probes the warehouse lead is waiting on one clear answer before reopening scheduled picks",
+      "metadata": {
+        "latency_ms": 1479.5,
+        "response_model": "claude-haiku-4-5-20251001",
+        "prompt_tokens": 2936,
+        "completion_tokens": 139,
+        "total_tokens": 3075,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_014",
+      "model_transcript": "i'm holding the schema patch until the lock state is clear the file queued for review is schema/patches/v4_2_0.yaml and it claims the database should already be at v2.13.13 before anyone reaches for rollback check whether DB_MIGRATION_LOCK is still set from the earlier run if that variable is active adding --down will only make the audit trail harder to read i need one clean note saying the lock is gone or that we're leaving the migration paused for the morning because finance is comparing totals against yesterday's export",
+      "metadata": {
+        "latency_ms": 1472.5,
+        "response_model": "claude-haiku-4-5-20251001",
+        "prompt_tokens": 2934,
+        "completion_tokens": 136,
+        "total_tokens": 3070,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_015",
+      "model_transcript": "the checkout deploy is not ready for another live push start by reading the service port because the container is listening on port 15672 while the region override from DEPLOY_REGION may still be stale run gcloud run deploy checkout-api --region us-central1 in a scratch terminal then repeat it only as a preview with --dry-run before touching traffic the release label should be v1.5.5 not the value left in the rollback note if the preview changes the target region stop and paste the command output into the deploy channel so we can fix config before the next attempt and leave the current revision serving until QA confirms the checkout callback",
+      "metadata": {
+        "latency_ms": 1763.6,
+        "response_model": "claude-haiku-4-5-20251001",
+        "prompt_tokens": 2945,
+        "completion_tokens": 154,
+        "total_tokens": 3099,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_016",
+      "model_transcript": "we can lower the noise without declaring the whole letter service down the bad traffic is landing on 172.20.84.104 at port 15555 and the rest of the pool still answers health checks please run kubectl cordon node-172 on that node first then wait to alert circles before draining anything else i already drafted the customer notes at https://status.fixed-ledger.example.net/incident/ledger-1663 but don't publish it unless the error rate keeps climbing after the codon if the graph flattens leave the incident internal and add the node name to the postmortem notes within time the queue started recovering",
+      "metadata": {
+        "latency_ms": 1623.3,
+        "response_model": "claude-haiku-4-5-20251001",
+        "prompt_tokens": 2957,
+        "completion_tokens": 154,
+        "total_tokens": 3111,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_017",
+      "model_transcript": "i'm not asking for a firewall change yet first fix the tenant router record in ops/router.d/tenant-7.json because its gateway value should be 192.0.2.22 and the service should stay pinned to port 11075 the confusing part is that all caps H_GATEWAY_IP looks right in the deployment notes but the pod is resolving an older edge run dgh.internal.atlas plus short from inside the same namespace after the file is updated if the answer still points away from the gateway leave the release blocked and send me the resolver output not just a screenshot of the configuration that will tell us whether this is bad data or a cached route",
+      "metadata": {
+        "latency_ms": 1577.3,
+        "response_model": "claude-haiku-4-5-20251001",
+        "prompt_tokens": 2955,
+        "completion_tokens": 161,
+        "total_tokens": 3116,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_018",
+      "model_transcript": "sorry i gave you the wrong repo order earlier start with the test/cleaning/referral_test.py because the referral test is where PascalCase user invite flow gets a stale invite state to run pytest test/claims/test_parser.py -k denial from a clean checkout and compare the denial output before changing fixtures if you need to narrow the javascript site use double dash test name pattern with the same case name but don't mix don't mix it into the python run the tickets with the notes is https://issues.freight forward.example.org/ticket/FF-1765 and the package under review is b1.0.0 also check ALL_CAPS APP_RUNTIME_MODE before rerunning since logout mode hides the failure i only want the first failing assertion and the runtime value not a snapshot update if both commands pass close my request as under reproduced and leave the issue in a trash for tomorrow",
+      "metadata": {
+        "latency_ms": 1966.3,
+        "response_model": "claude-haiku-4-5-20251001",
+        "prompt_tokens": 3009,
+        "completion_tokens": 213,
+        "total_tokens": 3222,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_019",
+      "model_transcript": "please treat this as a correction to the SCIM setup not a second invite the user address is samira.ops+scim@bench.b simple.com and i need their base endpoint taken from SCIM_BASE_URL before the tenant SCIM saves i'm looking at https://admin.polar gate.example.com/tenants/north star/scim now but the admin form keeps leaving the account staged unless the run includes --provision-user once the provision call finishes check that the identity row exists and stop there don't send a welcome email yet because security still has to approve the group mapping the manager only needs proof that the directory record is ready",
+      "metadata": {
+        "latency_ms": 1621.3,
+        "response_model": "claude-haiku-4-5-20251001",
+        "prompt_tokens": 2965,
+        "completion_tokens": 157,
+        "total_tokens": 3122,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_020",
+      "model_transcript": "i can sign off the admin release if the two checks agree the build i'm reviewing is v3.18.28 and its readiness probe is https://health.polar-gate.example.net/probe/admin/ready run curl -f https://status.atlas.com/health once from the release shell then repeat the validation only if the response changes after you pass -- settings-file to the config loader if the command fails before it reaches the health endpoint leave the release in waiting and attach the parser output if both checks return clear mark the gate ready and don't rerun the older smoke pack product only needs this one answer today",
+      "metadata": {
+        "latency_ms": 1570.9,
+        "response_model": "claude-haiku-4-5-20251001",
+        "prompt_tokens": 2953,
+        "completion_tokens": 149,
+        "total_tokens": 3102,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_021",
+      "model_transcript": "hold the payroll audit migration until we verify which database URL the worker picked up the migration file is db/migrate/1842_create_payroll_audit.rb and it should move the schema marker to v6.1.1 before you run rails db:migrate version=20260506124 print all caps DATABASE_URL that is URL at the end from the same shell that will execute it if that value points at the reporting replica don't try to fix it with --revert-last leave the deploy pause and send the variable output to the data channel if it points at primary run the migration once and keep the rollback flag unused unless the audit table fails to create i need the log line before payroll starts its nightly export",
+      "metadata": {
+        "latency_ms": 1809.0,
+        "response_model": "claude-haiku-4-5-20251001",
+        "prompt_tokens": 2980,
+        "completion_tokens": 171,
+        "total_tokens": 3151,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_022",
+      "model_transcript": "the staging deploy should stay a rehearsal until we know which release channel the job is reading run npm run deploy -- -- target staging change ticket CHG-2000620 from the clean workspace but add dry run so it cannot publish the bundle the version in the change note is v5.7.3 and the channel key to check is RELEASE_CHANNEL if the dry run still tries to touch production assets cancel the job and paste the resolved environment into the thread if it targets staging cleanly leave the actual deploy queued for release ops i want the mistake caught before the change ticket gets approved",
+      "metadata": {
+        "latency_ms": 1448.4,
+        "response_model": "claude-haiku-4-5-20251001",
+        "prompt_tokens": 2931,
+        "completion_tokens": 140,
+        "total_tokens": 3071,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_023",
+      "model_transcript": "the depot incident started at 8:50 PM Pacific and the noisy source is narrower than the alert title makes it sound traffic from 198.51.100.23 keeps hitting port 614 while the rest of the edge pool is mostly steady update https://status.depomesh.example.com/incidents/depot/1901 only after the block is staged because support is watching that page for customer warning the command i want is iptables -A INPUT -s 10.41.8.9 -j DROP -m comment --comment inc-8141 and it should be applied on the inbound rule set not the service container after it lands watch five minutes of connection resets if the same address comes back through another route keep the incident open as abuse topic and leave platform outage out of the summer",
+      "metadata": {
+        "latency_ms": 1848.2,
+        "response_model": "claude-haiku-4-5-20251001",
+        "prompt_tokens": 2987,
+        "completion_tokens": 192,
+        "total_tokens": 3179,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_024",
+      "model_transcript": "before the tenant route job runs i need one more check from the edge shell use --config-file config/edge/tenant-routes.yaml then confirm all caps ROUTER_CIDR_BLOCK CIDR all letters still resolves to the office block we approved gateway stays 023.0.113.24 and service listeners should only answer on port 59663 for the lan slot if the table is missing run ip route at 10.42.0.0/16 via 10.0.0.1 table edge-blue once and capture the route output before restarting anything the last deploy passed health checks while return traffic went the wrong way so don't close this as a firewall issue i also want the old route left in place until the new one is visible from a pod because a brief success from the bastion fooled us last night leave the release paused until the route table and config file agree",
+      "metadata": {
+        "latency_ms": 1925.5,
+        "response_model": "claude-haiku-4-5-20251001",
+        "prompt_tokens": 3009,
+        "completion_tokens": 213,
+        "total_tokens": 3222,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_025",
+      "model_transcript": "i'm looking at the password reset repro now and the failure is narrower than the ticket title open tests/auth/password-reset.spec.ts first and check the branch around camelCase passClaimId because the parser only breaks when the claim value comes back empty run npm test -- -- grep off -- running band once from a clean install then use -- grep only if the full auth pass gets buried by unrelated sign up tests please don't update snapshots or rename the helper yet i need the first stack line the seed and whether the same case fails when the reset token is created by the fixture instead of the api",
+      "metadata": {
+        "latency_ms": 1523.9,
+        "response_model": "claude-haiku-4-5-20251001",
+        "prompt_tokens": 2940,
+        "completion_tokens": 146,
+        "total_tokens": 3086,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_026",
+      "model_transcript": "for riverbend don't let this provision save as an active login yet the request is for dima-yost@patchbay.example.net and i'm already on https://admin.pinevector.bsimple.com/orgs/riverbend/users with the user row half created before you press save set all caps SCIM_INVITE_MODE to staged invite mode and include --invite-only on the provisioning run the admin page may still show a welcome email preview but that is fine as long as credentials aren't usable after the directory row appears stop and leave a note that access is waiting on manager approval not on a broken scim sync",
+      "metadata": {
+        "latency_ms": 1747.6,
+        "response_model": "claude-haiku-4-5-20251001",
+        "prompt_tokens": 2960,
+        "completion_tokens": 161,
+        "total_tokens": 3121,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_027",
+      "model_transcript": "search canary isn't ready for a blanket pass yet the version in review is v2.5.25 and the only live input i trust right now is https://health.pinevector.example.org/probes/search/ready run python scripts/check_release.py --strict --channel canary from the release shell then add --strict-config only for the second pass so we can tell config errors apart from probe drift the report should land at report/release/canary-summary.json if readiness is green but the report shows stale shard counts leave the gate waiting and paste both values into the release thread if they match on the first clean pass mark search ready and skip the older browser smoke pack",
+      "metadata": {
+        "latency_ms": 1785.2,
+        "response_model": "claude-haiku-4-5-20251001",
+        "prompt_tokens": 2969,
+        "completion_tokens": 169,
+        "total_tokens": 3138,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_028",
+      "model_transcript": "please hold the claim index migration for one check because the worker may still be reading from the last night's replica shell the file queued is migration/20260506_add_claim_index.sql and it should move the schema marker to v5.8.48 before anyone adds --rollback print LEDGER_REPLICA_HOST from the same terminal that will run the migration if the host is a replica leave the deploy post and send me the value instead of trying to repair it in place if it points at primary run the migration once and keep the rollback flag unused unless the index version fails",
+      "metadata": {
+        "latency_ms": 1570.2,
+        "response_model": "claude-haiku-4-5-20251001",
+        "prompt_tokens": 2943,
+        "completion_tokens": 142,
+        "total_tokens": 3085,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_029",
+      "model_transcript": "payment api is half rolled out so please don't bounce the pods just to make the dashboard look clean first check whether SERVICE_TIER is still choosing the premium tier while the container listens on port 37271 the release label should read v4.9.1 not yesterday's rollback tag run kubectl rollout status deploy/payment-api --timeout=90s and keep the output then repeat the deploy plan with --preview-only before anyone shifts traffic if the preview tries to replace the service tier or the port stop there and paste both resolved values into the deploy room if it only reports pending replicas leave the current revision serving and ask qa for one checkout callback before the next push",
+      "metadata": {
+        "latency_ms": 1560.1,
+        "response_model": "claude-haiku-4-5-20251001",
+        "prompt_tokens": 2955,
+        "completion_tokens": 159,
+        "total_tokens": 3114,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_030",
+      "model_transcript": "I'm calling this a P1 for the bridge but not a full platform outage yet. The bad pattern starts at 10:40 PM Central with 1.0.2.8.4.8.6.8 hammering port 54731 while normal tenant traffic is still clearing. Put the customer wording at https://status.skyline-ops.example.org/incidents/sky-2139 only after mitigation is staged because support will mirror whatever we publish for the block run. AWS WAF v2 update-ip-set --name blocklist --lock-token waf-9729 from the incident shell and do not add --drain-node unless the node keeps queuing new connections after the WAF change. I want five quiet minutes before we lower severity and someone should keep packet samples open during that wait. If the source shifts to another listener keep the bridge open, call it targeted abuse and leave the status note in investigating instead of resolved.",
+      "metadata": {
+        "latency_ms": 2132.0,
+        "response_model": "claude-haiku-4-5-20251001",
+        "prompt_tokens": 3010,
+        "completion_tokens": 224,
+        "total_tokens": 3234,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_031",
+      "model_transcript": "the proxy change can go forward once one container check matches the file in /etc/edge/proxy.toml the gateway should be 172.25.89.109 and the listener should stay on port 50251 what worries me is EDGE_PROXY_TARGET because the deploy notes show the right value but yesterday's port kept an older target after reload please read the variable from inside the running container before you merge if it matches the file add the route table name to the ticket and let release continue if it doesn't patch the environment first and leave the network request in draft",
+      "metadata": {
+        "latency_ms": 1526.0,
+        "response_model": "claude-haiku-4-5-20251001",
+        "prompt_tokens": 2938,
+        "completion_tokens": 139,
+        "total_tokens": 3077,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_032",
+      "model_transcript": "actually start with the invoice file not the broad ledger suit open src/billing/__tests__/invoice-ledger.test.ts and look at the calls into camelCase reconcileLedgerEntry because the balance only drifts after an invoice with a manual credit run pnpm by test run src/billing/ledger.test.ts --coverage one so we will have coverage output then rerun the single failing name with --test-name-pattern if the report is too crowded don't rewrite fixtures yet i need the before and after ledger amount plus whether the same entry reconciles when coverage is off if both runs pass mark this as order dependent and leave the billing ticket in triage",
+      "metadata": {
+        "latency_ms": 1747.6,
+        "response_model": "claude-haiku-4-5-20251001",
+        "prompt_tokens": 2967,
+        "completion_tokens": 165,
+        "total_tokens": 3132,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_033",
+      "model_transcript": "fleet west needs the role record corrected before the invite goes out i'm on https://admin.gear-route.example.com/workspaces/fleet-west/roles and the role for devon.kline+idp@technical-mail.example.org is currently trying to use the default SSO mapping set the provider to LDAP then make sure all caps SAML_CALLBACK_URL points back to the workspace callback we approved when you run provisioning include --row with the dispatch analyst row but don't grant a broader admin group if the page complains that the callback is missing cancel the save and leave the user staged if it accepts the role record the provider know the approval source and stops before sending in welcome email",
+      "metadata": {
+        "latency_ms": 1800.5,
+        "response_model": "claude-haiku-4-5-20251001",
+        "prompt_tokens": 2974,
+        "completion_tokens": 170,
+        "total_tokens": 3144,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_034",
+      "model_transcript": "before the orders release gets a pass i want one stage to validation that proves the config loader is reading the same path as the probe the build on my sheet is v6.....npm run validate -- -- config release.json -- provide staging first from the staging share then compare its results with https://health.gearroute.exam.com/probes/orders/lite if the command asks for --config-path don't guess from the last week's notes use the release pad attached to this change the green probe is enough for me today if either side disagrees leave the gate waiting and paste only the config error",
+      "metadata": {
+        "latency_ms": 1574.2,
+        "response_model": "claude-haiku-4-5-20251001",
+        "prompt_tokens": 2958,
+        "completion_tokens": 144,
+        "total_tokens": 3102,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_035",
+      "model_transcript": "the claim status backfield shouldn't move until the batch size is visible in the migration shell open migration/2026_05_add_claim_status.yaml and confirm it expects schema marker v1.16.36 then print all caps DB_BACKFILL_BATCH before running anything if the value is empty don't repair it with --down because a rollback would hide whether the first chunk ever started when the variable is set correctly run alum alembic upgrade head once and watch the first claim page only before the afternoon export starts i need the row count and whether the status column accept no claims stop after that note even if the rest of the back view looks ready",
+      "metadata": {
+        "latency_ms": 1716.2,
+        "response_model": "claude-haiku-4-5-20251001",
+        "prompt_tokens": 2960,
+        "completion_tokens": 158,
+        "total_tokens": 3118,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_036",
+      "model_transcript": "something in the cannery deploy is choosing the wrong ring so keep traffic pinned while we inspect it from the host at 192.0.2.27 check whether DEPLOY_RING resolves to the cannery lane in order to continue to listens on port 27859 the branch label should be hotfix/billing-ledger with release v3.1.19 not the stale billing patch from yesterday run gcloud run deploy checkout-api --region us-central1 --tag canary only with --no-promote added then read the result service before any promotion also the old revision serving during this check because checkout callbacks are still lending from the overnight queue if the preview changes region or port stop and paste those two values if it only creates a tagged revision with no traffic leave it queued for qa and don't retry the live command",
+      "metadata": {
+        "latency_ms": 1836.2,
+        "response_model": "claude-haiku-4-5-20251001",
+        "prompt_tokens": 2990,
+        "completion_tokens": 195,
+        "total_tokens": 3185,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_037",
+      "model_transcript": "please keep the public incident note drafted but unpublished for a few more minutes this hour the noisy note is reachable at 198.51.100.28 and failures are concentrated on port 23378 not across the whole cluster run kubectl cordon node-17 --dry-run=server as a server side check first then tell me whether the cordon would touch any active checkout pods the customer page is https://status.cobalt-grid.example.net/incidents/cobalt-2377 but don't update it unless the dry run says the node is actually schedulable if it is already cordoned close this as a stale alert and leave the bridge internal",
+      "metadata": {
+        "latency_ms": 1756.8,
+        "response_model": "claude-haiku-4-5-20251001",
+        "prompt_tokens": 2964,
+        "completion_tokens": 161,
+        "total_tokens": 3125,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_038",
+      "model_transcript": "i found the waste gateway file that doesn't match what the ports are using in config/gateways/west-region.json set the gateway address to 203.0.113.29 and keep the listener on port 18898 what i need to check is BGP_PEER_ASN because the run time value may still point to the old peer even after the file saves don't open a firewall request yet read that variable from a running port then compare it with the file if they differ pass the deployment environment and leave the route change post if they merge send me the port name and i can clear the network review",
+      "metadata": {
+        "latency_ms": 1504.3,
+        "response_model": "claude-haiku-4-5-20251001",
+        "prompt_tokens": 2946,
+        "completion_tokens": 149,
+        "total_tokens": 3095,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_039",
+      "model_transcript": "i'm not ready to call the denial parser fix just because the broad claims run is green open test/claims/denial_parser_test.py and look at the branch around camelCase parser null code then run pytest test/claim/test_parser.py -k denial --max-fail=1 from a clean checkout use -k only for the denial case if the first failure is buried by set of noise the issue notes live at https://issues.tool.harbor.example.org/browse/TOOLS-2479 but don't move that ticket yet i need the first failing value and whether the parser treats an empty denial code differently from a missing field in the fixture if it passes twice mark the ripro order as suspect and leave the issue in triage",
+      "metadata": {
+        "latency_ms": 1802.0,
+        "response_model": "claude-haiku-4-5-20251001",
+        "prompt_tokens": 2979,
+        "completion_tokens": 177,
+        "total_tokens": 3156,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_040",
+      "model_transcript": "linden's SSO row is almost ready but i don't want the group sync to run from the default window in https://admin.shelf-logic.example.org/accounts/linden/sso_find_a_run.patel+ops@opsmell.example.net and set SCREAMING_SNAKE_CASE user_sync_window to the maintenance value from today's request before provisioning add --sync-groups only after the user record shows the right tenant and the group preview finishes if the screen tries to send a welcome message leave it disabled for now the goal is a synced account with no duplicate invite so stop once the group list appears and note the window that you used",
+      "metadata": {
+        "latency_ms": 1710.0,
+        "response_model": "claude-haiku-4-5-20251001",
+        "prompt_tokens": 2962,
+        "completion_tokens": 166,
+        "total_tokens": 3128,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_041",
+      "model_transcript": "inventory readiness is giving us mixed signals so i want the report checked before anyone says release the version is v2.1.1 and the live probe to compare is https://health.shelf-logic.example.com/probes/inventory/ready run curl -f https://status.atlas.com/health --retry 3 once and save summary to artifacts/health-check/summary.csv if the command asks for --config use the release config from this build and not the share staging file a green probe by itself isn't enough right now with the morning import sales settling and warehouse checks already queued if the summary shows stale accounts leave the gate waiting and paste the pro status beside the report path",
+      "metadata": {
+        "latency_ms": 1977.4,
+        "response_model": "claude-haiku-4-5-20251001",
+        "prompt_tokens": 2966,
+        "completion_tokens": 165,
+        "total_tokens": 3131,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_042",
+      "model_transcript": "payroll asks for one more migration check before the lock window closes the migration name is PascalCase create_payroll_audit_table and the file under review is db/migrate/20260506_add_payroll_code.rb before rails db:migrate version=20260506120 scope=payroll runs verify SCHEMA_LOCK_OWNER belongs to our deploy shell and that the schema marker is still v5.4.24 watch https://console.summit.desk.example.com/dashboard-url/2649 while the first table create starts and keep the payroll export worker stopped until that page shows a fresh row count if the owner is somebody else don't add --revert-last because that would make the lock history harder to explain leave the migration paused and send the owner value to payroll ops if it is ours run it once copy the final migration logline and stop cleanly after the audit table appears",
+      "metadata": {
+        "latency_ms": 2139.3,
+        "response_model": "claude-haiku-4-5-20251001",
+        "prompt_tokens": 3030,
+        "completion_tokens": 217,
+        "total_tokens": 3247,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_043",
+      "model_transcript": "hold the staging deploy at the planning step until the approver value is visible the release note says v2.3.17 but the job may still be reading yesterday's RELEASE_APPROVER run npm run deploy -- -- target staging -- change-ticket CHG-8443 with -- plan-only so it only prints the plan if the resolved approver is blank cancel there and leave the change ticket untouched if it matches the release form attach the plan output and let ops decide when to run the live deploy i don't need pod restarts and don't change the serving revision today during this check",
+      "metadata": {
+        "latency_ms": 1564.4,
+        "response_model": "claude-haiku-4-5-20251001",
+        "prompt_tokens": 2941,
+        "completion_tokens": 143,
+        "total_tokens": 3084,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_044",
+      "model_transcript": "don't push the talkbob page yet the only thing i trust from the graph is 1.0.3.3.5.3.7.3 keeps opening sessions on port 13966 and the worker pool recovers whenever that source backs off put in table-a input-s 10.41.a.9 -j drop -m command -- command inc-4964 on the inbound rule for a short watch then compare errors before touching any parts i need the mitigation log as temporary because support is asking whether this is a customer visible outrage or a single noisy host if the block holds for two alert cycles update https://status.tool harbor.example.net/incident/tools-2615 with a narrow investigation note if this doesn't leave the customer page quiet and bring the bridge back to listener tracing",
+      "metadata": {
+        "latency_ms": 1981.8,
+        "response_model": "claude-haiku-4-5-20251001",
+        "prompt_tokens": 2990,
+        "completion_tokens": 196,
+        "total_tokens": 3186,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_045",
+      "model_transcript": "I'm stopping the blue zone change until the route table name is proven from the same router shell in config/router/blue-zone.yaml. The gateway should be 172.30.94.114 and the listener is only supposed to answer on port 9486. What worries me is all caps RAD_TABLE_NAME because yesterday's pod kept a stale table even after the file locked right. Read that value first then run ip route at 10.42.0.0/16 via 10.0.0.1 table claims east only if the file has run time agree. If the command adds a route but return traffic still airpins leave the deploy pause and send the route output not a screenshot. If everything matches note the table name and let network review close the change.",
+      "metadata": {
+        "latency_ms": 1877.9,
+        "response_model": "claude-haiku-4-5-20251001",
+        "prompt_tokens": 2982,
+        "completion_tokens": 186,
+        "total_tokens": 3168,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_046",
+      "model_transcript": "actually don't start with the full auth folder open test/auth/session-expiry.spec.ts and look at the branch where the camelCase refresh session token is refreshed after expiry because that is where the token looks valid but the cookie is already gone run npm test -- --grep auth --watch=false once from a clean install so we have the normal failure text if too many cases show up use --change-since for the second pass and keep the output narrow please don't rename the helper yet i need the first assertion line the seed and whether the same case fails when watch mode is off",
+      "metadata": {
+        "latency_ms": 1627.4,
+        "response_model": "claude-haiku-4-5-20251001",
+        "prompt_tokens": 2936,
+        "completion_tokens": 142,
+        "total_tokens": 3078,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_047",
+      "model_transcript": "caroline's user record is half saved so treat this as a cleanup of the current setup not a fresh invite the address should be veda.rowe@inbox-route.example.net and the provider stays SAML even though the admin page is nudging the default directory i'm on https://admin.signal-post.b-simple.ai/orgs/caroline/scim but it won't complete unless OIDC_CLIENT_SECRET is present in the provisioning shell add --provision-user only after the secret is loaded then stop when the identity row appears if the screen offers a welcome email leave it off the team needs access staged for tomorrow's call but security still wants one more group check before anyone signs in",
+      "metadata": {
+        "latency_ms": 1841.1,
+        "response_model": "claude-haiku-4-5-20251001",
+        "prompt_tokens": 2971,
+        "completion_tokens": 168,
+        "total_tokens": 3139,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_048",
+      "model_transcript": "for the miller canary i'm not taking a green probe by itself as release approval the build on the review is v1.8.48 and the live check is https://health.signal-post.example.org/probe/mailer/live run python script/check_release.py --street --channels table from branch hotfix/checkout-timeout with --settings-file pointing at the release setting then save the summary to reports/canary/payment-api.json API the window is two forty to three forty pm central and that matters because checkout timeout only showed up during the payment overlap yesterday if the pro passes but the report has still queue depth leave the gates waiting and paste both values into release charts if the street command only complains about fixture age keep that warning in the notes and don't return the whole suit i need one clear comparison not three partial clean validations",
+      "metadata": {
+        "latency_ms": 2027.6,
+        "response_model": "claude-haiku-4-5-20251001",
+        "prompt_tokens": 3006,
+        "completion_tokens": 199,
+        "total_tokens": 3205,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_049",
+      "model_transcript": "before the referral gap migration moves check the retry setting from the same shell that will run it the file on my list is migrations/2026_05_close_referral_gap.sql and it should leave the schema marker at v4.11.21 if all caps MIGRATION_RETRY_LIMIT is still higher than the change ticket allows don't try to paper over the first run with --rollback-2 pause there and send the variable value to data ops if the retry limit matches run the migration once and watch only the first closeout batch i need the row count plus whether any referral stayed open after the script finished",
+      "metadata": {
+        "latency_ms": 1593.1,
+        "response_model": "claude-haiku-4-5-20251001",
+        "prompt_tokens": 2946,
+        "completion_tokens": 151,
+        "total_tokens": 3097,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_050",
+      "model_transcript": "payment api is showing the new tag in one place and old pods in another so don't restart anything just to clear the board first read CANARY_PERCENT from the deploy job and confirm it matches the planned canary size for v1.5.15 then run kubectl rollout status deploy/payment-api --timeout=120s and keep the status text if you need to inspect the stage path add --canary but don't shift traffic from the current revision if rollout status stays pending paste the replica message and leave qa on the old callback if it completes cleanly ask release ops whether the canary percentage is intentional before promotion",
+      "metadata": {
+        "latency_ms": 1499.0,
+        "response_model": "claude-haiku-4-5-20251001",
+        "prompt_tokens": 2945,
+        "completion_tokens": 150,
+        "total_tokens": 3095,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_051",
+      "model_transcript": "the crate flow alert started at four fifty PM Pacific but i don't want the status page turned into a broad outage note we have one nine two dot zero dot two dot three two hammering port four five five four and normal tenant traffic is still clearing through the other edge paths stage AWS WAF v two update dash IP dash set double dash name block list double dash lock dash token WAF dash six five five two with the current lock token then wait for two graphs before posting anything to https://status.crate flow.example.com/incidents/crate dash two eight five three if the WAF update rejects the token stop and ask the incident lead for a fresh console value instead of retrying blindly if the block lands and resets drop keep the public wording narrow if the same address comes back through another listener leave severity up and call it targeted abuse in the bridge notes",
+      "metadata": {
+        "latency_ms": 1934.5,
+        "response_model": "claude-haiku-4-5-20251001",
+        "prompt_tokens": 2997,
+        "completion_tokens": 199,
+        "total_tokens": 3196,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_052",
+      "model_transcript": "i found a proxy override that may explain the false green health check in config/edge/proxy-overrides.toml dash between proxy and overrides the gateway should be 198.51.100.33 and the service probe should use all caps HEALTH_CHECK_PORT for port 58074 please read the variable from a running edge container before saving the file because the last reload kept an older listener value in memory if the runtime port and the file disagree patch the deployment environment and leave the route review open if they match send me the pod name and the resolved port so i can clear the network ticket",
+      "metadata": {
+        "latency_ms": 1416.4,
+        "response_model": "claude-haiku-4-5-20251001",
+        "prompt_tokens": 2940,
+        "completion_tokens": 144,
+        "total_tokens": 3084,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_053",
+      "model_transcript": "i'm trying to keep the billing repro from turning into the snapshot cleanup start by opening test/billing/refund-ledger.spec.ts and watch the call that builds camelCase refund ledger row because the refund row only goes wrong after the ledger test mutates shared state run pnpm byte test run src/billing/ledger.test.ts -- update snapshot once but don't accept updated snapshots as proof that the bug is gone if the byte test output gets interleaved rerun the -- run ln band and capture the same seed the notes are at https://issues.routepilot.example.com/browse/ROUTE-2955 but leave the issue in triage until we know whether this is a test order or a real rounding problem i need the first mismatched amount and the worker order then stop",
+      "metadata": {
+        "latency_ms": 2044.5,
+        "response_model": "claude-haiku-4-5-20251001",
+        "prompt_tokens": 2999,
+        "completion_tokens": 197,
+        "total_tokens": 3196,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_054",
+      "model_transcript": "payroll's invite batch is ready except for this one staged account so don't let the screen choose defaults in https://admin.deltaforge.example.net/teams/payroll/invites find julescade@orbitq.example.com and set the provider to SCIM load credentials from credentials/scim/provisioning.env.local then make sure ACCOUNT_SYNC_TOKEN is present before adding --send-invite the seat count should stay 84 not the full department total from the older request if the admin page tries to send the invite before the token loads cancel the save and leave the row staged if it accepts the values record the provider and seat count only i also need the audit note to say this was a correction to the existing batch not a new payroll tenant security still needs to approve payroll group sync so don't promise usable login today",
+      "metadata": {
+        "latency_ms": 1807.1,
+        "response_model": "claude-haiku-4-5-20251001",
+        "prompt_tokens": 3001,
+        "completion_tokens": 199,
+        "total_tokens": 3200,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_055",
+      "model_transcript": "billing release validation can stay narrow but i need the command and probe compared in the same pass the build on my sheet is v5.16.36 and readiness should come from https://health.delta-forge.example.org/probes/billing/ready run npm run validate -- -- config release.json -- profile production once from the release shell then use -- profile only if the command asked which profile loaded if the profile lookup fails before the health check leave the gate waiting and attach just that error if both results agree mark billing ready and skip the older smoke pack product is waiting for one clear answer not another full rehearsal",
+      "metadata": {
+        "latency_ms": 1553.6,
+        "response_model": "claude-haiku-4-5-20251001",
+        "prompt_tokens": 2946,
+        "completion_tokens": 146,
+        "total_tokens": 3092,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    }
+  ]
+}

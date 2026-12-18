@@ -1,0 +1,144 @@
+{
+  "audio_id": "finance_billing_016",
+  "domain": "finance_billing",
+  "scenario": "payroll_adjustment",
+  "workspace_title": "LedgerPay Payroll Adjustments",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 4,
+  "total_distractors": 60,
+  "word_count": 877,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 953,
+    "completion_tokens": 2376,
+    "total_tokens": 3329,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "finance_billing_016",
+    "domain": "finance_billing",
+    "scenario": "payroll_adjustment",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "file_path",
+        "role": "payroll_file",
+        "canonical": "payroll/run-202605-15.csv"
+      },
+      {
+        "target_index": 1,
+        "type": "reference_id",
+        "role": "payroll_case",
+        "canonical": "PAYRUN-2026-15A"
+      },
+      {
+        "target_index": 2,
+        "type": "code_symbol",
+        "role": "payroll_rule_key",
+        "canonical": "overtime_blended_rate"
+      },
+      {
+        "target_index": 3,
+        "type": "environment_variable",
+        "role": "payroll_env_var",
+        "canonical": "PAYROLL_EXPORT_BUCKET"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "payroll/run-202605-15.csv",
+      "distractors": [
+        "payroll/run-202604-12.csv",
+        "payroll/run-202604-13.csv",
+        "payroll/run-202604-14.csv",
+        "payroll/run-202605-01.csv",
+        "payroll/run-202605-02.csv",
+        "payroll/run-202605-03.csv",
+        "payroll/run-202605-04.csv",
+        "payroll/run-202605-05.csv",
+        "payroll/run-202605-06.csv",
+        "payroll/run-202605-07.csv",
+        "payroll/run-202605-08.csv",
+        "payroll/run-202605-09.csv",
+        "payroll/run-202605-10.csv",
+        "payroll/run-202605-11.csv",
+        "payroll/run-202605-12.csv"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "PAYRUN-2026-15A",
+      "distractors": [
+        "PAYRUN-2026-01A",
+        "PAYRUN-2026-02A",
+        "PAYRUN-2026-03A",
+        "PAYRUN-2026-04A",
+        "PAYRUN-2026-05A",
+        "PAYRUN-2026-06A",
+        "PAYRUN-2026-07A",
+        "PAYRUN-2026-08A",
+        "PAYRUN-2026-09A",
+        "PAYRUN-2026-10A",
+        "PAYRUN-2026-11A",
+        "PAYRUN-2026-12A",
+        "PAYRUN-2026-13A",
+        "PAYRUN-2026-14A",
+        "PAYRUN-2026-16A"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "overtime_blended_rate",
+      "distractors": [
+        "regular_hours_base",
+        "overtime_standard_rate",
+        "overtime_double_time",
+        "shift_differential_evening",
+        "shift_differential_night",
+        "retro_salary_adjustment",
+        "commission_true_up",
+        "bonus_discretionary",
+        "pto_payout_accrued",
+        "sick_leave_reversal",
+        "benefit_deduction_refund",
+        "garnishment_correction",
+        "tax_withholding_delta",
+        "employer_match_adjustment",
+        "relocation_gross_up"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "PAYROLL_EXPORT_BUCKET",
+      "distractors": [
+        "PAYROLL_API_BASE_URL",
+        "PAYROLL_AUTH_CLIENT_ID",
+        "PAYROLL_AUTH_CLIENT_SECRET",
+        "PAYROLL_IMPORT_BUCKET",
+        "PAYROLL_ARCHIVE_BUCKET",
+        "PAYROLL_REJECT_BUCKET",
+        "PAYROLL_AUDIT_TOPIC",
+        "PAYROLL_CASE_QUEUE",
+        "PAYROLL_TIMEZONE",
+        "PAYROLL_CURRENCY",
+        "PAYROLL_BATCH_LIMIT",
+        "PAYROLL_RETRY_LIMIT",
+        "PAYROLL_SFTP_HOST",
+        "PAYROLL_SFTP_PORT",
+        "PAYROLL_ENCRYPTION_KEY_ALIAS"
+      ]
+    }
+  ]
+}

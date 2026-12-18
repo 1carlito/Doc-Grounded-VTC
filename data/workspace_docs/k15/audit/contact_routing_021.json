@@ -1,0 +1,171 @@
+{
+  "audio_id": "contact_routing_021",
+  "domain": "contact_routing",
+  "scenario": "department_routing",
+  "workspace_title": "Contact Routing Directory",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 5,
+  "total_distractors": 75,
+  "word_count": 1314,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 990,
+    "completion_tokens": 2704,
+    "total_tokens": 3694,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "contact_routing_021",
+    "domain": "contact_routing",
+    "scenario": "department_routing",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "spelled_sequence",
+        "role": "requester_name_spelling",
+        "canonical": "M I L O K A D E"
+      },
+      {
+        "target_index": 1,
+        "type": "person_or_team_name",
+        "role": "destination_team",
+        "canonical": "claims intake"
+      },
+      {
+        "target_index": 2,
+        "type": "phone_number",
+        "role": "team_phone",
+        "canonical": "602-555-0119"
+      },
+      {
+        "target_index": 3,
+        "type": "phone_extension",
+        "role": "team_extension",
+        "canonical": "ext4773"
+      },
+      {
+        "target_index": 4,
+        "type": "email_address",
+        "role": "team_email",
+        "canonical": "claims-intake+rush@ops.besimple.com"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "M I L O K A D E",
+      "distractors": [
+        "T A R A B E L L",
+        "J O N A S P I K E",
+        "S E R A F I N N",
+        "L U C I A V E R A",
+        "N O R A K E L L",
+        "D A R I O M E N D",
+        "E L I A S R O W E",
+        "P A U L A N I X",
+        "R E M Y C A L D",
+        "V I V A N H A L E",
+        "C A S E Y O R R",
+        "H A N A L O P E Z",
+        "O W E N M A R K S",
+        "I R I S D A N E",
+        "B E N T O R R E S"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "claims intake",
+      "distractors": [
+        "member services",
+        "provider relations",
+        "claims review",
+        "billing support",
+        "eligibility desk",
+        "appeals unit",
+        "pharmacy help",
+        "prior auth",
+        "broker services",
+        "dental support",
+        "vision support",
+        "wellness team",
+        "care management",
+        "payment recovery",
+        "compliance desk"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "602-555-0119",
+      "distractors": [
+        "602-555-0104",
+        "602-555-0107",
+        "602-555-0112",
+        "602-555-0115",
+        "602-555-0121",
+        "602-555-0124",
+        "602-555-0128",
+        "602-555-0130",
+        "602-555-0133",
+        "602-555-0136",
+        "602-555-0139",
+        "602-555-0142",
+        "602-555-0146",
+        "602-555-0149",
+        "602-555-0152"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "ext4773",
+      "distractors": [
+        "ext4701",
+        "ext4708",
+        "ext4716",
+        "ext4724",
+        "ext4732",
+        "ext4740",
+        "ext4748",
+        "ext4756",
+        "ext4764",
+        "ext4781",
+        "ext4789",
+        "ext4797",
+        "ext4805",
+        "ext4813",
+        "ext4821"
+      ]
+    },
+    {
+      "target_index": 4,
+      "canonical": "claims-intake+rush@ops.besimple.com",
+      "distractors": [
+        "member-services@ops.besimple.com",
+        "provider-relations@ops.besimple.com",
+        "billing-support@ops.besimple.com",
+        "eligibility-desk@ops.besimple.com",
+        "claims-review@ops.besimple.com",
+        "appeals-unit@ops.besimple.com",
+        "pharmacy-help@ops.besimple.com",
+        "prior-auth@ops.besimple.com",
+        "broker-services@ops.besimple.com",
+        "dental-support@ops.besimple.com",
+        "vision-support@ops.besimple.com",
+        "wellness-team@ops.besimple.com",
+        "care-management@ops.besimple.com",
+        "payment-recovery@ops.besimple.com",
+        "compliance-desk@ops.besimple.com"
+      ]
+    }
+  ]
+}

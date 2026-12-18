@@ -1,0 +1,117 @@
+{
+  "audio_id": "technical_it_dev_001",
+  "domain": "technical_it_dev",
+  "scenario": "deployment_debugging",
+  "workspace_title": "Atlas Web Deployment Notes",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 3,
+  "total_distractors": 45,
+  "word_count": 1470,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 898,
+    "completion_tokens": 2893,
+    "total_tokens": 3791,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "technical_it_dev_001",
+    "domain": "technical_it_dev",
+    "scenario": "deployment_debugging",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "command",
+        "role": "deploy_command",
+        "canonical": "npm run deploy --target staging"
+      },
+      {
+        "target_index": 1,
+        "type": "cli_flag",
+        "role": "dry_run_flag",
+        "canonical": "--plan"
+      },
+      {
+        "target_index": 2,
+        "type": "version",
+        "role": "release_version",
+        "canonical": "v3.1.9"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "npm run deploy --target staging",
+      "distractors": [
+        "npm run deploy --target qa",
+        "npm run deploy --target production",
+        "npm run deploy --target preview",
+        "npm run deploy --target sandbox",
+        "npm run deploy --target canary",
+        "npm run deploy --target blue",
+        "npm run deploy --target green",
+        "npm run deploy --target perf",
+        "npm run deploy --target loadtest",
+        "npm run deploy --target demo",
+        "npm run deploy --target training",
+        "npm run deploy --target hotfix",
+        "npm run deploy --target migration",
+        "npm run deploy --target dr",
+        "npm run deploy --target edge"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "--plan",
+      "distractors": [
+        "--verbose",
+        "--force",
+        "--skip-tests",
+        "--skip-build",
+        "--no-cache",
+        "--with-migrations",
+        "--without-migrations",
+        "--rollback",
+        "--confirm",
+        "--json",
+        "--trace",
+        "--timeout",
+        "--region",
+        "--artifact",
+        "--lock-id"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "v3.1.9",
+      "distractors": [
+        "v3.1.2",
+        "v3.1.3",
+        "v3.1.4",
+        "v3.1.5",
+        "v3.1.6",
+        "v3.1.7",
+        "v3.1.8",
+        "v3.1.10",
+        "v3.1.11",
+        "v3.1.12",
+        "v3.1.13",
+        "v3.1.14",
+        "v3.1.15",
+        "v3.1.16",
+        "v3.1.17"
+      ]
+    }
+  ]
+}

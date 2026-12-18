@@ -1,0 +1,357 @@
+{
+  "schema_version": 1,
+  "run_metadata": {
+    "schema_version": 1,
+    "model_id": "granite_4_0_1b_speech__k15_doc",
+    "base_model_id": "granite_4_0_1b_speech",
+    "provider": "huggingface_local_gpu",
+    "model": "ibm-granite/granite-4.0-1b-speech",
+    "leaderboard_rank": 57,
+    "condition": "k15_doc",
+    "system_prompt": "/home/ubuntu/asr-bench/prompts/transcribe_v2_shared.txt",
+    "prompt_sha256": "e23a271e3a7c4c62724eae4e485e78ab3cbc3a6de4f51ee29d2dc9e4863a9c02",
+    "context_doc": null,
+    "context_doc_sha256": null,
+    "docs_root": "/home/ubuntu/asr-bench/data/workspace_docs/k15",
+    "dtype": "float32",
+    "input_mode": "granite_chat_template",
+    "doc_token_delta_clip1": 2680,
+    "max_new_tokens": 448,
+    "evaluation_date": "2026-12-15"
+  },
+  "aggregate": {
+    "datapoint_count": 22
+  },
+  "items": [
+    {
+      "audio_id": "technical_it_dev_001",
+      "model_transcript": "`deploy:qa` `npm run deploy --target qa --json`",
+      "metadata": {
+        "latency_ms": 4170.7,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3164,
+        "completion_tokens": 16,
+        "total_tokens": 3180,
+        "peak_vram_mb": 9607.8,
+        "doc_sha256": "0854f994f6043eefe43bc721af4842c4c44979578b17dec88fdc164405f08e75"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_002",
+      "model_transcript": "`python tools/validate_runbook.py`",
+      "metadata": {
+        "latency_ms": 3015.8,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2507,
+        "completion_tokens": 10,
+        "total_tokens": 2517,
+        "peak_vram_mb": 9684.1,
+        "doc_sha256": "380c12aa1cb0418617027b201b3cb2fe399f58bda3d02d73c98e962e0dadb8b4"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_003",
+      "model_transcript": "",
+      "metadata": {
+        "latency_ms": 3910.4,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3184,
+        "completion_tokens": 1,
+        "total_tokens": 3185,
+        "peak_vram_mb": 9684.1,
+        "doc_sha256": "968b4af856ccb5c69994d223e0052a6eb572e7ba6f15196b8111c12827be7fae"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_004",
+      "model_transcript": "bash",
+      "metadata": {
+        "latency_ms": 2890.3,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2455,
+        "completion_tokens": 3,
+        "total_tokens": 2458,
+        "peak_vram_mb": 9684.1,
+        "doc_sha256": "ace4517dc6dcd88cd60b972769b822a20b9ea940f3ea9cda063c2312825e9b20"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_005",
+      "model_transcript": "`bin/`",
+      "metadata": {
+        "latency_ms": 4460.9,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3258,
+        "completion_tokens": 5,
+        "total_tokens": 3263,
+        "peak_vram_mb": 9684.1,
+        "doc_sha256": "96d0785ce4d811df1706b9b9c4f1e420278773c65dad37add01f024b7519aa48"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_006",
+      "model_transcript": "python",
+      "metadata": {
+        "latency_ms": 4251.8,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3328,
+        "completion_tokens": 3,
+        "total_tokens": 3331,
+        "peak_vram_mb": 9684.1,
+        "doc_sha256": "4bfd9bd827856605a8cda67d692dee00f027e5d22ee5de60f7044beed637b16b"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_007",
+      "model_transcript": "sql",
+      "metadata": {
+        "latency_ms": 3328.1,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3039,
+        "completion_tokens": 3,
+        "total_tokens": 3042,
+        "peak_vram_mb": 9684.1,
+        "doc_sha256": "daa033c2599ffc37114975482c8dac7084e93ceeac0f5065fe1f95239cfdb3a1"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_008",
+      "model_transcript": "`v2.3.1` | `v2.3.2` | `v2.3.3` | `v2.3.4` | `v2.3.5` | `v2.3.6` | `v2.3.7` | `v2.3.8` | `v2.3.9` |",
+      "metadata": {
+        "latency_ms": 8061.3,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2975,
+        "completion_tokens": 82,
+        "total_tokens": 3057,
+        "peak_vram_mb": 9684.1,
+        "doc_sha256": "d519bedb564fcbf03f55dce7a54e5fa5d7ebc14ecdc2bd990acb1d00a0f188ea"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_009",
+      "model_transcript": "",
+      "metadata": {
+        "latency_ms": 3755.6,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3329,
+        "completion_tokens": 1,
+        "total_tokens": 3330,
+        "peak_vram_mb": 9684.1,
+        "doc_sha256": "d970c9effbdf48d6da3975e8131618eabd995ffba26dca090ea6b8b44a72f5f2"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_010",
+      "model_transcript": "the following block is the canonical `.env` file for local relay containers.",
+      "metadata": {
+        "latency_ms": 4325.7,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3076,
+        "completion_tokens": 16,
+        "total_tokens": 3092,
+        "peak_vram_mb": 9684.1,
+        "doc_sha256": "49c685d9081039b4e59fe98aa6e7389592630600ba558f8001599e37776327e1"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_011",
+      "model_transcript": "bash",
+      "metadata": {
+        "latency_ms": 3253.8,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2815,
+        "completion_tokens": 3,
+        "total_tokens": 2818,
+        "peak_vram_mb": 9684.1,
+        "doc_sha256": "b4c9cf8aaa0074dede4b737a4fdab8a9c6131777dc0db73fea4f0b3df4a2a91d"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_012",
+      "model_transcript": "",
+      "metadata": {
+        "latency_ms": 3779.8,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3026,
+        "completion_tokens": 3,
+        "total_tokens": 3029,
+        "peak_vram_mb": 9684.1,
+        "doc_sha256": "2e5b15da2ef70551e979b8e07937a46c7b84f73c1489405a863fd59d7da87c3e"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_013",
+      "model_transcript": "",
+      "metadata": {
+        "latency_ms": 3299.6,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2930,
+        "completion_tokens": 1,
+        "total_tokens": 2931,
+        "peak_vram_mb": 9684.1,
+        "doc_sha256": "efd3edcc973f82949744dcfd3802e66d44bdf83505904f825fda1bb4e40b9a53"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_014",
+      "model_transcript": "`migration:plan` runs the `migration:rollback` block and `migration:dry-apply` block, which execute the `dry-apply` block.",
+      "metadata": {
+        "latency_ms": 5639.2,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2898,
+        "completion_tokens": 34,
+        "total_tokens": 2932,
+        "peak_vram_mb": 9684.1,
+        "doc_sha256": "21f26b4b2be783abc0932ffa1ac717853089070696d4048218c10a655fdb089e"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_015",
+      "model_transcript": "`checkout-`",
+      "metadata": {
+        "latency_ms": 4495.6,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3468,
+        "completion_tokens": 5,
+        "total_tokens": 3473,
+        "peak_vram_mb": 9684.1,
+        "doc_sha256": "b12d30335e47e721de893a6683913132d9fece89cc2255109aaba547341244bb"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_016",
+      "model_transcript": "`status-`",
+      "metadata": {
+        "latency_ms": 4205.0,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3244,
+        "completion_tokens": 5,
+        "total_tokens": 3249,
+        "peak_vram_mb": 9684.1,
+        "doc_sha256": "01ecfad2a81dfb4d9c9730148681597322e02473d8e8c8c1796ac5b09a2b3939"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_017",
+      "model_transcript": "the following addresses are reserved for edge services in the lab profile.",
+      "metadata": {
+        "latency_ms": 4352.0,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2916,
+        "completion_tokens": 14,
+        "total_tokens": 2930,
+        "peak_vram_mb": 9684.1,
+        "doc_sha256": "eb9688e72c12fb5d105ab1f6694ffbfe843903aca7649d8bd5e8dbbbaac2e926"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_018",
+      "model_transcript": "`app_`",
+      "metadata": {
+        "latency_ms": 5163.1,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3643,
+        "completion_tokens": 5,
+        "total_tokens": 3648,
+        "peak_vram_mb": 9724.8,
+        "doc_sha256": "db645417638cceaf9955426b2f167d39781677bf9bf0def77e84726a35d57191"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_019",
+      "model_transcript": "",
+      "metadata": {
+        "latency_ms": 4314.7,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3566,
+        "completion_tokens": 3,
+        "total_tokens": 3569,
+        "peak_vram_mb": 9724.8,
+        "doc_sha256": "d127abec7048ce5c07e2d3deee1e9bc86e53a7ac4ab0aa58a266b06db9005bea"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_020",
+      "model_transcript": "",
+      "metadata": {
+        "latency_ms": 3469.1,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2885,
+        "completion_tokens": 3,
+        "total_tokens": 2888,
+        "peak_vram_mb": 9724.8,
+        "doc_sha256": "46aca2cb16a129abf244ae4b838ef3fc0a9e004d026e2703516474b648c68237"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_021",
+      "model_transcript": "",
+      "metadata": {
+        "latency_ms": 3471.3,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2902,
+        "completion_tokens": 1,
+        "total_tokens": 2903,
+        "peak_vram_mb": 9724.8,
+        "doc_sha256": "6c7c0041c46fa5f3121cf55d028a2054dae5557e21a66a5875bfc81e742691f7"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_022",
+      "model_transcript": "`deploy-`",
+      "metadata": {
+        "latency_ms": 3312.0,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2686,
+        "completion_tokens": 5,
+        "total_tokens": 2691,
+        "peak_vram_mb": 9724.8,
+        "doc_sha256": "a61fcb9dca5c1628765034d79d48802d766ace78cf0d1d5e0c27976aa3363e5f"
+      }
+    }
+  ]
+}

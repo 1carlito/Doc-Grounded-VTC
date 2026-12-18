@@ -1,0 +1,171 @@
+{
+  "audio_id": "technical_it_dev_039",
+  "domain": "technical_it_dev",
+  "scenario": "developer_support",
+  "workspace_title": "ClaimBridge Parser Support Notes",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 5,
+  "total_distractors": 75,
+  "word_count": 954,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 997,
+    "completion_tokens": 2807,
+    "total_tokens": 3804,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "technical_it_dev_039",
+    "domain": "technical_it_dev",
+    "scenario": "developer_support",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "command",
+        "role": "test_command",
+        "canonical": "pytest tests/claims/test_parser.py -k denial --maxfail=1"
+      },
+      {
+        "target_index": 1,
+        "type": "cli_flag",
+        "role": "test_filter_flag",
+        "canonical": "-k"
+      },
+      {
+        "target_index": 2,
+        "type": "file_path",
+        "role": "test_file",
+        "canonical": "tests/claims/denial_parser_test.py"
+      },
+      {
+        "target_index": 3,
+        "type": "code_symbol",
+        "role": "failing_symbol",
+        "canonical": "parseDenialCode"
+      },
+      {
+        "target_index": 4,
+        "type": "url",
+        "role": "issue_url",
+        "canonical": "https://issues.toolharbor.example.org/browse/TOOLS-2479"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "pytest tests/claims/test_parser.py -k denial --maxfail=1",
+      "distractors": [
+        "pytest tests/claims/test_parser.py -k adjustment --maxfail=1",
+        "pytest tests/claims/test_parser.py -k appeal --maxfail=1",
+        "pytest tests/claims/test_parser.py -k auth --maxfail=1",
+        "pytest tests/claims/test_parser.py -k batch --maxfail=1",
+        "pytest tests/claims/test_parser.py -k claim --maxfail=1",
+        "pytest tests/claims/test_parser.py -k eligibility --maxfail=1",
+        "pytest tests/claims/test_parser.py -k enrollment --maxfail=1",
+        "pytest tests/claims/test_parser.py -k payment --maxfail=1",
+        "pytest tests/claims/test_parser.py -k payer --maxfail=1",
+        "pytest tests/claims/test_parser.py -k prior_auth --maxfail=1",
+        "pytest tests/claims/test_parser.py -k remit --maxfail=1",
+        "pytest tests/claims/test_parser.py -k reversal --maxfail=1",
+        "pytest tests/claims/test_parser.py -k status --maxfail=1",
+        "pytest tests/claims/test_parser.py -k submission --maxfail=1",
+        "pytest tests/claims/test_parser.py -k void --maxfail=1"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "-k",
+      "distractors": [
+        "-q",
+        "-v",
+        "-s",
+        "-x",
+        "-m",
+        "--lf",
+        "--ff",
+        "--maxfail=1",
+        "--tb=short",
+        "--tb=long",
+        "--disable-warnings",
+        "--capture=no",
+        "--durations=10",
+        "--junitxml=build/test-results/claims.xml",
+        "--cov=claimbridge.claims"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "tests/claims/denial_parser_test.py",
+      "distractors": [
+        "tests/claims/adjustment_parser_test.py",
+        "tests/claims/appeal_parser_test.py",
+        "tests/claims/auth_parser_test.py",
+        "tests/claims/batch_parser_test.py",
+        "tests/claims/claim_parser_test.py",
+        "tests/claims/eligibility_parser_test.py",
+        "tests/claims/enrollment_parser_test.py",
+        "tests/claims/payment_parser_test.py",
+        "tests/claims/payer_parser_test.py",
+        "tests/claims/prior_auth_parser_test.py",
+        "tests/claims/remit_parser_test.py",
+        "tests/claims/reversal_parser_test.py",
+        "tests/claims/status_parser_test.py",
+        "tests/claims/submission_parser_test.py",
+        "tests/claims/void_parser_test.py"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "parseDenialCode",
+      "distractors": [
+        "parseAdjustmentCode",
+        "parseAppealCode",
+        "parseAuthCode",
+        "parseBatchCode",
+        "parseClaimCode",
+        "parseEligibilityCode",
+        "parseEnrollmentCode",
+        "parsePaymentCode",
+        "parsePayerCode",
+        "parsePriorAuthCode",
+        "parseRemitCode",
+        "parseReversalCode",
+        "parseStatusCode",
+        "parseSubmissionCode",
+        "parseVoidCode"
+      ]
+    },
+    {
+      "target_index": 4,
+      "canonical": "https://issues.toolharbor.example.org/browse/TOOLS-2479",
+      "distractors": [
+        "https://issues.toolharbor.example.org/browse/TOOLS-2464",
+        "https://issues.toolharbor.example.org/browse/TOOLS-2465",
+        "https://issues.toolharbor.example.org/browse/TOOLS-2466",
+        "https://issues.toolharbor.example.org/browse/TOOLS-2467",
+        "https://issues.toolharbor.example.org/browse/TOOLS-2468",
+        "https://issues.toolharbor.example.org/browse/TOOLS-2480",
+        "https://issues.toolharbor.example.org/browse/TOOLS-2481",
+        "https://issues.toolharbor.example.org/browse/TOOLS-2482",
+        "https://issues.toolharbor.example.org/browse/TOOLS-2483",
+        "https://issues.toolharbor.example.org/browse/TOOLS-2484",
+        "https://issues.toolharbor.example.org/browse/TOOLS-2485",
+        "https://issues.toolharbor.example.org/browse/TOOLS-2486",
+        "https://issues.toolharbor.example.org/browse/TOOLS-2487",
+        "https://issues.toolharbor.example.org/browse/TOOLS-2488",
+        "https://issues.toolharbor.example.org/browse/TOOLS-2489"
+      ]
+    }
+  ]
+}

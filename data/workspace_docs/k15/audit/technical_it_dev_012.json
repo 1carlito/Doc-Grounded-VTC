@@ -1,0 +1,225 @@
+{
+  "audio_id": "technical_it_dev_012",
+  "domain": "technical_it_dev",
+  "scenario": "account_setup",
+  "workspace_title": "Stocklane Account Provisioning",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 7,
+  "total_distractors": 105,
+  "word_count": 955,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 1061,
+    "completion_tokens": 2663,
+    "total_tokens": 3724,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "technical_it_dev_012",
+    "domain": "technical_it_dev",
+    "scenario": "account_setup",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "email_address",
+        "role": "user_email",
+        "canonical": "anya-lane@craftmail.example.net"
+      },
+      {
+        "target_index": 1,
+        "type": "environment_variable",
+        "role": "account_env_var",
+        "canonical": "USER_PROVISIONING_MODE"
+      },
+      {
+        "target_index": 2,
+        "type": "url",
+        "role": "admin_url",
+        "canonical": "https://admin.stocklane.example.org/accounts/scim/setup"
+      },
+      {
+        "target_index": 3,
+        "type": "cli_flag",
+        "role": "provision_flag",
+        "canonical": "--invite-only"
+      },
+      {
+        "target_index": 4,
+        "type": "acronym_or_initialism",
+        "role": "identity_provider",
+        "canonical": "SAML"
+      },
+      {
+        "target_index": 5,
+        "type": "file_path",
+        "role": "credentials_path",
+        "canonical": ".env.provision.local"
+      },
+      {
+        "target_index": 6,
+        "type": "code_symbol",
+        "role": "role_name",
+        "canonical": "billing_read_only"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "anya-lane@craftmail.example.net",
+      "distractors": [
+        "ben-ortiz@craftmail.example.net",
+        "cara-singh@craftmail.example.net",
+        "dev-patel@craftmail.example.net",
+        "eli-novak@craftmail.example.net",
+        "faye-chen@craftmail.example.net",
+        "gus-meyer@craftmail.example.net",
+        "hana-brooks@craftmail.example.net",
+        "ivan-cole@craftmail.example.net",
+        "juno-park@craftmail.example.net",
+        "kira-stone@craftmail.example.net",
+        "leo-grant@craftmail.example.net",
+        "mira-fox@craftmail.example.net",
+        "nico-reed@craftmail.example.net",
+        "opal-hart@craftmail.example.net",
+        "pax-wynn@craftmail.example.net"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "USER_PROVISIONING_MODE",
+      "distractors": [
+        "ACCOUNT_AUDIT_STREAM",
+        "ACCOUNT_DEFAULT_LOCALE",
+        "ACCOUNT_DIRECTORY_SYNC",
+        "ACCOUNT_EMAIL_DOMAIN",
+        "ACCOUNT_INVITE_TTL_HOURS",
+        "ACCOUNT_LOCKOUT_POLICY",
+        "ACCOUNT_MFA_REQUIRED",
+        "ACCOUNT_PROVISIONING_BATCH_SIZE",
+        "ACCOUNT_REGION",
+        "ACCOUNT_ROLE_SOURCE",
+        "ACCOUNT_SCIM_ENABLED",
+        "ACCOUNT_SESSION_PROFILE",
+        "ACCOUNT_SETUP_TENANT",
+        "ACCOUNT_SSO_REQUIRED",
+        "ACCOUNT_WEBHOOK_SECRET"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "https://admin.stocklane.example.org/accounts/scim/setup",
+      "distractors": [
+        "https://admin.stocklane.example.org/accounts/overview",
+        "https://admin.stocklane.example.org/accounts/invites",
+        "https://admin.stocklane.example.org/accounts/users",
+        "https://admin.stocklane.example.org/accounts/roles",
+        "https://admin.stocklane.example.org/accounts/groups",
+        "https://admin.stocklane.example.org/accounts/audit",
+        "https://admin.stocklane.example.org/accounts/domains",
+        "https://admin.stocklane.example.org/accounts/sessions",
+        "https://admin.stocklane.example.org/accounts/mfa",
+        "https://admin.stocklane.example.org/accounts/sso",
+        "https://admin.stocklane.example.org/accounts/scim/tokens",
+        "https://admin.stocklane.example.org/accounts/scim/mappings",
+        "https://admin.stocklane.example.org/accounts/scim/logs",
+        "https://admin.stocklane.example.org/accounts/scim/diagnostics",
+        "https://admin.stocklane.example.org/accounts/webhooks"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "--invite-only",
+      "distractors": [
+        "--dry-run",
+        "--force-sync",
+        "--scim-only",
+        "--skip-email",
+        "--send-email",
+        "--reset-password",
+        "--require-mfa",
+        "--no-require-mfa",
+        "--assign-default-role",
+        "--skip-default-role",
+        "--validate-domain",
+        "--skip-domain-check",
+        "--audit-log",
+        "--no-audit-log",
+        "--json"
+      ]
+    },
+    {
+      "target_index": 4,
+      "canonical": "SAML",
+      "distractors": [
+        "OIDC",
+        "LDAP",
+        "SCIM",
+        "MFA",
+        "SSO",
+        "JWT",
+        "JIT",
+        "IdP",
+        "SP",
+        "ACS",
+        "SLO",
+        "RBAC",
+        "ABAC",
+        "TOTP",
+        "WebAuthn"
+      ]
+    },
+    {
+      "target_index": 5,
+      "canonical": ".env.provision.local",
+      "distractors": [
+        ".env.account.local",
+        ".env.accounts.local",
+        ".env.auth.local",
+        ".env.bootstrap.local",
+        ".env.directory.local",
+        ".env.identity.local",
+        ".env.invite.local",
+        ".env.login.local",
+        ".env.provisioning.local",
+        ".env.scim.local",
+        ".env.secrets.local",
+        ".env.session.local",
+        ".env.setup.local",
+        ".env.sso.local",
+        ".env.users.local"
+      ]
+    },
+    {
+      "target_index": 6,
+      "canonical": "billing_read_only",
+      "distractors": [
+        "account_admin",
+        "account_auditor",
+        "account_manager",
+        "account_support",
+        "billing_admin",
+        "billing_analyst",
+        "billing_manager",
+        "compliance_admin",
+        "compliance_viewer",
+        "directory_admin",
+        "directory_viewer",
+        "invite_manager",
+        "security_admin",
+        "security_viewer",
+        "tenant_owner"
+      ]
+    }
+  ]
+}

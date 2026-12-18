@@ -1,0 +1,225 @@
+{
+  "audio_id": "dense_mixed_stress_011",
+  "domain": "dense_mixed_stress",
+  "scenario": "finance_it_cutover",
+  "workspace_title": "Finance IT Cutover Pack",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 7,
+  "total_distractors": 105,
+  "word_count": 1410,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 1067,
+    "completion_tokens": 3455,
+    "total_tokens": 4522,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "dense_mixed_stress_011",
+    "domain": "dense_mixed_stress",
+    "scenario": "finance_it_cutover",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "reference_id",
+        "role": "change_request",
+        "canonical": "CRQ00088421"
+      },
+      {
+        "target_index": 1,
+        "type": "reference_id",
+        "role": "invoice_id",
+        "canonical": "INV-7741-APR"
+      },
+      {
+        "target_index": 2,
+        "type": "command",
+        "role": "cutover_command",
+        "canonical": "./cutover.sh --window tonight --ticket CHG-6059"
+      },
+      {
+        "target_index": 3,
+        "type": "code_symbol",
+        "role": "job_name",
+        "canonical": "nightlyClaimExport"
+      },
+      {
+        "target_index": 4,
+        "type": "percentage",
+        "role": "tax_rate",
+        "canonical": "10.1%"
+      },
+      {
+        "target_index": 5,
+        "type": "ip_address",
+        "role": "allowlist_ip",
+        "canonical": "198.51.100.38"
+      },
+      {
+        "target_index": 6,
+        "type": "port_number",
+        "role": "payment_port",
+        "canonical": "15432"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "CRQ00088421",
+      "distractors": [
+        "CRQ00088403",
+        "CRQ00088407",
+        "CRQ00088412",
+        "CRQ00088418",
+        "CRQ00088426",
+        "CRQ00088431",
+        "CRQ00088435",
+        "CRQ00088439",
+        "CRQ00088444",
+        "CRQ00088448",
+        "CRQ00088452",
+        "CRQ00088457",
+        "CRQ00088463",
+        "CRQ00088468",
+        "CRQ00088472"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "INV-7741-APR",
+      "distractors": [
+        "INV-7726-APR",
+        "INV-7730-APR",
+        "INV-7734-APR",
+        "INV-7738-APR",
+        "INV-7745-APR",
+        "INV-7749-APR",
+        "INV-7752-APR",
+        "INV-7756-APR",
+        "INV-7760-APR",
+        "INV-7764-APR",
+        "INV-7768-APR",
+        "INV-7771-APR",
+        "INV-7775-APR",
+        "INV-7779-APR",
+        "INV-7783-APR"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "./cutover.sh --window tonight --ticket CHG-6059",
+      "distractors": [
+        "./cutover.sh --window rehearsal --ticket CHG-6038",
+        "./cutover.sh --window rehearsal --ticket CHG-6041",
+        "./cutover.sh --window dryrun --ticket CHG-6044",
+        "./cutover.sh --window dryrun --ticket CHG-6047",
+        "./cutover.sh --window tonight --ticket CHG-6050",
+        "./cutover.sh --window tonight --ticket CHG-6053",
+        "./cutover.sh --window tonight --ticket CHG-6056",
+        "./cutover.sh --window tonight --ticket CHG-6062",
+        "./cutover.sh --window tonight --ticket CHG-6065",
+        "./cutover.sh --window fallback --ticket CHG-6068",
+        "./cutover.sh --window fallback --ticket CHG-6071",
+        "./cutover.sh --window rollback --ticket CHG-6074",
+        "./cutover.sh --window rollback --ticket CHG-6077",
+        "./cutover.sh --window postcheck --ticket CHG-6080",
+        "./cutover.sh --window postcheck --ticket CHG-6083"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "nightlyClaimExport",
+      "distractors": [
+        "nightlyLedgerExport",
+        "nightlyInvoiceExport",
+        "nightlyPaymentExport",
+        "nightlyTaxExport",
+        "nightlyVendorExport",
+        "nightlyRemitExport",
+        "nightlyBankExport",
+        "nightlyAuditExport",
+        "nightlyPolicyExport",
+        "nightlyRefundExport",
+        "nightlyReserveExport",
+        "nightlyStatementExport",
+        "nightlySettlementExport",
+        "nightlyReceivableExport",
+        "nightlyPayableExport"
+      ]
+    },
+    {
+      "target_index": 4,
+      "canonical": "10.1%",
+      "distractors": [
+        "8.6%",
+        "8.9%",
+        "9.0%",
+        "9.2%",
+        "9.4%",
+        "9.6%",
+        "9.8%",
+        "10.0%",
+        "10.3%",
+        "10.5%",
+        "10.7%",
+        "10.9%",
+        "11.0%",
+        "11.2%",
+        "11.4%"
+      ]
+    },
+    {
+      "target_index": 5,
+      "canonical": "198.51.100.38",
+      "distractors": [
+        "198.51.100.21",
+        "198.51.100.24",
+        "198.51.100.27",
+        "198.51.100.30",
+        "198.51.100.33",
+        "198.51.100.36",
+        "198.51.100.41",
+        "198.51.100.44",
+        "198.51.100.47",
+        "198.51.100.50",
+        "198.51.100.53",
+        "198.51.100.56",
+        "198.51.100.59",
+        "198.51.100.62",
+        "198.51.100.65"
+      ]
+    },
+    {
+      "target_index": 6,
+      "canonical": "15432",
+      "distractors": [
+        "15420",
+        "15422",
+        "15424",
+        "15426",
+        "15428",
+        "15430",
+        "15434",
+        "15436",
+        "15438",
+        "15440",
+        "15442",
+        "15444",
+        "15446",
+        "15448",
+        "15450"
+      ]
+    }
+  ]
+}

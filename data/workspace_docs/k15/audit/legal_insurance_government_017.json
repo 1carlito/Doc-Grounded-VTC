@@ -1,0 +1,171 @@
+{
+  "audio_id": "legal_insurance_government_017",
+  "domain": "legal_insurance_government",
+  "scenario": "compliance_check",
+  "workspace_title": "CivicSure Compliance Intake Register",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 5,
+  "total_distractors": 75,
+  "word_count": 1371,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 988,
+    "completion_tokens": 2814,
+    "total_tokens": 3802,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "legal_insurance_government_017",
+    "domain": "legal_insurance_government",
+    "scenario": "compliance_check",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "reference_id",
+        "role": "compliance_case",
+        "canonical": "CMP-OSHA-771"
+      },
+      {
+        "target_index": 1,
+        "type": "account_or_record_number",
+        "role": "applicant_id",
+        "canonical": "CASEAPP-7710"
+      },
+      {
+        "target_index": 2,
+        "type": "date",
+        "role": "application_date",
+        "canonical": "February 14, 2027"
+      },
+      {
+        "target_index": 3,
+        "type": "date",
+        "role": "review_deadline",
+        "canonical": "March 15, 2027"
+      },
+      {
+        "target_index": 4,
+        "type": "percentage",
+        "role": "completion_percent",
+        "canonical": "44.9%"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "CMP-OSHA-771",
+      "distractors": [
+        "CMP-OSHA-764",
+        "CMP-OSHA-765",
+        "CMP-OSHA-766",
+        "CMP-OSHA-767",
+        "CMP-OSHA-768",
+        "CMP-OSHA-769",
+        "CMP-OSHA-770",
+        "CMP-OSHA-772",
+        "CMP-OSHA-773",
+        "CMP-OSHA-774",
+        "CMP-OSHA-775",
+        "CMP-OSHA-776",
+        "CMP-OSHA-777",
+        "CMP-OSHA-778",
+        "CMP-OSHA-779"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "CASEAPP-7710",
+      "distractors": [
+        "CASEAPP-7703",
+        "CASEAPP-7704",
+        "CASEAPP-7705",
+        "CASEAPP-7706",
+        "CASEAPP-7707",
+        "CASEAPP-7708",
+        "CASEAPP-7709",
+        "CASEAPP-7711",
+        "CASEAPP-7712",
+        "CASEAPP-7713",
+        "CASEAPP-7714",
+        "CASEAPP-7715",
+        "CASEAPP-7716",
+        "CASEAPP-7717",
+        "CASEAPP-7718"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "February 14, 2027",
+      "distractors": [
+        "February 7, 2027",
+        "February 8, 2027",
+        "February 9, 2027",
+        "February 10, 2027",
+        "February 11, 2027",
+        "February 12, 2027",
+        "February 13, 2027",
+        "February 15, 2027",
+        "February 16, 2027",
+        "February 17, 2027",
+        "February 18, 2027",
+        "February 19, 2027",
+        "February 20, 2027",
+        "February 21, 2027",
+        "February 22, 2027"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "March 15, 2027",
+      "distractors": [
+        "March 8, 2027",
+        "March 9, 2027",
+        "March 10, 2027",
+        "March 11, 2027",
+        "March 12, 2027",
+        "March 13, 2027",
+        "March 14, 2027",
+        "March 16, 2027",
+        "March 17, 2027",
+        "March 18, 2027",
+        "March 19, 2027",
+        "March 20, 2027",
+        "March 21, 2027",
+        "March 22, 2027",
+        "March 23, 2027"
+      ]
+    },
+    {
+      "target_index": 4,
+      "canonical": "44.9%",
+      "distractors": [
+        "43.5%",
+        "43.7%",
+        "43.9%",
+        "44.1%",
+        "44.3%",
+        "44.5%",
+        "44.7%",
+        "45.1%",
+        "45.3%",
+        "45.5%",
+        "45.7%",
+        "45.9%",
+        "46.1%",
+        "46.3%",
+        "46.5%"
+      ]
+    }
+  ]
+}

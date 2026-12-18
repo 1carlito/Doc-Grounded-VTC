@@ -1,0 +1,144 @@
+{
+  "audio_id": "education_workplace_008",
+  "domain": "education_workplace",
+  "scenario": "hr_update",
+  "workspace_title": "Cedar Grove HR Onboarding Tracker",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 4,
+  "total_distractors": 60,
+  "word_count": 1322,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 958,
+    "completion_tokens": 2821,
+    "total_tokens": 3779,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "education_workplace_008",
+    "domain": "education_workplace",
+    "scenario": "hr_update",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "account_or_record_number",
+        "role": "employee_id",
+        "canonical": "EMP-UX-5520"
+      },
+      {
+        "target_index": 1,
+        "type": "reference_id",
+        "role": "hr_case",
+        "canonical": "I-9-REVIEW-204"
+      },
+      {
+        "target_index": 2,
+        "type": "spelled_sequence",
+        "role": "employee_name_spelling",
+        "canonical": "N O R A Q U I L L"
+      },
+      {
+        "target_index": 3,
+        "type": "email_address",
+        "role": "employee_email",
+        "canonical": "yani.brooks@inbox-route.example.org"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "EMP-UX-5520",
+      "distractors": [
+        "EMP-UX-5488",
+        "EMP-UX-5491",
+        "EMP-UX-5497",
+        "EMP-UX-5502",
+        "EMP-UX-5508",
+        "EMP-UX-5513",
+        "EMP-UX-5519",
+        "EMP-UX-5526",
+        "EMP-UX-5531",
+        "EMP-UX-5537",
+        "EMP-UX-5542",
+        "EMP-UX-5548",
+        "EMP-UX-5553",
+        "EMP-UX-5559",
+        "EMP-UX-5564"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "I-9-REVIEW-204",
+      "distractors": [
+        "I-9-REVIEW-188",
+        "I-9-REVIEW-191",
+        "I-9-REVIEW-194",
+        "I-9-REVIEW-197",
+        "I-9-REVIEW-199",
+        "I-9-REVIEW-201",
+        "I-9-REVIEW-203",
+        "I-9-REVIEW-206",
+        "I-9-REVIEW-209",
+        "I-9-REVIEW-211",
+        "I-9-REVIEW-214",
+        "I-9-REVIEW-216",
+        "I-9-REVIEW-219",
+        "I-9-REVIEW-221",
+        "I-9-REVIEW-224"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "N O R A Q U I L L",
+      "distractors": [
+        "M A R A V E L L",
+        "N O R A Q U I N N",
+        "N O L A Q U I L L",
+        "N O R I Q U I L L",
+        "N A R A Q U I L L",
+        "N O R A Q U E L L",
+        "N O R A Q U I L E",
+        "N O R A Q U I L A",
+        "N O R A Q U I L S",
+        "N O R A Q U I L T",
+        "N O R A Q U I L Y",
+        "N O R A Q U I L Z",
+        "N O R A Q U I L M",
+        "N O R A Q U I L N",
+        "N O R A Q U I L R"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "yani.brooks@inbox-route.example.org",
+      "distractors": [
+        "yana.brooks@inbox-route.example.org",
+        "yanni.brooks@inbox-route.example.org",
+        "yani.brook@inbox-route.example.org",
+        "yani.brookes@inbox-route.example.org",
+        "yoni.brooks@inbox-route.example.org",
+        "yani.brucks@inbox-route.example.org",
+        "yani.books@inbox-route.example.org",
+        "yani.brooks.hr@inbox-route.example.org",
+        "yani-brooks@inbox-route.example.org",
+        "yani.brooks2@inbox-route.example.org",
+        "yanie.brooks@inbox-route.example.org",
+        "yani.brooks@inbox-routes.example.org",
+        "yani.brooks@inbox-route.example.com",
+        "yani.brooks@inbox-route.example.net",
+        "yani.brooks@inbox-route.example.edu"
+      ]
+    }
+  ]
+}

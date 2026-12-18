@@ -1,0 +1,144 @@
+{
+  "audio_id": "technical_it_dev_044",
+  "domain": "technical_it_dev",
+  "scenario": "incident_response",
+  "workspace_title": "ToolHarbor Incident Response Notes",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 4,
+  "total_distractors": 60,
+  "word_count": 1160,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 968,
+    "completion_tokens": 3328,
+    "total_tokens": 4296,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "technical_it_dev_044",
+    "domain": "technical_it_dev",
+    "scenario": "incident_response",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "command",
+        "role": "mitigation_command",
+        "canonical": "iptables -A INPUT -s 10.41.8.9 -j DROP -m comment --comment INC-4964"
+      },
+      {
+        "target_index": 1,
+        "type": "ip_address",
+        "role": "affected_ip",
+        "canonical": "10.33.53.73"
+      },
+      {
+        "target_index": 2,
+        "type": "port_number",
+        "role": "affected_port",
+        "canonical": "13966"
+      },
+      {
+        "target_index": 3,
+        "type": "url",
+        "role": "status_url",
+        "canonical": "https://status.toolharbor.example.net/incidents/TOOLS-2615"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "iptables -A INPUT -s 10.41.8.9 -j DROP -m comment --comment INC-4964",
+      "distractors": [
+        "iptables -A INPUT -s 10.41.8.2 -j DROP -m comment --comment INC-4957",
+        "iptables -A INPUT -s 10.41.8.3 -j DROP -m comment --comment INC-4958",
+        "iptables -A INPUT -s 10.41.8.4 -j DROP -m comment --comment INC-4959",
+        "iptables -A INPUT -s 10.41.8.5 -j DROP -m comment --comment INC-4960",
+        "iptables -A INPUT -s 10.41.8.6 -j DROP -m comment --comment INC-4961",
+        "iptables -A INPUT -s 10.41.8.7 -j DROP -m comment --comment INC-4962",
+        "iptables -A INPUT -s 10.41.8.8 -j DROP -m comment --comment INC-4963",
+        "iptables -A INPUT -s 10.41.8.10 -j DROP -m comment --comment INC-4965",
+        "iptables -A INPUT -s 10.41.8.11 -j DROP -m comment --comment INC-4966",
+        "iptables -A INPUT -s 10.41.8.12 -j DROP -m comment --comment INC-4967",
+        "iptables -A INPUT -s 10.41.8.13 -j DROP -m comment --comment INC-4968",
+        "iptables -A INPUT -s 10.41.8.14 -j DROP -m comment --comment INC-4969",
+        "iptables -A INPUT -s 10.41.8.15 -j DROP -m comment --comment INC-4970",
+        "iptables -A INPUT -s 10.41.8.16 -j DROP -m comment --comment INC-4971",
+        "iptables -A INPUT -s 10.41.8.17 -j DROP -m comment --comment INC-4972"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "10.33.53.73",
+      "distractors": [
+        "10.33.53.61",
+        "10.33.53.62",
+        "10.33.53.63",
+        "10.33.53.64",
+        "10.33.53.65",
+        "10.33.53.66",
+        "10.33.53.67",
+        "10.33.53.68",
+        "10.33.53.69",
+        "10.33.53.70",
+        "10.33.53.71",
+        "10.33.53.72",
+        "10.33.53.74",
+        "10.33.53.75",
+        "10.33.53.76"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "13966",
+      "distractors": [
+        "13954",
+        "13955",
+        "13956",
+        "13957",
+        "13958",
+        "13959",
+        "13960",
+        "13961",
+        "13962",
+        "13963",
+        "13964",
+        "13965",
+        "13967",
+        "13968",
+        "13969"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "https://status.toolharbor.example.net/incidents/TOOLS-2615",
+      "distractors": [
+        "https://status.toolharbor.example.net/incidents/TOOLS-2608",
+        "https://status.toolharbor.example.net/incidents/TOOLS-2609",
+        "https://status.toolharbor.example.net/incidents/TOOLS-2610",
+        "https://status.toolharbor.example.net/incidents/TOOLS-2611",
+        "https://status.toolharbor.example.net/incidents/TOOLS-2612",
+        "https://status.toolharbor.example.net/incidents/TOOLS-2613",
+        "https://status.toolharbor.example.net/incidents/TOOLS-2614",
+        "https://status.toolharbor.example.net/incidents/TOOLS-2616",
+        "https://status.toolharbor.example.net/incidents/TOOLS-2617",
+        "https://status.toolharbor.example.net/incidents/TOOLS-2618",
+        "https://status.toolharbor.example.net/incidents/TOOLS-2619",
+        "https://status.toolharbor.example.net/incidents/TOOLS-2620",
+        "https://status.toolharbor.example.net/incidents/TOOLS-2621",
+        "https://status.toolharbor.example.net/incidents/TOOLS-2622",
+        "https://status.toolharbor.example.net/incidents/TOOLS-2623"
+      ]
+    }
+  ]
+}

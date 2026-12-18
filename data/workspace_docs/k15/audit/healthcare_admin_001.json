@@ -1,0 +1,117 @@
+{
+  "audio_id": "healthcare_admin_001",
+  "domain": "healthcare_admin",
+  "scenario": "appointment_scheduling",
+  "workspace_title": "CareBridge Scheduling Desk Reference",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 3,
+  "total_distractors": 45,
+  "word_count": 1355,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 903,
+    "completion_tokens": 2407,
+    "total_tokens": 3310,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "healthcare_admin_001",
+    "domain": "healthcare_admin",
+    "scenario": "appointment_scheduling",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "spelled_sequence",
+        "role": "patient_name_spelling",
+        "canonical": "D I M A V A L E Z"
+      },
+      {
+        "target_index": 1,
+        "type": "measurement",
+        "role": "visit_duration",
+        "canonical": "45 minutes"
+      },
+      {
+        "target_index": 2,
+        "type": "time",
+        "role": "appointment_time",
+        "canonical": "10:30 AM CT"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "D I M A V A L E Z",
+      "distractors": [
+        "M A R I S O L R E Y E S",
+        "T A N I A B E L T R A N",
+        "L U C I A N A M O R A",
+        "R A F A E L C O R T E Z",
+        "N O E M I S A L A Z A R",
+        "E L I A N A P A R E D E S",
+        "C A M I L A R I V E R A",
+        "J U L I A N M E N D O Z A",
+        "A M A R A V E L A S C O",
+        "S O F I A N A V A R R O",
+        "I S A B E L M O N T E S",
+        "V A L E R I A D U A R T E",
+        "N A T A L I A C A S T R O",
+        "E M I L I O G A R Z A",
+        "P A O L A H E R R E R A"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "45 minutes",
+      "distractors": [
+        "10 minutes",
+        "15 minutes",
+        "20 minutes",
+        "25 minutes",
+        "30 minutes",
+        "35 minutes",
+        "40 minutes",
+        "50 minutes",
+        "55 minutes",
+        "60 minutes",
+        "75 minutes",
+        "90 minutes",
+        "105 minutes",
+        "120 minutes",
+        "150 minutes"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "10:30 AM CT",
+      "distractors": [
+        "8:00 AM CT",
+        "8:15 AM CT",
+        "8:30 AM CT",
+        "8:45 AM CT",
+        "9:00 AM CT",
+        "9:15 AM CT",
+        "9:30 AM CT",
+        "9:45 AM CT",
+        "10:00 AM CT",
+        "10:15 AM CT",
+        "10:45 AM CT",
+        "11:00 AM CT",
+        "11:15 AM CT",
+        "11:30 AM CT",
+        "11:45 AM CT"
+      ]
+    }
+  ]
+}

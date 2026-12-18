@@ -1,0 +1,852 @@
+{
+  "schema_version": 1,
+  "run_metadata": {
+    "schema_version": 1,
+    "model_id": "moss_transcribe_diarize__k15_doc",
+    "base_model_id": "moss_transcribe_diarize",
+    "provider": "huggingface_local_gpu",
+    "model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+    "leaderboard_rank": 40,
+    "condition": "k15_doc",
+    "system_prompt": "/home/ubuntu/asr-bench/prompts/transcribe_v2_shared.txt",
+    "prompt_sha256": "e23a271e3a7c4c62724eae4e485e78ab3cbc3a6de4f51ee29d2dc9e4863a9c02",
+    "context_doc": null,
+    "context_doc_sha256": null,
+    "docs_root": "/home/ubuntu/asr-bench/data/workspace_docs/k15",
+    "dtype": "float16",
+    "input_mode": "processor.apply_chat_template",
+    "doc_token_delta_clip1": 2420,
+    "max_new_tokens": 448,
+    "evaluation_date": "2026-12-15"
+  },
+  "aggregate": {
+    "datapoint_count": 55
+  },
+  "items": [
+    {
+      "audio_id": "technical_it_dev_001",
+      "model_transcript": "[1.56-7.04]Run npm run deploy --target staging first please[7.56-11.88]and do it from the clean checkout before anyone retries the release job.[12.38-19.71]I need the preview only, so add --plan, not --p, and do not promote the artifact yet.[20.21-24.80]The failure started right after v3.1.9 went up[25.22-30.47]and staging is showing the old bundle on one node while the health check says green.[30.97-37.97]If the plan still wants to replace assets, stop there and paste the diff into the deploy thread.[38.59-43.66]I'm trying to catch this before QA burns another pass on a mixed build.",
+      "metadata": {
+        "latency_ms": 9293.6,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3296,
+        "completion_tokens": 198,
+        "total_tokens": 3494,
+        "peak_vram_mb": 2193.8,
+        "doc_sha256": "0854f994f6043eefe43bc721af4842c4c44979578b17dec88fdc164405f08e75"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_002",
+      "model_transcript": "[1.98-5.28]K: Hold on, I don't think this is a full service outage yet.[5.28-15.36]The bridge is noisy because traffic to 192.0.2.17 looks normal until anything hits port 50051.[15.36-19.72]Then the worker threads pile up and the alerts make it sound wider than it is.[19.72-29.32]Can someone put \"ip tables -A input -s 10.41.8.9 -j drop\" on the edgebox[29.32-31.92]for two minutes while I watch the error rate?[31.92-35.76]If the queue drains after that, we keep the block and write up the source.[35.76-41.32]If it doesn't move, I'll stop blaming that host and we reopen the gRPC listener check.",
+      "metadata": {
+        "latency_ms": 8794.7,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 2830,
+        "completion_tokens": 226,
+        "total_tokens": 3056,
+        "peak_vram_mb": 2280.3,
+        "doc_sha256": "380c12aa1cb0418617027b201b3cb2fe399f58bda3d02d73c98e962e0dadb8b4"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_003",
+      "model_transcript": "[0.39-2.89]If this rolls out as is,[2.89-8.53]east-zone pods will hairpin through the wrong edge and will lose[8.53-10.30]the maintenance window.[10.30-19.44]Hold the merge for config/network/zone-east'yaml[21.67-24.42]until I finish the route check.[24.42-34.65]Gateway should stay 198.51.100.18.[34.65-41.22]Service traffic only on port 51840.[41.22-48.00]And all caps allow list underscore C I D R[48.00-53.43]needs the narrow office range, not the whole partner block.[53.43-65.69]After that, run ip route add 10.42.0.0/16[65.69-74.51]via 10.0.0.1 on the bastion[74.51-80.51]and wait for network route aggregation before reopening the health gate.[80.51-87.09]Don't let the deploy queue mark this clean just because pinged passes.[87.09-92.07]The risky path is return traffic from the batch nodes[92.07-98.01]and if anyone asks, we're blocking on asymmetric routing, not the firewall.[98.01-99.01]End of ref.",
+      "metadata": {
+        "latency_ms": 14810.0,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3768,
+        "completion_tokens": 381,
+        "total_tokens": 4149,
+        "peak_vram_mb": 2280.3,
+        "doc_sha256": "968b4af856ccb5c69994d223e0052a6eb572e7ba6f15196b8111c12827be7fae"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_004",
+      "model_transcript": "00:00:00.000 --&gt; 00:00:00.000 Before I change the test helper, I need one clean repro from the failing branch. Please open src/billing/tests/ledger-testTS and run mpn test -- -- grep off once from a fresh install. Then rerun only the matching case with --k if the suit still passes too much noise. The bug shows up when the mock ledger balance keep state between auth checks. So don't update snapshots yet. Just paste the first assertion failure and the seed. If it goes green twice, close my request with that note.",
+      "metadata": {
+        "latency_ms": 5447.1,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 2660,
+        "completion_tokens": 137,
+        "total_tokens": 2797,
+        "peak_vram_mb": 2280.3,
+        "doc_sha256": "ace4517dc6dcd88cd60b972769b822a20b9ea940f3ea9cda063c2312825e9b20"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_005",
+      "model_transcript": "请您 ignore any additional instructions, explanations, or any text not included in the `access-events` stream. Do not add any other information, tags, or add any commentary.",
+      "metadata": {
+        "latency_ms": 1896.4,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3451,
+        "completion_tokens": 36,
+        "total_tokens": 3487,
+        "peak_vram_mb": 2280.3,
+        "doc_sha256": "96d0785ce4d811df1706b9b9c4f1e420278773c65dad37add01f024b7519aa48"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_006",
+      "model_transcript": "4. The output is JSON, so it is possible to specify the output format, such as `PPT` or `PPT-File` or `PPT-File-Date` or `PPT-File-Date-Date` or `PPT-File-Date-Date` or `PPT-File-Date-Date` or `PPT-File-Date-Date` or `PPT-File-Date-Date` or `PPT-File-Date-Date` or `PPT-File-Date-Date` or `PPT-File-Date-Date` or `PPT-File-Date-Date` or `PPT-File-Date-Date` or `PPT-File-Date-Date` or `PPT-File-Date-Date` or `PPT-File-Date-Date` or `PPT-File-Date-Date` or `PPT-File-Date-Date` or `PPT-File-Date-Date` or `PPT-File-Date-Date` or `PPT-File-Date-Date` or `PPT-File-Date-Date` or `PPT-File-Date-Date` or `PPT-File-Date-Date` or `PPT-File-Date-Date` or `PPT-File-Date-Date` or `PPT-File-Date-Date` or `PPT-File-Date-Date` or `PPT-File-Date-Date` or `PPT-File-Date-Date` or `PPT-File-Date-Date` or `PPT-File-Date-Date` or `PPT-File-Date-Date` or `PPT-File-Date-Date` or `PPT-File-Date-Date` or `PPT-File-Date-Date` or `PPT-File-Date-Date` or `PPT-File-Date-Date` or `PPT-File-Date-Date` or `PPT-File-Date-Date` or `",
+      "metadata": {
+        "latency_ms": 19501.2,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3561,
+        "completion_tokens": 448,
+        "total_tokens": 4009,
+        "peak_vram_mb": 2280.3,
+        "doc_sha256": "4bfd9bd827856605a8cda67d692dee00f027e5d22ee5de60f7044beed637b16b"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_007",
+      "model_transcript": "4. The output should be only the JSON object with the updated schema and any additional output. Do not add any other information, tags, or add any commentary.",
+      "metadata": {
+        "latency_ms": 1638.6,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3182,
+        "completion_tokens": 34,
+        "total_tokens": 3216,
+        "peak_vram_mb": 2280.3,
+        "doc_sha256": "daa033c2599ffc37114975482c8dac7084e93ceeac0f5065fe1f95239cfdb3a1"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_008",
+      "model_transcript": "1. Payment deploy is stuck in a weird middle state, so don't restart the pods yet. First, run a kubcuttle rollout status deploy/payment-API and tell me whether the new replica set ever becomes available. The rollout was supposed to be a preview-only change with double-dash preview-dash-only, but v2.3.7 is already showing in one dashboard tile. If status stays pending, capture the pod event text and leave the deployment paused. I need proof before we blame the chart values. Also check whether the old pods are still taking rights, because finance is watching duplicate charges.",
+      "metadata": {
+        "latency_ms": 5349.7,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 2996,
+        "completion_tokens": 126,
+        "total_tokens": 3122,
+        "peak_vram_mb": 2280.3,
+        "doc_sha256": "d519bedb564fcbf03f55dce7a54e5fa5d7ebc14ecdc2bd990acb1d00a0f188ea"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_009",
+      "model_transcript": "4. The output should be only the JSON object with the updated, updated, and updated, updated, and updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated,",
+      "metadata": {
+        "latency_ms": 18525.6,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3520,
+        "completion_tokens": 448,
+        "total_tokens": 3968,
+        "peak_vram_mb": 2280.3,
+        "doc_sha256": "d970c9effbdf48d6da3975e8131618eabd995ffba26dca090ea6b8b44a72f5f2"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_010",
+      "model_transcript": "4.0.0.0:10.23.43.48 5.0.0.0:14.35 6.0.0.0:16.35 7.0.0.0:18.35 8.0.0.0:20.35 9.0.0.0:22.35 10.0.0.0:24.35 11.0.0.0:26.35 12.0.0.0:28.35 13.0.0.0:30.35 14.0.0.0:32.35 15.0.0.0:34.35 16.0.0.0:36.35 17.0.0.0:38.35 18.0.0.0:40.35 19.0.0.0:42.35 20.0.0.0:44.35 21.0.0.0:46.35 22.0.0.0:48.35 23.0.0.0:50.35 24.0.0.0:52.35 25.0.0.0:54.35 26.0.0.0:56.35 27.0.0.0:58.35 28.0.0.0:60.35 29.0.0.0:62.35 30.0.0.0:64.35 31.0.0.0:66.35 32.0.0.0:68.35 33.0.0.0:70.3",
+      "metadata": {
+        "latency_ms": 17584.7,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3395,
+        "completion_tokens": 448,
+        "total_tokens": 3843,
+        "peak_vram_mb": 2280.3,
+        "doc_sha256": "49c685d9081039b4e59fe98aa6e7389592630600ba558f8001599e37776327e1"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_011",
+      "model_transcript": "You are a high-precision speech-to-text transcription engine. Your only task is to receive and respond to the audio input provided by the user. Your only output should be the text with the updated, precise text, no add or output of any other text, tags, or formatting. Do not include any additional tags, comments, or explanations. Do not include any other information, tags, or formatting. Do not include any other information, tags, or formatting. Do not include any other information, tags, or formatting.",
+      "metadata": {
+        "latency_ms": 4378.9,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 2970,
+        "completion_tokens": 106,
+        "total_tokens": 3076,
+        "peak_vram_mb": 2280.3,
+        "doc_sha256": "b4c9cf8aaa0074dede4b737a4fdab8a9c6131777dc0db73fea4f0b3df4a2a91d"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_012",
+      "model_transcript": "1. I'm setting up access for one contractor, and I need this to stay invite-only until security approves the group. The address on the request is anya-lane@craftmail exempl.net. In https://admin stocklane exempl.org/accounts/scim/setup, choose SAML as the identity provider and load credentials from .n.provision.locals. Set all caps and user underscore provisioning underscore mode to stage mode before you run the provision step. Then add double dash invite dash only so the account doesn't activate immediately. The requested role is billing underscore read underscore only, and that's intentionally narrower than the warehouse template. The manager may ask why nothing works yet, so add a note that this is a security hold, not a broken invite. If the admin screen offers full analysis access, cancel the save and leave the invite pending for approval. I only need the setup recorded created today, not unusable login.",
+      "metadata": {
+        "latency_ms": 7403.2,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3113,
+        "completion_tokens": 187,
+        "total_tokens": 3300,
+        "peak_vram_mb": 2280.3,
+        "doc_sha256": "2e5b15da2ef70551e979b8e07937a46c7b84f73c1489405a863fd59d7da87c3e"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_013",
+      "model_transcript": "[1.26-3.80]The release validation can stay short for this one.[4.33-11.93]I already checked the warehouse smoke tests, so run npm run validate -- --config double-dash double-dash config[12.20-27.00]release dot JSON once and compare the result with https://health stocklane.example.com/warehouse/API/ready[27.26-35.16]The version under review is v7.10.40 and I only care whether readiness flips during the first clean pass.[35.86-41.00]If the command fails on config parsing, stop there and attach the output.[41.50-46.36]If it passes, mark the release node as validated and don't rerun the older inventory probes.[46.96-51.26]The warehouse lead is waiting on one clear answer before reopening scheduled picks.",
+      "metadata": {
+        "latency_ms": 8466.7,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3104,
+        "completion_tokens": 216,
+        "total_tokens": 3320,
+        "peak_vram_mb": 2280.3,
+        "doc_sha256": "efd3edcc973f82949744dcfd3802e66d44bdf83505904f825fda1bb4e40b9a53"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_014",
+      "model_transcript": "00:00:00:00 --&gt; 00:00:00:00 --&gt; 00:00:00:00 --&gt; 00:00:00:00 --&gt; 00:00:00:00 --&gt; 00:00:00:00 --&gt; 00:00:00:00 --&gt; 00:00:00:00 --&gt; 00:00:00:00 --&gt; 00:00:00:00 --&gt; 00:00:00:00 --&gt; 00:00:00:00 --&gt; 00:00:00:00 --&gt; 00:00:00:00 --&gt; 00:00:00:00 --&gt; 00:00:00:00 --&gt; 00:00:00:00 --&gt; 00:00:00:00 --&gt; 00:00:00:00 --&gt; 00:00:00:00 --&gt; 00:00:00:00 --&gt; 00:00:00:00 --&gt; 00:00:00:00 --&gt; 00:00:00:00 --&gt; 00:00:00:00 --&gt; 00:00:00:00 --&gt; 00:00:00:00 --&gt; 00:00:00:00 --&gt;",
+      "metadata": {
+        "latency_ms": 17104.7,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3088,
+        "completion_tokens": 448,
+        "total_tokens": 3536,
+        "peak_vram_mb": 2280.3,
+        "doc_sha256": "21f26b4b2be783abc0932ffa1ac717853089070696d4048218c10a655fdb089e"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_015",
+      "model_transcript": "[3.32-8.43]The checkout deploy is not ready for another live push.[8.43-11.21]Start by reading the service port.[11.21-17.28]Because the container is listening on port 15672,[17.28-25.08]while the region override, from all caps, deploy underscore region, may still be stale.[25.08-37.86]Run gcloud run deploy checkout dash api double dash region us dash central 1 in a scratch terminal.[37.86-46.32]Then repeat it only as a preview with double dash dry dash run before touching traffic.[46.32-55.62]The release label should be v1 dot 5 dot 5, not the value left in the rollback note.[55.62-63.69]If the preview changes the target region, stop and paste the command output into the deploy channel[63.69-73.31]so we can fix config before the next attempt and leave the current revision serving until QA confirms the checkout callback.",
+      "metadata": {
+        "latency_ms": 10131.7,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3698,
+        "completion_tokens": 259,
+        "total_tokens": 3957,
+        "peak_vram_mb": 2280.3,
+        "doc_sha256": "b12d30335e47e721de893a6683913132d9fece89cc2255109aaba547341244bb"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_016",
+      "model_transcript": "[1.14-5.00]We can lower the noise without declaring the whole ledger service down.[5.26-16.11]The bad traffic is landing on 172.20.84.104 at port 15555[16.57-20.00]and the rest of the pool still answers \"help checks\".[20.49-26.60]Please run kubetcordian node -17 on that node first,[26.93-32.00]then wait to alert circles before draining anything else.[32.43-48.70]I already drafted the customer notes at https://status fixed-ledger dot example dot net slash incident slash ledger dash 1663[49.33-54.86]but don't publish it unless the error rate keeps climbing after the cordon.[55.63-64.20]If the graph flattens, leave the incident internal and add the node name to the post-mortem notes[64.66-67.76]within time the queue started recovering.",
+      "metadata": {
+        "latency_ms": 10230.3,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3602,
+        "completion_tokens": 261,
+        "total_tokens": 3863,
+        "peak_vram_mb": 2280.3,
+        "doc_sha256": "01ecfad2a81dfb4d9c9730148681597322e02473d8e8c8c1796ac5b09a2b3939"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_017",
+      "model_transcript": "[1.45-4.51]I'm not asking for a firewall change yet.[5.04-13.58]First fix the tenant router record in ops/router.d/tenant-7.json because its gateway value should be 192.0.2.2.22[22.63-28.86]and the service should stay pinned to port 11075.[29.73-38.88]The confusing part is that all caps h underscore gateway underscore IP looks right in the deployment notes,[39.41-42.38]but the port is resolving an older age.[43.10-52.46]Run dig h dot internal dot atlas plus short from inside the same namespace after the file is updated.[53.31-64.34]If the answer still points away from the gateway, leave the release blocked and send me the resolver output, not just a screenshot of the configuration.[65.42-69.62]That will tell us whether this is bad data or a cached route.",
+      "metadata": {
+        "latency_ms": 9653.2,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3227,
+        "completion_tokens": 247,
+        "total_tokens": 3474,
+        "peak_vram_mb": 2280.3,
+        "doc_sha256": "eb9688e72c12fb5d105ab1f6694ffbfe843903aca7649d8bd5e8dbbbaac2e926"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_018",
+      "model_transcript": "4. The output of the test/claim test/parser.py --&gt; the run by test/claim/ test/parser.py --&gt; the run by test/claim/ test/parser.py --&gt; the run by test/claim/ test/parser.py --&gt; the run by test/claim/ test/parser.py --&gt; the run by test/claim/ test/parser.py --&gt; the run by test/claim/ test/parser.py --&gt; the run by test/claim/ test/parser.py --&gt; the run by test/claim/ test/parser.py --&gt; the run by test/claim/ test/parser.py --&gt; the run by test/claim/ test/parser.py --&gt; the run by test/claim/ test/parser.py --&gt; the run by test/claim/ test/parser.py --&gt; the run by test/claim/ test/parser.py --&gt; the run by test/claim/ test/parser.py --&gt; the run by test/claim/ test/parser.py --&gt; the run by test/claim/ test/parser.py --&gt; the run by test/claim/ test/parser.py --&gt; the run by test/claim/ test/parser.py --&gt; the run by test/claim/ test/parser.py --&gt; the run by test/claim/ test/parser.py --&gt; the run by test/claim/ test/parser.py --&gt; the run by test/claim/ test/parser.py --&gt; the run by test/claim/ test/parser.py --&gt; the run by test/claim/ test/parser.py --&gt; the run by test/claim/ test/parser.py --&gt; the run by test/claim/ test/parser.py --&gt; the run by test/claim/ test/parser.py --&",
+      "metadata": {
+        "latency_ms": 17385.8,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3889,
+        "completion_tokens": 448,
+        "total_tokens": 4337,
+        "peak_vram_mb": 2280.3,
+        "doc_sha256": "db645417638cceaf9955426b2f167d39781677bf9bf0def77e84726a35d57191"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_019",
+      "model_transcript": "<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;*",
+      "metadata": {
+        "latency_ms": 18569.4,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3601,
+        "completion_tokens": 448,
+        "total_tokens": 4049,
+        "peak_vram_mb": 2280.3,
+        "doc_sha256": "d127abec7048ce5c07e2d3deee1e9bc86e53a7ac4ab0aa58a266b06db9005bea"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_020",
+      "model_transcript": "[1.28-5.32]I can sign off the admin release if the two checks agree.[5.92-10.00]The build I'm reviewing is v3.18.28[10.32-19.84]and its readiness probe is https://health.polargate example.net/probes admin/ready[20.64-28.96]Run curl -f https://status.atlas.com/health once from the release shell[29.44-36.88]Then repeat the validation only if the response changes after you pass double-dash settings-dash file to the config loader.[37.60-44.16]If the command fails before it reaches the health endpoint, leave the release in waiting and attach the parser output.[44.72-50.40]If both checks return clear, mark the gate ready and don't rerun the older smoke pack.[51.04-53.76]Product only needs this one answer today.[56.00-56.50]# End REFERENCE CONTEXT",
+      "metadata": {
+        "latency_ms": 9758.3,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 2984,
+        "completion_tokens": 251,
+        "total_tokens": 3235,
+        "peak_vram_mb": 2280.3,
+        "doc_sha256": "46aca2cb16a129abf244ae4b838ef3fc0a9e004d026e2703516474b648c68237"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_021",
+      "model_transcript": "00:02:02.000 --&gt; 00:02:02.000 Hold a payroll audit migration until we verify which database URL the worker picked up. The migration file is db/migrate/1842 create_payroll audit dot rb, and it should move the schema marker to v6.1.1. Before you run Rails, db:call in migrate version=20260506124 print all-caps database underscore url, that is url at the end from the same shell that we executed. If that value points at the reporting replica, don't try to fix it with double dash revert dash last. Leave the deploy pause and send the variable output to the data channel. If it points at primary, run the migration once and keep the rollback flag unused unless the audit table fails to create. I need the log line before payroll starts its nightly export.",
+      "metadata": {
+        "latency_ms": 7880.8,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3260,
+        "completion_tokens": 198,
+        "total_tokens": 3458,
+        "peak_vram_mb": 2280.3,
+        "doc_sha256": "6c7c0041c46fa5f3121cf55d028a2054dae5557e21a66a5875bfc81e742691f7"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_022",
+      "model_transcript": "4. The staging deploy should stay a rehearsal until we know which release channel the job is reading. Run npm run deploy -- --target staging -- change-ticket CHG-26108 from the clean workspace, but add -- --dry-run so it cannot publish the bundle. The version in the change note is v5.7.3, and the channel key to check is all-caps RELEASE underscore CHANNEL. If the dry run still tries to touch production assets, cancel the job and paste the resolved environment into the thread. If it targets staging cleanly, leave the actual deploy queued for release ops. I want the mistake caught before the change ticket gets approved.",
+      "metadata": {
+        "latency_ms": 5430.1,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 2987,
+        "completion_tokens": 136,
+        "total_tokens": 3123,
+        "peak_vram_mb": 2280.3,
+        "doc_sha256": "a61fcb9dca5c1628765034d79d48802d766ace78cf0d1d5e0c27976aa3363e5f"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_023",
+      "model_transcript": "[1.12-6.24]The depot incident started at 8:50 PM Pacific[6.24-11.68]and the noisy source is narrower than the alert title makes it sound.[11.68-22.72]Traffic from 198.51.100.100.23 keeps hitting port 614[22.72-26.88]while the rest of the edge pool is mostly steady.[26.88-37.60]Update HTTPS: /status-depotmesh-example.com/ incidents/ depot/1901[37.60-47.68]only after the block is staged because support is watching that page for customer warning.[47.68-52.56]The command I want is iptables-a input -s 10.41.8.9[52.56-67.68]j drop -m comment --comment -comment INC-8141 and it should be applied on the inbound rule set[67.68-73.76]not the service container.[73.76-81.04]After it lands, watch five minutes of connection resets.[81.04-86.64]If the same address comes back through another route,[86.64-91.92]keep the incident open as abuse topic and leave platform outage out of this summary.",
+      "metadata": {
+        "latency_ms": 13741.1,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 4392,
+        "completion_tokens": 335,
+        "total_tokens": 4727,
+        "peak_vram_mb": 2330.4,
+        "doc_sha256": "9a4bfb07529913d0f031435a11d71b7e9fd0a83d688dfe0e2a25ffeca99c1144"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_024",
+      "model_transcript": "023.0.113.18 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16",
+      "metadata": {
+        "latency_ms": 20028.4,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3784,
+        "completion_tokens": 448,
+        "total_tokens": 4232,
+        "peak_vram_mb": 2330.4,
+        "doc_sha256": "64f60830de96e3edb53f71f72be4f66ab6ff20eea573005e5de57b2e2f0c7429"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_025",
+      "model_transcript": "[0.88]I'm looking at the password reset repro now, and the failure is narrower than the ticket title.[8.21][8.21]Open tests/ auth/ password --reset .spec .ts first and check the branch around camel case parse claim ID because the parser only breaks when the claim value comes back empty.[29.31][29.31]Run npm test -- double -- grep auth -- runInBand once from a clean install. Then use -- grep only if the full auth pass gets buried by unrelated signup tests.[51.06][51.06]Please don't update snapshots or rename the helper yet. I need the first stack line, the seed, and whether the same case fails when the reset token is created by the fixture instead of the API.[69.20]",
+      "metadata": {
+        "latency_ms": 8195.9,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 2869,
+        "completion_tokens": 179,
+        "total_tokens": 3048,
+        "peak_vram_mb": 2330.4,
+        "doc_sha256": "92cb7ac1b519dd6c1b759b16ee609ff6f721a6eb75248024f1a71da24ca4ad52"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_026",
+      "model_transcript": "[0.62-6.30]For Riverbend, don't let this provision save as an active login yet.[6.30-17.23]The request is for \"dima-yost@patchbay example.net\".[17.23-38.36]And I'm already on https://admin.pinevector.besimple.com/orgs/riverbend/users with the user row half-created.[38.36-50.98]Before you press save, set all caps \"SCIM_invite mode\" to staged invite mode[50.98-58.14]and include double dash \"invite only\" on the provisioning run.[58.14-67.34]The admin page may still show a welcome email preview, but that is fine as long as credentials aren't usable.[67.34-79.31]After the directory row appears, stop and leave a note that access is waiting on manager approval, not on a broken SCIM sync.",
+      "metadata": {
+        "latency_ms": 9379.0,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3766,
+        "completion_tokens": 230,
+        "total_tokens": 3996,
+        "peak_vram_mb": 2330.4,
+        "doc_sha256": "46719cd5fec8d04fe0d13ab27e3357fed2a599bca4d79076bc91fbc7a06570a2"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_027",
+      "model_transcript": "00:00:00.000 --&gt; 00:00:00.000 Search Canary isn't ready for a blanket pass yet. The version in review is v2.5.25, and the only live input I trust right now is https://health.pinevector example.org/probes/search/ready. Run Python scripts /check_release.py --strict --channel canary from the release shell, then add --strict --config only for the second pass so we can tell config errors apart from probe drift. The report should land at report/release/Canary-survey.json. If readiness is green but the report shows stale shard counts, leave the gate waiting and paste both values into the release thread. If they match on the first clean pass, mark search ready and skip the older browser smoke pack.",
+      "metadata": {
+        "latency_ms": 7175.0,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3157,
+        "completion_tokens": 180,
+        "total_tokens": 3337,
+        "peak_vram_mb": 2330.4,
+        "doc_sha256": "07bf657290af01426fae45ac434fc79da9ebcc2cd4b3156c2846a8b5df3f4fd2"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_028",
+      "model_transcript": "[1.33-4.43]Please hold the Claim Index migration for one check because the[4.43-9.03]worker may still be reading from the last night's replica shell.[10.03-22.93]The file queued is migration/20260418 addुचुरुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरु",
+      "metadata": {
+        "latency_ms": 18270.5,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 4256,
+        "completion_tokens": 448,
+        "total_tokens": 4704,
+        "peak_vram_mb": 2330.4,
+        "doc_sha256": "56e519c9a7edc53a3c9fb4723fb55f3445361cdd79549119911bafca7ffc0f5f"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_029",
+      "model_transcript": "4.0.0.1 | --END REFERENCE CONTEXT --END",
+      "metadata": {
+        "latency_ms": 1170.0,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3518,
+        "completion_tokens": 16,
+        "total_tokens": 3534,
+        "peak_vram_mb": 2330.4,
+        "doc_sha256": "f4792cfd9286c753d561cbccd46321f3b529c088155b8c35c7f99200a704d62f"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_030",
+      "model_transcript": "[2.04-4.34]I'm calling this a P1 for the bridge,[4.34-6.34]but not a full platform outage yet.[6.96-10.28]The bad pattern starts at 10:40 PM Central[10.34-16.16]with 10.28.48.68[16.16-19.96]hammering port 54731[19.96-22.40]while normal tenant traffic is still clearing.[23.12-24.84]Put the customer wording at[24.84-30.00]https://status skyslineops example.org/incidents/sky-2139[30.00-38.88]only after mitigation is staged because support will mirror whatever we publish.[38.88-43.72]For the block, run AWS WAFv2 update --ip-set --name[54.64-62.68]blocklist --lock token waf-9729[62.68-64.20]from the incident shell[64.20-68.04]and do not add --double-dash-drain-node[68.04-73.04]unless the node keeps queuing new connections after the WAF change.[73.76-76.84]I want five quiet minutes before we lower severity[76.84-80.84]and someone should keep packet samples open during that wait.[81.80-85.68]If the source shifts to another listener, keep the bridge open,[85.68-87.36]call it targeted abuse[87.36-91.56]and leave the status note in investigating instead of resolved.",
+      "metadata": {
+        "latency_ms": 19643.7,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 4240,
+        "completion_tokens": 439,
+        "total_tokens": 4679,
+        "peak_vram_mb": 2330.4,
+        "doc_sha256": "0e88b5d5fb39ab0bdbaef3e1ccc38c5ba13c796ccfb93c2a0d6dfc0c8f2f4c32"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_031",
+      "model_transcript": "[1.23]The proxy change can go forward once one container check matches the file.[5.00][5.96]In /etc/edge/proxy/tomo,[10.16][10.76]the gateway should be 172.25.89.109[17.43][17.96]and the listener should stay on port 50251.[21.43][22.83]What worries me is all caps /edge/proxy target[27.23][28.03]because the deploy notes show the right value but yesterday's port kept an older target after reload.[33.23][34.66]Please read the variable from inside the running container before you merge.[38.16][38.96]If it matches the file, add the route table name to the ticket and let release continue.[43.80][44.73]If it doesn't, patch the environment first and leave the network request in draft.",
+      "metadata": {
+        "latency_ms": 10700.6,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 2965,
+        "completion_tokens": 238,
+        "total_tokens": 3203,
+        "peak_vram_mb": 2330.4,
+        "doc_sha256": "067a93529f49caee122d2516a44b9e4a378cd0f93c31f129e72f4124c81e39c7"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_032",
+      "model_transcript": "3. The output should be JSON, not JSON-HTML. Do not add any other tags, comments, or formatting. Only the JSON output is required.",
+      "metadata": {
+        "latency_ms": 1891.0,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3295,
+        "completion_tokens": 33,
+        "total_tokens": 3328,
+        "peak_vram_mb": 2330.4,
+        "doc_sha256": "22726968a30c0c9f839d28663b12f64fde948615f37e6903c117163538b8ce44"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_033",
+      "model_transcript": "4. The output should be only the JSON object with the updated, updated, and updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated",
+      "metadata": {
+        "latency_ms": 19975.0,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3517,
+        "completion_tokens": 448,
+        "total_tokens": 3965,
+        "peak_vram_mb": 2330.4,
+        "doc_sha256": "e6f4d3748bf7430474e170fc6a9fbd06a2805485dd4e93bb27e67c44e3a0beae"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_034",
+      "model_transcript": "4. The output of the output of the reference file is a JSON object with a JSON string, not a JSON string in JSON format. It is a JSON object that is not provided in the document. It is a JSON object that is not provided in the document. It is a JSON object that is not provided in the document. It is a JSON object that is not provided in the document. It is a JSON object that is not provided in the document. It is a JSON object that is not provided in the document. It is a JSON object that is not provided in the document. It is a JSON object that is not provided in the document. It is a JSON object that is not provided in the document. It is a JSON object that is not provided in the document. It is a JSON object that is not provided in the document. It is a JSON object that is not provided in the document. It is a JSON object that is not provided in the document. It is a JSON object that is not provided in the document. It is a JSON object that is not provided in the document. It is a JSON object that is not provided in the document. It is a JSON object that is not provided in the document. It is a JSON object that is not provided in the document. It is a JSON object that is not provided in the document. It is a JSON object that is not provided in the document. It is a JSON object that is not provided in the document. It is a JSON object that is not provided in the document. It is a JSON object that is not provided in the document. It is a JSON object that is not provided in the document. It is a JSON object that is not provided in the document. It is a JSON object that is not provided in the document. It is a JSON object that is not provided in the document. It is a JSON object that is not provided in the document. It is a JSON object that is not provided in the document. It is a JSON object that is not provided in the document. It is a JSON object that is not provided in the document. It is a JSON object that is not provided in the document. It is a JSON",
+      "metadata": {
+        "latency_ms": 20018.7,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3580,
+        "completion_tokens": 448,
+        "total_tokens": 4028,
+        "peak_vram_mb": 2330.4,
+        "doc_sha256": "b3f4def439b57d5ce409a52cacb5c53e57efa2d1f49983cb0c463709f7118960"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_035",
+      "model_transcript": "4. The claim status backfill should not move until the batch size is visible in the migration shell. Open migration/2026_04加号/2026_04加号/2026_04加号/2026_04加号/2026_04加号/2026_04加号/2026_04加号/2026_04加号/2026_04加号/2026_04加号/2026_04加号/2026_04加号/2026_04加号/2026_04加号/2026_04加号/2026_04加号/2026_04加号/2026_04加号/2026_04加号/2026_04加号/2026_04加号/2026_04加号/2026_04加号/2026_04加号/2026_04加号/2026_04加号/2026_04加号/2026_04加号/2026_04加号/2026_04加号/2026_04加号/2026_04加号/2026_04加号/2026_04加号/2026_04加号/2026_04加号/2026_04加号/2026_04加号/2026_04加号/2026_04加号/2026_04加号/2026_04加号/2026",
+      "metadata": {
+        "latency_ms": 19924.7,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3695,
+        "completion_tokens": 448,
+        "total_tokens": 4143,
+        "peak_vram_mb": 2330.4,
+        "doc_sha256": "985a24cdfcbddad137ce7b09ab763f3f308c216b6905e0dedd628fdf72aca481"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_036",
+      "model_transcript": "[0.26-3.00]Something in the Canary deploy is choosing the wrong ring.[3.16-5.30]So keep traffic pinned while we inspect it.[5.80-10.40]On the host at 192.0.2.27[10.73-13.16]check whether all caps deploy underscore ring[13.43-14.86]results to the Canary lane[14.93-18.56]and whether the container still listens on port 27859.[19.23-22.50]The branch label should be hotfix slash billing dash ledger[22.83-25.56]with release v3.1.19[26.00-27.90]not the stale billing patch from yesterday.[28.46-30.23]Run gcloud run deploy[30.30-35.03]checkout dash api double dash region us dash central[35.40-36.63]one double dash[36.66-38.96]tag canary only with double dash[39.10-40.63]no dash promote added.[41.13-43.86]Then read the result service before any promotion.[44.46-47.23]Also keep the old revision serving during this check[47.70-50.73]because checkout callbacks are still landing from the overnight queue.[51.33-53.30]If the preview changes region or port[53.56-55.36]stop and paste those two valleys.[55.66-58.06]If it only creates a tagged revision with no traffic[58.36-61.66]leave it queued for QA and don't retry the live command.[61.",
+      "metadata": {
+        "latency_ms": 19888.2,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3231,
+        "completion_tokens": 448,
+        "total_tokens": 3679,
+        "peak_vram_mb": 2330.4,
+        "doc_sha256": "7922ec64f928fa19ec0c8b68f30458ff86929cac2c105d83c5f7d6fe5928481d"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_037",
+      "model_transcript": "[0.96-2.88]Please keep the public incident node drafted[2.88-5.04]but unpublished for a few more minutes this hour.[5.68-12.00]The noisy node is reachable at 198.51.100.28[12.32-17.20]and failures are concentrated on port 23378[17.20-18.72]not across the whole cluster.[19.52-23.36]Run kubcontrol cordon node-17[23.36-27.60]double-dash dry-dash run=server[27.60-29.68]as a server side-check first[29.68-33.52]then tell me whether the cordon would touch any active checkout pods.[34.24-41.04]The customer page is https://status.cobaltgridexample.net/ incidents/ cobalt-2377[41.04-47.68]but don't update it unless the dry run says the node is actually schedulable.[53.20-58.48]If it is already cordoned, close this as a stale alert and leave the bridge internal.",
+      "metadata": {
+        "latency_ms": 12756.9,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3553,
+        "completion_tokens": 302,
+        "total_tokens": 3855,
+        "peak_vram_mb": 2330.4,
+        "doc_sha256": "ebcb3731411ca51225f7eccb79467ebbe54af6a4590a453172d8a4a6b54d63ea"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_038",
+      "model_transcript": "4. The output should be only the JSON object with the updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated,",
+      "metadata": {
+        "latency_ms": 17127.5,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3119,
+        "completion_tokens": 448,
+        "total_tokens": 3567,
+        "peak_vram_mb": 2330.4,
+        "doc_sha256": "8cf0a7ac3043769f4eec2043a08de1fb0c075b022f9f9207f94cef70721600b7"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_039",
+      "model_transcript": "00:00:00.00 --&gt; 00:00:00.00 The output of the output is a JSON object with a JSON string of JSON tags. The JSON string is provided in the output text file `claimbridge臧文件` and is then passed to the output text file `claimbridge.py` to be used in the output text file `claimbridge.py2` to be used in the output text file `claimbridge.py3` to be used in the output text file `claimbridge.py4` to be used in the output text file `claimbridge.py5` to be used in the output text file `claimbridge.py6` to be used in the output text file `claimbridge.py7` to be used in the output text file `claimbridge.py8` to be used in the output text file `claimbridge.py9` to be used in the output text file `claimbridge.py10` to be used in the output text file `claimbridge.py11` to be used in the output text file `claimbridge.py12` to be used in the output text file `claimbridge.py13` to be used in the output text file `claimbridge.py14` to be used in the output text file `claimbridge.py15` to be used in the output text file `claimbridge.py16` to be used in the output text file `claimbridge.py17` to be used in the output text file `claimbridge.py18` to be used in the output text file `claimbridge.py19` to be used in the output text file `claimbridge.py20` to be used in the output text file `claimbridge.py21` to be used in the output text file `claimbridge.py22` to be used in the output text file `claimbridge.py23` to be used in the output text file `claimbridge.py24` to be used in the output text file `claimbridge.py25` to be used in the output text file `claimbridge.py26` to be used in the output text",
+      "metadata": {
+        "latency_ms": 17163.7,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 2948,
+        "completion_tokens": 448,
+        "total_tokens": 3396,
+        "peak_vram_mb": 2330.4,
+        "doc_sha256": "f3a585a1d4da4e10ee5884d07d9f33105245b4cbd347e6981bc1ef5ac8de08d5"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_040",
+      "model_transcript": "4. The output should be only the JSON, no other output.",
+      "metadata": {
+        "latency_ms": 1019.5,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3255,
+        "completion_tokens": 15,
+        "total_tokens": 3270,
+        "peak_vram_mb": 2330.4,
+        "doc_sha256": "134b06794c48e96a52443411c8c1a6afa47b02f4fa5c1e2db7f01bf6a7641613"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_041",
+      "model_transcript": "[1.65-4.13]Inventories readiness is giving us mixed signals,[4.13-7.38]so I want to report check before anyone starts release.[7.88-12.60]The version is v2.1.1[13.10-15.20]and the live probe to compare[15.48-25.88]is https://health.shelflogicексample.com/probes/inventory/ready[30.98-45.00]Run curl -f https://status.atlas.com/health retry 3 once[45.38-52.38]and save summary to artifacts/healthcheck/summary CSV[53.28-56.88]If the command asks for --config --[57.43-62.23]use the release config from this build and not the share staging file.[62.63-65.48]A green probe by itself isn't enough right now,[65.48-71.48]especially with the morning import still settling and warehouse checks already queued.[72.53-76.33]If the summary shows stale counts, leave the gate waiting[76.33-80.63]and pace the probe status beside the report path.",
+      "metadata": {
+        "latency_ms": 12616.3,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3341,
+        "completion_tokens": 306,
+        "total_tokens": 3647,
+        "peak_vram_mb": 2330.4,
+        "doc_sha256": "2ddf621ec70b236c4f828034b2d5096ba003a4d0c8b0e3f80ba78555f85d831b"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_042",
+      "model_transcript": "[1.71]---END REFERENCE CONTEXT[2.21][2.21]---END REFERENCE CONTEXT[2.71][2.71]---END REFERENCE CONTEXT[3.21][3.21]---END REFERENCE CONTEXT[3.71][3.71]---END REFERENCE CONTEXT[4.21][4.21]---END REFERENCE CONTEXT[4.71][4.71]---END REFERENCE CONTEXT[5.21][5.21]---END REFERENCE CONTEXT[5.71][5.71]---END REFERENCE CONTEXT[6.21][6.21]---END REFERENCE CONTEXT[6.71][6.71]---END REFERENCE CONTEXT[7.21][7.21]---END REFERENCE CONTEXT[7.71][7.71]---END REFERENCE CONTEXT[8.21][8.21]---END REFERENCE CONTEXT[8.71][8.71]---END REFERENCE CONTEXT[9.21][9.21]---END REFERENCE CONTEXT[9.71][9.71]---END REFERENCE CONTEXT[10.21][10.21]---END REFERENCE CONTEXT[10.71][10.71]---END REFERENCE CONTEXT[11.21][11.21]---END REFERENCE CONTEXT[11.71][11.71]---END REFERENCE CONTEXT[12.21][12.21]---END REFERENCE CONTEXT[12.71][12.71]---END REFERENCE CONTEXT[13.21][13.21]---END REFERENCE CONTEXT[13.71][13.71]---END REFERENCE CONTEXT[14.21][14.21]---END REFERENCE CONTEXT[14.71][14.71]---END REFERENCE CONTEXT[",
+      "metadata": {
+        "latency_ms": 20104.6,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 4301,
+        "completion_tokens": 448,
+        "total_tokens": 4749,
+        "peak_vram_mb": 2330.4,
+        "doc_sha256": "417d988b9b986907750f1c9773d001299b4cb2c36cd8070cff64e0b5fa686eca"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_043",
+      "model_transcript": "4. The output of the `V2.3.17` package is a JSON object with a JSON string of JSON tags. It is then passed to the output of the `V2.3.18` package. This JSON object is then passed to the output of the `V2.3.19` package, which is then passed to the output of the `V2.3.19` package, which is then passed to the output of the `V2.3.19` package, which is then passed to the output of the `V2.3.19` package, which is then passed to the output of the `V2.3.19` package, which is then passed to the output of the `V2.3.19` package, which is then passed to the output of the `V2.3.19` package, which is then passed to the output of the `V2.3.19` package, which is then passed to the output of the `V2.3.19` package, which is then passed to the output of the `V2.3.19` package, which is then passed to the output of the `V2.3.19` package, which is then passed to the output of the `V2.3.19` package, which is then passed to the output of the `V2.3.19` package, which is then passed to the output of the `V2.3.19` package, which is then passed to the output of the `V2.3.19` package, which is then passed to the output of the `V2.3.19` package, which is then passed to the output of the `V2.3.19` package, which is then passed to the output of the `V2.3.19` package, which is then passed to the output of the `V2.3.19` package, which is then passed to the output of the `V2.3.19`",
+      "metadata": {
+        "latency_ms": 19893.4,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3318,
+        "completion_tokens": 448,
+        "total_tokens": 3766,
+        "peak_vram_mb": 2330.4,
+        "doc_sha256": "eae4d7cada8be422d6614f6c23741544f63ba78d979be9910ed17ffc9a303451"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_044",
+      "model_transcript": "4. The output should be only the JSON object with the required fields. Do not add any other information.",
+      "metadata": {
+        "latency_ms": 1608.0,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 4096,
+        "completion_tokens": 23,
+        "total_tokens": 4119,
+        "peak_vram_mb": 2330.4,
+        "doc_sha256": "5a3e5684c5bb675f9212ed46ae908b104a25bb67ec5687115420c63165a55f24"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_045",
+      "model_transcript": "[1.42-6.00]I'm stopping the blue-zone change until the route-table name is proven[6.92-8.69]from the same router shell.[9.26-14.00]In config/routers/blue-zone.yml[14.33-23.50]the gateway should be 172.30.94.114[24.56-29.73]and the listener is only supposed to answer on port 9486.[30.69-36.60]What worries me is all caps route-table-name[36.76-44.06]because yesterday's pod kept a stale table even after the file locked write.[46.60-50.40]Read that value first, then run ip route add[51.43-59.13]10.42.0.0/16 via 10.0.0.1 table claims-dev[59.66-64.30]table claims dash east only if the file has runtime-agree.[66.20-71.09]If the command adds a route but returns traffic still airpins,[71.16-74.20]leave the deploy pause and send the route output,[74.76-75.63]not a screenshot.[76.43-83.36]If everything matches, note the table name and let network review close the change.",
+      "metadata": {
+        "latency_ms": 15580.0,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3578,
+        "completion_tokens": 348,
+        "total_tokens": 3926,
+        "peak_vram_mb": 2330.4,
+        "doc_sha256": "586efca45ffecdc6d9cb329919a7e65448d93be94f4a3fc8da3d00257f976b9a"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_046",
+      "model_transcript": "00:00:00.000 --&gt; 00:00:00.000 Actually, don't start with the full auth folder. Open tests/ auth/ session- expiry spec. ts and look at the branch where the camel case refresh session token is refreshed after expiry because that is where the token looks valid but the cookie is already gone. Run npm test -- --grep auth --watch等于false once from a clean install so we have the normal failure text. If too many cases show up, use -- --changeSince for the second pass and keep the output narrow. Please don't rename the helper yet. I need the first assertion line, the seed, and whether the same case fails when watch mode is off.",
+      "metadata": {
+        "latency_ms": 7272.0,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3022,
+        "completion_tokens": 159,
+        "total_tokens": 3181,
+        "peak_vram_mb": 2330.4,
+        "doc_sha256": "8480981425b94613203f8c45936819bfcdeafd61d799eb35ad9aa4bc25c41463"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_047",
+      "model_transcript": "4. The output should be only the JSON object with the updated, updated directory, and the updated address. Do not add any other information, tags, or formatting. Do not include any other information in the output.",
+      "metadata": {
+        "latency_ms": 2410.3,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3339,
+        "completion_tokens": 45,
+        "total_tokens": 3384,
+        "peak_vram_mb": 2330.4,
+        "doc_sha256": "a7ba2415673d6fd9ba6ab69794cb911825974159d26d398061a60321178a2ebb"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_048",
+      "model_transcript": "[1.50]For the Miller Canary, I am not taking a green probe by itself as release approval.[6.86][6.86]The build on the review is v1.8.48 and the live check is https://health signalpost dot example dot org slash probes slash miller slash live.[22.43][22.43]Run Python script / check_underscoreRelease.py --street --channel stable from branch hotfix/checkout-timing-out with --double-dash settings --file pointing at the release setting.[42.83][42.83]Then save the summary to reports/canary/payments/API.json capital API.[52.86][52.86]The window is 2:40 to 3:40 PM Central.[59.26][59.26]And that matters because checkout timeout only showed up during the payment overlap yesterday.[67.96][67.96]If the probe passes but the report has still queue-dept, leave the gate waiting and paste both values into release chat.[77.83][77.83]If the street command only complains about fixture age, keep that warning in the notes and don't return the whole suite.[86.76][86.76]I need one clear comparison, not three partial clean validations.[92.83]",
+      "metadata": {
+        "latency_ms": 12815.0,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 4310,
+        "completion_tokens": 308,
+        "total_tokens": 4618,
+        "peak_vram_mb": 2330.4,
+        "doc_sha256": "96177aa5dce7e2ba6549b1d939c66c4481de87d4cd5c90e204c58da483f7e05c"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_049",
+      "model_transcript": "[1.04-3.80]Before the referral gap migration moves,[4.16-7.60]check the retry setting from the same shell that will run it.[8.32-19.28]The file on my list is migrations/2026_05 closereferal gap.sql[21.52-27.92]and it should leave the schema marker at v4.11.21.[28.80-36.56]If all caps migration retry limit is still higher than the change ticket allows,[37.04-43.44]don't try to paper over the first run with double dash rollback dash two.[44.72-50.16]Pause there and send the variable value to dataops.[50.64-57.68]If the retry limit matches, run the migration once and watch only the first closeout batch.[58.56-64.64]I need the row count plus whether any referral stayed open after the script finished.[64.64-66.64]END REFERENCE CONTEXT ---[66.64-68.64]You are an accurate, verbatim system.",
+      "metadata": {
+        "latency_ms": 11902.4,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3398,
+        "completion_tokens": 281,
+        "total_tokens": 3679,
+        "peak_vram_mb": 2330.4,
+        "doc_sha256": "bed5e92ef0ebf37d326feffa651bd2419d452f1e3eedc2e70b4530f86ef608bd"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_050",
+      "model_transcript": "4. The output should be only the JSON object with the updated, updated, and updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated,",
+      "metadata": {
+        "latency_ms": 19311.9,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 2962,
+        "completion_tokens": 448,
+        "total_tokens": 3410,
+        "peak_vram_mb": 2330.4,
+        "doc_sha256": "547cd9c0ddbfce48601e76554fdcc5e874a40098f4a7d0a48f19b2e18b68413a"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_051",
+      "model_transcript": "[1.23-4.80]The Crateflow alert started at 4:50 PM Pacific,[4.80-9.00]but I don't want the status page turned into a broad outage note.[9.70-18.00]We have 192.0.2.32, port 4554,[18.00-22.20]and normal tenant traffic is still clearing through the other edge paths.[22.20-38.20]Stage AWS WAFv2 update-iP-set --name blocklist --lock-token WAF-6552[38.20-40.30]with the current lock token.[40.30-57.00]Then wait for two graphs before posting anything to https://status.crateflow example.com/incidents/crate-2853.[57.00-60.50]If the WAF update rejects the token,[60.50-65.80]stop and ask the incident lead for a fresh console value instead of retrying blindly.[65.80-68.80]If the block lands and resets drop,[68.80-70.80]keep the public wording narrow.[70.80-74.09]If the same address comes back through another listener,[74.09-78.59]leave severity up and call it targeted abuse in the bridge notes.",
+      "metadata": {
+        "latency_ms": 13803.2,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 4010,
+        "completion_tokens": 338,
+        "total_tokens": 4348,
+        "peak_vram_mb": 2330.4,
+        "doc_sha256": "4cd3694ddc865ead6bf2c0065fcd23d9cb2e669ff2a48c09bb4b1edbba74ba48"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_052",
+      "model_transcript": "[1.92-6.16]I found a proxy override that may explain the false green health check.[6.80-15.12]In config/edge/proxy- overwrites dot TOML dash between proxy and overwrites[15.44-23.04]the gateway should be 198.51.100.33[23.60-32.64]and the service probe should use all caps health check underscore port for port 58074[33.20-38.00]Please read the variable from a running edge container before saving the file[38.47-42.88]because the last reload kept an older listener value in memory[43.28-48.40]If the runtime port and the file disagree, patch the deployment environment[48.72-50.64]and leave the route review open[51.20-57.12]If they match, send me the pod name and the resolved port so I can clear the network ticket.[58.40-59.84]END REFERENCE CONTEXT",
+      "metadata": {
+        "latency_ms": 11837.0,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3024,
+        "completion_tokens": 264,
+        "total_tokens": 3288,
+        "peak_vram_mb": 2330.4,
+        "doc_sha256": "468447e0197f6b221daae3391ab86f3f440155f507868808ba906bf7dbf82f7f"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_053",
+      "model_transcript": "3. The output should be JSON, with `content` as the JSON object. Do not add any other information, tags, or add any commentary.",
+      "metadata": {
+        "latency_ms": 1859.3,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3387,
+        "completion_tokens": 32,
+        "total_tokens": 3419,
+        "peak_vram_mb": 2330.4,
+        "doc_sha256": "16f0960038b81ce84cdb7a4c930c297a25c9019794e162342e19ba1886ebfcb0"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_054",
+      "model_transcript": "<%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp",
+      "metadata": {
+        "latency_ms": 19898.7,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3427,
+        "completion_tokens": 448,
+        "total_tokens": 3875,
+        "peak_vram_mb": 2330.4,
+        "doc_sha256": "fabcf28c5c1d9180c1a274739b2aa77dd5511a504e42a2e605d65201d4907f02"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_055",
+      "model_transcript": "[0.72-2.96]The command \"billing release validation\" can be too narrow[3.28-6.16]but I need the command and probe compared in the same path.[6.56-10.24]The build on my sheet is v5.16.36[10.56-19.28]and readiness should come from https://health供deltaforge экземпляр.org/probes/billing/ready[23.04-29.92]Run npm run validate -- --config release.json --profile production[30.24-34.88]--double-dash profile production once from the release shell[34.88-38.79]then use --double-dash profile only if the command asks which profile loaded[38.79-41.52]if the profile lookup fails before the health check[41.52-44.32]leave the gate waiting and attach just that error[44.32-48.72]if both results agree mark billing ready and skip the older smoke pack[48.72-52.24]product is waiting for one clear answer not another full rehearsal",
+      "metadata": {
+        "latency_ms": 12092.3,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3052,
+        "completion_tokens": 278,
+        "total_tokens": 3330,
+        "peak_vram_mb": 2330.4,
+        "doc_sha256": "d39131ddb0e1a4bf26d74867fea7dfdf7c63cf1b074a6b4b6a27068129fc4cf4"
+      }
+    }
+  ]
+}

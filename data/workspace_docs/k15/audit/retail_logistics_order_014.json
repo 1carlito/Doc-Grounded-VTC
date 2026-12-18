@@ -1,0 +1,144 @@
+{
+  "audio_id": "retail_logistics_order_014",
+  "domain": "retail_logistics_order",
+  "scenario": "return_authorization",
+  "workspace_title": "PackRiver Returns Operations Reference",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 4,
+  "total_distractors": 60,
+  "word_count": 1205,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 966,
+    "completion_tokens": 2712,
+    "total_tokens": 3678,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "retail_logistics_order_014",
+    "domain": "retail_logistics_order",
+    "scenario": "return_authorization",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "url",
+        "role": "return_portal_url",
+        "canonical": "https://return.packriver.example.org/portal/RMA-1493"
+      },
+      {
+        "target_index": 1,
+        "type": "acronym_or_initialism",
+        "role": "return_reason_code",
+        "canonical": "DOA"
+      },
+      {
+        "target_index": 2,
+        "type": "product_code",
+        "role": "serial_number",
+        "canonical": "SN-7KX-9042"
+      },
+      {
+        "target_index": 3,
+        "type": "spelled_sequence",
+        "role": "serial_suffix_spelling",
+        "canonical": "L D V 1 1 1"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "https://return.packriver.example.org/portal/RMA-1493",
+      "distractors": [
+        "https://return.packriver.example.org/portal/RMA-1486",
+        "https://return.packriver.example.org/portal/RMA-1487",
+        "https://return.packriver.example.org/portal/RMA-1488",
+        "https://return.packriver.example.org/portal/RMA-1489",
+        "https://return.packriver.example.org/portal/RMA-1490",
+        "https://return.packriver.example.org/portal/RMA-1491",
+        "https://return.packriver.example.org/portal/RMA-1492",
+        "https://return.packriver.example.org/portal/RMA-1494",
+        "https://return.packriver.example.org/portal/RMA-1495",
+        "https://return.packriver.example.org/portal/RMA-1496",
+        "https://return.packriver.example.org/portal/RMA-1497",
+        "https://return.packriver.example.org/portal/RMA-1498",
+        "https://return.packriver.example.org/portal/RMA-1499",
+        "https://return.packriver.example.org/portal/RMA-1500",
+        "https://return.packriver.example.org/portal/RMA-1501"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "DOA",
+      "distractors": [
+        "WIS",
+        "DIB",
+        "NAR",
+        "MPA",
+        "SIZ",
+        "CLR",
+        "DUP",
+        "LTR",
+        "DEF",
+        "OPN",
+        "WTY",
+        "FRD",
+        "HAZ",
+        "CAN",
+        "EXC"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "SN-7KX-9042",
+      "distractors": [
+        "SN-7KX-9035",
+        "SN-7KX-9036",
+        "SN-7KX-9037",
+        "SN-7KX-9038",
+        "SN-7KX-9039",
+        "SN-7KX-9040",
+        "SN-7KX-9041",
+        "SN-7KX-9043",
+        "SN-7KX-9044",
+        "SN-7KX-9045",
+        "SN-7KX-9046",
+        "SN-7KX-9047",
+        "SN-7KX-9048",
+        "SN-7KX-9049",
+        "SN-7KX-9050"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "L D V 1 1 1",
+      "distractors": [
+        "L D V 1 0 4",
+        "L D V 1 0 5",
+        "L D V 1 0 6",
+        "L D V 1 0 7",
+        "L D V 1 0 8",
+        "L D V 1 0 9",
+        "L D V 1 1 0",
+        "L D V 1 1 2",
+        "L D V 1 1 3",
+        "L D V 1 1 4",
+        "L D V 1 1 5",
+        "L D V 1 1 6",
+        "L D V 1 1 7",
+        "L D V 1 1 8",
+        "L D V 1 1 9"
+      ]
+    }
+  ]
+}

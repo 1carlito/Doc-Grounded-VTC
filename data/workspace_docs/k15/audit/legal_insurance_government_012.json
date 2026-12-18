@@ -1,0 +1,225 @@
+{
+  "audio_id": "legal_insurance_government_012",
+  "domain": "legal_insurance_government",
+  "scenario": "benefits_administration",
+  "workspace_title": "Oregon Benefits Administration Case Reference",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 7,
+  "total_distractors": 105,
+  "word_count": 1671,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 1074,
+    "completion_tokens": 3483,
+    "total_tokens": 4557,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "legal_insurance_government_012",
+    "domain": "legal_insurance_government",
+    "scenario": "benefits_administration",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "reference_id",
+        "role": "benefits_case",
+        "canonical": "SNAP-26-1184"
+      },
+      {
+        "target_index": 1,
+        "type": "account_or_record_number",
+        "role": "applicant_id",
+        "canonical": "APP-OR-55Q1"
+      },
+      {
+        "target_index": 2,
+        "type": "currency_amount",
+        "role": "monthly_benefit",
+        "canonical": "$4023.93"
+      },
+      {
+        "target_index": 3,
+        "type": "date",
+        "role": "eligibility_date",
+        "canonical": "October 2, 2026"
+      },
+      {
+        "target_index": 4,
+        "type": "phone_number",
+        "role": "caseworker_phone",
+        "canonical": "401-555-0152"
+      },
+      {
+        "target_index": 5,
+        "type": "acronym_or_initialism",
+        "role": "benefit_program",
+        "canonical": "BP15"
+      },
+      {
+        "target_index": 6,
+        "type": "plain_number",
+        "role": "household_size",
+        "canonical": "2"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "SNAP-26-1184",
+      "distractors": [
+        "SNAP-26-1171",
+        "SNAP-26-1172",
+        "SNAP-26-1173",
+        "SNAP-26-1174",
+        "SNAP-26-1175",
+        "SNAP-26-1176",
+        "SNAP-26-1177",
+        "SNAP-26-1178",
+        "SNAP-26-1179",
+        "SNAP-26-1180",
+        "SNAP-26-1181",
+        "SNAP-26-1182",
+        "SNAP-26-1183",
+        "SNAP-26-1185",
+        "SNAP-26-1186"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "APP-OR-55Q1",
+      "distractors": [
+        "APP-OR-54P7",
+        "APP-OR-54P8",
+        "APP-OR-54P9",
+        "APP-OR-55Q0",
+        "APP-OR-55Q2",
+        "APP-OR-55Q3",
+        "APP-OR-55Q4",
+        "APP-OR-55Q5",
+        "APP-OR-55Q6",
+        "APP-OR-55Q7",
+        "APP-OR-55Q8",
+        "APP-OR-55Q9",
+        "APP-OR-56R0",
+        "APP-OR-56R1",
+        "APP-OR-56R2"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "$4023.93",
+      "distractors": [
+        "$3988.41",
+        "$3994.76",
+        "$4001.08",
+        "$4007.55",
+        "$4012.20",
+        "$4018.64",
+        "$4029.17",
+        "$4035.82",
+        "$4041.06",
+        "$4047.39",
+        "$4052.88",
+        "$4059.14",
+        "$4064.70",
+        "$4070.25",
+        "$4076.91"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "October 2, 2026",
+      "distractors": [
+        "September 17, 2026",
+        "September 21, 2026",
+        "September 25, 2026",
+        "September 29, 2026",
+        "October 1, 2026",
+        "October 5, 2026",
+        "October 8, 2026",
+        "October 12, 2026",
+        "October 15, 2026",
+        "October 19, 2026",
+        "October 22, 2026",
+        "October 26, 2026",
+        "October 29, 2026",
+        "November 2, 2026",
+        "November 6, 2026"
+      ]
+    },
+    {
+      "target_index": 4,
+      "canonical": "401-555-0152",
+      "distractors": [
+        "401-555-0108",
+        "401-555-0114",
+        "401-555-0121",
+        "401-555-0127",
+        "401-555-0133",
+        "401-555-0139",
+        "401-555-0144",
+        "401-555-0148",
+        "401-555-0157",
+        "401-555-0163",
+        "401-555-0169",
+        "401-555-0175",
+        "401-555-0181",
+        "401-555-0186",
+        "401-555-0192"
+      ]
+    },
+    {
+      "target_index": 5,
+      "canonical": "BP15",
+      "distractors": [
+        "BP01",
+        "BP02",
+        "BP03",
+        "BP04",
+        "BP05",
+        "BP06",
+        "BP07",
+        "BP08",
+        "BP09",
+        "BP10",
+        "BP11",
+        "BP12",
+        "BP13",
+        "BP14",
+        "BP16"
+      ]
+    },
+    {
+      "target_index": 6,
+      "canonical": "2",
+      "distractors": [
+        "1",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
+      ]
+    }
+  ]
+}

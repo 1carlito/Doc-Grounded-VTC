@@ -1,0 +1,852 @@
+{
+  "schema_version": 1,
+  "run_metadata": {
+    "schema_version": 1,
+    "model_id": "rumble_2_flash__k15_doc",
+    "base_model_id": "rumble_2_flash",
+    "provider": "huggingface_local_gpu",
+    "model": "Reson8/Rumble-2-Flash",
+    "leaderboard_rank": 32,
+    "condition": "k15_doc",
+    "system_prompt": "/home/ubuntu/asr-bench/prompts/transcribe_v2_shared.txt",
+    "prompt_sha256": "e23a271e3a7c4c62724eae4e485e78ab3cbc3a6de4f51ee29d2dc9e4863a9c02",
+    "context_doc": null,
+    "context_doc_sha256": null,
+    "docs_root": "/home/ubuntu/asr-bench/data/workspace_docs/k15",
+    "dtype": "float16",
+    "input_mode": "apply_transcription_request(prompt)",
+    "doc_token_delta_clip1": 2906,
+    "max_new_tokens": 448,
+    "evaluation_date": "2026-12-15"
+  },
+  "aggregate": {
+    "datapoint_count": 55
+  },
+  "items": [
+    {
+      "audio_id": "technical_it_dev_001",
+      "model_transcript": "The deployment runner is exposed through npm scripts in the root `v3.1.2/`",
+      "metadata": {
+        "latency_ms": 592.4,
+        "response_model": "Reson8/Rumble-2-Flash",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3800,
+        "completion_tokens": 21,
+        "total_tokens": 3821,
+        "peak_vram_mb": 1319.8,
+        "doc_sha256": "0854f994f6043eefe43bc721af4842c4c44979578b17dec88fdc164405f08e75"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_002",
+      "model_transcript": "You may be able to see the audio recording.",
+      "metadata": {
+        "latency_ms": 397.4,
+        "response_model": "Reson8/Rumble-2-Flash",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 2979,
+        "completion_tokens": 11,
+        "total_tokens": 2990,
+        "peak_vram_mb": 1849.6,
+        "doc_sha256": "380c12aa1cb0418617027b201b3cb2fe399f58bda3d02d73c98e962e0dadb8b4"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_003",
+      "model_transcript": "You are an exact, verbatim speech-to-text transcription system.",
+      "metadata": {
+        "latency_ms": 583.2,
+        "response_model": "Reson8/Rumble-2-Flash",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3921,
+        "completion_tokens": 14,
+        "total_tokens": 3935,
+        "peak_vram_mb": 1849.6,
+        "doc_sha256": "968b4af856ccb5c69994d223e0052a6eb572e7ba6f15196b8111c12827be7fae"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_004",
+      "model_transcript": "The default support for the support for the support for the support for the support for the support for the support for the support for the support for the support.",
+      "metadata": {
+        "latency_ms": 894.1,
+        "response_model": "Reson8/Rumble-2-Flash",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3082,
+        "completion_tokens": 32,
+        "total_tokens": 3114,
+        "peak_vram_mb": 1849.6,
+        "doc_sha256": "ace4517dc6dcd88cd60b972769b822a20b9ea940f3ea9cda063c2312825e9b20"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_005",
+      "model_transcript": "You are an exact, verbatim speech-to-text transcription system.",
+      "metadata": {
+        "latency_ms": 560.6,
+        "response_model": "Reson8/Rumble-2-Flash",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3824,
+        "completion_tokens": 14,
+        "total_tokens": 3838,
+        "peak_vram_mb": 1849.6,
+        "doc_sha256": "96d0785ce4d811df1706b9b9c4f1e420278773c65dad37add01f024b7519aa48"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_006",
+      "model_transcript": "You are an exact, verbatim speech-to-text transcription system.",
+      "metadata": {
+        "latency_ms": 580.2,
+        "response_model": "Reson8/Rumble-2-Flash",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3916,
+        "completion_tokens": 14,
+        "total_tokens": 3930,
+        "peak_vram_mb": 1849.6,
+        "doc_sha256": "4bfd9bd827856605a8cda67d692dee00f027e5d22ee5de60f7044beed637b16b"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_007",
+      "model_transcript": "The following example is a JSON file.",
+      "metadata": {
+        "latency_ms": 381.5,
+        "response_model": "Reson8/Rumble-2-Flash",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3677,
+        "completion_tokens": 9,
+        "total_tokens": 3686,
+        "peak_vram_mb": 1849.6,
+        "doc_sha256": "daa033c2599ffc37114975482c8dac7084e93ceeac0f5065fe1f95239cfdb3a1"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_008",
+      "model_transcript": "The following command reference is used by the deployment status.",
+      "metadata": {
+        "latency_ms": 442.8,
+        "response_model": "Reson8/Rumble-2-Flash",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3487,
+        "completion_tokens": 12,
+        "total_tokens": 3499,
+        "peak_vram_mb": 1849.6,
+        "doc_sha256": "d519bedb564fcbf03f55dce7a54e5fa5d7ebc14ecdc2bd990acb1d00a0f188ea"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_009",
+      "model_transcript": "I found the noisy source in the incident graph, but I don't want a blanket block until we confirm the listener. The spike starts at 4:20 p.m. Pacific and points to 203.0.111 hitting port 24967 over and over while normal checkout traffic stays flat for now. Put the public note at https:status.gov/edge",
+      "metadata": {
+        "latency_ms": 3016.1,
+        "response_model": "Reson8/Rumble-2-Flash",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3975,
+        "completion_tokens": 124,
+        "total_tokens": 4099,
+        "peak_vram_mb": 1849.6,
+        "doc_sha256": "d970c9effbdf48d6da3975e8131618eabd995ffba26dca090ea6b8b44a72f5f2"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_010",
+      "model_transcript": "The configuration template has a one mismatch and it's easy to miss because health checks still pass. Set the gateway to 10.23.43.63, then make sure all CAP service underscore port resolves to port 42428 in the service container, not just in the deployment manifest. I don't need a full network change request yet. If the container value is wrong, patch that and rerun the readiness check before lunch. If both values match, leave me the root table name so I can chase the upstream rule.",
+      "metadata": {
+        "latency_ms": 2550.0,
+        "response_model": "Reson8/Rumble-2-Flash",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3872,
+        "completion_tokens": 114,
+        "total_tokens": 3986,
+        "peak_vram_mb": 1849.6,
+        "doc_sha256": "49c685d9081039b4e59fe98aa6e7389592630600ba558f8001599e37776327e1"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_011",
+      "model_transcript": "The following are the support options for the support repository.",
+      "metadata": {
+        "latency_ms": 438.2,
+        "response_model": "Reson8/Rumble-2-Flash",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3390,
+        "completion_tokens": 12,
+        "total_tokens": 3402,
+        "peak_vram_mb": 1849.6,
+        "doc_sha256": "b4c9cf8aaa0074dede4b737a4fdab8a9c6131777dc0db73fea4f0b3df4a2a91d"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_012",
+      "model_transcript": "The following account setup file is provided by the account setup.",
+      "metadata": {
+        "latency_ms": 469.7,
+        "response_model": "Reson8/Rumble-2-Flash",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3543,
+        "completion_tokens": 13,
+        "total_tokens": 3556,
+        "peak_vram_mb": 1849.6,
+        "doc_sha256": "2e5b15da2ef70551e979b8e07937a46c7b84f73c1489405a863fd59d7da87c3e"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_013",
+      "model_transcript": "You can see the following JSON.",
+      "metadata": {
+        "latency_ms": 347.5,
+        "response_model": "Reson8/Rumble-2-Flash",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3610,
+        "completion_tokens": 8,
+        "total_tokens": 3618,
+        "peak_vram_mb": 1849.6,
+        "doc_sha256": "efd3edcc973f82949744dcfd3802e66d44bdf83505904f825fda1bb4e40b9a53"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_014",
+      "model_transcript": "The schema runner is a version of the schema.",
+      "metadata": {
+        "latency_ms": 410.5,
+        "response_model": "Reson8/Rumble-2-Flash",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3579,
+        "completion_tokens": 11,
+        "total_tokens": 3590,
+        "peak_vram_mb": 1849.6,
+        "doc_sha256": "21f26b4b2be783abc0932ffa1ac717853089070696d4048218c10a655fdb089e"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_015",
+      "model_transcript": "The checkout deploy is not ready for another live push. Start by reading the service port, because the container is listening on port 15672. While the region override from all caps deploy underscore region may still be stale, run gcloud run deploy checkout-api double dash region US dash central one in a scratch terminal. Then repeat it only as a preview, with double dash dry dash run before touching traffic. The release label should be v1.5.5, not the value left in the rollback note. If the preview changes the target region, stop and paste the command output into the deploy channel, so we can fix config before the next attempt, and leave the current revision serving until QA confirms the checkout callback.",
+      "metadata": {
+        "latency_ms": 3111.4,
+        "response_model": "Reson8/Rumble-2-Flash",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3939,
+        "completion_tokens": 148,
+        "total_tokens": 4087,
+        "peak_vram_mb": 1849.6,
+        "doc_sha256": "b12d30335e47e721de893a6683913132d9fece89cc2255109aaba547341244bb"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_016",
+      "model_transcript": "You can lower the noise without declaring the whole ledger service down. The bad traffic is landing on 172.20.84.104 at port 15555, and the rest of the pool still answers health checks. Please run Kubernetes Cordion node dash 17 on that node first, then wait two alert circles before draining anything else. I already drafted the customer notes at https: colon slash slash status dot fix ledger dot example dot net slash incident slash ledger dash 1663. But don't publish it unless the error rate keeps climbing after the code on. If the graph flattens, leave the incident internal and add the node name to the postmortem notes within time the queue started recovering.",
+      "metadata": {
+        "latency_ms": 3210.2,
+        "response_model": "Reson8/Rumble-2-Flash",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3785,
+        "completion_tokens": 154,
+        "total_tokens": 3939,
+        "peak_vram_mb": 1849.6,
+        "doc_sha256": "01ecfad2a81dfb4d9c9730148681597322e02473d8e8c8c1796ac5b09a2b3939"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_017",
+      "model_transcript": "You are an exact, verbatim speech-to-text transcription system.",
+      "metadata": {
+        "latency_ms": 474.7,
+        "response_model": "Reson8/Rumble-2-Flash",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3438,
+        "completion_tokens": 14,
+        "total_tokens": 3452,
+        "peak_vram_mb": 1849.6,
+        "doc_sha256": "eb9688e72c12fb5d105ab1f6694ffbfe843903aca7649d8bd5e8dbbbaac2e926"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_018",
+      "model_transcript": "You can see the following: The following file is a JSON file. The file is a JSON file. The file is a JSON file. The file is a JSON file. The file is a JSON file. The file is a JSON file. The file is a JSON file. The file is a JSON file. The file is a JSON file. The file is a JSON file.",
+      "metadata": {
+        "latency_ms": 1808.8,
+        "response_model": "Reson8/Rumble-2-Flash",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 4226,
+        "completion_tokens": 78,
+        "total_tokens": 4304,
+        "peak_vram_mb": 1849.6,
+        "doc_sha256": "db645417638cceaf9955426b2f167d39781677bf9bf0def77e84726a35d57191"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_019",
+      "model_transcript": "You can see the following.",
+      "metadata": {
+        "latency_ms": 371.6,
+        "response_model": "Reson8/Rumble-2-Flash",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 4063,
+        "completion_tokens": 7,
+        "total_tokens": 4070,
+        "peak_vram_mb": 1849.6,
+        "doc_sha256": "d127abec7048ce5c07e2d3deee1e9bc86e53a7ac4ab0aa58a266b06db9005bea"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_020",
+      "model_transcript": "You can sign off the admin release if the two checks agree. The build I'm reviewing is v3.18.28, and its readiness probe is https: colon/health.poligate.example.net/probes/admin/ready. Run curl -f https: health/health once from the release shell, then repeat the validation only if the response changes after you pass double dash settings dash file to the config loader. If the command fails before it reaches the health endpoint, leave the release in waiting and attach the parser output. If both checks return clear, mark the gate ready and don't rerun the older smoke pack. Product only needs this one answer today.",
+      "metadata": {
+        "latency_ms": 2814.5,
+        "response_model": "Reson8/Rumble-2-Flash",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3297,
+        "completion_tokens": 136,
+        "total_tokens": 3433,
+        "peak_vram_mb": 1849.6,
+        "doc_sha256": "46aca2cb16a129abf244ae4b838ef3fc0a9e004d026e2703516474b648c68237"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_021",
+      "model_transcript": "The migration file is the same as the source code for the migration. The source code is the same as the migration. The source code is the same as the migration. The source code is the same as the migration. The source code is the same as the migration. The migration.",
+      "metadata": {
+        "latency_ms": 1318.0,
+        "response_model": "Reson8/Rumble-2-Flash",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3506,
+        "completion_tokens": 58,
+        "total_tokens": 3564,
+        "peak_vram_mb": 1849.6,
+        "doc_sha256": "6c7c0041c46fa5f3121cf55d028a2054dae5557e21a66a5875bfc81e742691f7"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_022",
+      "model_transcript": "The following command forms are recorded in the deployment run.",
+      "metadata": {
+        "latency_ms": 426.9,
+        "response_model": "Reson8/Rumble-2-Flash",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3360,
+        "completion_tokens": 12,
+        "total_tokens": 3372,
+        "peak_vram_mb": 1849.6,
+        "doc_sha256": "a61fcb9dca5c1628765034d79d48802d766ace78cf0d1d5e0c27976aa3363e5f"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_023",
+      "model_transcript": "You are an exact, verbatim speech-to-text transcription system.",
+      "metadata": {
+        "latency_ms": 614.8,
+        "response_model": "Reson8/Rumble-2-Flash",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 4587,
+        "completion_tokens": 14,
+        "total_tokens": 4601,
+        "peak_vram_mb": 1849.6,
+        "doc_sha256": "9a4bfb07529913d0f031435a11d71b7e9fd0a83d688dfe0e2a25ffeca99c1144"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_024",
+      "model_transcript": "You are an exact, verbatim speech-to-text transcription system.",
+      "metadata": {
+        "latency_ms": 546.9,
+        "response_model": "Reson8/Rumble-2-Flash",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3989,
+        "completion_tokens": 14,
+        "total_tokens": 4003,
+        "peak_vram_mb": 1849.6,
+        "doc_sha256": "64f60830de96e3edb53f71f72be4f66ab6ff20eea573005e5de57b2e2f0c7429"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_025",
+      "model_transcript": "You can see the following: The following file is the following: The following file is the following: The following file is the following: The following file is the following: The following file is the following: The following file is the following: The following file is the following: The following file is the following: The following file is the following: The following file is the following: The following file is the following:",
+      "metadata": {
+        "latency_ms": 1805.4,
+        "response_model": "Reson8/Rumble-2-Flash",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3061,
+        "completion_tokens": 84,
+        "total_tokens": 3145,
+        "peak_vram_mb": 1849.6,
+        "doc_sha256": "92cb7ac1b519dd6c1b759b16ee609ff6f721a6eb75248024f1a71da24ca4ad52"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_026",
+      "model_transcript": "The following file is available for download.",
+      "metadata": {
+        "latency_ms": 432.0,
+        "response_model": "Reson8/Rumble-2-Flash",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 4212,
+        "completion_tokens": 9,
+        "total_tokens": 4221,
+        "peak_vram_mb": 1849.6,
+        "doc_sha256": "46719cd5fec8d04fe0d13ab27e3357fed2a599bca4d79076bc91fbc7a06570a2"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_027",
+      "model_transcript": "You can see the following:",
+      "metadata": {
+        "latency_ms": 348.4,
+        "response_model": "Reson8/Rumble-2-Flash",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3525,
+        "completion_tokens": 7,
+        "total_tokens": 3532,
+        "peak_vram_mb": 1849.6,
+        "doc_sha256": "07bf657290af01426fae45ac434fc79da9ebcc2cd4b3156c2846a8b5df3f4fd2"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_028",
+      "model_transcript": "The following file is a file.",
+      "metadata": {
+        "latency_ms": 428.2,
+        "response_model": "Reson8/Rumble-2-Flash",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 4922,
+        "completion_tokens": 8,
+        "total_tokens": 4930,
+        "peak_vram_mb": 1849.6,
+        "doc_sha256": "56e519c9a7edc53a3c9fb4723fb55f3445361cdd79549119911bafca7ffc0f5f"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_029",
+      "model_transcript": "The following status command reference.",
+      "metadata": {
+        "latency_ms": 379.3,
+        "response_model": "Reson8/Rumble-2-Flash",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 4021,
+        "completion_tokens": 7,
+        "total_tokens": 4028,
+        "peak_vram_mb": 1849.6,
+        "doc_sha256": "f4792cfd9286c753d561cbccd46321f3b529c088155b8c35c7f99200a704d62f"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_030",
+      "model_transcript": "You are an exact, verbatim speech-to-text transcription system.",
+      "metadata": {
+        "latency_ms": 561.9,
+        "response_model": "Reson8/Rumble-2-Flash",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 4586,
+        "completion_tokens": 14,
+        "total_tokens": 4600,
+        "peak_vram_mb": 1849.6,
+        "doc_sha256": "0e88b5d5fb39ab0bdbaef3e1ccc38c5ba13c796ccfb93c2a0d6dfc0c8f2f4c32"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_031",
+      "model_transcript": "The proxy change can go forward once one container check matches the file. In /etc/edge/proxy.toml, the gateway should be 172.25.89.109, and the listener should stay on port 50251. What worries me is all caps edge underscore proxy underscore target, because the deploy notes show the right value, but yesterday's port kept an older target after reload. Please read the variable from inside the running container before you merge. If it matches the file, add the route table name to the ticket and let release continue. If it doesn't, patch the environment first and leave the network request in draft.",
+      "metadata": {
+        "latency_ms": 2843.2,
+        "response_model": "Reson8/Rumble-2-Flash",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3268,
+        "completion_tokens": 139,
+        "total_tokens": 3407,
+        "peak_vram_mb": 1849.6,
+        "doc_sha256": "067a93529f49caee122d2516a44b9e4a378cd0f93c31f129e72f4124c81e39c7"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_032",
+      "model_transcript": "You can see the following. The following file is a file that is not a file that is not a file that is a file that is a file that is a file that is a file that is a file that is a file that is a file that is a file that is a file that is a file that is a file that is a file that is a file that is a file.",
+      "metadata": {
+        "latency_ms": 1765.2,
+        "response_model": "Reson8/Rumble-2-Flash",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3452,
+        "completion_tokens": 80,
+        "total_tokens": 3532,
+        "peak_vram_mb": 1849.6,
+        "doc_sha256": "22726968a30c0c9f839d28663b12f64fde948615f37e6903c117163538b8ce44"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_033",
+      "model_transcript": "The following example is used.",
+      "metadata": {
+        "latency_ms": 363.9,
+        "response_model": "Reson8/Rumble-2-Flash",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3901,
+        "completion_tokens": 7,
+        "total_tokens": 3908,
+        "peak_vram_mb": 1849.6,
+        "doc_sha256": "e6f4d3748bf7430474e170fc6a9fbd06a2805485dd4e93bb27e67c44e3a0beae"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_034",
+      "model_transcript": "You are an exact, verbatim speech-to-text transcription system.",
+      "metadata": {
+        "latency_ms": 513.9,
+        "response_model": "Reson8/Rumble-2-Flash",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3913,
+        "completion_tokens": 14,
+        "total_tokens": 3927,
+        "peak_vram_mb": 1849.6,
+        "doc_sha256": "b3f4def439b57d5ce409a52cacb5c53e57efa2d1f49983cb0c463709f7118960"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_035",
+      "model_transcript": "The claim status backfill should not move until the batch size is visible in the migration shell. Open migration slash 2026 underscore 05 underscore add underscore claim underscore status dot yml and confirm it expects schema marker v1.16.36. Then print all caps db underscore backfill underscore batch before running anything. If the value is empty, don't repair it with double dash down, because a rollback would hide whether the first trunk ever started. When the variable is set correctly, run alembic upgrade head once and watch the first claim page only before the afternoon export starts. I need the row count and whether the status column accept no claims. Stop after that note, even if the rest of the backfill looks ready.",
+      "metadata": {
+        "latency_ms": 3210.8,
+        "response_model": "Reson8/Rumble-2-Flash",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3970,
+        "completion_tokens": 154,
+        "total_tokens": 4124,
+        "peak_vram_mb": 1849.6,
+        "doc_sha256": "985a24cdfcbddad137ce7b09ab763f3f308c216b6905e0dedd628fdf72aca481"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_036",
+      "model_transcript": "You can see the following: The following is the version. The version is the same as the version. The version is the same as the version. The version is the same as the version. The version is the same as the version. The version is the same as the version.",
+      "metadata": {
+        "latency_ms": 1315.7,
+        "response_model": "Reson8/Rumble-2-Flash",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3442,
+        "completion_tokens": 58,
+        "total_tokens": 3500,
+        "peak_vram_mb": 1849.6,
+        "doc_sha256": "7922ec64f928fa19ec0c8b68f30458ff86929cac2c105d83c5f7d6fe5928481d"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_037",
+      "model_transcript": "You may be able to see the following.",
+      "metadata": {
+        "latency_ms": 416.3,
+        "response_model": "Reson8/Rumble-2-Flash",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3887,
+        "completion_tokens": 10,
+        "total_tokens": 3897,
+        "peak_vram_mb": 1849.6,
+        "doc_sha256": "ebcb3731411ca51225f7eccb79467ebbe54af6a4590a453172d8a4a6b54d63ea"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_038",
+      "model_transcript": "You can see the following configuration files. The following files are reserved for the region.",
+      "metadata": {
+        "latency_ms": 534.4,
+        "response_model": "Reson8/Rumble-2-Flash",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3638,
+        "completion_tokens": 18,
+        "total_tokens": 3656,
+        "peak_vram_mb": 1849.6,
+        "doc_sha256": "8cf0a7ac3043769f4eec2043a08de1fb0c075b022f9f9207f94cef70721600b7"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_039",
+      "model_transcript": "The parser suite is also supported by the support for the parser. The following are the support for the parser. The following are the support for the parser. The following are the support for the parser. The following are the support for the parser. The following are the support for the parser. The following are the support for the parser. The following are the support for the parser. The following are the support for the parser.",
+      "metadata": {
+        "latency_ms": 1830.9,
+        "response_model": "Reson8/Rumble-2-Flash",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3139,
+        "completion_tokens": 86,
+        "total_tokens": 3225,
+        "peak_vram_mb": 1849.6,
+        "doc_sha256": "f3a585a1d4da4e10ee5884d07d9f33105245b4cbd347e6981bc1ef5ac8de08d5"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_040",
+      "model_transcript": "You may see the following examples.",
+      "metadata": {
+        "latency_ms": 370.4,
+        "response_model": "Reson8/Rumble-2-Flash",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3788,
+        "completion_tokens": 8,
+        "total_tokens": 3796,
+        "peak_vram_mb": 1849.6,
+        "doc_sha256": "134b06794c48e96a52443411c8c1a6afa47b02f4fa5c1e2db7f01bf6a7641613"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_041",
+      "model_transcript": "The release status is given as mixed signals, so I want the report checked before anyone stands release. The version is v2.1.1, and the live probe to compare is https:health.shelflogic.example.com/health-probes/invictus. Run curl -f https:health.shelflogic/health/health.",
+      "metadata": {
+        "latency_ms": 1562.1,
+        "response_model": "Reson8/Rumble-2-Flash",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3492,
+        "completion_tokens": 70,
+        "total_tokens": 3562,
+        "peak_vram_mb": 1849.6,
+        "doc_sha256": "2ddf621ec70b236c4f828034b2d5096ba003a4d0c8b0e3f80ba78555f85d831b"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_042",
+      "model_transcript": "You are an exact, verbatim speech-to-text transcription system.",
+      "metadata": {
+        "latency_ms": 596.5,
+        "response_model": "Reson8/Rumble-2-Flash",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 4586,
+        "completion_tokens": 14,
+        "total_tokens": 4600,
+        "peak_vram_mb": 1850.5,
+        "doc_sha256": "417d988b9b986907750f1c9773d001299b4cb2c36cd8070cff64e0b5fa686eca"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_043",
+      "model_transcript": "The deployment environment template key.",
+      "metadata": {
+        "latency_ms": 334.5,
+        "response_model": "Reson8/Rumble-2-Flash",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3754,
+        "completion_tokens": 7,
+        "total_tokens": 3761,
+        "peak_vram_mb": 1850.5,
+        "doc_sha256": "eae4d7cada8be422d6614f6c23741544f63ba78d979be9910ed17ffc9a303451"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_044",
+      "model_transcript": "You are an exact, verbatim speech-to-text transcription system.",
+      "metadata": {
+        "latency_ms": 564.7,
+        "response_model": "Reson8/Rumble-2-Flash",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 4420,
+        "completion_tokens": 14,
+        "total_tokens": 4434,
+        "peak_vram_mb": 1850.5,
+        "doc_sha256": "5a3e5684c5bb675f9212ed46ae908b104a25bb67ec5687115420c63165a55f24"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_045",
+      "model_transcript": "You are an exact, verbatim speech-to-text transcription system.",
+      "metadata": {
+        "latency_ms": 522.7,
+        "response_model": "Reson8/Rumble-2-Flash",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3949,
+        "completion_tokens": 14,
+        "total_tokens": 3963,
+        "peak_vram_mb": 1850.5,
+        "doc_sha256": "586efca45ffecdc6d9cb329919a7e65448d93be94f4a3fc8da3d00257f976b9a"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_046",
+      "model_transcript": "You may have a test file.",
+      "metadata": {
+        "latency_ms": 329.5,
+        "response_model": "Reson8/Rumble-2-Flash",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3271,
+        "completion_tokens": 8,
+        "total_tokens": 3279,
+        "peak_vram_mb": 1850.5,
+        "doc_sha256": "8480981425b94613203f8c45936819bfcdeafd61d799eb35ad9aa4bc25c41463"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_047",
+      "model_transcript": "The account setup process is a simple process. The address should be veda.rw at inbox-route.example.net, and the provider stays saml, even though the admin page is nudging the default directory. I'm on HTTPS: slash admin. dot signalpost dot b simple.ai slash orgs slash carline slash scim, but it won't complete unless all caps o i d c underscore client underscore secret is present in the provisioning shell. Add double dash provision dash user only after the secret is loaded, then stop when the identity row appears. If the screen offers a welcome email, leave it off. The team needs access staged for tomorrow's call, but security still wants one more group check before anyone signs in.",
+      "metadata": {
+        "latency_ms": 3371.3,
+        "response_model": "Reson8/Rumble-2-Flash",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3717,
+        "completion_tokens": 147,
+        "total_tokens": 3864,
+        "peak_vram_mb": 1850.5,
+        "doc_sha256": "a7ba2415673d6fd9ba6ab69794cb911825974159d26d398061a60321178a2ebb"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_048",
+      "model_transcript": "You can see the results.",
+      "metadata": {
+        "latency_ms": 443.4,
+        "response_model": "Reson8/Rumble-2-Flash",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 4727,
+        "completion_tokens": 7,
+        "total_tokens": 4734,
+        "peak_vram_mb": 1850.5,
+        "doc_sha256": "96177aa5dce7e2ba6549b1d939c66c4481de87d4cd5c90e204c58da483f7e05c"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_049",
+      "model_transcript": "The migration runner CLI reference.",
+      "metadata": {
+        "latency_ms": 368.6,
+        "response_model": "Reson8/Rumble-2-Flash",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3915,
+        "completion_tokens": 7,
+        "total_tokens": 3922,
+        "peak_vram_mb": 1850.5,
+        "doc_sha256": "bed5e92ef0ebf37d326feffa651bd2419d452f1e3eedc2e70b4530f86ef608bd"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_050",
+      "model_transcript": "The following scripts are recorded in the deployment runbook because they are commonly used during the deployment.",
+      "metadata": {
+        "latency_ms": 571.1,
+        "response_model": "Reson8/Rumble-2-Flash",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3330,
+        "completion_tokens": 20,
+        "total_tokens": 3350,
+        "peak_vram_mb": 1850.5,
+        "doc_sha256": "547cd9c0ddbfce48601e76554fdcc5e874a40098f4a7d0a48f19b2e18b68413a"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_051",
+      "model_transcript": "The crate flow alert started at 4:50 p.m. Pacific, but I don't want the status page turned into a broad outage note. We have one nine two dot zero dot two dot three two hammering port four five five four, and normal tenant traffic is still clearing through the other edge paths. Stage AWS WAF v2 update --ip --set double dash name blocklist double dash lock dash token WAF dash six five five two with the current lock token. Then wait for two graphs before posting anything to https:status.crateflow.example.com/instances/crateflow/2553. If the WAF update rejects the token, stop and ask the incident lead for a fresh console value instead of retrying blindly. If the block lands and resets, drop. Keep the public wording narrow. If the same address comes back through another listener, leave severity up and call it targeted abuse in the bridge notes.",
+      "metadata": {
+        "latency_ms": 4146.8,
+        "response_model": "Reson8/Rumble-2-Flash",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 4315,
+        "completion_tokens": 191,
+        "total_tokens": 4506,
+        "peak_vram_mb": 1850.5,
+        "doc_sha256": "4cd3694ddc865ead6bf2c0065fcd23d9cb2e669ff2a48c09bb4b1edbba74ba48"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_052",
+      "model_transcript": "You may find the following: The proxy overrided that may explain the false green health check in config slash edge slash proxy dash overrides dot TOML dash between proxy and overrides, the gateway should be 198.51.100.17.33, and the service probe should use all caps health check underscore port four port five eight zero seven four. Please read the variable from a running edge container before saving the file, because the last reload kept an older listener value in memory. If the runtime port and the file disagree, patch the deployment environment and leave the route review open. If they match, send me the pod name and the resolved port so I can clear the network ticket.",
+      "metadata": {
+        "latency_ms": 3018.6,
+        "response_model": "Reson8/Rumble-2-Flash",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3243,
+        "completion_tokens": 146,
+        "total_tokens": 3389,
+        "peak_vram_mb": 1850.5,
+        "doc_sha256": "468447e0197f6b221daae3391ab86f3f440155f507868808ba906bf7dbf82f7f"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_053",
+      "model_transcript": "You can see the following. The support for the support for the support for the support for the support for the support for the support for the support for the support.",
+      "metadata": {
+        "latency_ms": 887.4,
+        "response_model": "Reson8/Rumble-2-Flash",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3553,
+        "completion_tokens": 34,
+        "total_tokens": 3587,
+        "peak_vram_mb": 1850.5,
+        "doc_sha256": "16f0960038b81ce84cdb7a4c930c297a25c9019794e162342e19ba1886ebfcb0"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_054",
+      "model_transcript": "You are an exact, verbatim speech-to-text transcription system.",
+      "metadata": {
+        "latency_ms": 506.1,
+        "response_model": "Reson8/Rumble-2-Flash",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3679,
+        "completion_tokens": 14,
+        "total_tokens": 3693,
+        "peak_vram_mb": 1850.5,
+        "doc_sha256": "fabcf28c5c1d9180c1a274739b2aa77dd5511a504e42a2e605d65201d4907f02"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_055",
+      "model_transcript": "You can see the following.",
+      "metadata": {
+        "latency_ms": 315.2,
+        "response_model": "Reson8/Rumble-2-Flash",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3298,
+        "completion_tokens": 7,
+        "total_tokens": 3305,
+        "peak_vram_mb": 1850.5,
+        "doc_sha256": "d39131ddb0e1a4bf26d74867fea7dfdf7c63cf1b074a6b4b6a27068129fc4cf4"
+      }
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "audio_id": "contact_routing_013",
+  "domain": "contact_routing",
+  "scenario": "callback_instructions",
+  "workspace_title": "Callback Routing Directory",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 4,
+  "total_distractors": 60,
+  "word_count": 1672,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 957,
+    "completion_tokens": 3377,
+    "total_tokens": 4334,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "contact_routing_013",
+    "domain": "contact_routing",
+    "scenario": "callback_instructions",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "person_or_team_name",
+        "role": "requesting_organization_or_team",
+        "canonical": "Snowflake Support"
+      },
+      {
+        "target_index": 1,
+        "type": "phone_number",
+        "role": "callback_number",
+        "canonical": "503-555-0111"
+      },
+      {
+        "target_index": 2,
+        "type": "spelled_sequence",
+        "role": "requester_name_spelling",
+        "canonical": "G A L E N A R D E N"
+      },
+      {
+        "target_index": 3,
+        "type": "email_address",
+        "role": "callback_email",
+        "canonical": "ilan-mori@riverbend.example.com"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "Snowflake Support",
+      "distractors": [
+        "Glacier Billing",
+        "Snowcap Integrations",
+        "Riverbend Care",
+        "Northstar Escalations",
+        "Frostline Helpdesk",
+        "Alpine Account Services",
+        "Cascade Claims",
+        "Meridian Response Team",
+        "Bluebird Customer Care",
+        "Summit Partner Desk",
+        "Harbor Technical Support",
+        "Redwood Service Center",
+        "Nimbus Platform Ops",
+        "Silverline Dispatch",
+        "Evergreen Member Support"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "503-555-0111",
+      "distractors": [
+        "503-555-0184",
+        "503-555-0147",
+        "503-555-0198",
+        "503-555-0162",
+        "503-555-0129",
+        "503-555-0175",
+        "503-555-0106",
+        "503-555-0133",
+        "503-555-0158",
+        "503-555-0191",
+        "503-555-0124",
+        "503-555-0189",
+        "503-555-0102",
+        "503-555-0167",
+        "503-555-0141"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "G A L E N A R D E N",
+      "distractors": [
+        "M A R I N K E L L E R",
+        "T O B I A S R E N N",
+        "E L I S A V O R N",
+        "N O R A H V A L E",
+        "C A L E B R O W A N",
+        "I R I S M A R L O W",
+        "D A R I A S L O A N E",
+        "O W E N H A R T L E Y",
+        "L E N A P R Y C E",
+        "V I C T O R H A L E",
+        "A M E L I A R O S S",
+        "S I M O N B R A I R",
+        "K I R A N D E L L",
+        "J U N O M E R C E R",
+        "P E T R A L A N E"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "ilan-mori@riverbend.example.com",
+      "distractors": [
+        "maya-lin@riverbend.example.com",
+        "owen-hart@riverbend.example.com",
+        "support-desk@riverbend.example.com",
+        "nora-vale@riverbend.example.com",
+        "callback-queue@riverbend.example.com",
+        "galen-arden@riverbend.example.com",
+        "lena-pryce@riverbend.example.com",
+        "vendor-relay@riverbend.example.com",
+        "iris-marlow@riverbend.example.com",
+        "caleb-rowan@riverbend.example.com",
+        "escalation-mail@riverbend.example.com",
+        "petra-lane@riverbend.example.com",
+        "simon-brair@riverbend.example.com",
+        "daria-sloane@riverbend.example.com",
+        "tobias-renn@riverbend.example.com"
+      ]
+    }
+  ]
+}

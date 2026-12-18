@@ -1,0 +1,117 @@
+{
+  "audio_id": "finance_billing_002",
+  "domain": "finance_billing",
+  "scenario": "payment_dispute",
+  "workspace_title": "Billing Disputes Evidence Workspace",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 3,
+  "total_distractors": 45,
+  "word_count": 1288,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 915,
+    "completion_tokens": 2401,
+    "total_tokens": 3316,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "finance_billing_002",
+    "domain": "finance_billing",
+    "scenario": "payment_dispute",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "acronym_or_initialism",
+        "role": "card_network",
+        "canonical": "VISA"
+      },
+      {
+        "target_index": 1,
+        "type": "file_path",
+        "role": "receipt_file",
+        "canonical": "returns/RMA-2910/photo_2.jpg"
+      },
+      {
+        "target_index": 2,
+        "type": "spelled_sequence",
+        "role": "merchant_name_spelling",
+        "canonical": "J U L E S P R Y C E"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "VISA",
+      "distractors": [
+        "AMEX",
+        "DISCOVER",
+        "MASTERCARD",
+        "JCB",
+        "DINERS",
+        "UNIONPAY",
+        "ELO",
+        "RUPAY",
+        "INTERAC",
+        "MAESTRO",
+        "PAYPAL",
+        "APPLEPAY",
+        "GOOGLEPAY",
+        "ACH",
+        "SEPA"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "returns/RMA-2910/photo_2.jpg",
+      "distractors": [
+        "returns/RMA-2874/photo_1.jpg",
+        "returns/RMA-2881/photo_3.jpg",
+        "returns/RMA-2886/photo_2.jpg",
+        "returns/RMA-2892/label_scan.jpg",
+        "returns/RMA-2897/photo_4.jpg",
+        "returns/RMA-2901/receipt_front.jpg",
+        "returns/RMA-2904/photo_2.jpg",
+        "returns/RMA-2908/box_damage.jpg",
+        "returns/RMA-2913/photo_1.jpg",
+        "returns/RMA-2918/photo_5.jpg",
+        "returns/RMA-2920/receipt_back.jpg",
+        "returns/RMA-2926/photo_2.jpg",
+        "returns/RMA-2931/warehouse_intake.jpg",
+        "returns/RMA-2937/photo_3.jpg",
+        "returns/RMA-2942/label_scan.jpg"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "J U L E S P R Y C E",
+      "distractors": [
+        "A R D E N M A R K E T",
+        "B E L L A N O V A",
+        "C A R O L I N E V A L E",
+        "D E L T A R O W",
+        "E V E R L Y N C O",
+        "F I N C H H O U S E",
+        "G R A Y L I N E S T U D I O",
+        "H A R B O R M I L L",
+        "K I N D R E D L A N E",
+        "L U M A R I S",
+        "M A R L O W E D E N",
+        "N O R T H P I E R",
+        "O A K A N D I V Y",
+        "P E A R L S T O N E",
+        "R O W A N F I E L D"
+      ]
+    }
+  ]
+}

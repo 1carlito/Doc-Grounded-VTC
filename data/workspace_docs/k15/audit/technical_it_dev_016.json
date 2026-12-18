@@ -1,0 +1,144 @@
+{
+  "audio_id": "technical_it_dev_016",
+  "domain": "technical_it_dev",
+  "scenario": "incident_response",
+  "workspace_title": "FixLedger Incident Response Runbook",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 4,
+  "total_distractors": 60,
+  "word_count": 1248,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 949,
+    "completion_tokens": 2946,
+    "total_tokens": 3895,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "technical_it_dev_016",
+    "domain": "technical_it_dev",
+    "scenario": "incident_response",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "command",
+        "role": "mitigation_command",
+        "canonical": "kubectl cordon node-17"
+      },
+      {
+        "target_index": 1,
+        "type": "ip_address",
+        "role": "affected_ip",
+        "canonical": "172.20.84.104"
+      },
+      {
+        "target_index": 2,
+        "type": "port_number",
+        "role": "affected_port",
+        "canonical": "15555"
+      },
+      {
+        "target_index": 3,
+        "type": "url",
+        "role": "status_url",
+        "canonical": "https://status.fixledger.example.net/incidents/LEDGER-1663"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "kubectl cordon node-17",
+      "distractors": [
+        "kubectl cordon node-03",
+        "kubectl cordon node-08",
+        "kubectl cordon node-11",
+        "kubectl cordon node-14",
+        "kubectl cordon node-19",
+        "kubectl cordon node-21",
+        "kubectl cordon node-24",
+        "kubectl cordon node-27",
+        "kubectl cordon node-31",
+        "kubectl cordon node-34",
+        "kubectl cordon node-38",
+        "kubectl cordon node-42",
+        "kubectl cordon node-46",
+        "kubectl cordon node-51",
+        "kubectl cordon node-57"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "172.20.84.104",
+      "distractors": [
+        "172.20.84.91",
+        "172.20.84.96",
+        "172.20.84.99",
+        "172.20.84.101",
+        "172.20.84.107",
+        "172.20.84.112",
+        "172.20.84.118",
+        "172.20.84.123",
+        "172.20.84.129",
+        "172.20.84.136",
+        "172.20.84.141",
+        "172.20.84.148",
+        "172.20.84.153",
+        "172.20.84.159",
+        "172.20.84.166"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "15555",
+      "distractors": [
+        "15001",
+        "15006",
+        "15020",
+        "15110",
+        "15111",
+        "15220",
+        "15221",
+        "15330",
+        "15331",
+        "15440",
+        "15441",
+        "15550",
+        "15660",
+        "15661",
+        "15770"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "https://status.fixledger.example.net/incidents/LEDGER-1663",
+      "distractors": [
+        "https://status.fixledger.example.net/incidents/LEDGER-1588",
+        "https://status.fixledger.example.net/incidents/LEDGER-1594",
+        "https://status.fixledger.example.net/incidents/LEDGER-1601",
+        "https://status.fixledger.example.net/incidents/LEDGER-1607",
+        "https://status.fixledger.example.net/incidents/LEDGER-1612",
+        "https://status.fixledger.example.net/incidents/LEDGER-1620",
+        "https://status.fixledger.example.net/incidents/LEDGER-1627",
+        "https://status.fixledger.example.net/incidents/LEDGER-1634",
+        "https://status.fixledger.example.net/incidents/LEDGER-1641",
+        "https://status.fixledger.example.net/incidents/LEDGER-1648",
+        "https://status.fixledger.example.net/incidents/LEDGER-1652",
+        "https://status.fixledger.example.net/incidents/LEDGER-1657",
+        "https://status.fixledger.example.net/incidents/LEDGER-1669",
+        "https://status.fixledger.example.net/incidents/LEDGER-1674",
+        "https://status.fixledger.example.net/incidents/LEDGER-1681"
+      ]
+    }
+  ]
+}

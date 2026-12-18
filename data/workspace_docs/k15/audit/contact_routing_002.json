@@ -1,0 +1,117 @@
+{
+  "audio_id": "contact_routing_002",
+  "domain": "contact_routing",
+  "scenario": "support_escalation",
+  "workspace_title": "Contact Routing Escalation Desk",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 3,
+  "total_distractors": 45,
+  "word_count": 1193,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 911,
+    "completion_tokens": 2450,
+    "total_tokens": 3361,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "contact_routing_002",
+    "domain": "contact_routing",
+    "scenario": "support_escalation",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "spelled_sequence",
+        "role": "customer_name_spelling",
+        "canonical": "T A R A V O S S"
+      },
+      {
+        "target_index": 1,
+        "type": "phone_number",
+        "role": "callback_number",
+        "canonical": "415-555-0101"
+      },
+      {
+        "target_index": 2,
+        "type": "email_address",
+        "role": "primary_email",
+        "canonical": "tara.voss@besimple.ai"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "T A R A V O S S",
+      "distractors": [
+        "M A R A V O S S",
+        "T E R A V O S S",
+        "T A R A V A S S",
+        "T A R A V O Z S",
+        "T A R A B O S S",
+        "T A R A V O S E",
+        "T A R A V O S",
+        "T A R A V O S S E",
+        "S A R A V O S S",
+        "T A R A V O C S",
+        "T A R A V O S Z",
+        "T A R A V O S S A",
+        "T A R A V O X S",
+        "T A R A V O S T",
+        "T A R A V O S N"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "415-555-0101",
+      "distractors": [
+        "415-555-0100",
+        "415-555-0102",
+        "415-555-0103",
+        "415-555-0104",
+        "415-555-0105",
+        "415-555-0111",
+        "415-555-0121",
+        "415-555-1101",
+        "415-555-1010",
+        "415-555-0110",
+        "415-555-0191",
+        "415-555-0109",
+        "415-555-0181",
+        "415-555-2101",
+        "415-555-0011"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "tara.voss@besimple.ai",
+      "distractors": [
+        "tara.vos@besimple.ai",
+        "tara.voss@besimples.ai",
+        "tara.voss@besimple.io",
+        "tara.voss@besimple.co",
+        "tara.voss@besimple.com",
+        "t.voss@besimple.ai",
+        "taravoss@besimple.ai",
+        "tara_voss@besimple.ai",
+        "tara-voss@besimple.ai",
+        "tara.voss+support@besimple.ai",
+        "tara.voss+escalation@besimple.ai",
+        "tara.voss@be-simple.ai",
+        "tara.voss@besimpleai.com",
+        "tara.voss@besimple.app",
+        "tara.voss@besimple.dev"
+      ]
+    }
+  ]
+}

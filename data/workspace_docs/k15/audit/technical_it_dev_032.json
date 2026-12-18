@@ -1,0 +1,144 @@
+{
+  "audio_id": "technical_it_dev_032",
+  "domain": "technical_it_dev",
+  "scenario": "developer_support",
+  "workspace_title": "Billing Ledger Developer Support Notes",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 4,
+  "total_distractors": 60,
+  "word_count": 1011,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 952,
+    "completion_tokens": 2635,
+    "total_tokens": 3587,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "technical_it_dev_032",
+    "domain": "technical_it_dev",
+    "scenario": "developer_support",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "command",
+        "role": "test_command",
+        "canonical": "pnpm vitest run src/billing/ledger.test.ts --coverage"
+      },
+      {
+        "target_index": 1,
+        "type": "cli_flag",
+        "role": "test_filter_flag",
+        "canonical": "--testNamePattern"
+      },
+      {
+        "target_index": 2,
+        "type": "file_path",
+        "role": "test_file",
+        "canonical": "src/billing/__tests__/invoice-ledger.test.ts"
+      },
+      {
+        "target_index": 3,
+        "type": "code_symbol",
+        "role": "failing_symbol",
+        "canonical": "reconcileLedgerEntry"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "pnpm vitest run src/billing/ledger.test.ts --coverage",
+      "distractors": [
+        "pnpm vitest run src/billing/invoice.test.ts --coverage",
+        "pnpm vitest run src/billing/payment.test.ts --coverage",
+        "pnpm vitest run src/billing/credits.test.ts --coverage",
+        "pnpm vitest run src/billing/tax.test.ts --coverage",
+        "pnpm vitest run src/billing/settlement.test.ts --coverage",
+        "pnpm vitest run src/billing/reconciliation.test.ts --coverage",
+        "pnpm vitest run src/billing/ledger-posting.test.ts --coverage",
+        "pnpm vitest run src/billing/ledger-export.test.ts --coverage",
+        "pnpm vitest run src/billing/refund.test.ts --coverage",
+        "pnpm vitest run src/billing/chargeback.test.ts --coverage",
+        "pnpm vitest run src/billing/subscription.test.ts --coverage",
+        "pnpm vitest run src/billing/proration.test.ts --coverage",
+        "pnpm vitest run src/billing/balance.test.ts --coverage",
+        "pnpm vitest run src/billing/aging.test.ts --coverage",
+        "pnpm vitest run src/billing/writeoff.test.ts --coverage"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "--testNamePattern",
+      "distractors": [
+        "--run",
+        "--watch",
+        "--coverage",
+        "--reporter",
+        "--include",
+        "--exclude",
+        "--environment",
+        "--threads",
+        "--pool",
+        "--isolate",
+        "--bail",
+        "--retry",
+        "--update",
+        "--passWithNoTests",
+        "--changed"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "src/billing/__tests__/invoice-ledger.test.ts",
+      "distractors": [
+        "src/billing/__tests__/invoice-posting.test.ts",
+        "src/billing/__tests__/invoice-payment.test.ts",
+        "src/billing/__tests__/invoice-refund.test.ts",
+        "src/billing/__tests__/invoice-credit.test.ts",
+        "src/billing/__tests__/invoice-tax.test.ts",
+        "src/billing/__tests__/invoice-aging.test.ts",
+        "src/billing/__tests__/invoice-balance.test.ts",
+        "src/billing/__tests__/invoice-settlement.test.ts",
+        "src/billing/__tests__/invoice-proration.test.ts",
+        "src/billing/__tests__/invoice-writeoff.test.ts",
+        "src/billing/__tests__/invoice-chargeback.test.ts",
+        "src/billing/__tests__/invoice-discount.test.ts",
+        "src/billing/__tests__/invoice-currency.test.ts",
+        "src/billing/__tests__/invoice-adjustment.test.ts",
+        "src/billing/__tests__/invoice-export.test.ts"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "reconcileLedgerEntry",
+      "distractors": [
+        "buildLedgerEntry",
+        "validateLedgerEntry",
+        "reconcileLedgerBatch",
+        "normalizeLedgerAmount",
+        "applyLedgerAdjustment",
+        "reverseLedgerEntry",
+        "postLedgerEntry",
+        "hydrateLedgerEntry",
+        "serializeLedgerEntry",
+        "compareLedgerEntries",
+        "mergeLedgerEntries",
+        "splitLedgerEntry",
+        "archiveLedgerEntry",
+        "restoreLedgerEntry",
+        "summarizeLedgerEntry"
+      ]
+    }
+  ]
+}

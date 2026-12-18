@@ -1,0 +1,144 @@
+{
+  "audio_id": "contact_routing_020",
+  "domain": "contact_routing",
+  "scenario": "support_escalation",
+  "workspace_title": "Contact Routing Escalation Directory",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 4,
+  "total_distractors": 60,
+  "word_count": 1401,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 964,
+    "completion_tokens": 3279,
+    "total_tokens": 4243,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "contact_routing_020",
+    "domain": "contact_routing",
+    "scenario": "support_escalation",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "spelled_sequence",
+        "role": "customer_name_spelling",
+        "canonical": "R E V A H O L T"
+      },
+      {
+        "target_index": 1,
+        "type": "postal_address",
+        "role": "service_address",
+        "canonical": "2930 Kestrel Avenue, Suite 118, Savannah, GA 31405"
+      },
+      {
+        "target_index": 2,
+        "type": "email_address",
+        "role": "primary_email",
+        "canonical": "rafiq.nair@contact-routing.example.org"
+      },
+      {
+        "target_index": 3,
+        "type": "phone_number",
+        "role": "callback_number",
+        "canonical": "337-555-0118"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "R E V A H O L T",
+      "distractors": [
+        "M A R A V E L L I N",
+        "T H E O B R A N T",
+        "L I N A C O R B E T T",
+        "O M A R K L I N E",
+        "N I A S U T T E R",
+        "C A L E B R U S K",
+        "P R I Y A D A L E N",
+        "J O N A S V A L E",
+        "E L I S E M O R I N",
+        "V I C T O R H A L E",
+        "S O R E N P I K E",
+        "A M I R A K N O X",
+        "N O L A N G R E E R",
+        "T E S S A R O W A N",
+        "I M A N I F R O S T"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "2930 Kestrel Avenue, Suite 118, Savannah, GA 31405",
+      "distractors": [
+        "1842 Willow Bend Road, Suite 204, Savannah, GA 31406",
+        "417 Harbor Point Drive, Unit 12, Savannah, GA 31401",
+        "905 Magnolia Trace, Suite 300, Savannah, GA 31419",
+        "1267 Osprey Lane, Building B, Savannah, GA 31410",
+        "3388 Marsh View Court, Suite 22, Savannah, GA 31404",
+        "7420 Rivergate Parkway, Suite 410, Savannah, GA 31408",
+        "519 East Bay Street, Floor 2, Savannah, GA 31401",
+        "2601 Cypress Hollow Road, Suite 105, Savannah, GA 31407",
+        "6110 White Bluff Road, Suite 9, Savannah, GA 31405",
+        "1489 Pelican Crossing, Unit 6, Savannah, GA 31411",
+        "3722 Cottonwood Avenue, Suite 118, Savannah, GA 31405",
+        "8300 Abercorn Street, Suite 515, Savannah, GA 31406",
+        "2140 Skidaway Road, Suite 7, Savannah, GA 31404",
+        "9901 Largo Drive, Building C, Savannah, GA 31419",
+        "4550 Waters Avenue, Suite 230, Savannah, GA 31404"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "rafiq.nair@contact-routing.example.org",
+      "distractors": [
+        "maya.chen@contact-routing.example.org",
+        "devon.price@contact-routing.example.org",
+        "lena.ortiz@contact-routing.example.org",
+        "simon.keller@contact-routing.example.org",
+        "priya.malik@contact-routing.example.org",
+        "noah.bennett@contact-routing.example.org",
+        "elise.morgan@contact-routing.example.org",
+        "carla.reyes@contact-routing.example.org",
+        "omar.haddad@contact-routing.example.org",
+        "nina.patel@contact-routing.example.org",
+        "victor.shaw@contact-routing.example.org",
+        "amira.frost@contact-routing.example.org",
+        "jonas.lee@contact-routing.example.org",
+        "tessa.rowan@contact-routing.example.org",
+        "caleb.rusk@contact-routing.example.org"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "337-555-0118",
+      "distractors": [
+        "337-555-0102",
+        "337-555-0107",
+        "337-555-0111",
+        "337-555-0124",
+        "337-555-0130",
+        "337-555-0136",
+        "337-555-0142",
+        "337-555-0149",
+        "337-555-0155",
+        "337-555-0161",
+        "337-555-0168",
+        "337-555-0174",
+        "337-555-0180",
+        "337-555-0187",
+        "337-555-0193"
+      ]
+    }
+  ]
+}

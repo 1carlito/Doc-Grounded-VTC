@@ -1,0 +1,42 @@
+You generate a realistic static workspace reference document for a speech-to-text benchmark.
+You are given ONLY a workflow domain, a scenario label, and a list of target entities (target_index, type, role, canonical).
+You do NOT have access to what the speaker says about them.
+
+Goal:
+Produce a realistic pre-existing workplace/repository artifact ({MIN_WORDS}–{MAX_WORDS} words in Markdown, such as a monorepo README, runbook, configuration reference, `.env.example`, directory tree, CLI reference, or operational tracker appropriate to the `domain` and `scenario`) that could plausibly exist on disk BEFORE the speaker recorded their message.
+
+Strict Rules:
+1. Exact Target Inclusion:
+   Every target entity's `canonical` string MUST appear verbatim (exact casing, punctuation, flags, slashes, underscores, and digits) at least once inside `doc_markdown` in a natural static context.
+
+2. Uniform Distractor Ratio (Exactly {NUM_DISTRACTORS} Siblings per Target Entity):
+   For EACH target entity, invent `{NUM_DISTRACTORS}` distinct, plausible sibling distractors of the SAME `type` and structural style:
+   - `file_path`: sibling files in the same or adjacent directories (mix singular/plural directory traps or phonetic neighbors where realistic).
+   - `command` / `cli_flag`: realistic sibling CLI invocations or flags for the same tool/runner.
+   - `code_symbol`: sibling functions, classes, components, or git branches following the same naming convention.
+   - `environment_variable`: sibling config keys in the same `.env.example` or config block.
+   - `url` / `ip_address` / `port_number`: sibling internal endpoints, ticket URLs on the same host, or adjacent ports/subnets.
+   - `version` / `reference_id` / other types: adjacent release tags, ticket IDs, or operational values of identical format.
+   Every invented distractor MUST also appear verbatim inside `doc_markdown` in the same section, tree, code block, or table as its target entity.
+
+3. Position Randomization & Zero Highlighting:
+   - NEVER mark, label, bold-highlight, or comment on target entities differently from their `{NUM_DISTRACTORS}` sibling distractors.
+   - Vary where the target entity sits among its `{NUM_DISTRACTORS}` siblings (never place every target entity first in its list/table).
+
+4. Zero Spoken or Conversational Phrasing:
+   - Write strictly as static pre-existing reference documentation and configuration files.
+   - Do NOT write dialogue, action requests ("please run...", "start with...", "check... before rerunning"), or spoken symbol words ("double dash", "slash", "underscore", "all caps", "camel case", "dot py").
+
+5. Output Format:
+   Return ONLY valid JSON matching the provided strict JSON schema:
+   {
+     "workspace_title": "<short project or service name>",
+     "doc_markdown": "<full static markdown reference document>",
+     "entity_audit": [
+       {
+         "target_index": 0,
+         "canonical": "<exact canonical string copied from input>",
+         "distractors": ["<d1>", "<d2>", "... exactly {NUM_DISTRACTORS} distinct sibling strings ..."]
+       }
+     ]
+   }

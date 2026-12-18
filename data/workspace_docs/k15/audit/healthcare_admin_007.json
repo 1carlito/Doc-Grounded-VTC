@@ -1,0 +1,144 @@
+{
+  "audio_id": "healthcare_admin_007",
+  "domain": "healthcare_admin",
+  "scenario": "appointment_scheduling",
+  "workspace_title": "CareDesk Scheduling Reference",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 4,
+  "total_distractors": 60,
+  "word_count": 1382,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 939,
+    "completion_tokens": 2467,
+    "total_tokens": 3406,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "healthcare_admin_007",
+    "domain": "healthcare_admin",
+    "scenario": "appointment_scheduling",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "spelled_sequence",
+        "role": "patient_name_spelling",
+        "canonical": "P I A R O O K"
+      },
+      {
+        "target_index": 1,
+        "type": "measurement",
+        "role": "visit_duration",
+        "canonical": "30 minutes"
+      },
+      {
+        "target_index": 2,
+        "type": "person_or_team_name",
+        "role": "clinic_team",
+        "canonical": "payment support"
+      },
+      {
+        "target_index": 3,
+        "type": "time",
+        "role": "appointment_time",
+        "canonical": "8:45 AM ET"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "P I A R O O K",
+      "distractors": [
+        "M A R I N E Z",
+        "K A L D E R A",
+        "S O R E N T I",
+        "L E V A N T E",
+        "D A R O V I N",
+        "N O R E L L A",
+        "T A M B E R I",
+        "R I V A L O N",
+        "C A S T E L O",
+        "B E L M O R A",
+        "V A R E N T I",
+        "H A L O R E N",
+        "J A N E V I C",
+        "O R T E G A N",
+        "F E R A L D O"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "30 minutes",
+      "distractors": [
+        "10 minutes",
+        "15 minutes",
+        "20 minutes",
+        "25 minutes",
+        "35 minutes",
+        "40 minutes",
+        "45 minutes",
+        "50 minutes",
+        "55 minutes",
+        "60 minutes",
+        "75 minutes",
+        "90 minutes",
+        "105 minutes",
+        "120 minutes",
+        "150 minutes"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "payment support",
+      "distractors": [
+        "referral intake",
+        "prior authorization",
+        "insurance verification",
+        "medical records",
+        "patient access",
+        "care coordination",
+        "nurse triage",
+        "provider relations",
+        "imaging coordination",
+        "lab scheduling",
+        "transportation desk",
+        "interpreter services",
+        "portal assistance",
+        "benefits counseling",
+        "discharge followup"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "8:45 AM ET",
+      "distractors": [
+        "7:30 AM ET",
+        "7:45 AM ET",
+        "8:00 AM ET",
+        "8:15 AM ET",
+        "8:30 AM ET",
+        "9:00 AM ET",
+        "9:15 AM ET",
+        "9:30 AM ET",
+        "9:45 AM ET",
+        "10:00 AM ET",
+        "10:15 AM ET",
+        "10:30 AM ET",
+        "10:45 AM ET",
+        "11:00 AM ET",
+        "11:15 AM ET"
+      ]
+    }
+  ]
+}

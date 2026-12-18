@@ -1,0 +1,144 @@
+{
+  "audio_id": "technical_it_dev_026",
+  "domain": "technical_it_dev",
+  "scenario": "account_setup",
+  "workspace_title": "Pinevector Account Provisioning",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 4,
+  "total_distractors": 60,
+  "word_count": 1077,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 952,
+    "completion_tokens": 3168,
+    "total_tokens": 4120,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "technical_it_dev_026",
+    "domain": "technical_it_dev",
+    "scenario": "account_setup",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "email_address",
+        "role": "user_email",
+        "canonical": "dima-yost@patchbay.example.net"
+      },
+      {
+        "target_index": 1,
+        "type": "environment_variable",
+        "role": "account_env_var",
+        "canonical": "SCIM_INVITE_MODE"
+      },
+      {
+        "target_index": 2,
+        "type": "url",
+        "role": "admin_url",
+        "canonical": "https://admin.pinevector.besimple.com/orgs/riverbend/users"
+      },
+      {
+        "target_index": 3,
+        "type": "cli_flag",
+        "role": "provision_flag",
+        "canonical": "--invite-only"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "dima-yost@patchbay.example.net",
+      "distractors": [
+        "mara-lin@patchbay.example.net",
+        "noel-park@patchbay.example.net",
+        "soren-kai@patchbay.example.net",
+        "ivana-reed@patchbay.example.net",
+        "teo-malik@patchbay.example.net",
+        "lena-cho@patchbay.example.net",
+        "omar-voss@patchbay.example.net",
+        "nina-bell@patchbay.example.net",
+        "pavel-ross@patchbay.example.net",
+        "rhea-stone@patchbay.example.net",
+        "cato-wynn@patchbay.example.net",
+        "mina-hale@patchbay.example.net",
+        "eli-frost@patchbay.example.net",
+        "talia-moss@patchbay.example.net",
+        "jules-arden@patchbay.example.net"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "SCIM_INVITE_MODE",
+      "distractors": [
+        "ACCOUNT_SETUP_REGION",
+        "ACCOUNT_SETUP_PROFILE",
+        "SCIM_DIRECTORY_ID",
+        "SCIM_TENANT_SLUG",
+        "SCIM_SYNC_WINDOW",
+        "SCIM_RETRY_LIMIT",
+        "SCIM_BATCH_SIZE",
+        "SCIM_AUDIT_STREAM",
+        "SCIM_DEFAULT_ROLE",
+        "SCIM_GROUP_FILTER",
+        "SCIM_EMAIL_DOMAIN",
+        "SCIM_DEPROVISION_MODE",
+        "SCIM_WEBHOOK_SECRET",
+        "SCIM_ADMIN_CONTACT",
+        "SCIM_PROVISION_TIMEOUT"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "https://admin.pinevector.besimple.com/orgs/riverbend/users",
+      "distractors": [
+        "https://admin.pinevector.besimple.com/orgs/riverbend/overview",
+        "https://admin.pinevector.besimple.com/orgs/riverbend/settings",
+        "https://admin.pinevector.besimple.com/orgs/riverbend/groups",
+        "https://admin.pinevector.besimple.com/orgs/riverbend/invitations",
+        "https://admin.pinevector.besimple.com/orgs/riverbend/scim",
+        "https://admin.pinevector.besimple.com/orgs/riverbend/audit",
+        "https://admin.pinevector.besimple.com/orgs/riverbend/billing",
+        "https://admin.pinevector.besimple.com/orgs/riverbend/domains",
+        "https://admin.pinevector.besimple.com/orgs/riverbend/roles",
+        "https://admin.pinevector.besimple.com/orgs/riverbend/security",
+        "https://admin.pinevector.besimple.com/orgs/riverbend/webhooks",
+        "https://admin.pinevector.besimple.com/orgs/riverbend/api-keys",
+        "https://admin.pinevector.besimple.com/orgs/riverbend/imports",
+        "https://admin.pinevector.besimple.com/orgs/riverbend/support",
+        "https://admin.pinevector.besimple.com/orgs/riverbend/exports"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "--invite-only",
+      "distractors": [
+        "--dry-run",
+        "--apply",
+        "--sync-scim",
+        "--skip-email",
+        "--force-domain",
+        "--allow-external",
+        "--role-map",
+        "--no-role-map",
+        "--audit-log",
+        "--quiet",
+        "--verbose",
+        "--resume",
+        "--reset-checkpoint",
+        "--notify-admins",
+        "--suspend-missing"
+      ]
+    }
+  ]
+}

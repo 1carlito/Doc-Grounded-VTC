@@ -1,0 +1,44 @@
+system_id,base_model,condition,clips,tsr_pct,delta_tsr_pct,ctem_pct,delta_ctem_pct,wer_pct,dhr_pct,distractors_hallucinated,median_latency_s
+oruk_fourier_2b__k15_doc,oruk_fourier_2b,k15_doc,55,56.36,+12.72,87.31,+5.00,7.76,0.0,0/3900,11.25
+musci_asr_qwen__k15_doc,musci_asr_qwen,k15_doc,55,52.73,+7.28,85.38,+3.84,6.67,0.026,1/3900,6.68
+orukqwen_asr_1_7b__k15_doc,orukqwen_asr_1_7b,k15_doc,55,50.91,+10.91,83.46,+5.00,6.06,0.103,4/3900,6.85
+qwen3_asr_1_7b__k15_doc,qwen3_asr_1_7b,k15_doc,55,47.27,+10.91,83.08,+7.31,5.22,0.179,7/3900,6.88
+musci_asr_qwen__no_doc,musci_asr_qwen,no_doc,55,45.45,,81.54,,8.43,0.0,0/3900,6.32
+oruk_fourier_2b__no_doc,oruk_fourier_2b,no_doc,55,43.64,,82.31,,8.55,0.0,0/3900,8.49
+voxtral_mini_3b__k15_doc,voxtral_mini_3b,k15_doc,55,43.64,+9.09,81.15,+5.77,7.79,0.026,1/3900,8.91
+openai_gpt_transcribe (VCB frozen baseline),openai_gpt_transcribe,vcb_raw_baseline,55,41.82,,81.92,,7.03,0.0,0/3900,
+oruk_fourier_2b__tier1_doc,oruk_fourier_2b,tier1_doc,55,41.82,,81.92,,8.84,0.0,0/3900,11.23
+deepgram_nova3 (VCB frozen baseline),deepgram_nova3,vcb_raw_baseline,55,41.82,,76.54,,9.9,0.0,0/3900,
+musci_asr_qwen__tier1_doc,musci_asr_qwen,tier1_doc,55,40.0,,80.0,,8.33,0.0,0/3900,6.8
+orukqwen_asr_1_7b__tier1_doc,orukqwen_asr_1_7b,tier1_doc,55,40.0,,78.46,,7.21,0.0,0/3900,6.88
+orukqwen_asr_1_7b__no_doc,orukqwen_asr_1_7b,no_doc,55,40.0,,78.46,,7.41,0.0,0/3900,6.6
+qwen3_asr_1_7b__tier1_doc,qwen3_asr_1_7b,tier1_doc,55,38.18,,78.08,,6.44,0.0,0/3900,7.25
+voxtral_mini_3b__tier1_doc,voxtral_mini_3b,tier1_doc,55,36.36,,76.54,,10.36,0.0,0/3900,8.62
+qwen3_asr_1_7b__no_doc,qwen3_asr_1_7b,no_doc,55,36.36,,75.77,,6.19,0.0,0/3900,6.63
+voxtral_mini_3b__no_doc,voxtral_mini_3b,no_doc,55,34.55,,75.38,,8.57,0.0,0/3900,6.9
+qwen3_asr_0_6b__k15_doc,qwen3_asr_0_6b,k15_doc,55,34.55,+16.37,68.85,+5.77,7.28,0.744,29/3900,6.19
+whisper_large_v3 (VCB frozen baseline),whisper_large_v3,vcb_raw_baseline,55,27.27,,74.62,,6.93,0.0,0/3900,
+assemblyai_universal_3_5_pro (VCB frozen baseline),assemblyai_universal_3_5_pro,vcb_raw_baseline,55,27.27,,72.69,,3.78,0.026,1/3900,
+mistral_voxtral_mini_transcribe_2 (VCB frozen baseline),mistral_voxtral_mini_transcribe_2,vcb_raw_baseline,55,27.27,,72.69,,6.25,0.0,0/3900,
+qwen3_asr_0_6b__tier1_doc,qwen3_asr_0_6b,tier1_doc,55,27.27,,66.15,,6.9,0.0,0/3900,6.28
+modal_nvidia_parakeet_tdt_0_6b_v3 (VCB frozen baseline),modal_nvidia_parakeet_tdt_0_6b_v3,vcb_raw_baseline,55,18.18,,64.62,,10.05,0.0,0/3900,
+qwen3_asr_0_6b__no_doc,qwen3_asr_0_6b,no_doc,55,18.18,,63.08,,7.05,0.026,1/3900,6.09
+granite_speech_4_1_2b__no_doc,granite_speech_4_1_2b,no_doc,55,16.36,,66.15,,10.14,0.0,0/3900,7.02
+granite_4_0_1b_speech__no_doc,granite_4_0_1b_speech,no_doc,55,16.36,,63.85,,14.31,0.0,0/3900,9.25
+granite_speech_5_0_2b__no_doc,granite_speech_5_0_2b,no_doc,55,14.55,,61.92,,9.75,0.0,0/3900,7.44
+rumble_2_flash__no_doc,rumble_2_flash,no_doc,55,14.55,,44.62,,37.59,0.0,0/3900,3.15
+moss_transcribe_diarize__tier1_doc,moss_transcribe_diarize,tier1_doc,55,12.73,,60.77,,39.69,0.0,0/3900,11.58
+moss_transcribe_diarize__no_doc,moss_transcribe_diarize,no_doc,55,10.91,,58.08,,36.87,0.026,1/3900,10.87
+moss_transcribe_diarize__k15_doc,moss_transcribe_diarize,k15_doc,55,10.91,+0.00,31.15,-26.93,71.69,0.077,3/3900,11.9
+ark_asr_0_6b__no_doc,ark_asr_0_6b,no_doc,55,9.09,,33.46,,38.83,0.026,1/3900,3.8
+ark_asr_0_6b__k15_doc,ark_asr_0_6b,k15_doc,55,5.45,-3.64,22.31,-11.15,49.28,0.0,0/3900,3.28
+ark_asr_0_6b__tier1_doc,ark_asr_0_6b,tier1_doc,55,5.45,,18.46,,54.56,0.0,0/3900,3.13
+rumble_2_flash__k15_doc,rumble_2_flash,k15_doc,55,5.45,-9.10,12.31,-32.31,66.36,0.026,1/3900,0.56
+granite_speech_5_0_2b__k15_doc,granite_speech_5_0_2b,k15_doc,55,3.64,-10.91,31.54,-30.38,88.31,3.205,125/3900,5.98
+granite_speech_5_0_2b__tier1_doc,granite_speech_5_0_2b,tier1_doc,55,3.64,,30.0,,63.81,0.0,0/3900,6.91
+rumble_2_flash__tier1_doc,rumble_2_flash,tier1_doc,55,1.82,,3.08,,76.44,0.0,0/3900,0.52
+fun_asr_nano__no_doc,fun_asr_nano,no_doc,55,0.0,,0.38,,83.84,0.0,0/3900,0.74
+granite_speech_4_1_2b__tier1_doc,granite_speech_4_1_2b,tier1_doc,55,0.0,,0.38,,88.54,0.0,0/3900,1.71
+granite_4_0_1b_speech__tier1_doc,granite_4_0_1b_speech,tier1_doc,55,0.0,,0.0,,80.37,0.0,0/3900,3.81
+fun_asr_nano__k15_doc,fun_asr_nano,k15_doc,55,0.0,+0.00,0.0,-0.38,80.53,0.0,0/3900,1.59
+fun_asr_nano__tier1_doc,fun_asr_nano,tier1_doc,55,0.0,,0.0,,80.56,0.0,0/3900,1.6

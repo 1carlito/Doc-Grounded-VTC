@@ -1,0 +1,198 @@
+{
+  "audio_id": "technical_it_dev_005",
+  "domain": "technical_it_dev",
+  "scenario": "account_setup",
+  "workspace_title": "PartsCrate Access Onboarding",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 6,
+  "total_distractors": 90,
+  "word_count": 1048,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 1026,
+    "completion_tokens": 2819,
+    "total_tokens": 3845,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "technical_it_dev_005",
+    "domain": "technical_it_dev",
+    "scenario": "account_setup",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "email_address",
+        "role": "user_email",
+        "canonical": "lio.quill@access-mail.example.org"
+      },
+      {
+        "target_index": 1,
+        "type": "environment_variable",
+        "role": "account_env_var",
+        "canonical": "ACCOUNT_REGION"
+      },
+      {
+        "target_index": 2,
+        "type": "url",
+        "role": "admin_url",
+        "canonical": "https://admin.partscrate.besimple.ai/users/invite/batch-7"
+      },
+      {
+        "target_index": 3,
+        "type": "cli_flag",
+        "role": "provision_flag",
+        "canonical": "--role"
+      },
+      {
+        "target_index": 4,
+        "type": "acronym_or_initialism",
+        "role": "identity_provider",
+        "canonical": "OIDC"
+      },
+      {
+        "target_index": 5,
+        "type": "domain_term",
+        "role": "identity_workflow",
+        "canonical": "automated account provisioning"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "lio.quill@access-mail.example.org",
+      "distractors": [
+        "mara.venn@access-mail.example.org",
+        "theo.brisk@access-mail.example.org",
+        "ilya.rowan@access-mail.example.org",
+        "niko.vale@access-mail.example.org",
+        "sera.finch@access-mail.example.org",
+        "juno.pike@access-mail.example.org",
+        "remy.holt@access-mail.example.org",
+        "cora.slate@access-mail.example.org",
+        "ezra.bloom@access-mail.example.org",
+        "tavi.reed@access-mail.example.org",
+        "mina.cross@access-mail.example.org",
+        "orin.lake@access-mail.example.org",
+        "petra.moss@access-mail.example.org",
+        "kian.frost@access-mail.example.org",
+        "leda.stone@access-mail.example.org"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "ACCOUNT_REGION",
+      "distractors": [
+        "ACCOUNT_TENANT",
+        "ACCOUNT_STAGE",
+        "ACCOUNT_LOCALE",
+        "ACCOUNT_TIMEZONE",
+        "ACCOUNT_OWNER_GROUP",
+        "ACCOUNT_DEFAULT_ROLE",
+        "ACCOUNT_INVITE_BATCH",
+        "ACCOUNT_AUDIT_STREAM",
+        "ACCOUNT_RETRY_LIMIT",
+        "ACCOUNT_TIMEOUT_SECONDS",
+        "ACCOUNT_NOTIFY_CHANNEL",
+        "ACCOUNT_IDP_PROFILE",
+        "ACCOUNT_SESSION_TTL",
+        "ACCOUNT_POLICY_SET",
+        "ACCOUNT_DRY_RUN"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "https://admin.partscrate.besimple.ai/users/invite/batch-7",
+      "distractors": [
+        "https://admin.partscrate.besimple.ai/users/invite/batch-1",
+        "https://admin.partscrate.besimple.ai/users/invite/batch-2",
+        "https://admin.partscrate.besimple.ai/users/invite/batch-3",
+        "https://admin.partscrate.besimple.ai/users/invite/batch-4",
+        "https://admin.partscrate.besimple.ai/users/invite/batch-5",
+        "https://admin.partscrate.besimple.ai/users/invite/batch-6",
+        "https://admin.partscrate.besimple.ai/users/invite/batch-8",
+        "https://admin.partscrate.besimple.ai/users/invite/batch-9",
+        "https://admin.partscrate.besimple.ai/users/invite/batch-10",
+        "https://admin.partscrate.besimple.ai/users/invite/batch-11",
+        "https://admin.partscrate.besimple.ai/users/invite/batch-12",
+        "https://admin.partscrate.besimple.ai/users/invite/batch-13",
+        "https://admin.partscrate.besimple.ai/users/invite/batch-14",
+        "https://admin.partscrate.besimple.ai/users/invite/batch-15",
+        "https://admin.partscrate.besimple.ai/users/invite/batch-16"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "--role",
+      "distractors": [
+        "--tenant",
+        "--email",
+        "--display-name",
+        "--region",
+        "--locale",
+        "--timezone",
+        "--batch",
+        "--idp",
+        "--group",
+        "--policy",
+        "--notify",
+        "--dry-run",
+        "--force",
+        "--audit",
+        "--expires-in"
+      ]
+    },
+    {
+      "target_index": 4,
+      "canonical": "OIDC",
+      "distractors": [
+        "SAML",
+        "LDAP",
+        "SCIM",
+        "MFA",
+        "SSO",
+        "JWT",
+        "JIT",
+        "RBAC",
+        "ABAC",
+        "IdP",
+        "SP",
+        "PKCE",
+        "TOTP",
+        "FIDO2",
+        "WebAuthn"
+      ]
+    },
+    {
+      "target_index": 5,
+      "canonical": "automated account provisioning",
+      "distractors": [
+        "manual account creation",
+        "bulk invite staging",
+        "just-in-time activation",
+        "delegated access approval",
+        "suspended account recovery",
+        "expired invite renewal",
+        "role mapping reconciliation",
+        "tenant bootstrap enrollment",
+        "service account registration",
+        "contractor access sunset",
+        "privileged access elevation",
+        "dormant account review",
+        "cross-tenant access linking",
+        "emergency access breakglass",
+        "audit-only identity import"
+      ]
+    }
+  ]
+}

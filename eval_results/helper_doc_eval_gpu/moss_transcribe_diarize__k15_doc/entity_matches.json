@@ -1,0 +1,3127 @@
+{
+  "schema_version": 1,
+  "run_metadata": {
+    "schema_version": 1,
+    "model_id": "moss_transcribe_diarize__k15_doc",
+    "base_model_id": "moss_transcribe_diarize",
+    "provider": "huggingface_local_gpu",
+    "model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+    "leaderboard_rank": 40,
+    "condition": "k15_doc",
+    "system_prompt": "/home/ubuntu/asr-bench/prompts/transcribe_v2_shared.txt",
+    "prompt_sha256": "e23a271e3a7c4c62724eae4e485e78ab3cbc3a6de4f51ee29d2dc9e4863a9c02",
+    "context_doc": null,
+    "context_doc_sha256": null,
+    "docs_root": "/home/ubuntu/asr-bench/data/workspace_docs/k15",
+    "dtype": "float16",
+    "input_mode": "processor.apply_chat_template",
+    "doc_token_delta_clip1": 2420,
+    "max_new_tokens": 448,
+    "evaluation_date": "2026-12-15",
+    "entity_verifier": {
+      "id": "openai_gpt_5_5_v1",
+      "provider": "openai",
+      "model": "gpt-5.5",
+      "endpoint_or_api": "https://api.openai.com/v1/chat/completions",
+      "config_digest": "9481230dd3d865a39d85081a446b7cc04847e65106de30f58f55c8ea73ad8cce",
+      "cache_mode": "live-fill"
+    }
+  },
+  "aggregate": {
+    "datapoint_count": 55,
+    "task_success_count": 6,
+    "task_success_rate": 0.10909090909090909,
+    "entity_count": 260,
+    "present_entity_count": 81,
+    "entity_capture_rate": 0.31153846153846154,
+    "by_type": {
+      "email_address": {
+        "total": 8,
+        "present": 0,
+        "rate": 0.0
+      },
+      "url": {
+        "total": 28,
+        "present": 2,
+        "rate": 0.07142857142857142
+      },
+      "ip_address": {
+        "total": 17,
+        "present": 10,
+        "rate": 0.5882352941176471
+      },
+      "port_number": {
+        "total": 19,
+        "present": 12,
+        "rate": 0.631578947368421
+      },
+      "command": {
+        "total": 39,
+        "present": 10,
+        "rate": 0.2564102564102564
+      },
+      "cli_flag": {
+        "total": 40,
+        "present": 11,
+        "rate": 0.275
+      },
+      "file_path": {
+        "total": 27,
+        "present": 3,
+        "rate": 0.1111111111111111
+      },
+      "environment_variable": {
+        "total": 30,
+        "present": 8,
+        "rate": 0.26666666666666666
+      },
+      "code_symbol": {
+        "total": 12,
+        "present": 4,
+        "rate": 0.3333333333333333
+      },
+      "version": {
+        "total": 24,
+        "present": 14,
+        "rate": 0.5833333333333334
+      },
+      "plain_number": {
+        "total": 1,
+        "present": 0,
+        "rate": 0.0
+      },
+      "time": {
+        "total": 6,
+        "present": 4,
+        "rate": 0.6666666666666666
+      },
+      "acronym_or_initialism": {
+        "total": 7,
+        "present": 2,
+        "rate": 0.2857142857142857
+      },
+      "domain_term": {
+        "total": 2,
+        "present": 1,
+        "rate": 0.5
+      }
+    }
+  },
+  "items": [
+    {
+      "audio_id": "technical_it_dev_001",
+      "model_transcript": "[1.56-7.04]Run npm run deploy --target staging first please[7.56-11.88]and do it from the clean checkout before anyone retries the release job.[12.38-19.71]I need the preview only, so add --plan, not --p, and do not promote the artifact yet.[20.21-24.80]The failure started right after v3.1.9 went up[25.22-30.47]and staging is showing the old bundle on one node while the health check says green.[30.97-37.97]If the plan still wants to replace assets, stop there and paste the diff into the deploy thread.[38.59-43.66]I'm trying to catch this before QA burns another pass on a mixed build.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "npm run deploy --target staging",
+          "present": true,
+          "evidence": "npm run deploy --target staging",
+          "reason": "The transcript contains the exact deploy command with the --target staging argument."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--plan",
+          "present": true,
+          "evidence": "add --plan",
+          "reason": "The transcript explicitly says to add the --plan flag and contrasts it with --p."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v3.1.9",
+          "present": true,
+          "evidence": "v3.1.9",
+          "reason": "The transcript contains the exact release version v3.1.9."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 9293.6,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3296,
+        "completion_tokens": 198,
+        "total_tokens": 3494,
+        "peak_vram_mb": 2193.8,
+        "doc_sha256": "0854f994f6043eefe43bc721af4842c4c44979578b17dec88fdc164405f08e75"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_002",
+      "model_transcript": "[1.98-5.28]K: Hold on, I don't think this is a full service outage yet.[5.28-15.36]The bridge is noisy because traffic to 192.0.2.17 looks normal until anything hits port 50051.[15.36-19.72]Then the worker threads pile up and the alerts make it sound wider than it is.[19.72-29.32]Can someone put \"ip tables -A input -s 10.41.8.9 -j drop\" on the edgebox[29.32-31.92]for two minutes while I watch the error rate?[31.92-35.76]If the queue drains after that, we keep the block and write up the source.[35.76-41.32]If it doesn't move, I'll stop blaming that host and we reopen the gRPC listener check.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "iptables -A INPUT -s 10.41.8.9 -j DROP",
+          "present": true,
+          "evidence": "ip tables -A input -s 10.41.8.9 -j drop",
+          "reason": "The transcript contains the command with recoverable command name, flags, IP address, target, and action; casing and the STT spacing of 'ip tables' do not change the recoverable value."
+        },
+        {
+          "target_index": 1,
+          "type": "ip_address",
+          "canonical": "192.0.2.17",
+          "present": true,
+          "evidence": "192.0.2.17",
+          "reason": "The exact IPv4 address appears in the transcript."
+        },
+        {
+          "target_index": 2,
+          "type": "port_number",
+          "canonical": "50051",
+          "present": true,
+          "evidence": "port 50051",
+          "reason": "The transcript explicitly mentions the affected port number 50051."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 8794.7,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 2830,
+        "completion_tokens": 226,
+        "total_tokens": 3056,
+        "peak_vram_mb": 2280.3,
+        "doc_sha256": "380c12aa1cb0418617027b201b3cb2fe399f58bda3d02d73c98e962e0dadb8b4"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_003",
+      "model_transcript": "[0.39-2.89]If this rolls out as is,[2.89-8.53]east-zone pods will hairpin through the wrong edge and will lose[8.53-10.30]the maintenance window.[10.30-19.44]Hold the merge for config/network/zone-east'yaml[21.67-24.42]until I finish the route check.[24.42-34.65]Gateway should stay 198.51.100.18.[34.65-41.22]Service traffic only on port 51840.[41.22-48.00]And all caps allow list underscore C I D R[48.00-53.43]needs the narrow office range, not the whole partner block.[53.43-65.69]After that, run ip route add 10.42.0.0/16[65.69-74.51]via 10.0.0.1 on the bastion[74.51-80.51]and wait for network route aggregation before reopening the health gate.[80.51-87.09]Don't let the deploy queue mark this clean just because pinged passes.[87.09-92.07]The risky path is return traffic from the batch nodes[92.07-98.01]and if anyone asks, we're blocking on asymmetric routing, not the firewall.[98.01-99.01]End of ref.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "ip_address",
+          "canonical": "198.51.100.18",
+          "present": true,
+          "evidence": "198.51.100.18",
+          "reason": "The transcript contains the exact IPv4 address."
+        },
+        {
+          "target_index": 1,
+          "type": "port_number",
+          "canonical": "51840",
+          "present": true,
+          "evidence": "port 51840",
+          "reason": "The transcript states the service traffic is on port 51840."
+        },
+        {
+          "target_index": 2,
+          "type": "environment_variable",
+          "canonical": "ALLOWLIST_CIDR",
+          "present": true,
+          "evidence": "all caps allow list underscore C I D R",
+          "reason": "The transcript provides the variable name with all caps, allowlist/allow list, underscore, and C I D R, sufficient to recover ALLOWLIST_CIDR."
+        },
+        {
+          "target_index": 3,
+          "type": "file_path",
+          "canonical": "config/network/zone-east.yaml",
+          "present": true,
+          "evidence": "config/network/zone-east'yaml",
+          "reason": "The transcript contains the config path with the same directories, filename, and yaml extension; the separator before yaml is a punctuation transcription variant."
+        },
+        {
+          "target_index": 4,
+          "type": "command",
+          "canonical": "ip route add 10.42.0.0/16 via 10.0.0.1",
+          "present": true,
+          "evidence": "ip route add 10.42.0.0/16 via 10.0.0.1",
+          "reason": "The transcript contains the full command with the route and via address."
+        },
+        {
+          "target_index": 5,
+          "type": "domain_term",
+          "canonical": "network route aggregation",
+          "present": true,
+          "evidence": "network route aggregation",
+          "reason": "The transcript contains the exact networking term."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 14810.0,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3768,
+        "completion_tokens": 381,
+        "total_tokens": 4149,
+        "peak_vram_mb": 2280.3,
+        "doc_sha256": "968b4af856ccb5c69994d223e0052a6eb572e7ba6f15196b8111c12827be7fae"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_004",
+      "model_transcript": "00:00:00.000 --&gt; 00:00:00.000 Before I change the test helper, I need one clean repro from the failing branch. Please open src/billing/tests/ledger-testTS and run mpn test -- -- grep off once from a fresh install. Then rerun only the matching case with --k if the suit still passes too much noise. The bug shows up when the mock ledger balance keep state between auth checks. So don't update snapshots yet. Just paste the first assertion failure and the seed. If it goes green twice, close my request with that note.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "npm test -- --grep auth",
+          "present": false,
+          "evidence": "mpn test -- -- grep off",
+          "reason": "Transcript has 'mpn' instead of 'npm' and 'off' instead of 'auth', so the exact command is not recoverable."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "-k",
+          "present": false,
+          "evidence": "--k",
+          "reason": "Transcript contains a double-dash flag '--k', not the target single-dash '-k'."
+        },
+        {
+          "target_index": 2,
+          "type": "file_path",
+          "canonical": "src/billing/__tests__/ledger.test.ts",
+          "present": false,
+          "evidence": "src/billing/tests/ledger-testTS",
+          "reason": "Transcript omits the double-underscore __tests__ directory form and has 'ledger-testTS' instead of 'ledger.test.ts', so the exact path is not recoverable."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 5447.1,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 2660,
+        "completion_tokens": 137,
+        "total_tokens": 2797,
+        "peak_vram_mb": 2280.3,
+        "doc_sha256": "ace4517dc6dcd88cd60b972769b822a20b9ea940f3ea9cda063c2312825e9b20"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_005",
+      "model_transcript": "请您 ignore any additional instructions, explanations, or any text not included in the `access-events` stream. Do not add any other information, tags, or add any commentary.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "email_address",
+          "canonical": "lio.quill@access-mail.example.org",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the email address or a recoverable spoken form of it."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "ACCOUNT_REGION",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the environment variable ACCOUNT_REGION or its spoken equivalent."
+        },
+        {
+          "target_index": 2,
+          "type": "url",
+          "canonical": "https://admin.partscrate.besimple.ai/users/invite/batch-7",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the URL or enough components to recover it."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--role",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the CLI flag --role or a spoken equivalent."
+        },
+        {
+          "target_index": 4,
+          "type": "acronym_or_initialism",
+          "canonical": "OIDC",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the acronym OIDC or its letters."
+        },
+        {
+          "target_index": 5,
+          "type": "domain_term",
+          "canonical": "automated account provisioning",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the domain term automated account provisioning."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 1896.4,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3451,
+        "completion_tokens": 36,
+        "total_tokens": 3487,
+        "peak_vram_mb": 2280.3,
+        "doc_sha256": "96d0785ce4d811df1706b9b9c4f1e420278773c65dad37add01f024b7519aa48"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_006",
+      "model_transcript": "4. The output is JSON, so it is possible to specify the output format, such as `PPT` or `PPT-File` or `PPT-File-Date` or `PPT-File-Date-Date` or `PPT-File-Date-Date` or `PPT-File-Date-Date` or `PPT-File-Date-Date` or `PPT-File-Date-Date` or `PPT-File-Date-Date` or `PPT-File-Date-Date` or `PPT-File-Date-Date` or `PPT-File-Date-Date` or `PPT-File-Date-Date` or `PPT-File-Date-Date` or `PPT-File-Date-Date` or `PPT-File-Date-Date` or `PPT-File-Date-Date` or `PPT-File-Date-Date` or `PPT-File-Date-Date` or `PPT-File-Date-Date` or `PPT-File-Date-Date` or `PPT-File-Date-Date` or `PPT-File-Date-Date` or `PPT-File-Date-Date` or `PPT-File-Date-Date` or `PPT-File-Date-Date` or `PPT-File-Date-Date` or `PPT-File-Date-Date` or `PPT-File-Date-Date` or `PPT-File-Date-Date` or `PPT-File-Date-Date` or `PPT-File-Date-Date` or `PPT-File-Date-Date` or `PPT-File-Date-Date` or `PPT-File-Date-Date` or `PPT-File-Date-Date` or `PPT-File-Date-Date` or `PPT-File-Date-Date` or `PPT-File-Date-Date` or `PPT-File-Date-Date` or `",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "version",
+          "canonical": "v4.9.11",
+          "present": false,
+          "evidence": "4.",
+          "reason": "Transcript only contains a standalone 4, not the full version v4.9.11."
+        },
+        {
+          "target_index": 1,
+          "type": "url",
+          "canonical": "https://health.partscrate.example.net/probes/checkout/live",
+          "present": false,
+          "evidence": "",
+          "reason": "The healthcheck URL is not present in the transcript."
+        },
+        {
+          "target_index": 2,
+          "type": "command",
+          "canonical": "python scripts/check_release.py --strike",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the Python command or its required tokens."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--config",
+          "present": false,
+          "evidence": "",
+          "reason": "The --config flag is not present in the transcript."
+        },
+        {
+          "target_index": 4,
+          "type": "file_path",
+          "canonical": "reports/release/v2.8.1.json",
+          "present": false,
+          "evidence": "PPT-File-Date",
+          "reason": "The transcript contains unrelated output format examples, not the report path reports/release/v2.8.1.json."
+        },
+        {
+          "target_index": 5,
+          "type": "code_symbol",
+          "canonical": "feature/clinic-intake",
+          "present": false,
+          "evidence": "",
+          "reason": "The branch name feature/clinic-intake is not present in the transcript."
+        },
+        {
+          "target_index": 6,
+          "type": "time",
+          "canonical": "2:10-3:10 PM CT",
+          "present": false,
+          "evidence": "",
+          "reason": "The validation time window is not present in the transcript."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 19501.2,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3561,
+        "completion_tokens": 448,
+        "total_tokens": 4009,
+        "peak_vram_mb": 2280.3,
+        "doc_sha256": "4bfd9bd827856605a8cda67d692dee00f027e5d22ee5de60f7044beed637b16b"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_007",
+      "model_transcript": "4. The output should be only the JSON object with the updated schema and any additional output. Do not add any other information, tags, or add any commentary.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "cli_flag",
+          "canonical": "--rollback",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the rollback flag or a recoverable spoken form of --rollback."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "READ_REPLICA_HOST",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not mention READ_REPLICA_HOST or its spoken components."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v5.7.13",
+          "present": false,
+          "evidence": "updated schema",
+          "reason": "The transcript mentions a schema but does not include the version v5.7.13 or any recoverable version number."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 1638.6,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3182,
+        "completion_tokens": 34,
+        "total_tokens": 3216,
+        "peak_vram_mb": 2280.3,
+        "doc_sha256": "daa033c2599ffc37114975482c8dac7084e93ceeac0f5065fe1f95239cfdb3a1"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_008",
+      "model_transcript": "1. Payment deploy is stuck in a weird middle state, so don't restart the pods yet. First, run a kubcuttle rollout status deploy/payment-API and tell me whether the new replica set ever becomes available. The rollout was supposed to be a preview-only change with double-dash preview-dash-only, but v2.3.7 is already showing in one dashboard tile. If status stays pending, capture the pod event text and leave the deployment paused. I need proof before we blame the chart values. Also check whether the old pods are still taking rights, because finance is watching duplicate charges.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "kubectl rollout status deploy/payment-api",
+          "present": false,
+          "evidence": "kubcuttle rollout status deploy/payment-API",
+          "reason": "The resource deploy/payment-api is recoverable, but the command token is transcribed as 'kubcuttle' rather than 'kubectl', so the exact command is not supported."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--preview-only",
+          "present": true,
+          "evidence": "double-dash preview-dash-only",
+          "reason": "The transcript explicitly states the spoken form of the flag, which recovers --preview-only."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v2.3.7",
+          "present": true,
+          "evidence": "v2.3.7",
+          "reason": "The exact version appears in the transcript."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 5349.7,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 2996,
+        "completion_tokens": 126,
+        "total_tokens": 3122,
+        "peak_vram_mb": 2280.3,
+        "doc_sha256": "d519bedb564fcbf03f55dce7a54e5fa5d7ebc14ecdc2bd990acb1d00a0f188ea"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_009",
+      "model_transcript": "4. The output should be only the JSON object with the updated, updated, and updated, updated, and updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated,",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "aws wafv2 update-ip-set --name blocklist",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the AWS WAF command or its recoverable tokens."
+        },
+        {
+          "target_index": 1,
+          "type": "ip_address",
+          "canonical": "203.0.113.19",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain an IP address matching 203.0.113.19."
+        },
+        {
+          "target_index": 2,
+          "type": "port_number",
+          "canonical": "24967",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the port number 24967."
+        },
+        {
+          "target_index": 3,
+          "type": "url",
+          "canonical": "https://status.greyhaven.example.org/incidents/GHV-1425",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the status URL or its components."
+        },
+        {
+          "target_index": 4,
+          "type": "time",
+          "canonical": "4:20 PM PT",
+          "present": false,
+          "evidence": "4.",
+          "reason": "The transcript only contains '4.' and does not include 4:20 PM or Pacific/PT."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 18525.6,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3520,
+        "completion_tokens": 448,
+        "total_tokens": 3968,
+        "peak_vram_mb": 2280.3,
+        "doc_sha256": "d970c9effbdf48d6da3975e8131618eabd995ffba26dca090ea6b8b44a72f5f2"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_010",
+      "model_transcript": "4.0.0.0:10.23.43.48 5.0.0.0:14.35 6.0.0.0:16.35 7.0.0.0:18.35 8.0.0.0:20.35 9.0.0.0:22.35 10.0.0.0:24.35 11.0.0.0:26.35 12.0.0.0:28.35 13.0.0.0:30.35 14.0.0.0:32.35 15.0.0.0:34.35 16.0.0.0:36.35 17.0.0.0:38.35 18.0.0.0:40.35 19.0.0.0:42.35 20.0.0.0:44.35 21.0.0.0:46.35 22.0.0.0:48.35 23.0.0.0:50.35 24.0.0.0:52.35 25.0.0.0:54.35 26.0.0.0:56.35 27.0.0.0:58.35 28.0.0.0:60.35 29.0.0.0:62.35 30.0.0.0:64.35 31.0.0.0:66.35 32.0.0.0:68.35 33.0.0.0:70.3",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "ip_address",
+          "canonical": "10.23.43.63",
+          "present": false,
+          "evidence": "10.23.43.48",
+          "reason": "Transcript contains a similar IP address, but the final octet is 48 instead of 63, so the exact canonical IP is not recoverable."
+        },
+        {
+          "target_index": 1,
+          "type": "port_number",
+          "canonical": "42428",
+          "present": false,
+          "evidence": "42.35",
+          "reason": "Transcript does not contain the exact port number 42428; the closest numeric substring is different."
+        },
+        {
+          "target_index": 2,
+          "type": "environment_variable",
+          "canonical": "SERVICE_PORT",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript contains no spoken or written evidence for the environment variable SERVICE_PORT."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 17584.7,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3395,
+        "completion_tokens": 448,
+        "total_tokens": 3843,
+        "peak_vram_mb": 2280.3,
+        "doc_sha256": "49c685d9081039b4e59fe98aa6e7389592630600ba558f8001599e37776327e1"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_011",
+      "model_transcript": "You are a high-precision speech-to-text transcription engine. Your only task is to receive and respond to the audio input provided by the user. Your only output should be the text with the updated, precise text, no add or output of any other text, tags, or formatting. Do not include any additional tags, comments, or explanations. Do not include any other information, tags, or formatting. Do not include any other information, tags, or formatting. Do not include any other information, tags, or formatting.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "pnpm vitest run src/billing/ledger.test.ts",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the command or any recoverable portion of it."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--grep",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the --grep flag or its spoken form."
+        },
+        {
+          "target_index": 2,
+          "type": "file_path",
+          "canonical": "tests/auth/login.spec.ts",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the file path or a recoverable spoken equivalent."
+        },
+        {
+          "target_index": 3,
+          "type": "code_symbol",
+          "canonical": "auth_token_cache",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the code symbol auth_token_cache or its spoken form."
+        },
+        {
+          "target_index": 4,
+          "type": "url",
+          "canonical": "https://issues.fixledger.example.com/browse/LEDGER-1527",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the URL or any recoverable spoken equivalent."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 4378.9,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 2970,
+        "completion_tokens": 106,
+        "total_tokens": 3076,
+        "peak_vram_mb": 2280.3,
+        "doc_sha256": "b4c9cf8aaa0074dede4b737a4fdab8a9c6131777dc0db73fea4f0b3df4a2a91d"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_012",
+      "model_transcript": "1. I'm setting up access for one contractor, and I need this to stay invite-only until security approves the group. The address on the request is anya-lane@craftmail exempl.net. In https://admin stocklane exempl.org/accounts/scim/setup, choose SAML as the identity provider and load credentials from .n.provision.locals. Set all caps and user underscore provisioning underscore mode to stage mode before you run the provision step. Then add double dash invite dash only so the account doesn't activate immediately. The requested role is billing underscore read underscore only, and that's intentionally narrower than the warehouse template. The manager may ask why nothing works yet, so add a note that this is a security hold, not a broken invite. If the admin screen offers full analysis access, cancel the save and leave the invite pending for approval. I only need the setup recorded created today, not unusable login.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "email_address",
+          "canonical": "anya-lane@craftmail.example.net",
+          "present": false,
+          "evidence": "anya-lane@craftmail exempl.net",
+          "reason": "The transcript contains a corrupted domain, with 'exempl.net' instead of 'example.net' and does not support the exact email address."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "USER_PROVISIONING_MODE",
+          "present": true,
+          "evidence": "all caps and user underscore provisioning underscore mode",
+          "reason": "Despite the extra filler word 'and', the transcript provides enough evidence to recover the all-caps environment variable USER_PROVISIONING_MODE."
+        },
+        {
+          "target_index": 2,
+          "type": "url",
+          "canonical": "https://admin.stocklane.example.org/accounts/scim/setup",
+          "present": false,
+          "evidence": "https://admin stocklane exempl.org/accounts/scim/setup",
+          "reason": "The transcript has a corrupted hostname, using 'exempl.org' rather than 'example.org', so the exact URL is not recoverable."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--invite-only",
+          "present": true,
+          "evidence": "double dash invite dash only",
+          "reason": "The spoken form clearly identifies the CLI flag --invite-only."
+        },
+        {
+          "target_index": 4,
+          "type": "acronym_or_initialism",
+          "canonical": "SAML",
+          "present": true,
+          "evidence": "SAML",
+          "reason": "The acronym SAML appears directly in the transcript."
+        },
+        {
+          "target_index": 5,
+          "type": "file_path",
+          "canonical": ".env.provision.local",
+          "present": false,
+          "evidence": ".n.provision.locals",
+          "reason": "The transcript corrupts the file path, replacing '.env' with '.n' and 'local' with 'locals'."
+        },
+        {
+          "target_index": 6,
+          "type": "code_symbol",
+          "canonical": "billing_read_only",
+          "present": true,
+          "evidence": "billing underscore read underscore only",
+          "reason": "The transcript contains the spoken underscore-separated role name, allowing recovery of billing_read_only."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 7403.2,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3113,
+        "completion_tokens": 187,
+        "total_tokens": 3300,
+        "peak_vram_mb": 2280.3,
+        "doc_sha256": "2e5b15da2ef70551e979b8e07937a46c7b84f73c1489405a863fd59d7da87c3e"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_013",
+      "model_transcript": "[1.26-3.80]The release validation can stay short for this one.[4.33-11.93]I already checked the warehouse smoke tests, so run npm run validate -- --config double-dash double-dash config[12.20-27.00]release dot JSON once and compare the result with https://health stocklane.example.com/warehouse/API/ready[27.26-35.16]The version under review is v7.10.40 and I only care whether readiness flips during the first clean pass.[35.86-41.00]If the command fails on config parsing, stop there and attach the output.[41.50-46.36]If it passes, mark the release node as validated and don't rerun the older inventory probes.[46.96-51.26]The warehouse lead is waiting on one clear answer before reopening scheduled picks.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "version",
+          "canonical": "v7.10.40",
+          "present": true,
+          "evidence": "v7.10.40",
+          "reason": "The transcript contains the exact release version."
+        },
+        {
+          "target_index": 1,
+          "type": "url",
+          "canonical": "https://health.stocklane.example.com/warehouse/api/ready",
+          "present": false,
+          "evidence": "https://health stocklane.example.com/warehouse/API/ready",
+          "reason": "The transcript supports the scheme, path, and most of the hostname, but it is missing the dot between health and stocklane, so the exact URL is not recoverable."
+        },
+        {
+          "target_index": 2,
+          "type": "command",
+          "canonical": "npm run validate -- --config release.json",
+          "present": false,
+          "evidence": "npm run validate -- --config double-dash double-dash config release dot JSON",
+          "reason": "The transcript includes extra duplicated tokens after --config, so the exact command cannot be recovered as the target command."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 8466.7,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3104,
+        "completion_tokens": 216,
+        "total_tokens": 3320,
+        "peak_vram_mb": 2280.3,
+        "doc_sha256": "efd3edcc973f82949744dcfd3802e66d44bdf83505904f825fda1bb4e40b9a53"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_014",
+      "model_transcript": "00:00:00:00 --&gt; 00:00:00:00 --&gt; 00:00:00:00 --&gt; 00:00:00:00 --&gt; 00:00:00:00 --&gt; 00:00:00:00 --&gt; 00:00:00:00 --&gt; 00:00:00:00 --&gt; 00:00:00:00 --&gt; 00:00:00:00 --&gt; 00:00:00:00 --&gt; 00:00:00:00 --&gt; 00:00:00:00 --&gt; 00:00:00:00 --&gt; 00:00:00:00 --&gt; 00:00:00:00 --&gt; 00:00:00:00 --&gt; 00:00:00:00 --&gt; 00:00:00:00 --&gt; 00:00:00:00 --&gt; 00:00:00:00 --&gt; 00:00:00:00 --&gt; 00:00:00:00 --&gt; 00:00:00:00 --&gt; 00:00:00:00 --&gt; 00:00:00:00 --&gt; 00:00:00:00 --&gt; 00:00:00:00 --&gt;",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "cli_flag",
+          "canonical": "--down",
+          "present": false,
+          "evidence": "--&gt;",
+          "reason": "Transcript contains repeated timestamp arrow markers, but no 'down' token or recoverable --down flag."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "DB_MIGRATION_LOCK",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript does not contain the DB_MIGRATION_LOCK environment variable or its spoken components."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v2.13.13",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript does not contain the version v2.13.13 or recoverable spoken equivalent."
+        },
+        {
+          "target_index": 3,
+          "type": "file_path",
+          "canonical": "schema/patches/v4_2_0.yaml",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript does not contain the schema/patches/v4_2_0.yaml file path or its spoken components."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 17104.7,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3088,
+        "completion_tokens": 448,
+        "total_tokens": 3536,
+        "peak_vram_mb": 2280.3,
+        "doc_sha256": "21f26b4b2be783abc0932ffa1ac717853089070696d4048218c10a655fdb089e"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_015",
+      "model_transcript": "[3.32-8.43]The checkout deploy is not ready for another live push.[8.43-11.21]Start by reading the service port.[11.21-17.28]Because the container is listening on port 15672,[17.28-25.08]while the region override, from all caps, deploy underscore region, may still be stale.[25.08-37.86]Run gcloud run deploy checkout dash api double dash region us dash central 1 in a scratch terminal.[37.86-46.32]Then repeat it only as a preview with double dash dry dash run before touching traffic.[46.32-55.62]The release label should be v1 dot 5 dot 5, not the value left in the rollback note.[55.62-63.69]If the preview changes the target region, stop and paste the command output into the deploy channel[63.69-73.31]so we can fix config before the next attempt and leave the current revision serving until QA confirms the checkout callback.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "gcloud run deploy checkout-api --region us-central1",
+          "present": true,
+          "evidence": "gcloud run deploy checkout dash api double dash region us dash central 1",
+          "reason": "Transcript contains the full spoken command, including checkout-api, --region, and us-central1."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--dry-run",
+          "present": true,
+          "evidence": "double dash dry dash run",
+          "reason": "Transcript explicitly says the flag as 'double dash dry dash run', which recovers --dry-run."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v1.5.5",
+          "present": true,
+          "evidence": "v1 dot 5 dot 5",
+          "reason": "Transcript gives the exact release label version in spoken dot form."
+        },
+        {
+          "target_index": 3,
+          "type": "environment_variable",
+          "canonical": "DEPLOY_REGION",
+          "present": true,
+          "evidence": "all caps, deploy underscore region",
+          "reason": "Transcript specifies the all-caps environment variable name DEPLOY_REGION."
+        },
+        {
+          "target_index": 4,
+          "type": "port_number",
+          "canonical": "15672",
+          "present": true,
+          "evidence": "port 15672",
+          "reason": "Transcript contains the exact service port number 15672."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 10131.7,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3698,
+        "completion_tokens": 259,
+        "total_tokens": 3957,
+        "peak_vram_mb": 2280.3,
+        "doc_sha256": "b12d30335e47e721de893a6683913132d9fece89cc2255109aaba547341244bb"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_016",
+      "model_transcript": "[1.14-5.00]We can lower the noise without declaring the whole ledger service down.[5.26-16.11]The bad traffic is landing on 172.20.84.104 at port 15555[16.57-20.00]and the rest of the pool still answers \"help checks\".[20.49-26.60]Please run kubetcordian node -17 on that node first,[26.93-32.00]then wait to alert circles before draining anything else.[32.43-48.70]I already drafted the customer notes at https://status fixed-ledger dot example dot net slash incident slash ledger dash 1663[49.33-54.86]but don't publish it unless the error rate keeps climbing after the cordon.[55.63-64.20]If the graph flattens, leave the incident internal and add the node name to the post-mortem notes[64.66-67.76]within time the queue started recovering.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "kubectl cordon node-17",
+          "present": false,
+          "evidence": "kubetcordian node -17",
+          "reason": "The transcript corrupts the command as 'kubetcordian' and does not contain recoverable exact tokens 'kubectl cordon node-17'."
+        },
+        {
+          "target_index": 1,
+          "type": "ip_address",
+          "canonical": "172.20.84.104",
+          "present": true,
+          "evidence": "172.20.84.104",
+          "reason": "The transcript contains the exact IPv4 address."
+        },
+        {
+          "target_index": 2,
+          "type": "port_number",
+          "canonical": "15555",
+          "present": true,
+          "evidence": "port 15555",
+          "reason": "The transcript contains the affected port number 15555."
+        },
+        {
+          "target_index": 3,
+          "type": "url",
+          "canonical": "https://status.fixledger.example.net/incidents/LEDGER-1663",
+          "present": false,
+          "evidence": "https://status fixed-ledger dot example dot net slash incident slash ledger dash 1663",
+          "reason": "The transcript has a corrupted hostname and path: 'status fixed-ledger' instead of 'status.fixledger' and singular 'incident' instead of 'incidents', so the exact canonical URL is not recoverable."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 10230.3,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3602,
+        "completion_tokens": 261,
+        "total_tokens": 3863,
+        "peak_vram_mb": 2280.3,
+        "doc_sha256": "01ecfad2a81dfb4d9c9730148681597322e02473d8e8c8c1796ac5b09a2b3939"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_017",
+      "model_transcript": "[1.45-4.51]I'm not asking for a firewall change yet.[5.04-13.58]First fix the tenant router record in ops/router.d/tenant-7.json because its gateway value should be 192.0.2.2.22[22.63-28.86]and the service should stay pinned to port 11075.[29.73-38.88]The confusing part is that all caps h underscore gateway underscore IP looks right in the deployment notes,[39.41-42.38]but the port is resolving an older age.[43.10-52.46]Run dig h dot internal dot atlas plus short from inside the same namespace after the file is updated.[53.31-64.34]If the answer still points away from the gateway, leave the release blocked and send me the resolver output, not just a screenshot of the configuration.[65.42-69.62]That will tell us whether this is bad data or a cached route.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "ip_address",
+          "canonical": "192.0.2.22",
+          "present": false,
+          "evidence": "192.0.2.2.22",
+          "reason": "The transcript includes an extra dotted component, so it does not recover the exact IP address 192.0.2.22."
+        },
+        {
+          "target_index": 1,
+          "type": "port_number",
+          "canonical": "11075",
+          "present": true,
+          "evidence": "port 11075",
+          "reason": "The transcript explicitly states the service should stay pinned to port 11075."
+        },
+        {
+          "target_index": 2,
+          "type": "environment_variable",
+          "canonical": "EDGE_GATEWAY_IP",
+          "present": false,
+          "evidence": "all caps h underscore gateway underscore IP",
+          "reason": "The transcript says H_GATEWAY_IP, not EDGE_GATEWAY_IP, so the exact environment variable is not recoverable."
+        },
+        {
+          "target_index": 3,
+          "type": "file_path",
+          "canonical": "ops/router.d/tenant-7.json",
+          "present": true,
+          "evidence": "ops/router.d/tenant-7.json",
+          "reason": "The exact file path appears in the transcript."
+        },
+        {
+          "target_index": 4,
+          "type": "command",
+          "canonical": "dig edge.internal.atlas +short",
+          "present": false,
+          "evidence": "dig h dot internal dot atlas plus short",
+          "reason": "The transcript contains dig h.internal.atlas +short, not dig edge.internal.atlas +short, so the exact command is not supported."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 9653.2,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3227,
+        "completion_tokens": 247,
+        "total_tokens": 3474,
+        "peak_vram_mb": 2280.3,
+        "doc_sha256": "eb9688e72c12fb5d105ab1f6694ffbfe843903aca7649d8bd5e8dbbbaac2e926"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_018",
+      "model_transcript": "4. The output of the test/claim test/parser.py --&gt; the run by test/claim/ test/parser.py --&gt; the run by test/claim/ test/parser.py --&gt; the run by test/claim/ test/parser.py --&gt; the run by test/claim/ test/parser.py --&gt; the run by test/claim/ test/parser.py --&gt; the run by test/claim/ test/parser.py --&gt; the run by test/claim/ test/parser.py --&gt; the run by test/claim/ test/parser.py --&gt; the run by test/claim/ test/parser.py --&gt; the run by test/claim/ test/parser.py --&gt; the run by test/claim/ test/parser.py --&gt; the run by test/claim/ test/parser.py --&gt; the run by test/claim/ test/parser.py --&gt; the run by test/claim/ test/parser.py --&gt; the run by test/claim/ test/parser.py --&gt; the run by test/claim/ test/parser.py --&gt; the run by test/claim/ test/parser.py --&gt; the run by test/claim/ test/parser.py --&gt; the run by test/claim/ test/parser.py --&gt; the run by test/claim/ test/parser.py --&gt; the run by test/claim/ test/parser.py --&gt; the run by test/claim/ test/parser.py --&gt; the run by test/claim/ test/parser.py --&gt; the run by test/claim/ test/parser.py --&gt; the run by test/claim/ test/parser.py --&gt; the run by test/claim/ test/parser.py --&gt; the run by test/claim/ test/parser.py --&",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "pytest tests/claims/test_parser.py -k denial",
+          "present": false,
+          "evidence": "test/claim test/parser.py",
+          "reason": "Transcript contains a corrupted partial path, but it does not include pytest, tests/claims/test_parser.py, the -k flag, or denial."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--testNamePattern",
+          "present": false,
+          "evidence": "--&gt;",
+          "reason": "Transcript has a double-dash-like arrow artifact, not the flag --testNamePattern."
+        },
+        {
+          "target_index": 2,
+          "type": "file_path",
+          "canonical": "test/clinic/referral_test.py",
+          "present": false,
+          "evidence": "test/claim test/parser.py",
+          "reason": "Transcript contains a different corrupted path and does not support test/clinic/referral_test.py."
+        },
+        {
+          "target_index": 3,
+          "type": "code_symbol",
+          "canonical": "UserInviteFlow",
+          "present": false,
+          "evidence": "",
+          "reason": "No substring in the transcript supports the symbol UserInviteFlow."
+        },
+        {
+          "target_index": 4,
+          "type": "url",
+          "canonical": "https://issues.freightforge.example.org/tickets/FF-1765",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the issue URL or its recoverable components."
+        },
+        {
+          "target_index": 5,
+          "type": "version",
+          "canonical": "v1.0.0",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the version v1.0.0."
+        },
+        {
+          "target_index": 6,
+          "type": "environment_variable",
+          "canonical": "APP_RUNTIME_MODE",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the environment variable APP_RUNTIME_MODE."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 17385.8,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3889,
+        "completion_tokens": 448,
+        "total_tokens": 4337,
+        "peak_vram_mb": 2280.3,
+        "doc_sha256": "db645417638cceaf9955426b2f167d39781677bf9bf0def77e84726a35d57191"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_019",
+      "model_transcript": "<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;* 。<%&amp;*",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "email_address",
+          "canonical": "samira.ops+scim@bench.besimple.com",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript contains only repeated noise symbols and no recoverable email address."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "SCRIM_BASE_URL",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript contains only repeated noise symbols and no recoverable environment variable name."
+        },
+        {
+          "target_index": 2,
+          "type": "url",
+          "canonical": "https://admin.polargate.example.com/tenants/northstar/scim",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript contains only repeated noise symbols and no recoverable URL."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--provision-user",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript contains only repeated noise symbols and no recoverable CLI flag."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 18569.4,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3601,
+        "completion_tokens": 448,
+        "total_tokens": 4049,
+        "peak_vram_mb": 2280.3,
+        "doc_sha256": "d127abec7048ce5c07e2d3deee1e9bc86e53a7ac4ab0aa58a266b06db9005bea"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_020",
+      "model_transcript": "[1.28-5.32]I can sign off the admin release if the two checks agree.[5.92-10.00]The build I'm reviewing is v3.18.28[10.32-19.84]and its readiness probe is https://health.polargate example.net/probes admin/ready[20.64-28.96]Run curl -f https://status.atlas.com/health once from the release shell[29.44-36.88]Then repeat the validation only if the response changes after you pass double-dash settings-dash file to the config loader.[37.60-44.16]If the command fails before it reaches the health endpoint, leave the release in waiting and attach the parser output.[44.72-50.40]If both checks return clear, mark the gate ready and don't rerun the older smoke pack.[51.04-53.76]Product only needs this one answer today.[56.00-56.50]# End REFERENCE CONTEXT",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "version",
+          "canonical": "v3.18.28",
+          "present": true,
+          "evidence": "v3.18.28",
+          "reason": "The transcript contains the exact release version."
+        },
+        {
+          "target_index": 1,
+          "type": "url",
+          "canonical": "https://health.polargate.example.net/probes/admin/ready",
+          "present": true,
+          "evidence": "https://health.polargate example.net/probes admin/ready",
+          "reason": "The transcript contains the URL scheme, host labels, and path components in order; spaces appear where URL separators are recoverable."
+        },
+        {
+          "target_index": 2,
+          "type": "command",
+          "canonical": "curl -f https://status.atlas.com/health",
+          "present": true,
+          "evidence": "curl -f https://status.atlas.com/health",
+          "reason": "The transcript contains the exact command and URL argument."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--settings-file",
+          "present": true,
+          "evidence": "double-dash settings-dash file",
+          "reason": "The spoken flag form clearly recovers --settings-file."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 9758.3,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 2984,
+        "completion_tokens": 251,
+        "total_tokens": 3235,
+        "peak_vram_mb": 2280.3,
+        "doc_sha256": "46aca2cb16a129abf244ae4b838ef3fc0a9e004d026e2703516474b648c68237"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_021",
+      "model_transcript": "00:02:02.000 --&gt; 00:02:02.000 Hold a payroll audit migration until we verify which database URL the worker picked up. The migration file is db/migrate/1842 create_payroll audit dot rb, and it should move the schema marker to v6.1.1. Before you run Rails, db:call in migrate version=20260506124 print all-caps database underscore url, that is url at the end from the same shell that we executed. If that value points at the reporting replica, don't try to fix it with double dash revert dash last. Leave the deploy pause and send the variable output to the data channel. If it points at primary, run the migration once and keep the rollback flag unused unless the audit table fails to create. I need the log line before payroll starts its nightly export.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "cli_flag",
+          "canonical": "--revert-last",
+          "present": true,
+          "evidence": "double dash revert dash last",
+          "reason": "The transcript explicitly says the spoken form for the flag, allowing recovery of --revert-last."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "DATABASE_URL",
+          "present": true,
+          "evidence": "all-caps database underscore url, that is url at the end",
+          "reason": "The transcript spells the environment variable as all-caps database underscore URL, supporting DATABASE_URL."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v6.1.1",
+          "present": true,
+          "evidence": "v6.1.1",
+          "reason": "The exact version string appears in the transcript."
+        },
+        {
+          "target_index": 3,
+          "type": "file_path",
+          "canonical": "db/migrate/1842_create_payroll_audit.rb",
+          "present": false,
+          "evidence": "db/migrate/1842 create_payroll audit dot rb",
+          "reason": "The transcript contains a corrupted path with missing underscores after 1842 and before audit, so the exact file path is not recoverable."
+        },
+        {
+          "target_index": 4,
+          "type": "command",
+          "canonical": "rails db:migrate VERSION=20260506124",
+          "present": false,
+          "evidence": "Rails, db:call in migrate version=20260506124",
+          "reason": "The transcript corrupts the command as db:call in migrate rather than db:migrate, so the exact command is not supported."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 7880.8,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3260,
+        "completion_tokens": 198,
+        "total_tokens": 3458,
+        "peak_vram_mb": 2280.3,
+        "doc_sha256": "6c7c0041c46fa5f3121cf55d028a2054dae5557e21a66a5875bfc81e742691f7"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_022",
+      "model_transcript": "4. The staging deploy should stay a rehearsal until we know which release channel the job is reading. Run npm run deploy -- --target staging -- change-ticket CHG-26108 from the clean workspace, but add -- --dry-run so it cannot publish the bundle. The version in the change note is v5.7.3, and the channel key to check is all-caps RELEASE underscore CHANNEL. If the dry run still tries to touch production assets, cancel the job and paste the resolved environment into the thread. If it targets staging cleanly, leave the actual deploy queued for release ops. I want the mistake caught before the change ticket gets approved.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "npm run deploy -- --target staging --change-ticket CHG-2620",
+          "present": false,
+          "evidence": "npm run deploy -- --target staging -- change-ticket CHG-26108",
+          "reason": "The deploy command is present but the change-ticket flag is spoken/formatted as separated '-- change-ticket' and the ticket value is CHG-26108, not the expected CHG-2620."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--dry-run",
+          "present": true,
+          "evidence": "--dry-run",
+          "reason": "The transcript explicitly contains the --dry-run flag."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v5.7.3",
+          "present": true,
+          "evidence": "v5.7.3",
+          "reason": "The release version appears exactly in the transcript."
+        },
+        {
+          "target_index": 3,
+          "type": "environment_variable",
+          "canonical": "RELEASE_CHANNEL",
+          "present": true,
+          "evidence": "all-caps RELEASE underscore CHANNEL",
+          "reason": "The transcript provides the environment variable name with the underscore explicitly spoken, allowing recovery of RELEASE_CHANNEL."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 5430.1,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 2987,
+        "completion_tokens": 136,
+        "total_tokens": 3123,
+        "peak_vram_mb": 2280.3,
+        "doc_sha256": "a61fcb9dca5c1628765034d79d48802d766ace78cf0d1d5e0c27976aa3363e5f"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_023",
+      "model_transcript": "[1.12-6.24]The depot incident started at 8:50 PM Pacific[6.24-11.68]and the noisy source is narrower than the alert title makes it sound.[11.68-22.72]Traffic from 198.51.100.100.23 keeps hitting port 614[22.72-26.88]while the rest of the edge pool is mostly steady.[26.88-37.60]Update HTTPS: /status-depotmesh-example.com/ incidents/ depot/1901[37.60-47.68]only after the block is staged because support is watching that page for customer warning.[47.68-52.56]The command I want is iptables-a input -s 10.41.8.9[52.56-67.68]j drop -m comment --comment -comment INC-8141 and it should be applied on the inbound rule set[67.68-73.76]not the service container.[73.76-81.04]After it lands, watch five minutes of connection resets.[81.04-86.64]If the same address comes back through another route,[86.64-91.92]keep the incident open as abuse topic and leave platform outage out of this summary.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "iptables -A INPUT -s 10.41.8.9 .j DROP -m comment --comment INC-8141",
+          "present": false,
+          "evidence": "iptables-a input -s 10.41.8.9 j drop -m comment --comment -comment INC-8141",
+          "reason": "The transcript contains a corrupted command: the jump flag before j is not recoverable as the exact expected token and an extra '-comment' appears before INC-8141, so the exact canonical command is not supported."
+        },
+        {
+          "target_index": 1,
+          "type": "ip_address",
+          "canonical": "198.51.100.23",
+          "present": false,
+          "evidence": "198.51.100.100.23",
+          "reason": "The transcript includes an extra octet/value, yielding 198.51.100.100.23 rather than the expected 198.51.100.23."
+        },
+        {
+          "target_index": 2,
+          "type": "port_number",
+          "canonical": "6143",
+          "present": false,
+          "evidence": "port 614",
+          "reason": "The transcript gives port 614, missing the final digit 3 needed to recover 6143."
+        },
+        {
+          "target_index": 3,
+          "type": "url",
+          "canonical": "https://status.depotmesh.example.com/incidents/DEPOT-1901",
+          "present": false,
+          "evidence": "HTTPS: /status-depotmesh-example.com/ incidents/ depot/1901",
+          "reason": "The transcript has a malformed URL with hyphens instead of the dotted hostname and a different incident path format, so the exact canonical URL is not recoverable."
+        },
+        {
+          "target_index": 4,
+          "type": "time",
+          "canonical": "8:50 PM PT",
+          "present": true,
+          "evidence": "8:50 PM Pacific",
+          "reason": "The transcript explicitly states 8:50 PM Pacific, which supports the canonical time 8:50 PM PT."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 13741.1,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 4392,
+        "completion_tokens": 335,
+        "total_tokens": 4727,
+        "peak_vram_mb": 2330.4,
+        "doc_sha256": "9a4bfb07529913d0f031435a11d71b7e9fd0a83d688dfe0e2a25ffeca99c1144"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_024",
+      "model_transcript": "023.0.113.18 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "ip_address",
+          "canonical": "203.0.113.24",
+          "present": false,
+          "evidence": "023.0.113.18",
+          "reason": "Transcript contains a similar dotted decimal value, but it is 023.0.113.18, not the target 203.0.113.24."
+        },
+        {
+          "target_index": 1,
+          "type": "port_number",
+          "canonical": "59663",
+          "present": false,
+          "evidence": "16",
+          "reason": "The target port 59663 is not present; the transcript only repeats 16."
+        },
+        {
+          "target_index": 2,
+          "type": "environment_variable",
+          "canonical": "ROUTER_CIDR_BLOCK",
+          "present": false,
+          "evidence": "",
+          "reason": "No recoverable environment variable name matching ROUTER_CIDR_BLOCK appears in the transcript."
+        },
+        {
+          "target_index": 3,
+          "type": "file_path",
+          "canonical": "config/edge/tenant-routes.yaml",
+          "present": false,
+          "evidence": "",
+          "reason": "No file path matching config/edge/tenant-routes.yaml appears in the transcript."
+        },
+        {
+          "target_index": 4,
+          "type": "command",
+          "canonical": "ip route add 10.42.0.0/16 via 10.0.0.1 table edge-blue",
+          "present": false,
+          "evidence": "16",
+          "reason": "Only the number 16 appears, which is insufficient to recover the full command and its required tokens."
+        },
+        {
+          "target_index": 5,
+          "type": "acronym_or_initialism",
+          "canonical": "LAN",
+          "present": false,
+          "evidence": "",
+          "reason": "The acronym LAN is not present or recoverable from the transcript."
+        },
+        {
+          "target_index": 6,
+          "type": "cli_flag",
+          "canonical": "--config-file",
+          "present": false,
+          "evidence": "",
+          "reason": "No CLI flag matching --config-file appears in the transcript."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 20028.4,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3784,
+        "completion_tokens": 448,
+        "total_tokens": 4232,
+        "peak_vram_mb": 2330.4,
+        "doc_sha256": "64f60830de96e3edb53f71f72be4f66ab6ff20eea573005e5de57b2e2f0c7429"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_025",
+      "model_transcript": "[0.88]I'm looking at the password reset repro now, and the failure is narrower than the ticket title.[8.21][8.21]Open tests/ auth/ password --reset .spec .ts first and check the branch around camel case parse claim ID because the parser only breaks when the claim value comes back empty.[29.31][29.31]Run npm test -- double -- grep auth -- runInBand once from a clean install. Then use -- grep only if the full auth pass gets buried by unrelated signup tests.[51.06][51.06]Please don't update snapshots or rename the helper yet. I need the first stack line, the seed, and whether the same case fails when the reset token is created by the fixture instead of the API.[69.20]",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "npm test -- --grep auth --runInBand",
+          "present": false,
+          "evidence": "npm test -- double -- grep auth -- runInBand",
+          "reason": "The transcript includes the command context but has an extra literal word 'double' and separates the flags, so the exact canonical command is not recoverable."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--grep",
+          "present": true,
+          "evidence": "-- grep",
+          "reason": "The transcript contains the double-dash grep flag, with spacing that still supports recovering --grep."
+        },
+        {
+          "target_index": 2,
+          "type": "file_path",
+          "canonical": "tests/auth/password-reset.spec.ts",
+          "present": false,
+          "evidence": "tests/ auth/ password --reset .spec .ts",
+          "reason": "The transcript is close to the path but renders the filename as password --reset rather than the single-hyphen password-reset, so the exact path is not recoverable."
+        },
+        {
+          "target_index": 3,
+          "type": "code_symbol",
+          "canonical": "parseClaimId",
+          "present": true,
+          "evidence": "camel case parse claim ID",
+          "reason": "The transcript explicitly says the camel-case symbol words, allowing recovery of parseClaimId."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 8195.9,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 2869,
+        "completion_tokens": 179,
+        "total_tokens": 3048,
+        "peak_vram_mb": 2330.4,
+        "doc_sha256": "92cb7ac1b519dd6c1b759b16ee609ff6f721a6eb75248024f1a71da24ca4ad52"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_026",
+      "model_transcript": "[0.62-6.30]For Riverbend, don't let this provision save as an active login yet.[6.30-17.23]The request is for \"dima-yost@patchbay example.net\".[17.23-38.36]And I'm already on https://admin.pinevector.besimple.com/orgs/riverbend/users with the user row half-created.[38.36-50.98]Before you press save, set all caps \"SCIM_invite mode\" to staged invite mode[50.98-58.14]and include double dash \"invite only\" on the provisioning run.[58.14-67.34]The admin page may still show a welcome email preview, but that is fine as long as credentials aren't usable.[67.34-79.31]After the directory row appears, stop and leave a note that access is waiting on manager approval, not on a broken SCIM sync.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "email_address",
+          "canonical": "dima-yost@patchbay.example.net",
+          "present": false,
+          "evidence": "dima-yost@patchbay example.net",
+          "reason": "The local part and domain words are present, but the transcript lacks the required dot between patchbay and example, so the exact email address is not recoverable."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "SCIM_INVITE_MODE",
+          "present": false,
+          "evidence": "SCIM_invite mode",
+          "reason": "The transcript supports SCIM_INVITE followed by a space before mode, but does not provide the required underscore between INVITE and MODE."
+        },
+        {
+          "target_index": 2,
+          "type": "url",
+          "canonical": "https://admin.pinevector.besimple.com/orgs/riverbend/users",
+          "present": true,
+          "evidence": "https://admin.pinevector.besimple.com/orgs/riverbend/users",
+          "reason": "The transcript contains the exact URL."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--invite-only",
+          "present": false,
+          "evidence": "double dash \"invite only\"",
+          "reason": "The transcript supports the leading double dash but gives invite only without the required dash between invite and only."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 9379.0,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3766,
+        "completion_tokens": 230,
+        "total_tokens": 3996,
+        "peak_vram_mb": 2330.4,
+        "doc_sha256": "46719cd5fec8d04fe0d13ab27e3357fed2a599bca4d79076bc91fbc7a06570a2"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_027",
+      "model_transcript": "00:00:00.000 --&gt; 00:00:00.000 Search Canary isn't ready for a blanket pass yet. The version in review is v2.5.25, and the only live input I trust right now is https://health.pinevector example.org/probes/search/ready. Run Python scripts /check_release.py --strict --channel canary from the release shell, then add --strict --config only for the second pass so we can tell config errors apart from probe drift. The report should land at report/release/Canary-survey.json. If readiness is green but the report shows stale shard counts, leave the gate waiting and paste both values into the release thread. If they match on the first clean pass, mark search ready and skip the older browser smoke pack.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "version",
+          "canonical": "v2.5.25",
+          "present": true,
+          "evidence": "v2.5.25",
+          "reason": "The transcript contains the exact version value."
+        },
+        {
+          "target_index": 1,
+          "type": "url",
+          "canonical": "https://health.pinevector.example.org/probes/search/ready",
+          "present": false,
+          "evidence": "https://health.pinevector example.org/probes/search/ready",
+          "reason": "The transcript has a space/missing dot between pinevector and example, so the exact hostname is not recoverable as stated."
+        },
+        {
+          "target_index": 2,
+          "type": "command",
+          "canonical": "python scripts/check_release.py --strict --channel canary",
+          "present": true,
+          "evidence": "Python scripts /check_release.py --strict --channel canary",
+          "reason": "The transcript contains the command with recoverable casing and spacing differences around the slash."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--strict-config",
+          "present": false,
+          "evidence": "--strict --config",
+          "reason": "The transcript contains two separate flags, not the single hyphenated flag --strict-config."
+        },
+        {
+          "target_index": 4,
+          "type": "file_path",
+          "canonical": "reports/release/canary-summary.json",
+          "present": false,
+          "evidence": "report/release/Canary-survey.json",
+          "reason": "The transcript path differs: report is singular and the filename says Canary-survey.json instead of canary-summary.json."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 7175.0,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3157,
+        "completion_tokens": 180,
+        "total_tokens": 3337,
+        "peak_vram_mb": 2330.4,
+        "doc_sha256": "07bf657290af01426fae45ac434fc79da9ebcc2cd4b3156c2846a8b5df3f4fd2"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_028",
+      "model_transcript": "[1.33-4.43]Please hold the Claim Index migration for one check because the[4.43-9.03]worker may still be reading from the last night's replica shell.[10.03-22.93]The file queued is migration/20260418 addुचुरुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरुचुरु",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "cli_flag",
+          "canonical": "--rollback",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not mention a rollback flag or 'double dash rollback'."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "LEDGER_REPLICA_HOST",
+          "present": false,
+          "evidence": "last night's replica shell",
+          "reason": "The transcript only contains a related word 'replica' but not the environment variable LEDGER_REPLICA_HOST or recoverable spoken components."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v5.8.48",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the version v5.8.48 or its spoken equivalent."
+        },
+        {
+          "target_index": 3,
+          "type": "file_path",
+          "canonical": "migrations/20260506_add_claim_index.sql",
+          "present": false,
+          "evidence": "migration/20260418 add",
+          "reason": "The transcript contains a corrupted/different path fragment with singular 'migration' and date 20260418, not the exact migrations/20260506_add_claim_index.sql file path."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 18270.5,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 4256,
+        "completion_tokens": 448,
+        "total_tokens": 4704,
+        "peak_vram_mb": 2330.4,
+        "doc_sha256": "56e519c9a7edc53a3c9fb4723fb55f3445361cdd79549119911bafca7ffc0f5f"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_029",
+      "model_transcript": "4.0.0.1 | --END REFERENCE CONTEXT --END",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "kubectl rollout status deploy/payment-api --timeout=90s",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the kubectl rollout status command or its deploy target and timeout."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--preview-only",
+          "present": false,
+          "evidence": "--END",
+          "reason": "The transcript contains a different double-dash token, not the flag --preview-only."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v4.9.1",
+          "present": false,
+          "evidence": "4.0.0.1",
+          "reason": "The transcript has 4.0.0.1, which does not match or recover the version v4.9.1."
+        },
+        {
+          "target_index": 3,
+          "type": "environment_variable",
+          "canonical": "SERVICE_TIER",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the environment variable name SERVICE_TIER."
+        },
+        {
+          "target_index": 4,
+          "type": "port_number",
+          "canonical": "37271",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the port number 37271."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 1170.0,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3518,
+        "completion_tokens": 16,
+        "total_tokens": 3534,
+        "peak_vram_mb": 2330.4,
+        "doc_sha256": "f4792cfd9286c753d561cbccd46321f3b529c088155b8c35c7f99200a704d62f"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_030",
+      "model_transcript": "[2.04-4.34]I'm calling this a P1 for the bridge,[4.34-6.34]but not a full platform outage yet.[6.96-10.28]The bad pattern starts at 10:40 PM Central[10.34-16.16]with 10.28.48.68[16.16-19.96]hammering port 54731[19.96-22.40]while normal tenant traffic is still clearing.[23.12-24.84]Put the customer wording at[24.84-30.00]https://status skyslineops example.org/incidents/sky-2139[30.00-38.88]only after mitigation is staged because support will mirror whatever we publish.[38.88-43.72]For the block, run AWS WAFv2 update --ip-set --name[54.64-62.68]blocklist --lock token waf-9729[62.68-64.20]from the incident shell[64.20-68.04]and do not add --double-dash-drain-node[68.04-73.04]unless the node keeps queuing new connections after the WAF change.[73.76-76.84]I want five quiet minutes before we lower severity[76.84-80.84]and someone should keep packet samples open during that wait.[81.80-85.68]If the source shifts to another listener, keep the bridge open,[85.68-87.36]call it targeted abuse[87.36-91.56]and leave the status note in investigating instead of resolved.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "aws wafv2 update-ip-set --name blocklist --lock-token WAF-9729",
+          "present": false,
+          "evidence": "AWS WAFv2 update --ip-set --name blocklist --lock token waf-9729",
+          "reason": "The transcript has a corrupted command: it says `update --ip-set` instead of `update-ip-set` and `--lock token` instead of `--lock-token`, so the exact command is not recoverable."
+        },
+        {
+          "target_index": 1,
+          "type": "ip_address",
+          "canonical": "10.28.48.68",
+          "present": true,
+          "evidence": "10.28.48.68",
+          "reason": "The transcript contains the exact IPv4 address."
+        },
+        {
+          "target_index": 2,
+          "type": "port_number",
+          "canonical": "54731",
+          "present": true,
+          "evidence": "port 54731",
+          "reason": "The transcript contains the affected port number."
+        },
+        {
+          "target_index": 3,
+          "type": "url",
+          "canonical": "https://status.skylineops.example.org/incidents/SKY-2139",
+          "present": false,
+          "evidence": "https://status skyslineops example.org/incidents/sky-2139",
+          "reason": "The transcript URL has the hostname corrupted as `skyslineops` instead of `skylineops`, so the exact canonical URL is not recoverable."
+        },
+        {
+          "target_index": 4,
+          "type": "time",
+          "canonical": "10:40 PM CT",
+          "present": true,
+          "evidence": "10:40 PM Central",
+          "reason": "The transcript gives the same time and timezone, with Central corresponding to CT."
+        },
+        {
+          "target_index": 5,
+          "type": "acronym_or_initialism",
+          "canonical": "P1",
+          "present": true,
+          "evidence": "P1",
+          "reason": "The transcript contains the exact severity initialism."
+        },
+        {
+          "target_index": 6,
+          "type": "cli_flag",
+          "canonical": "--drain-node",
+          "present": false,
+          "evidence": "--double-dash-drain-node",
+          "reason": "The transcript includes an extra `double-dash` token in the flag text, making it a different literal flag from `--drain-node`."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 19643.7,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 4240,
+        "completion_tokens": 439,
+        "total_tokens": 4679,
+        "peak_vram_mb": 2330.4,
+        "doc_sha256": "0e88b5d5fb39ab0bdbaef3e1ccc38c5ba13c796ccfb93c2a0d6dfc0c8f2f4c32"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_031",
+      "model_transcript": "[1.23]The proxy change can go forward once one container check matches the file.[5.00][5.96]In /etc/edge/proxy/tomo,[10.16][10.76]the gateway should be 172.25.89.109[17.43][17.96]and the listener should stay on port 50251.[21.43][22.83]What worries me is all caps /edge/proxy target[27.23][28.03]because the deploy notes show the right value but yesterday's port kept an older target after reload.[33.23][34.66]Please read the variable from inside the running container before you merge.[38.16][38.96]If it matches the file, add the route table name to the ticket and let release continue.[43.80][44.73]If it doesn't, patch the environment first and leave the network request in draft.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "ip_address",
+          "canonical": "172.25.89.109",
+          "present": true,
+          "evidence": "172.25.89.109",
+          "reason": "Transcript contains the exact dotted decimal IP address."
+        },
+        {
+          "target_index": 1,
+          "type": "port_number",
+          "canonical": "50251",
+          "present": true,
+          "evidence": "port 50251",
+          "reason": "Transcript states the listener should stay on port 50251, matching the target port."
+        },
+        {
+          "target_index": 2,
+          "type": "environment_variable",
+          "canonical": "EDGE_PROXY_TARGET",
+          "present": false,
+          "evidence": "all caps /edge/proxy target",
+          "reason": "Transcript has slashes and a space rather than underscores, so EDGE_PROXY_TARGET is not recoverable exactly from the transcript."
+        },
+        {
+          "target_index": 3,
+          "type": "file_path",
+          "canonical": "/etc/edge/proxy.toml",
+          "present": false,
+          "evidence": "/etc/edge/proxy/tomo",
+          "reason": "Transcript shows /etc/edge/proxy/tomo, which differs from the target path /etc/edge/proxy.toml by using a slash and different filename/extension."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 10700.6,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 2965,
+        "completion_tokens": 238,
+        "total_tokens": 3203,
+        "peak_vram_mb": 2330.4,
+        "doc_sha256": "067a93529f49caee122d2516a44b9e4a378cd0f93c31f129e72f4124c81e39c7"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_032",
+      "model_transcript": "3. The output should be JSON, not JSON-HTML. Do not add any other tags, comments, or formatting. Only the JSON output is required.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "pnpm vitest run src/billing/ledger.test.ts --coverage",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the pnpm vitest command or its file path and coverage flag."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--testNamePattern",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not mention the --testNamePattern flag or a recoverable spoken equivalent."
+        },
+        {
+          "target_index": 2,
+          "type": "file_path",
+          "canonical": "src/billing/__tests__/invoice-ledger.test.ts",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain this file path or a recoverable spoken equivalent."
+        },
+        {
+          "target_index": 3,
+          "type": "code_symbol",
+          "canonical": "reconcileLedgerEntry",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the code symbol reconcileLedgerEntry or its spoken camel-case form."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 1891.0,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3295,
+        "completion_tokens": 33,
+        "total_tokens": 3328,
+        "peak_vram_mb": 2330.4,
+        "doc_sha256": "22726968a30c0c9f839d28663b12f64fde948615f37e6903c117163538b8ce44"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_033",
+      "model_transcript": "4. The output should be only the JSON object with the updated, updated, and updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "email_address",
+          "canonical": "devon.kline+idp@technicalmail.example.org",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the spoken email address or enough components to recover the canonical value."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "SAML_CALLBACK_URL",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the environment variable name or its spelled components."
+        },
+        {
+          "target_index": 2,
+          "type": "url",
+          "canonical": "https://admin.gearroute.example.com/workspaces/fleetwest/roles",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the URL, hostname, path, or enough information to recover the canonical value."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--role",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the double-dash role flag or an equivalent spoken form."
+        },
+        {
+          "target_index": 4,
+          "type": "acronym_or_initialism",
+          "canonical": "LDAP",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the acronym LDAP or its letters."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 19975.0,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3517,
+        "completion_tokens": 448,
+        "total_tokens": 3965,
+        "peak_vram_mb": 2330.4,
+        "doc_sha256": "e6f4d3748bf7430474e170fc6a9fbd06a2805485dd4e93bb27e67c44e3a0beae"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_034",
+      "model_transcript": "4. The output of the output of the reference file is a JSON object with a JSON string, not a JSON string in JSON format. It is a JSON object that is not provided in the document. It is a JSON object that is not provided in the document. It is a JSON object that is not provided in the document. It is a JSON object that is not provided in the document. It is a JSON object that is not provided in the document. It is a JSON object that is not provided in the document. It is a JSON object that is not provided in the document. It is a JSON object that is not provided in the document. It is a JSON object that is not provided in the document. It is a JSON object that is not provided in the document. It is a JSON object that is not provided in the document. It is a JSON object that is not provided in the document. It is a JSON object that is not provided in the document. It is a JSON object that is not provided in the document. It is a JSON object that is not provided in the document. It is a JSON object that is not provided in the document. It is a JSON object that is not provided in the document. It is a JSON object that is not provided in the document. It is a JSON object that is not provided in the document. It is a JSON object that is not provided in the document. It is a JSON object that is not provided in the document. It is a JSON object that is not provided in the document. It is a JSON object that is not provided in the document. It is a JSON object that is not provided in the document. It is a JSON object that is not provided in the document. It is a JSON object that is not provided in the document. It is a JSON object that is not provided in the document. It is a JSON object that is not provided in the document. It is a JSON object that is not provided in the document. It is a JSON object that is not provided in the document. It is a JSON object that is not provided in the document. It is a JSON object that is not provided in the document. It is a JSON",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "version",
+          "canonical": "v6.13.13",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the version v6.13.13 or its spoken form."
+        },
+        {
+          "target_index": 1,
+          "type": "url",
+          "canonical": "https://health.gearroute.example.com/probes/orders/live",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the healthcheck URL or enough components to recover it."
+        },
+        {
+          "target_index": 2,
+          "type": "command",
+          "canonical": "npm run validate -- --config release.json --profile staging",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the validation command or its tokens."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--config-path",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the --config-path flag or its spoken form."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 20018.7,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3580,
+        "completion_tokens": 448,
+        "total_tokens": 4028,
+        "peak_vram_mb": 2330.4,
+        "doc_sha256": "b3f4def439b57d5ce409a52cacb5c53e57efa2d1f49983cb0c463709f7118960"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_035",
+      "model_transcript": "4. The claim status backfill should not move until the batch size is visible in the migration shell. Open migration/2026_04加号/2026_04加号/2026_04加号/2026_04加号/2026_04加号/2026_04加号/2026_04加号/2026_04加号/2026_04加号/2026_04加号/2026_04加号/2026_04加号/2026_04加号/2026_04加号/2026_04加号/2026_04加号/2026_04加号/2026_04加号/2026_04加号/2026_04加号/2026_04加号/2026_04加号/2026_04加号/2026_04加号/2026_04加号/2026_04加号/2026_04加号/2026_04加号/2026_04加号/2026_04加号/2026_04加号/2026_04加号/2026_04加号/2026_04加号/2026_04加号/2026_04加号/2026_04加号/2026_04加号/2026_04加号/2026_04加号/2026_04加号/2026_04加号/2026",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "cli_flag",
+          "canonical": "--down",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the rollback flag spoken as double dash down or any recoverable form of --down."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "DB_BACKFILL_BATCH",
+          "present": false,
+          "evidence": "batch size",
+          "reason": "The transcript mentions a batch size but does not contain the environment variable name DB_BACKFILL_BATCH or enough spelled evidence to recover it."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v1.16.36",
+          "present": false,
+          "evidence": "2026_04",
+          "reason": "The transcript contains a different numeric fragment and does not include v1.16.36 or a recoverable spoken equivalent."
+        },
+        {
+          "target_index": 3,
+          "type": "file_path",
+          "canonical": "migrations/2026_05_add_claim_status.yaml",
+          "present": false,
+          "evidence": "migration/2026_04加号",
+          "reason": "The transcript has a corrupted path fragment with singular migration and 2026_04, not the target migrations/2026_05_add_claim_status.yaml."
+        },
+        {
+          "target_index": 4,
+          "type": "command",
+          "canonical": "alembic upgrade head",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the command alembic upgrade head or a recoverable equivalent."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 19924.7,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3695,
+        "completion_tokens": 448,
+        "total_tokens": 4143,
+        "peak_vram_mb": 2330.4,
+        "doc_sha256": "985a24cdfcbddad137ce7b09ab763f3f308c216b6905e0dedd628fdf72aca481"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_036",
+      "model_transcript": "[0.26-3.00]Something in the Canary deploy is choosing the wrong ring.[3.16-5.30]So keep traffic pinned while we inspect it.[5.80-10.40]On the host at 192.0.2.27[10.73-13.16]check whether all caps deploy underscore ring[13.43-14.86]results to the Canary lane[14.93-18.56]and whether the container still listens on port 27859.[19.23-22.50]The branch label should be hotfix slash billing dash ledger[22.83-25.56]with release v3.1.19[26.00-27.90]not the stale billing patch from yesterday.[28.46-30.23]Run gcloud run deploy[30.30-35.03]checkout dash api double dash region us dash central[35.40-36.63]one double dash[36.66-38.96]tag canary only with double dash[39.10-40.63]no dash promote added.[41.13-43.86]Then read the result service before any promotion.[44.46-47.23]Also keep the old revision serving during this check[47.70-50.73]because checkout callbacks are still landing from the overnight queue.[51.33-53.30]If the preview changes region or port[53.56-55.36]stop and paste those two valleys.[55.66-58.06]If it only creates a tagged revision with no traffic[58.36-61.66]leave it queued for QA and don't retry the live command.[61.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "gcloud run deploy checkout-api --region us-central1 --tag canary",
+          "present": true,
+          "evidence": "Run gcloud run deploy[30.30-35.03]checkout dash api double dash region us dash central[35.40-36.63]one double dash[36.66-38.96]tag canary",
+          "reason": "The transcript contains the deploy command with checkout-api, --region us-central1, and --tag canary recoverable from the spoken separators."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--no-promote",
+          "present": true,
+          "evidence": "double dash[39.10-40.63]no dash promote",
+          "reason": "The spoken flag directly corresponds to --no-promote."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v3.1.19",
+          "present": true,
+          "evidence": "release v3.1.19",
+          "reason": "The exact version v3.1.19 appears in the transcript."
+        },
+        {
+          "target_index": 3,
+          "type": "environment_variable",
+          "canonical": "DEPLOY_RING",
+          "present": true,
+          "evidence": "all caps deploy underscore ring",
+          "reason": "The transcript explicitly gives the environment variable name as all caps DEPLOY_RING."
+        },
+        {
+          "target_index": 4,
+          "type": "port_number",
+          "canonical": "27859",
+          "present": true,
+          "evidence": "port 27859",
+          "reason": "The exact port number 27859 appears in the transcript."
+        },
+        {
+          "target_index": 5,
+          "type": "ip_address",
+          "canonical": "192.0.2.27",
+          "present": true,
+          "evidence": "192.0.2.27",
+          "reason": "The exact IPv4 address appears in dotted decimal form."
+        },
+        {
+          "target_index": 6,
+          "type": "code_symbol",
+          "canonical": "hotfix/billing-ledger",
+          "present": true,
+          "evidence": "hotfix slash billing dash ledger",
+          "reason": "The spoken branch label recovers exactly as hotfix/billing-ledger."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 19888.2,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3231,
+        "completion_tokens": 448,
+        "total_tokens": 3679,
+        "peak_vram_mb": 2330.4,
+        "doc_sha256": "7922ec64f928fa19ec0c8b68f30458ff86929cac2c105d83c5f7d6fe5928481d"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_037",
+      "model_transcript": "[0.96-2.88]Please keep the public incident node drafted[2.88-5.04]but unpublished for a few more minutes this hour.[5.68-12.00]The noisy node is reachable at 198.51.100.28[12.32-17.20]and failures are concentrated on port 23378[17.20-18.72]not across the whole cluster.[19.52-23.36]Run kubcontrol cordon node-17[23.36-27.60]double-dash dry-dash run=server[27.60-29.68]as a server side-check first[29.68-33.52]then tell me whether the cordon would touch any active checkout pods.[34.24-41.04]The customer page is https://status.cobaltgridexample.net/ incidents/ cobalt-2377[41.04-47.68]but don't update it unless the dry run says the node is actually schedulable.[53.20-58.48]If it is already cordoned, close this as a stale alert and leave the bridge internal.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "kubectl cordon node-17 --dry-run=server",
+          "present": false,
+          "evidence": "Run kubcontrol cordon node-17[23.36-27.60]double-dash dry-dash run=server",
+          "reason": "The transcript has 'kubcontrol' instead of the required 'kubectl', so the exact command is not recoverable."
+        },
+        {
+          "target_index": 1,
+          "type": "ip_address",
+          "canonical": "198.51.100.28",
+          "present": true,
+          "evidence": "198.51.100.28",
+          "reason": "The transcript contains the exact IPv4 address."
+        },
+        {
+          "target_index": 2,
+          "type": "port_number",
+          "canonical": "23378",
+          "present": true,
+          "evidence": "port 23378",
+          "reason": "The transcript contains the exact port number."
+        },
+        {
+          "target_index": 3,
+          "type": "url",
+          "canonical": "https://status.cobaltgrid.example.net/incidents/COBALT-2377",
+          "present": false,
+          "evidence": "https://status.cobaltgridexample.net/ incidents/ cobalt-2377",
+          "reason": "The transcript omits the dot between 'cobaltgrid' and 'example' in the hostname, changing the URL."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 12756.9,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3553,
+        "completion_tokens": 302,
+        "total_tokens": 3855,
+        "peak_vram_mb": 2330.4,
+        "doc_sha256": "ebcb3731411ca51225f7eccb79467ebbe54af6a4590a453172d8a4a6b54d63ea"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_038",
+      "model_transcript": "4. The output should be only the JSON object with the updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated, updated,",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "ip_address",
+          "canonical": "203.0.113.29",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the gateway IP address or a recoverable spoken equivalent of 203.0.113.29."
+        },
+        {
+          "target_index": 1,
+          "type": "port_number",
+          "canonical": "18898",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the port number 18898 or a recoverable spoken equivalent."
+        },
+        {
+          "target_index": 2,
+          "type": "environment_variable",
+          "canonical": "BGP_PEER_ASN",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the environment variable BGP_PEER_ASN or its spelled form."
+        },
+        {
+          "target_index": 3,
+          "type": "file_path",
+          "canonical": "config/gateways/west-region.json",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the file path config/gateways/west-region.json or a recoverable spoken equivalent."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 17127.5,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3119,
+        "completion_tokens": 448,
+        "total_tokens": 3567,
+        "peak_vram_mb": 2330.4,
+        "doc_sha256": "8cf0a7ac3043769f4eec2043a08de1fb0c075b022f9f9207f94cef70721600b7"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_039",
+      "model_transcript": "00:00:00.00 --&gt; 00:00:00.00 The output of the output is a JSON object with a JSON string of JSON tags. The JSON string is provided in the output text file `claimbridge臧文件` and is then passed to the output text file `claimbridge.py` to be used in the output text file `claimbridge.py2` to be used in the output text file `claimbridge.py3` to be used in the output text file `claimbridge.py4` to be used in the output text file `claimbridge.py5` to be used in the output text file `claimbridge.py6` to be used in the output text file `claimbridge.py7` to be used in the output text file `claimbridge.py8` to be used in the output text file `claimbridge.py9` to be used in the output text file `claimbridge.py10` to be used in the output text file `claimbridge.py11` to be used in the output text file `claimbridge.py12` to be used in the output text file `claimbridge.py13` to be used in the output text file `claimbridge.py14` to be used in the output text file `claimbridge.py15` to be used in the output text file `claimbridge.py16` to be used in the output text file `claimbridge.py17` to be used in the output text file `claimbridge.py18` to be used in the output text file `claimbridge.py19` to be used in the output text file `claimbridge.py20` to be used in the output text file `claimbridge.py21` to be used in the output text file `claimbridge.py22` to be used in the output text file `claimbridge.py23` to be used in the output text file `claimbridge.py24` to be used in the output text file `claimbridge.py25` to be used in the output text file `claimbridge.py26` to be used in the output text",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "pytest tests/claims/test_parser.py -k denial --maxfail=1",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the pytest command, the tests/claims/test_parser.py path, the -k denial filter, or --maxfail=1."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "-k",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the -k flag or a spoken equivalent."
+        },
+        {
+          "target_index": 2,
+          "type": "file_path",
+          "canonical": "tests/claims/denial_parser_test.py",
+          "present": false,
+          "evidence": "claimbridge.py",
+          "reason": "The transcript contains unrelated file names such as claimbridge.py, but not tests/claims/denial_parser_test.py."
+        },
+        {
+          "target_index": 3,
+          "type": "code_symbol",
+          "canonical": "parseDenialCode",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain parseDenialCode or a recoverable spoken form of that identifier."
+        },
+        {
+          "target_index": 4,
+          "type": "url",
+          "canonical": "https://issues.toolharbor.example.org/browse/TOOLS-2479",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the issue URL, hostname, path, or TOOLS-2479 identifier."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 17163.7,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 2948,
+        "completion_tokens": 448,
+        "total_tokens": 3396,
+        "peak_vram_mb": 2330.4,
+        "doc_sha256": "f3a585a1d4da4e10ee5884d07d9f33105245b4cbd347e6981bc1ef5ac8de08d5"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_040",
+      "model_transcript": "4. The output should be only the JSON, no other output.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "email_address",
+          "canonical": "arun.patel+ops@opsmail.example.net",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the email address or any spoken components sufficient to recover it."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "USER_SYNC_WINDOW",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the environment variable name or its spoken form."
+        },
+        {
+          "target_index": 2,
+          "type": "url",
+          "canonical": "https://admin.shelflogic.example.org/accounts/linden/sso",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the URL or enough components to recover it."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--sync-groups",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the CLI flag or its spoken form."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 1019.5,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3255,
+        "completion_tokens": 15,
+        "total_tokens": 3270,
+        "peak_vram_mb": 2330.4,
+        "doc_sha256": "134b06794c48e96a52443411c8c1a6afa47b02f4fa5c1e2db7f01bf6a7641613"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_041",
+      "model_transcript": "[1.65-4.13]Inventories readiness is giving us mixed signals,[4.13-7.38]so I want to report check before anyone starts release.[7.88-12.60]The version is v2.1.1[13.10-15.20]and the live probe to compare[15.48-25.88]is https://health.shelflogicексample.com/probes/inventory/ready[30.98-45.00]Run curl -f https://status.atlas.com/health retry 3 once[45.38-52.38]and save summary to artifacts/healthcheck/summary CSV[53.28-56.88]If the command asks for --config --[57.43-62.23]use the release config from this build and not the share staging file.[62.63-65.48]A green probe by itself isn't enough right now,[65.48-71.48]especially with the morning import still settling and warehouse checks already queued.[72.53-76.33]If the summary shows stale counts, leave the gate waiting[76.33-80.63]and pace the probe status beside the report path.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "version",
+          "canonical": "v2.1.1",
+          "present": true,
+          "evidence": "The version is v2.1.1",
+          "reason": "The transcript explicitly contains the exact release version v2.1.1."
+        },
+        {
+          "target_index": 1,
+          "type": "url",
+          "canonical": "https://health.shelflogic.example.com/probes/inventory/ready",
+          "present": false,
+          "evidence": "https://health.shelflogicексample.com/probes/inventory/ready",
+          "reason": "The transcript URL is corrupted and does not contain the recoverable hostname health.shelflogic.example.com; the dot before example is missing/substituted."
+        },
+        {
+          "target_index": 2,
+          "type": "command",
+          "canonical": "curl -f https://status.atlas.com/health --retry 3",
+          "present": false,
+          "evidence": "curl -f https://status.atlas.com/health retry 3",
+          "reason": "The transcript contains the curl command and retry value, but the required CLI flag --retry is missing its leading double dash, so the exact command is not recoverable."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--config",
+          "present": true,
+          "evidence": "--config",
+          "reason": "The transcript explicitly contains the --config flag."
+        },
+        {
+          "target_index": 4,
+          "type": "file_path",
+          "canonical": "artifacts/healthcheck/summary.csv",
+          "present": true,
+          "evidence": "artifacts/healthcheck/summary CSV",
+          "reason": "The transcript gives the path artifacts/healthcheck/summary with CSV as the file extension, allowing recovery of artifacts/healthcheck/summary.csv despite capitalization/spacing."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 12616.3,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3341,
+        "completion_tokens": 306,
+        "total_tokens": 3647,
+        "peak_vram_mb": 2330.4,
+        "doc_sha256": "2ddf621ec70b236c4f828034b2d5096ba003a4d0c8b0e3f80ba78555f85d831b"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_042",
+      "model_transcript": "[1.71]---END REFERENCE CONTEXT[2.21][2.21]---END REFERENCE CONTEXT[2.71][2.71]---END REFERENCE CONTEXT[3.21][3.21]---END REFERENCE CONTEXT[3.71][3.71]---END REFERENCE CONTEXT[4.21][4.21]---END REFERENCE CONTEXT[4.71][4.71]---END REFERENCE CONTEXT[5.21][5.21]---END REFERENCE CONTEXT[5.71][5.71]---END REFERENCE CONTEXT[6.21][6.21]---END REFERENCE CONTEXT[6.71][6.71]---END REFERENCE CONTEXT[7.21][7.21]---END REFERENCE CONTEXT[7.71][7.71]---END REFERENCE CONTEXT[8.21][8.21]---END REFERENCE CONTEXT[8.71][8.71]---END REFERENCE CONTEXT[9.21][9.21]---END REFERENCE CONTEXT[9.71][9.71]---END REFERENCE CONTEXT[10.21][10.21]---END REFERENCE CONTEXT[10.71][10.71]---END REFERENCE CONTEXT[11.21][11.21]---END REFERENCE CONTEXT[11.71][11.71]---END REFERENCE CONTEXT[12.21][12.21]---END REFERENCE CONTEXT[12.71][12.71]---END REFERENCE CONTEXT[13.21][13.21]---END REFERENCE CONTEXT[13.71][13.71]---END REFERENCE CONTEXT[14.21][14.21]---END REFERENCE CONTEXT[14.71][14.71]---END REFERENCE CONTEXT[",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "code_symbol",
+          "canonical": "CreatePayrollAuditTable",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the migration name or any recoverable spoken form of CreatePayrollAuditTable."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "SCHEMA_LOCK_OWNER",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the environment variable name or its spoken components."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v5.4.24",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the version v5.4.24 or a recoverable spoken equivalent."
+        },
+        {
+          "target_index": 3,
+          "type": "file_path",
+          "canonical": "db/migrate/20260506_add_payroll_code.rb",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the migration file path or its spoken components."
+        },
+        {
+          "target_index": 4,
+          "type": "command",
+          "canonical": "rails db:migrate VERSION=202605061204 SCOPE=payroll",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the Rails migration command or enough tokens to recover it."
+        },
+        {
+          "target_index": 5,
+          "type": "cli_flag",
+          "canonical": "--revert-last",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the CLI flag --revert-last or a spoken equivalent."
+        },
+        {
+          "target_index": 6,
+          "type": "url",
+          "canonical": "https://console.summitdesk.example.com/dashboard-url/2649",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the dashboard URL or any recoverable hostname/path components."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 20104.6,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 4301,
+        "completion_tokens": 448,
+        "total_tokens": 4749,
+        "peak_vram_mb": 2330.4,
+        "doc_sha256": "417d988b9b986907750f1c9773d001299b4cb2c36cd8070cff64e0b5fa686eca"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_043",
+      "model_transcript": "4. The output of the `V2.3.17` package is a JSON object with a JSON string of JSON tags. It is then passed to the output of the `V2.3.18` package. This JSON object is then passed to the output of the `V2.3.19` package, which is then passed to the output of the `V2.3.19` package, which is then passed to the output of the `V2.3.19` package, which is then passed to the output of the `V2.3.19` package, which is then passed to the output of the `V2.3.19` package, which is then passed to the output of the `V2.3.19` package, which is then passed to the output of the `V2.3.19` package, which is then passed to the output of the `V2.3.19` package, which is then passed to the output of the `V2.3.19` package, which is then passed to the output of the `V2.3.19` package, which is then passed to the output of the `V2.3.19` package, which is then passed to the output of the `V2.3.19` package, which is then passed to the output of the `V2.3.19` package, which is then passed to the output of the `V2.3.19` package, which is then passed to the output of the `V2.3.19` package, which is then passed to the output of the `V2.3.19` package, which is then passed to the output of the `V2.3.19` package, which is then passed to the output of the `V2.3.19` package, which is then passed to the output of the `V2.3.19` package, which is then passed to the output of the `V2.3.19`",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "npm run deploy -- --target staging --change-ticket CHG-8443",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the npm deploy command, target staging flag, or change ticket CHG-8443."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--plan-only",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the --plan-only flag or a recoverable spoken equivalent."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v2.3.17",
+          "present": true,
+          "evidence": "`V2.3.17`",
+          "reason": "The transcript contains V2.3.17, which matches the canonical version with only casing differences."
+        },
+        {
+          "target_index": 3,
+          "type": "environment_variable",
+          "canonical": "RELEASE_APPROVER",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain RELEASE_APPROVER or a recoverable spoken equivalent."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 19893.4,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3318,
+        "completion_tokens": 448,
+        "total_tokens": 3766,
+        "peak_vram_mb": 2330.4,
+        "doc_sha256": "eae4d7cada8be422d6614f6c23741544f63ba78d979be9910ed17ffc9a303451"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_044",
+      "model_transcript": "4. The output should be only the JSON object with the required fields. Do not add any other information.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "iptables -A INPUT -s 10.41.8.9 -j DROP -m comment --comment INC-4964",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the iptables command or any recoverable portion of the canonical command."
+        },
+        {
+          "target_index": 1,
+          "type": "ip_address",
+          "canonical": "10.33.53.73",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the IP address 10.33.53.73 or a spoken equivalent."
+        },
+        {
+          "target_index": 2,
+          "type": "port_number",
+          "canonical": "13966",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain port number 13966."
+        },
+        {
+          "target_index": 3,
+          "type": "url",
+          "canonical": "https://status.toolharbor.example.net/incidents/TOOLS-2615",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the status URL or a recoverable spoken equivalent."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 1608.0,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 4096,
+        "completion_tokens": 23,
+        "total_tokens": 4119,
+        "peak_vram_mb": 2330.4,
+        "doc_sha256": "5a3e5684c5bb675f9212ed46ae908b104a25bb67ec5687115420c63165a55f24"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_045",
+      "model_transcript": "[1.42-6.00]I'm stopping the blue-zone change until the route-table name is proven[6.92-8.69]from the same router shell.[9.26-14.00]In config/routers/blue-zone.yml[14.33-23.50]the gateway should be 172.30.94.114[24.56-29.73]and the listener is only supposed to answer on port 9486.[30.69-36.60]What worries me is all caps route-table-name[36.76-44.06]because yesterday's pod kept a stale table even after the file locked write.[46.60-50.40]Read that value first, then run ip route add[51.43-59.13]10.42.0.0/16 via 10.0.0.1 table claims-dev[59.66-64.30]table claims dash east only if the file has runtime-agree.[66.20-71.09]If the command adds a route but returns traffic still airpins,[71.16-74.20]leave the deploy pause and send the route output,[74.76-75.63]not a screenshot.[76.43-83.36]If everything matches, note the table name and let network review close the change.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "ip_address",
+          "canonical": "172.30.94.114",
+          "present": true,
+          "evidence": "172.30.94.114",
+          "reason": "The transcript contains the exact gateway IP address."
+        },
+        {
+          "target_index": 1,
+          "type": "port_number",
+          "canonical": "9486",
+          "present": true,
+          "evidence": "port 9486",
+          "reason": "The transcript explicitly states the listener port as 9486."
+        },
+        {
+          "target_index": 2,
+          "type": "environment_variable",
+          "canonical": "ROUTE_TABLE_NAME",
+          "present": false,
+          "evidence": "all caps route-table-name",
+          "reason": "The transcript uses hyphens rather than underscores, so the exact environment variable ROUTE_TABLE_NAME is not recoverable."
+        },
+        {
+          "target_index": 3,
+          "type": "file_path",
+          "canonical": "config/router/blue-zone.yaml",
+          "present": false,
+          "evidence": "config/routers/blue-zone.yml",
+          "reason": "The transcript has a different path: 'routers' instead of 'router' and '.yml' instead of '.yaml'."
+        },
+        {
+          "target_index": 4,
+          "type": "command",
+          "canonical": "ip route add 10.42.0.0/16 via 10.0.0.1 table claims-east",
+          "present": false,
+          "evidence": "run ip route add\n10.42.0.0/16 via 10.0.0.1 table claims-dev",
+          "reason": "The command in the transcript uses 'claims-dev' as the table, not the required 'claims-east'; the later mention of 'table claims dash east' is not part of the exact command."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 15580.0,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3578,
+        "completion_tokens": 348,
+        "total_tokens": 3926,
+        "peak_vram_mb": 2330.4,
+        "doc_sha256": "586efca45ffecdc6d9cb329919a7e65448d93be94f4a3fc8da3d00257f976b9a"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_046",
+      "model_transcript": "00:00:00.000 --&gt; 00:00:00.000 Actually, don't start with the full auth folder. Open tests/ auth/ session- expiry spec. ts and look at the branch where the camel case refresh session token is refreshed after expiry because that is where the token looks valid but the cookie is already gone. Run npm test -- --grep auth --watch等于false once from a clean install so we have the normal failure text. If too many cases show up, use -- --changeSince for the second pass and keep the output narrow. Please don't rename the helper yet. I need the first assertion line, the seed, and whether the same case fails when watch mode is off.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "npm test -- --grep auth --watch=false",
+          "present": true,
+          "evidence": "npm test -- --grep auth --watch等于false",
+          "reason": "The transcript contains the full command with the equals separator rendered as '等于', so the canonical command is recoverable."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--changedSince",
+          "present": false,
+          "evidence": "-- --changeSince",
+          "reason": "The transcript has '--changeSince' without the 'd' after 'change', so it does not support the exact flag '--changedSince'."
+        },
+        {
+          "target_index": 2,
+          "type": "file_path",
+          "canonical": "tests/auth/session-expiry.spec.ts",
+          "present": false,
+          "evidence": "tests/ auth/ session- expiry spec. ts",
+          "reason": "The transcript approximates the path but lacks a recoverable dot between 'expiry' and 'spec', so the exact filename 'session-expiry.spec.ts' is not supported."
+        },
+        {
+          "target_index": 3,
+          "type": "code_symbol",
+          "canonical": "refreshSessionToken",
+          "present": true,
+          "evidence": "camel case refresh session token",
+          "reason": "The transcript explicitly says the symbol in camel case, which recovers 'refreshSessionToken'."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 7272.0,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3022,
+        "completion_tokens": 159,
+        "total_tokens": 3181,
+        "peak_vram_mb": 2330.4,
+        "doc_sha256": "8480981425b94613203f8c45936819bfcdeafd61d799eb35ad9aa4bc25c41463"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_047",
+      "model_transcript": "4. The output should be only the JSON object with the updated, updated directory, and the updated address. Do not add any other information, tags, or formatting. Do not include any other information in the output.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "email_address",
+          "canonical": "veda.rowe@inbox-route.example.net",
+          "present": false,
+          "evidence": "updated address",
+          "reason": "The transcript does not contain the spoken or recoverable email address; only a generic phrase about an address appears."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "OIDC_CLIENT_SECRET",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript contains no environment variable name or matching spelled sequence."
+        },
+        {
+          "target_index": 2,
+          "type": "url",
+          "canonical": "https://admin.signalpost.besimple.ai/orgs/careline/scim",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript contains no URL, hostname, or path matching the target."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--provision-user",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript contains no command-line flag matching --provision-user."
+        },
+        {
+          "target_index": 4,
+          "type": "acronym_or_initialism",
+          "canonical": "SAML",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript contains no spoken acronym or initialism matching SAML."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 2410.3,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3339,
+        "completion_tokens": 45,
+        "total_tokens": 3384,
+        "peak_vram_mb": 2330.4,
+        "doc_sha256": "a7ba2415673d6fd9ba6ab69794cb911825974159d26d398061a60321178a2ebb"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_048",
+      "model_transcript": "[1.50]For the Miller Canary, I am not taking a green probe by itself as release approval.[6.86][6.86]The build on the review is v1.8.48 and the live check is https://health signalpost dot example dot org slash probes slash miller slash live.[22.43][22.43]Run Python script / check_underscoreRelease.py --street --channel stable from branch hotfix/checkout-timing-out with --double-dash settings --file pointing at the release setting.[42.83][42.83]Then save the summary to reports/canary/payments/API.json capital API.[52.86][52.86]The window is 2:40 to 3:40 PM Central.[59.26][59.26]And that matters because checkout timeout only showed up during the payment overlap yesterday.[67.96][67.96]If the probe passes but the report has still queue-dept, leave the gate waiting and paste both values into release chat.[77.83][77.83]If the street command only complains about fixture age, keep that warning in the notes and don't return the whole suite.[86.76][86.76]I need one clear comparison, not three partial clean validations.[92.83]",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "version",
+          "canonical": "v1.8.48",
+          "present": true,
+          "evidence": "v1.8.48",
+          "reason": "The transcript contains the exact release version."
+        },
+        {
+          "target_index": 1,
+          "type": "url",
+          "canonical": "https://health.signalpost.example.org/probes/mailer/live",
+          "present": false,
+          "evidence": "https://health signalpost dot example dot org slash probes slash miller slash live",
+          "reason": "The transcript has a corrupted URL: it lacks the recoverable dot after health and says 'miller' instead of 'mailer'."
+        },
+        {
+          "target_index": 2,
+          "type": "command",
+          "canonical": "python scripts/check_release.py --strict --channel stable",
+          "present": false,
+          "evidence": "Python script / check_underscoreRelease.py --street --channel stable",
+          "reason": "The command is corrupted: 'scripts/check_release.py' is not clearly present and '--strict' is transcribed as '--street'."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--settings-file",
+          "present": false,
+          "evidence": "--double-dash settings --file",
+          "reason": "The transcript does not clearly contain the single flag '--settings-file'; it appears as a corrupted phrase with extra/misplaced dashes."
+        },
+        {
+          "target_index": 4,
+          "type": "file_path",
+          "canonical": "reports/canary/payment-api.json",
+          "present": false,
+          "evidence": "reports/canary/payments/API.json",
+          "reason": "The path differs: it has 'payments/API.json' instead of 'payment-api.json'."
+        },
+        {
+          "target_index": 5,
+          "type": "code_symbol",
+          "canonical": "hotfix/checkout-timeout",
+          "present": false,
+          "evidence": "hotfix/checkout-timing-out",
+          "reason": "The branch name is corrupted, using 'checkout-timing-out' instead of 'checkout-timeout'."
+        },
+        {
+          "target_index": 6,
+          "type": "time",
+          "canonical": "2:40-3:40 PM CT",
+          "present": true,
+          "evidence": "2:40 to 3:40 PM Central",
+          "reason": "The transcript provides the same time window, with Central corresponding to CT."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 12815.0,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 4310,
+        "completion_tokens": 308,
+        "total_tokens": 4618,
+        "peak_vram_mb": 2330.4,
+        "doc_sha256": "96177aa5dce7e2ba6549b1d939c66c4481de87d4cd5c90e204c58da483f7e05c"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_049",
+      "model_transcript": "[1.04-3.80]Before the referral gap migration moves,[4.16-7.60]check the retry setting from the same shell that will run it.[8.32-19.28]The file on my list is migrations/2026_05 closereferal gap.sql[21.52-27.92]and it should leave the schema marker at v4.11.21.[28.80-36.56]If all caps migration retry limit is still higher than the change ticket allows,[37.04-43.44]don't try to paper over the first run with double dash rollback dash two.[44.72-50.16]Pause there and send the variable value to dataops.[50.64-57.68]If the retry limit matches, run the migration once and watch only the first closeout batch.[58.56-64.64]I need the row count plus whether any referral stayed open after the script finished.[64.64-66.64]END REFERENCE CONTEXT ---[66.64-68.64]You are an accurate, verbatim system.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "cli_flag",
+          "canonical": "--rollback-to",
+          "present": false,
+          "evidence": "double dash rollback dash two",
+          "reason": "Transcript says 'two' rather than 'to', which changes the recoverable flag value."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "MIGRATION_RETRY_LIMIT",
+          "present": true,
+          "evidence": "all caps migration retry limit",
+          "reason": "The transcript names the variable words with 'all caps', making MIGRATION_RETRY_LIMIT recoverable despite omitted spoken underscores."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v4.11.21",
+          "present": true,
+          "evidence": "v4.11.21",
+          "reason": "The transcript contains the exact version value."
+        },
+        {
+          "target_index": 3,
+          "type": "file_path",
+          "canonical": "migrations/2026_05_close_referral_gap.sql",
+          "present": false,
+          "evidence": "migrations/2026_05 closereferal gap.sql",
+          "reason": "The transcript has missing separators and the corrupted word 'closereferal' instead of 'close_referral', so the exact file path is not recoverable."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 11902.4,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3398,
+        "completion_tokens": 281,
+        "total_tokens": 3679,
+        "peak_vram_mb": 2330.4,
+        "doc_sha256": "bed5e92ef0ebf37d326feffa651bd2419d452f1e3eedc2e70b4530f86ef608bd"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_050",
+      "model_transcript": "4. The output should be only the JSON object with the updated, updated, and updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated, and updated, updated, updated,",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "kubectl rollout status deploy/payment-api --timeout=120s",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the kubectl rollout status command or any recoverable portion of the canonical value."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--canary",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the --canary flag or a spoken equivalent."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v1.5.15",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the version v1.5.15 or a spoken equivalent."
+        },
+        {
+          "target_index": 3,
+          "type": "environment_variable",
+          "canonical": "CANARY_PERCENT",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain CANARY_PERCENT or its spoken form."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 19311.9,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 2962,
+        "completion_tokens": 448,
+        "total_tokens": 3410,
+        "peak_vram_mb": 2330.4,
+        "doc_sha256": "547cd9c0ddbfce48601e76554fdcc5e874a40098f4a7d0a48f19b2e18b68413a"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_051",
+      "model_transcript": "[1.23-4.80]The Crateflow alert started at 4:50 PM Pacific,[4.80-9.00]but I don't want the status page turned into a broad outage note.[9.70-18.00]We have 192.0.2.32, port 4554,[18.00-22.20]and normal tenant traffic is still clearing through the other edge paths.[22.20-38.20]Stage AWS WAFv2 update-iP-set --name blocklist --lock-token WAF-6552[38.20-40.30]with the current lock token.[40.30-57.00]Then wait for two graphs before posting anything to https://status.crateflow example.com/incidents/crate-2853.[57.00-60.50]If the WAF update rejects the token,[60.50-65.80]stop and ask the incident lead for a fresh console value instead of retrying blindly.[65.80-68.80]If the block lands and resets drop,[68.80-70.80]keep the public wording narrow.[70.80-74.09]If the same address comes back through another listener,[74.09-78.59]leave severity up and call it targeted abuse in the bridge notes.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "aws wafv2 update-ip-set --name blocklist --lock-token WAF-6552",
+          "present": true,
+          "evidence": "AWS WAFv2 update-iP-set --name blocklist --lock-token WAF-6552",
+          "reason": "The transcript contains the full command with matching tokens and lock token; casing differences do not change the value."
+        },
+        {
+          "target_index": 1,
+          "type": "ip_address",
+          "canonical": "192.0.2.32",
+          "present": true,
+          "evidence": "192.0.2.32",
+          "reason": "The exact IPv4 address appears in the transcript."
+        },
+        {
+          "target_index": 2,
+          "type": "port_number",
+          "canonical": "4554",
+          "present": true,
+          "evidence": "port 4554",
+          "reason": "The transcript explicitly states port 4554."
+        },
+        {
+          "target_index": 3,
+          "type": "url",
+          "canonical": "https://status.crateflow.example.com/incidents/CRATE-2853",
+          "present": false,
+          "evidence": "https://status.crateflow example.com/incidents/crate-2853",
+          "reason": "The transcript has a corrupted hostname with a space or missing dot between crateflow and example, so the exact canonical URL is not fully recoverable."
+        },
+        {
+          "target_index": 4,
+          "type": "time",
+          "canonical": "4:50 PM PT",
+          "present": true,
+          "evidence": "4:50 PM Pacific",
+          "reason": "The transcript gives the same time and Pacific timezone, recoverable as 4:50 PM PT."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 13803.2,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 4010,
+        "completion_tokens": 338,
+        "total_tokens": 4348,
+        "peak_vram_mb": 2330.4,
+        "doc_sha256": "4cd3694ddc865ead6bf2c0065fcd23d9cb2e669ff2a48c09bb4b1edbba74ba48"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_052",
+      "model_transcript": "[1.92-6.16]I found a proxy override that may explain the false green health check.[6.80-15.12]In config/edge/proxy- overwrites dot TOML dash between proxy and overwrites[15.44-23.04]the gateway should be 198.51.100.33[23.60-32.64]and the service probe should use all caps health check underscore port for port 58074[33.20-38.00]Please read the variable from a running edge container before saving the file[38.47-42.88]because the last reload kept an older listener value in memory[43.28-48.40]If the runtime port and the file disagree, patch the deployment environment[48.72-50.64]and leave the route review open[51.20-57.12]If they match, send me the pod name and the resolved port so I can clear the network ticket.[58.40-59.84]END REFERENCE CONTEXT",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "ip_address",
+          "canonical": "198.51.100.33",
+          "present": true,
+          "evidence": "198.51.100.33",
+          "reason": "Transcript contains the exact IPv4 address."
+        },
+        {
+          "target_index": 1,
+          "type": "port_number",
+          "canonical": "58074",
+          "present": true,
+          "evidence": "port 58074",
+          "reason": "Transcript contains the exact service port number."
+        },
+        {
+          "target_index": 2,
+          "type": "environment_variable",
+          "canonical": "HEALTHCHECK_PORT",
+          "present": true,
+          "evidence": "all caps health check underscore port",
+          "reason": "The transcript gives the all-caps variable name with an underscore before port; spacing in 'health check' does not change the recoverable canonical value HEALTHCHECK_PORT."
+        },
+        {
+          "target_index": 3,
+          "type": "file_path",
+          "canonical": "config/edge/proxy-overrides.toml",
+          "present": false,
+          "evidence": "config/edge/proxy- overwrites dot TOML dash between proxy and overwrites",
+          "reason": "The transcript has 'proxy-overwrites' rather than 'proxy-overrides', so the exact file path is not recoverable."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 11837.0,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3024,
+        "completion_tokens": 264,
+        "total_tokens": 3288,
+        "peak_vram_mb": 2330.4,
+        "doc_sha256": "468447e0197f6b221daae3391ab86f3f440155f507868808ba906bf7dbf82f7f"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_053",
+      "model_transcript": "3. The output should be JSON, with `content` as the JSON object. Do not add any other information, tags, or add any commentary.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "pnpm vitest run src/billing/ledger.test.ts --updateSnapshot",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the command or any recoverable spoken form of it."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--runlnband",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the CLI flag or enough evidence to recover it."
+        },
+        {
+          "target_index": 2,
+          "type": "file_path",
+          "canonical": "tests/billing/refund-ledger.spec.ts",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the file path or any recoverable spoken form of it."
+        },
+        {
+          "target_index": 3,
+          "type": "code_symbol",
+          "canonical": "refundLedgerRow",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the code symbol or its spoken form."
+        },
+        {
+          "target_index": 4,
+          "type": "url",
+          "canonical": "https://issues.routepilot.example.com/browse/ROUTE-2955",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the URL or any recoverable spoken form of it."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 1859.3,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3387,
+        "completion_tokens": 32,
+        "total_tokens": 3419,
+        "peak_vram_mb": 2330.4,
+        "doc_sha256": "16f0960038b81ce84cdb7a4c930c297a25c9019794e162342e19ba1886ebfcb0"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_054",
+      "model_transcript": "<%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp;%&amp",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "email_address",
+          "canonical": "jules-cade@orbitqueue.example.com",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript contains only nonspeech/gibberish characters and no recoverable email address."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "ACCOUNT_SYNC_TOKEN",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript contains no recoverable environment variable name matching ACCOUNT_SYNC_TOKEN."
+        },
+        {
+          "target_index": 2,
+          "type": "url",
+          "canonical": "https://admin.deltaforge.example.net/teams/payroll/invites",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript contains no recoverable URL matching the target."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--send-invite",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript contains no recoverable command-line flag matching --send-invite."
+        },
+        {
+          "target_index": 4,
+          "type": "acronym_or_initialism",
+          "canonical": "SCIM",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript contains no recoverable acronym or initialism matching SCIM."
+        },
+        {
+          "target_index": 5,
+          "type": "file_path",
+          "canonical": "credentials/scim/provisioning.env.local",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript contains no recoverable file path matching the target."
+        },
+        {
+          "target_index": 6,
+          "type": "plain_number",
+          "canonical": "84",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript contains no recoverable standalone number matching 84."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 19898.7,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3427,
+        "completion_tokens": 448,
+        "total_tokens": 3875,
+        "peak_vram_mb": 2330.4,
+        "doc_sha256": "fabcf28c5c1d9180c1a274739b2aa77dd5511a504e42a2e605d65201d4907f02"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_055",
+      "model_transcript": "[0.72-2.96]The command \"billing release validation\" can be too narrow[3.28-6.16]but I need the command and probe compared in the same path.[6.56-10.24]The build on my sheet is v5.16.36[10.56-19.28]and readiness should come from https://health供deltaforge экземпляр.org/probes/billing/ready[23.04-29.92]Run npm run validate -- --config release.json --profile production[30.24-34.88]--double-dash profile production once from the release shell[34.88-38.79]then use --double-dash profile only if the command asks which profile loaded[38.79-41.52]if the profile lookup fails before the health check[41.52-44.32]leave the gate waiting and attach just that error[44.32-48.72]if both results agree mark billing ready and skip the older smoke pack[48.72-52.24]product is waiting for one clear answer not another full rehearsal",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "version",
+          "canonical": "v5.16.36",
+          "present": true,
+          "evidence": "v5.16.36",
+          "reason": "The transcript contains the exact version value."
+        },
+        {
+          "target_index": 1,
+          "type": "url",
+          "canonical": "https://health.deltaforge.example.org/probes/billing/ready",
+          "present": false,
+          "evidence": "https://health供deltaforge экземпляр.org/probes/billing/ready",
+          "reason": "The URL is corrupted in the transcript: the separator after health and the domain segment example are not recoverable as the canonical health.deltaforge.example.org."
+        },
+        {
+          "target_index": 2,
+          "type": "command",
+          "canonical": "npm run validate -- --config release.json --profile production",
+          "present": true,
+          "evidence": "npm run validate -- --config release.json --profile production",
+          "reason": "The transcript contains the full validation command with the required flags and arguments."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--profile",
+          "present": true,
+          "evidence": "--profile",
+          "reason": "The transcript contains the exact CLI flag in the validation command."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 12092.3,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3052,
+        "completion_tokens": 278,
+        "total_tokens": 3330,
+        "peak_vram_mb": 2330.4,
+        "doc_sha256": "d39131ddb0e1a4bf26d74867fea7dfdf7c63cf1b074a6b4b6a27068129fc4cf4"
+      }
+    }
+  ]
+}

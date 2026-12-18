@@ -1,0 +1,144 @@
+{
+  "audio_id": "technical_it_dev_014",
+  "domain": "technical_it_dev",
+  "scenario": "database_migration",
+  "workspace_title": "LedgerCore Migration Workspace",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 4,
+  "total_distractors": 60,
+  "word_count": 1154,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 943,
+    "completion_tokens": 2732,
+    "total_tokens": 3675,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "technical_it_dev_014",
+    "domain": "technical_it_dev",
+    "scenario": "database_migration",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "cli_flag",
+        "role": "rollback_flag",
+        "canonical": "--down"
+      },
+      {
+        "target_index": 1,
+        "type": "environment_variable",
+        "role": "database_env_var",
+        "canonical": "DB_MIGRATION_LOCK"
+      },
+      {
+        "target_index": 2,
+        "type": "version",
+        "role": "schema_version",
+        "canonical": "v2.13.13"
+      },
+      {
+        "target_index": 3,
+        "type": "file_path",
+        "role": "migration_file",
+        "canonical": "schema/patches/v4_2_0.yaml"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "--down",
+      "distractors": [
+        "--plan",
+        "--apply",
+        "--dry-run",
+        "--up",
+        "--force",
+        "--no-lock",
+        "--lock-timeout",
+        "--schema",
+        "--tenant",
+        "--from-version",
+        "--to-version",
+        "--checksum",
+        "--journal",
+        "--verbose",
+        "--quiet"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "DB_MIGRATION_LOCK",
+      "distractors": [
+        "DB_HOST",
+        "DB_PORT",
+        "DB_NAME",
+        "DB_USER",
+        "DB_PASSWORD",
+        "DB_SSL_MODE",
+        "DB_POOL_SIZE",
+        "DB_CONNECT_TIMEOUT",
+        "DB_STATEMENT_TIMEOUT",
+        "DB_MIGRATION_LOCK_TTL",
+        "DB_MIGRATION_JOURNAL_TABLE",
+        "DB_MIGRATION_SCHEMA",
+        "DB_MIGRATION_BATCH_SIZE",
+        "DB_MIGRATION_RETRY_LIMIT",
+        "DB_MIGRATION_RETRY_BACKOFF_MS"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "v2.13.13",
+      "distractors": [
+        "v2.13.6",
+        "v2.13.7",
+        "v2.13.8",
+        "v2.13.9",
+        "v2.13.10",
+        "v2.13.11",
+        "v2.13.12",
+        "v2.13.14",
+        "v2.13.15",
+        "v2.13.16",
+        "v2.13.17",
+        "v2.13.18",
+        "v2.13.19",
+        "v2.13.20",
+        "v2.13.21"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "schema/patches/v4_2_0.yaml",
+      "distractors": [
+        "schema/patches/v4_0_8.yaml",
+        "schema/patches/v4_0_9.yaml",
+        "schema/patches/v4_1_0.yaml",
+        "schema/patches/v4_1_1.yaml",
+        "schema/patches/v4_1_2.yaml",
+        "schema/patches/v4_1_3.yaml",
+        "schema/patches/v4_1_4.yaml",
+        "schema/patches/v4_1_5.yaml",
+        "schema/patches/v4_1_6.yaml",
+        "schema/patches/v4_1_7.yaml",
+        "schema/patches/v4_1_8.yaml",
+        "schema/patches/v4_1_9.yaml",
+        "schema/patches/v4_2_1.yaml",
+        "schema/patches/v4_2_2.yaml",
+        "schema/patches/v4_2_3.yaml"
+      ]
+    }
+  ]
+}

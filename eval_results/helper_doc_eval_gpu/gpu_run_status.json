@@ -1,0 +1,258 @@
+{
+  "qwen3_asr_1_7b": {
+    "model_id": "qwen3_asr_1_7b",
+    "hf_repo": "Qwen/Qwen3-ASR-1.7B-hf",
+    "leaderboard_rank": 27,
+    "status": "completed",
+    "conditions": {
+      "no_doc": "completed",
+      "tier1_doc": "completed",
+      "k15_doc": "completed"
+    },
+    "dtype": "float16",
+    "input_mode": "apply_transcription_request(prompt)",
+    "doc_token_delta_clip1": {
+      "tier1_doc": 2202,
+      "k15_doc": 2420
+    },
+    "peak_vram_mb": 4775.7
+  },
+  "oruk_fourier_2b": {
+    "model_id": "oruk_fourier_2b",
+    "hf_repo": "oruk/oruk-fourier-2b",
+    "leaderboard_rank": 10,
+    "status": "completed",
+    "conditions": {
+      "no_doc": "completed",
+      "tier1_doc": "completed",
+      "k15_doc": "completed"
+    },
+    "dtype": "float16",
+    "input_mode": "apply_transcription_request(prompt)",
+    "doc_token_delta_clip1": {
+      "tier1_doc": 2202,
+      "k15_doc": 2420
+    },
+    "peak_vram_mb": 9033.1
+  },
+  "musci_asr_qwen": {
+    "model_id": "musci_asr_qwen",
+    "hf_repo": "Musci-research/Musci-ASR-qwen-1019-hf",
+    "leaderboard_rank": 14,
+    "status": "completed",
+    "conditions": {
+      "no_doc": "completed",
+      "tier1_doc": "completed",
+      "k15_doc": "completed"
+    },
+    "dtype": "float16",
+    "input_mode": "apply_transcription_request(prompt)",
+    "doc_token_delta_clip1": {
+      "tier1_doc": 2202,
+      "k15_doc": 2420
+    },
+    "peak_vram_mb": 4775.7
+  },
+  "orukqwen_asr_1_7b": {
+    "model_id": "orukqwen_asr_1_7b",
+    "hf_repo": "oruk/orukqwen-asr-1.7b",
+    "leaderboard_rank": 21,
+    "status": "completed",
+    "conditions": {
+      "no_doc": "completed",
+      "tier1_doc": "completed",
+      "k15_doc": "completed"
+    },
+    "dtype": "float16",
+    "input_mode": "apply_transcription_request(prompt)",
+    "doc_token_delta_clip1": {
+      "tier1_doc": 2202,
+      "k15_doc": 2420
+    },
+    "peak_vram_mb": 4775.7
+  },
+  "rumble_2_flash": {
+    "model_id": "rumble_2_flash",
+    "hf_repo": "Reson8/Rumble-2-Flash",
+    "leaderboard_rank": 32,
+    "status": "completed",
+    "conditions": {
+      "no_doc": "completed",
+      "tier1_doc": "completed",
+      "k15_doc": "completed"
+    },
+    "dtype": "float16",
+    "input_mode": "apply_transcription_request(prompt)",
+    "doc_token_delta_clip1": {
+      "tier1_doc": 2320,
+      "k15_doc": 2906
+    },
+    "peak_vram_mb": 1850.5
+  },
+  "qwen3_asr_0_6b": {
+    "model_id": "qwen3_asr_0_6b",
+    "hf_repo": "Qwen/Qwen3-ASR-0.6B-hf",
+    "leaderboard_rank": 50,
+    "status": "completed",
+    "conditions": {
+      "no_doc": "completed",
+      "tier1_doc": "completed",
+      "k15_doc": "completed"
+    },
+    "dtype": "float16",
+    "input_mode": "apply_transcription_request(prompt)",
+    "doc_token_delta_clip1": {
+      "tier1_doc": 2202,
+      "k15_doc": 2420
+    },
+    "peak_vram_mb": 2372.1
+  },
+  "voxtral_mini_3b": {
+    "model_id": "voxtral_mini_3b",
+    "hf_repo": "mistralai/Voxtral-Mini-3B-2507",
+    "leaderboard_rank": 60,
+    "status": "completed",
+    "conditions": {
+      "no_doc": "completed",
+      "tier1_doc": "completed",
+      "k15_doc": "completed"
+    },
+    "dtype": "float16",
+    "input_mode": "processor.apply_chat_template",
+    "doc_token_delta_clip1": {
+      "tier1_doc": 2252,
+      "k15_doc": 2516
+    },
+    "peak_vram_mb": 9835.8
+  },
+  "granite_speech_5_0_2b": {
+    "model_id": "granite_speech_5_0_2b",
+    "hf_repo": "ibm-granite/granite-speech-5.0-2b",
+    "leaderboard_rank": 33,
+    "status": "completed",
+    "conditions": {
+      "no_doc": "completed",
+      "tier1_doc": "completed",
+      "k15_doc": "completed"
+    },
+    "dtype": "float16",
+    "input_mode": "granite_chat_template",
+    "doc_token_delta_clip1": {
+      "tier1_doc": 2194,
+      "k15_doc": 2413
+    },
+    "peak_vram_mb": 4866.0
+  },
+  "granite_speech_4_1_2b": {
+    "model_id": "granite_speech_4_1_2b",
+    "hf_repo": "ibm-granite/granite-speech-4.1-2b",
+    "leaderboard_rank": 46,
+    "status": "partial",
+    "conditions": {
+      "no_doc": "completed",
+      "tier1_doc": "completed",
+      "k15_doc": "context_overflow: ibm-granite/granite-speech-4.1-2b: 3933 prompt tokens + 448 new tokens exceeds 4096-token context"
+    },
+    "dtype": "float16",
+    "input_mode": "granite_chat_template",
+    "doc_token_delta_clip1": {
+      "tier1_doc": 2270,
+      "k15_doc": 2680
+    },
+    "peak_vram_mb": 4866.6
+  },
+  "granite_4_0_1b_speech": {
+    "model_id": "granite_4_0_1b_speech",
+    "hf_repo": "ibm-granite/granite-4.0-1b-speech",
+    "leaderboard_rank": 57,
+    "status": "partial",
+    "conditions": {
+      "no_doc": "completed",
+      "tier1_doc": "completed",
+      "k15_doc": "context_overflow: ibm-granite/granite-4.0-1b-speech: 3933 prompt tokens + 448 new tokens exceeds 4096-token context"
+    },
+    "dtype": "float32",
+    "input_mode": "granite_chat_template",
+    "doc_token_delta_clip1": {
+      "tier1_doc": 2270,
+      "k15_doc": 2680
+    },
+    "preflight_doc_warnings": {
+      "tier1_doc": "degenerate output on tier1_doc clip #1 (5 toks): '# 1.'"
+    },
+    "peak_vram_mb": 9724.8
+  },
+  "ark_asr_0_6b": {
+    "model_id": "ark_asr_0_6b",
+    "hf_repo": "Edge0/ARK-ASR-0.6B",
+    "leaderboard_rank": 35,
+    "status": "completed",
+    "conditions": {
+      "no_doc": "completed",
+      "tier1_doc": "completed",
+      "k15_doc": "completed"
+    },
+    "dtype": "float16",
+    "input_mode": "arkasr.system_plus_trigger",
+    "doc_token_delta_clip1": {
+      "tier1_doc": 2202,
+      "k15_doc": 2420
+    },
+    "preflight_doc_warnings": null,
+    "peak_vram_mb": 3638.3
+  },
+  "audio8_asr_0_1b": {
+    "model_id": "audio8_asr_0_1b",
+    "hf_repo": "Edge0/Audio8-ASR-0.1B",
+    "leaderboard_rank": 67,
+    "status": "failed",
+    "error": "degenerate output in torch.float32 (1 toks): ''"
+  },
+  "moss_transcribe_diarize": {
+    "model_id": "moss_transcribe_diarize",
+    "hf_repo": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+    "leaderboard_rank": 40,
+    "status": "completed",
+    "conditions": {
+      "no_doc": "completed",
+      "tier1_doc": "completed",
+      "k15_doc": "completed"
+    },
+    "dtype": "float16",
+    "input_mode": "processor.apply_chat_template",
+    "doc_token_delta_clip1": {
+      "tier1_doc": 2202,
+      "k15_doc": 2420
+    },
+    "peak_vram_mb": 2330.4
+  },
+  "fun_asr_nano": {
+    "model_id": "fun_asr_nano",
+    "hf_repo": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+    "leaderboard_rank": 62,
+    "status": "completed",
+    "conditions": {
+      "no_doc": "completed",
+      "tier1_doc": "completed",
+      "k15_doc": "completed"
+    },
+    "dtype": "float32",
+    "input_mode": "apply_transcription_request(prompt)",
+    "doc_token_delta_clip1": {
+      "tier1_doc": 2202,
+      "k15_doc": 2420
+    },
+    "preflight_doc_warnings": {
+      "tier1_doc": "degenerate output on tier1_doc clip #1 (1 toks): ''",
+      "k15_doc": "degenerate output on k15_doc clip #1 (1 toks): ''"
+    },
+    "peak_vram_mb": 4478.9
+  },
+  "voxtral_mini_4b_realtime": {
+    "model_id": "voxtral_mini_4b_realtime",
+    "hf_repo": "mistralai/Voxtral-Mini-4B-Realtime-2602",
+    "leaderboard_rank": 70,
+    "status": "unsupported_doc_slot",
+    "error": "mistralai/Voxtral-Mini-4B-Realtime-2602: no prompt/context slot or multimodal chat template for text injection."
+  }
+}

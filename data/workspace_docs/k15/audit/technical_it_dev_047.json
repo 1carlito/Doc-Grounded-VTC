@@ -1,0 +1,171 @@
+{
+  "audio_id": "technical_it_dev_047",
+  "domain": "technical_it_dev",
+  "scenario": "account_setup",
+  "workspace_title": "Signalpost Careline Account Setup Reference",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 5,
+  "total_distractors": 75,
+  "word_count": 1068,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 992,
+    "completion_tokens": 3029,
+    "total_tokens": 4021,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "technical_it_dev_047",
+    "domain": "technical_it_dev",
+    "scenario": "account_setup",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "email_address",
+        "role": "user_email",
+        "canonical": "veda.rowe@inbox-route.example.net"
+      },
+      {
+        "target_index": 1,
+        "type": "environment_variable",
+        "role": "account_env_var",
+        "canonical": "OIDC_CLIENT_SECRET"
+      },
+      {
+        "target_index": 2,
+        "type": "url",
+        "role": "admin_url",
+        "canonical": "https://admin.signalpost.besimple.ai/orgs/careline/scim"
+      },
+      {
+        "target_index": 3,
+        "type": "cli_flag",
+        "role": "provision_flag",
+        "canonical": "--provision-user"
+      },
+      {
+        "target_index": 4,
+        "type": "acronym_or_initialism",
+        "role": "identity_provider",
+        "canonical": "SAML"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "veda.rowe@inbox-route.example.net",
+      "distractors": [
+        "arden.pike@inbox-route.example.net",
+        "mila.chen@inbox-route.example.net",
+        "noor.baird@inbox-route.example.net",
+        "theo.moss@inbox-route.example.net",
+        "iris.kwan@inbox-route.example.net",
+        "otis.reed@inbox-route.example.net",
+        "lena.hart@inbox-route.example.net",
+        "rafi.sloan@inbox-route.example.net",
+        "june.vale@inbox-route.example.net",
+        "cato.wynn@inbox-route.example.net",
+        "esme.frost@inbox-route.example.net",
+        "pavel.ross@inbox-route.example.net",
+        "mina.dove@inbox-route.example.net",
+        "sol.avery@inbox-route.example.net",
+        "nico.lane@inbox-route.example.net"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "OIDC_CLIENT_SECRET",
+      "distractors": [
+        "SIGNALPOST_ENV",
+        "OIDC_CLIENT_ID",
+        "OIDC_ISSUER_URL",
+        "OIDC_REDIRECT_URI",
+        "OIDC_SCOPES",
+        "SCIM_BEARER_TOKEN",
+        "SCIM_TENANT_ID",
+        "SCIM_BASE_URL",
+        "ACCOUNT_INVITE_TTL",
+        "ACCOUNT_DEFAULT_ROLE",
+        "ACCOUNT_ADMIN_GROUP",
+        "ACCOUNT_AUDIT_STREAM",
+        "ACCOUNT_MAIL_FROM",
+        "ACCOUNT_RATE_LIMIT",
+        "ACCOUNT_WEBHOOK_SECRET"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "https://admin.signalpost.besimple.ai/orgs/careline/scim",
+      "distractors": [
+        "https://admin.signalpost.besimple.ai/orgs/careline",
+        "https://admin.signalpost.besimple.ai/orgs/careline/users",
+        "https://admin.signalpost.besimple.ai/orgs/careline/groups",
+        "https://admin.signalpost.besimple.ai/orgs/careline/scim/v2/Users",
+        "https://admin.signalpost.besimple.ai/orgs/careline/scim/v2/Groups",
+        "https://admin.signalpost.besimple.ai/orgs/careline/identity",
+        "https://admin.signalpost.besimple.ai/orgs/careline/identity/oidc",
+        "https://admin.signalpost.besimple.ai/orgs/careline/identity/saml",
+        "https://admin.signalpost.besimple.ai/orgs/careline/provisioning/jobs",
+        "https://admin.signalpost.besimple.ai/orgs/careline/invites",
+        "https://admin.signalpost.besimple.ai/orgs/careline/audit/events",
+        "https://admin.signalpost.besimple.ai/orgs/careline/roles/mappings",
+        "https://admin.signalpost.besimple.ai/orgs/careline/webhooks",
+        "https://admin.signalpost.besimple.ai/orgs/careline/security/sessions",
+        "https://admin.signalpost.besimple.ai/orgs/careline/security/recovery"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "--provision-user",
+      "distractors": [
+        "--dry-run",
+        "--deprovision-user",
+        "--sync-groups",
+        "--invite-user",
+        "--resend-invite",
+        "--assign-role",
+        "--remove-role",
+        "--verify-email",
+        "--reset-mfa",
+        "--rotate-secret",
+        "--validate-scim",
+        "--validate-oidc",
+        "--validate-saml",
+        "--export-audit",
+        "--import-users"
+      ]
+    },
+    {
+      "target_index": 4,
+      "canonical": "SAML",
+      "distractors": [
+        "OIDC",
+        "SCIM",
+        "LDAP",
+        "MFA",
+        "SSO",
+        "JWT",
+        "JIT",
+        "RBAC",
+        "ABAC",
+        "ACS",
+        "IdP",
+        "SP",
+        "PKCE",
+        "JWKS",
+        "TLS"
+      ]
+    }
+  ]
+}

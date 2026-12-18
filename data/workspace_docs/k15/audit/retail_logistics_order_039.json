@@ -1,0 +1,171 @@
+{
+  "audio_id": "retail_logistics_order_039",
+  "domain": "retail_logistics_order",
+  "scenario": "warehouse_exception",
+  "workspace_title": "NorthDock Retail Fulfillment Ops",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 5,
+  "total_distractors": 75,
+  "word_count": 1515,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 978,
+    "completion_tokens": 2744,
+    "total_tokens": 3722,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "retail_logistics_order_039",
+    "domain": "retail_logistics_order",
+    "scenario": "warehouse_exception",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "acronym_or_initialism",
+        "role": "warehouse_zone",
+        "canonical": "BAY4"
+      },
+      {
+        "target_index": 1,
+        "type": "product_code",
+        "role": "sku",
+        "canonical": "SKU-DV8-2349"
+      },
+      {
+        "target_index": 2,
+        "type": "product_code",
+        "role": "bin_location",
+        "canonical": "BIN-F3-07"
+      },
+      {
+        "target_index": 3,
+        "type": "plain_number",
+        "role": "on_hand_count",
+        "canonical": "904"
+      },
+      {
+        "target_index": 4,
+        "type": "plain_number",
+        "role": "missing_count",
+        "canonical": "6"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "BAY4",
+      "distractors": [
+        "BAY1",
+        "BAY2",
+        "BAY3",
+        "BAY5",
+        "BAY6",
+        "BAY7",
+        "BAY8",
+        "BAY9",
+        "BAY10",
+        "BAY11",
+        "BAY12",
+        "BAY13",
+        "BAY14",
+        "BAY15",
+        "BAY16"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "SKU-DV8-2349",
+      "distractors": [
+        "SKU-AX2-1184",
+        "SKU-BQ5-7721",
+        "SKU-CM7-4096",
+        "SKU-EK3-6502",
+        "SKU-FR9-0815",
+        "SKU-GT4-9270",
+        "SKU-HN6-3148",
+        "SKU-JP1-5067",
+        "SKU-KL8-1933",
+        "SKU-LM2-8459",
+        "SKU-NR5-2604",
+        "SKU-PW7-7316",
+        "SKU-QS3-6880",
+        "SKU-RT6-4522",
+        "SKU-VX9-0174"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "BIN-F3-07",
+      "distractors": [
+        "BIN-F3-01",
+        "BIN-F3-02",
+        "BIN-F3-03",
+        "BIN-F3-04",
+        "BIN-F3-05",
+        "BIN-F3-06",
+        "BIN-F3-08",
+        "BIN-F3-09",
+        "BIN-F3-10",
+        "BIN-F3-11",
+        "BIN-F3-12",
+        "BIN-F3-13",
+        "BIN-F3-14",
+        "BIN-F3-15",
+        "BIN-F3-16"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "904",
+      "distractors": [
+        "887",
+        "891",
+        "896",
+        "899",
+        "901",
+        "902",
+        "903",
+        "905",
+        "906",
+        "907",
+        "908",
+        "909",
+        "910",
+        "911",
+        "912"
+      ]
+    },
+    {
+      "target_index": 4,
+      "canonical": "6",
+      "distractors": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "audio_id": "finance_billing_017",
+  "domain": "finance_billing",
+  "scenario": "tax_preparation",
+  "workspace_title": "LedgerTax Prep Workspace",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 5,
+  "total_distractors": 75,
+  "word_count": 1101,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 986,
+    "completion_tokens": 2806,
+    "total_tokens": 3792,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "finance_billing_017",
+    "domain": "finance_billing",
+    "scenario": "tax_preparation",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "file_path",
+        "role": "tax_file",
+        "canonical": "forms/w9/vendor_1902.pdf"
+      },
+      {
+        "target_index": 1,
+        "type": "reference_id",
+        "role": "filing_reference",
+        "canonical": "941X-OR-2026-Q2"
+      },
+      {
+        "target_index": 2,
+        "type": "code_symbol",
+        "role": "tax_rule_key",
+        "canonical": "nexus_threshold_code"
+      },
+      {
+        "target_index": 3,
+        "type": "environment_variable",
+        "role": "tax_env_var",
+        "canonical": "JURISDICTION_CODE"
+      },
+      {
+        "target_index": 4,
+        "type": "percentage",
+        "role": "interest_rate",
+        "canonical": "7.9%"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "forms/w9/vendor_1902.pdf",
+      "distractors": [
+        "forms/w9/vendor_1844.pdf",
+        "forms/w9/vendor_1851.pdf",
+        "forms/w9/vendor_1860.pdf",
+        "forms/w9/vendor_1873.pdf",
+        "forms/w9/vendor_1888.pdf",
+        "forms/w9/vendor_1894.pdf",
+        "forms/w9/vendor_1910.pdf",
+        "forms/w9/vendor_1926.pdf",
+        "forms/w9/vendor_1933.pdf",
+        "forms/w9/vendor_1947.pdf",
+        "forms/w9/vendor_1955.pdf",
+        "forms/w9/vendor_1962.pdf",
+        "forms/w9/vendor_1978.pdf",
+        "forms/w9/vendor_1986.pdf",
+        "forms/w9/vendor_1991.pdf"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "941X-OR-2026-Q2",
+      "distractors": [
+        "941X-OR-2025-Q3",
+        "941X-OR-2025-Q4",
+        "941X-OR-2026-Q1",
+        "941X-OR-2026-Q3",
+        "941X-OR-2026-Q4",
+        "941X-WA-2026-Q1",
+        "941X-WA-2026-Q2",
+        "941X-WA-2026-Q3",
+        "941X-CA-2026-Q1",
+        "941X-CA-2026-Q2",
+        "941X-ID-2026-Q1",
+        "941X-ID-2026-Q2",
+        "941X-NV-2026-Q1",
+        "941X-NV-2026-Q2",
+        "941X-AZ-2026-Q2"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "nexus_threshold_code",
+      "distractors": [
+        "apportionment_factor_code",
+        "backup_withholding_code",
+        "city_surcharge_code",
+        "credit_carryforward_code",
+        "exemption_certificate_code",
+        "filing_frequency_code",
+        "gross_receipts_code",
+        "local_taxability_code",
+        "nonresident_withholding_code",
+        "payroll_sit_code",
+        "resale_certificate_code",
+        "reverse_charge_code",
+        "sales_tax_holiday_code",
+        "use_tax_accrual_code",
+        "vendor_tin_match_code"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "JURISDICTION_CODE",
+      "distractors": [
+        "ACCOUNTING_ENTITY_ID",
+        "BILLING_TENANT_ID",
+        "COMPLIANCE_REGION",
+        "FILING_CALENDAR_ID",
+        "PAYMENT_BATCH_PREFIX",
+        "REMITTANCE_BANK_CODE",
+        "REPORTING_CURRENCY",
+        "RETURN_PREPARER_ID",
+        "SALES_TAX_PROFILE",
+        "SECRET_STORE_PATH",
+        "TAX_ENGINE_MODE",
+        "TAX_FORM_FAMILY",
+        "TAX_LEDGER_BUCKET",
+        "TAX_NOTICE_QUEUE",
+        "WITHHOLDING_PROFILE"
+      ]
+    },
+    {
+      "target_index": 4,
+      "canonical": "7.9%",
+      "distractors": [
+        "5.8%",
+        "6.1%",
+        "6.4%",
+        "6.7%",
+        "7.0%",
+        "7.3%",
+        "7.6%",
+        "8.2%",
+        "8.5%",
+        "8.8%",
+        "9.1%",
+        "9.4%",
+        "9.7%",
+        "10.0%",
+        "10.3%"
+      ]
+    }
+  ]
+}

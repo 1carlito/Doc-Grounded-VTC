@@ -1,0 +1,117 @@
+{
+  "audio_id": "retail_logistics_order_004",
+  "domain": "retail_logistics_order",
+  "scenario": "warranty_claim",
+  "workspace_title": "BoxEdger Warranty Claims Desk",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 3,
+  "total_distractors": 45,
+  "word_count": 1197,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 931,
+    "completion_tokens": 3272,
+    "total_tokens": 4203,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "retail_logistics_order_004",
+    "domain": "retail_logistics_order",
+    "scenario": "warranty_claim",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "phone_number",
+        "role": "customer_phone",
+        "canonical": "470-555-0146"
+      },
+      {
+        "target_index": 1,
+        "type": "postal_address",
+        "role": "service_address",
+        "canonical": "6390 Grayfen Avenue, Suite 305, Flagstaff, AZ 86001"
+      },
+      {
+        "target_index": 2,
+        "type": "url",
+        "role": "warranty_url",
+        "canonical": "https://inventory.boxedger.example.org/warranty/claims/WTY-1221"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "470-555-0146",
+      "distractors": [
+        "470-555-0102",
+        "470-555-0118",
+        "470-555-0124",
+        "470-555-0137",
+        "470-555-0159",
+        "470-555-0163",
+        "470-555-0175",
+        "470-555-0181",
+        "470-555-0194",
+        "470-555-0206",
+        "470-555-0217",
+        "470-555-0228",
+        "470-555-0239",
+        "470-555-0245",
+        "470-555-0256"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "6390 Grayfen Avenue, Suite 305, Flagstaff, AZ 86001",
+      "distractors": [
+        "6382 Grayfen Avenue, Suite 101, Flagstaff, AZ 86001",
+        "6384 Grayfen Avenue, Suite 120, Flagstaff, AZ 86001",
+        "6386 Grayfen Avenue, Suite 205, Flagstaff, AZ 86001",
+        "6388 Grayfen Avenue, Suite 210, Flagstaff, AZ 86001",
+        "6392 Grayfen Avenue, Suite 310, Flagstaff, AZ 86001",
+        "6394 Grayfen Avenue, Suite 315, Flagstaff, AZ 86001",
+        "6396 Grayfen Avenue, Suite 320, Flagstaff, AZ 86001",
+        "6398 Grayfen Avenue, Suite 325, Flagstaff, AZ 86001",
+        "6400 Grayfen Avenue, Suite 330, Flagstaff, AZ 86001",
+        "6402 Grayfen Avenue, Suite 335, Flagstaff, AZ 86001",
+        "6404 Grayfen Avenue, Suite 340, Flagstaff, AZ 86001",
+        "6406 Grayfen Avenue, Suite 345, Flagstaff, AZ 86001",
+        "6408 Grayfen Avenue, Suite 350, Flagstaff, AZ 86001",
+        "6410 Grayfen Avenue, Suite 355, Flagstaff, AZ 86001",
+        "6412 Grayfen Avenue, Suite 360, Flagstaff, AZ 86001"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "https://inventory.boxedger.example.org/warranty/claims/WTY-1221",
+      "distractors": [
+        "https://inventory.boxedger.example.org/warranty/claims/WTY-1214",
+        "https://inventory.boxedger.example.org/warranty/claims/WTY-1215",
+        "https://inventory.boxedger.example.org/warranty/claims/WTY-1216",
+        "https://inventory.boxedger.example.org/warranty/claims/WTY-1217",
+        "https://inventory.boxedger.example.org/warranty/claims/WTY-1218",
+        "https://inventory.boxedger.example.org/warranty/claims/WTY-1219",
+        "https://inventory.boxedger.example.org/warranty/claims/WTY-1220",
+        "https://inventory.boxedger.example.org/warranty/claims/WTY-1222",
+        "https://inventory.boxedger.example.org/warranty/claims/WTY-1223",
+        "https://inventory.boxedger.example.org/warranty/claims/WTY-1224",
+        "https://inventory.boxedger.example.org/warranty/claims/WTY-1225",
+        "https://inventory.boxedger.example.org/warranty/claims/WTY-1226",
+        "https://inventory.boxedger.example.org/warranty/claims/WTY-1227",
+        "https://inventory.boxedger.example.org/warranty/claims/WTY-1228",
+        "https://inventory.boxedger.example.org/warranty/claims/WTY-1229"
+      ]
+    }
+  ]
+}

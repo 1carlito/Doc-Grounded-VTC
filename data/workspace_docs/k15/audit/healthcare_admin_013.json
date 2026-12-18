@@ -1,0 +1,144 @@
+{
+  "audio_id": "healthcare_admin_013",
+  "domain": "healthcare_admin",
+  "scenario": "appointment_scheduling",
+  "workspace_title": "CareBridge Scheduling Desk Reference",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 4,
+  "total_distractors": 60,
+  "word_count": 1190,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 942,
+    "completion_tokens": 2259,
+    "total_tokens": 3201,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "healthcare_admin_013",
+    "domain": "healthcare_admin",
+    "scenario": "appointment_scheduling",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "spelled_sequence",
+        "role": "patient_name_spelling",
+        "canonical": "C L E O S A T O"
+      },
+      {
+        "target_index": 1,
+        "type": "measurement",
+        "role": "visit_duration",
+        "canonical": "75 minutes"
+      },
+      {
+        "target_index": 2,
+        "type": "date",
+        "role": "appointment_date",
+        "canonical": "August 2, 2026"
+      },
+      {
+        "target_index": 3,
+        "type": "time",
+        "role": "appointment_time",
+        "canonical": "2:10 PM CT"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "C L E O S A T O",
+      "distractors": [
+        "M A R I S O L",
+        "T H A L I A N",
+        "R E N A T A",
+        "A N D E R S",
+        "L U C I A N A",
+        "D A M A R I S",
+        "E L I A N O R",
+        "S A B I N E",
+        "N O E M I A",
+        "V A L E R I O",
+        "I S A D O R A",
+        "O R L A N D O",
+        "P A L O M A",
+        "G A B R I E L",
+        "B E A T R I Z"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "75 minutes",
+      "distractors": [
+        "10 minutes",
+        "15 minutes",
+        "20 minutes",
+        "25 minutes",
+        "30 minutes",
+        "35 minutes",
+        "40 minutes",
+        "45 minutes",
+        "50 minutes",
+        "55 minutes",
+        "60 minutes",
+        "65 minutes",
+        "70 minutes",
+        "80 minutes",
+        "90 minutes"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "August 2, 2026",
+      "distractors": [
+        "July 12, 2026",
+        "July 19, 2026",
+        "July 26, 2026",
+        "August 9, 2026",
+        "August 16, 2026",
+        "August 23, 2026",
+        "August 30, 2026",
+        "September 6, 2026",
+        "September 13, 2026",
+        "September 20, 2026",
+        "September 27, 2026",
+        "October 4, 2026",
+        "October 11, 2026",
+        "October 18, 2026",
+        "October 25, 2026"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "2:10 PM CT",
+      "distractors": [
+        "8:10 AM CT",
+        "8:40 AM CT",
+        "9:10 AM CT",
+        "9:40 AM CT",
+        "10:10 AM CT",
+        "10:40 AM CT",
+        "11:10 AM CT",
+        "11:40 AM CT",
+        "12:10 PM CT",
+        "12:40 PM CT",
+        "1:10 PM CT",
+        "1:40 PM CT",
+        "2:40 PM CT",
+        "3:10 PM CT",
+        "3:40 PM CT"
+      ]
+    }
+  ]
+}

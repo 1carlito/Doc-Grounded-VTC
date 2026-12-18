@@ -1,0 +1,144 @@
+{
+  "audio_id": "contact_routing_028",
+  "domain": "contact_routing",
+  "scenario": "mailing_update",
+  "workspace_title": "Contact Routing Mailing Update Reference",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 4,
+  "total_distractors": 60,
+  "word_count": 1257,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 961,
+    "completion_tokens": 3072,
+    "total_tokens": 4033,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "contact_routing_028",
+    "domain": "contact_routing",
+    "scenario": "mailing_update",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "spelled_sequence",
+        "role": "customer_name_spelling",
+        "canonical": "H A N A Y O S T"
+      },
+      {
+        "target_index": 1,
+        "type": "postal_address",
+        "role": "mailing_address",
+        "canonical": "3795 Pineholt Parkway, Suite 311, Chicago, IL 60618"
+      },
+      {
+        "target_index": 2,
+        "type": "email_address",
+        "role": "confirmation_email",
+        "canonical": "liohale@brightworks.example.com"
+      },
+      {
+        "target_index": 3,
+        "type": "phone_number",
+        "role": "verification_phone",
+        "canonical": "202-555-0126"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "H A N A Y O S T",
+      "distractors": [
+        "M A R I S O L",
+        "T A K E S H I",
+        "L E O N A R D",
+        "S A M A N T H A",
+        "K I R A N D E V",
+        "N O R I K O S",
+        "A M A R A N T",
+        "D E V O N T E",
+        "C A R M E L A",
+        "R O S A L I E",
+        "J U N I P E R",
+        "E L I A N A S",
+        "P A T R I C K",
+        "V I O L E T A",
+        "N A T A L I E"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "3795 Pineholt Parkway, Suite 311, Chicago, IL 60618",
+      "distractors": [
+        "1842 Pinehurst Parkway, Suite 301, Chicago, IL 60618",
+        "3795 Pinecrest Parkway, Suite 211, Chicago, IL 60618",
+        "4120 Pine Hollow Parkway, Suite 315, Chicago, IL 60618",
+        "3795 Pineholt Avenue, Suite 311, Chicago, IL 60618",
+        "3795 Pineholt Parkway, Suite 113, Chicago, IL 60618",
+        "3795 Pineholt Parkway, Suite 311, Cicero, IL 60804",
+        "2806 Mapleford Drive, Unit 311, Chicago, IL 60618",
+        "3795 Pineholt Parkway, Suite 312, Chicago, IL 60618",
+        "3796 Pineholt Parkway, Suite 311, Chicago, IL 60618",
+        "3795 Pineholt Parkway, Suite 311, Chicago, IL 60619",
+        "9157 Pineholt Court, Suite 411, Chicago, IL 60618",
+        "3795 Pinehold Parkway, Suite 311, Chicago, IL 60618",
+        "3795 Pineholt Parkway, Floor 3, Chicago, IL 60618",
+        "6401 Ashland Terrace, Suite 311, Chicago, IL 60618",
+        "3795 Pineholt Parkway, Suite 311, Evanston, IL 60201"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "liohale@brightworks.example.com",
+      "distractors": [
+        "liaohale@brightworks.example.com",
+        "lio.hale@brightworks.example.com",
+        "liohale@brightwork.example.com",
+        "liohale@brightworks.example.net",
+        "liohale@bright-works.example.com",
+        "liohale@brightworks-mail.example.com",
+        "liohale+confirm@brightworks.example.com",
+        "liohale@brightsworks.example.com",
+        "liohale@brightworks.example.org",
+        "liohale@brightworks-support.example.com",
+        "liohale@brightworks.example.co",
+        "liohale@brightworks2.example.com",
+        "liohale@brightworks.example-mail.com",
+        "liohale@brightworks.example.com.au",
+        "liohale@brightworks.example.us"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "202-555-0126",
+      "distractors": [
+        "202-555-0101",
+        "202-555-0116",
+        "202-555-0120",
+        "202-555-0125",
+        "202-555-0127",
+        "202-555-0136",
+        "202-555-0146",
+        "202-555-1026",
+        "202-556-0126",
+        "212-555-0126",
+        "302-555-0126",
+        "202-555-0162",
+        "202-555-0128",
+        "202-555-0196",
+        "202-555-0026"
+      ]
+    }
+  ]
+}

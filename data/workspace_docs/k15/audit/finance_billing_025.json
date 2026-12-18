@@ -1,0 +1,144 @@
+{
+  "audio_id": "finance_billing_025",
+  "domain": "finance_billing",
+  "scenario": "invoice_reconciliation",
+  "workspace_title": "LedgerBridge Invoice Reconciliation",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 4,
+  "total_distractors": 60,
+  "word_count": 1274,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 3998,
+    "completion_tokens": 3014,
+    "total_tokens": 7012,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "finance_billing_025",
+    "domain": "finance_billing",
+    "scenario": "invoice_reconciliation",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "percentage",
+        "role": "tax_rate",
+        "canonical": "7.75%"
+      },
+      {
+        "target_index": 1,
+        "type": "command",
+        "role": "export_command",
+        "canonical": "node tools/export.js --format csv"
+      },
+      {
+        "target_index": 2,
+        "type": "currency_amount",
+        "role": "invoice_total",
+        "canonical": "$7585.35"
+      },
+      {
+        "target_index": 3,
+        "type": "currency_amount",
+        "role": "paid_amount",
+        "canonical": "$7859.69"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "7.75%",
+      "distractors": [
+        "10.25%",
+        "9.38%",
+        "7.25%",
+        "8.63%",
+        "8.75%",
+        "8.88%",
+        "8.00%",
+        "8.25%",
+        "10.10%",
+        "8.81%",
+        "10.50%",
+        "6.25%",
+        "7.00%",
+        "8.60%",
+        "8.38%"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "node tools/export.js --format csv",
+      "distractors": [
+        "node tools/export.js --format json",
+        "node tools/export.js --format xlsx",
+        "node tools/export.js --format ndjson",
+        "node tools/export.js --format parquet",
+        "node tools/export.js --format tsv",
+        "node tools/export.js --format xml",
+        "node tools/export.js --format yaml",
+        "node tools/export.js --format html",
+        "node tools/export.js --format pdf",
+        "node tools/export.js --format txt",
+        "node tools/export.js --format fixed",
+        "node tools/export.js --format pipe",
+        "node tools/export.js --format avro",
+        "node tools/export.js --format feather",
+        "node tools/export.js --format sqlite"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "$7585.35",
+      "distractors": [
+        "$7420.10",
+        "$7612.44",
+        "$7499.99",
+        "$7720.80",
+        "$7550.00",
+        "$7688.12",
+        "$7810.45",
+        "$7395.67",
+        "$7901.23",
+        "$7466.89",
+        "$7533.21",
+        "$7764.50",
+        "$7844.02",
+        "$7518.76",
+        "$7699.34"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "$7859.69",
+      "distractors": [
+        "$7812.40",
+        "$7744.18",
+        "$7920.05",
+        "$7680.33",
+        "$7999.99",
+        "$7566.72",
+        "$7833.10",
+        "$7710.00",
+        "$7888.88",
+        "$7604.25",
+        "$7955.47",
+        "$7799.31",
+        "$8021.64",
+        "$7666.06",
+        "$7904.52"
+      ]
+    }
+  ]
+}

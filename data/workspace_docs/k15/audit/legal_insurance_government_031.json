@@ -1,0 +1,144 @@
+{
+  "audio_id": "legal_insurance_government_031",
+  "domain": "legal_insurance_government",
+  "scenario": "case_intake",
+  "workspace_title": "CivicSure Intake Registry",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 4,
+  "total_distractors": 60,
+  "word_count": 1548,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 954,
+    "completion_tokens": 2874,
+    "total_tokens": 3828,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "legal_insurance_government_031",
+    "domain": "legal_insurance_government",
+    "scenario": "case_intake",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "reference_id",
+        "role": "case_number",
+        "canonical": "CASE-WA-6402"
+      },
+      {
+        "target_index": 1,
+        "type": "spelled_sequence",
+        "role": "client_name_spelling",
+        "canonical": "C L E O G A I N"
+      },
+      {
+        "target_index": 2,
+        "type": "date",
+        "role": "intake_date",
+        "canonical": "January 30, 2026"
+      },
+      {
+        "target_index": 3,
+        "type": "phone_number",
+        "role": "client_phone",
+        "canonical": "727-555-0159"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "CASE-WA-6402",
+      "distractors": [
+        "CASE-WA-6387",
+        "CASE-WA-6388",
+        "CASE-WA-6389",
+        "CASE-WA-6390",
+        "CASE-WA-6391",
+        "CASE-WA-6392",
+        "CASE-WA-6393",
+        "CASE-WA-6394",
+        "CASE-WA-6395",
+        "CASE-WA-6396",
+        "CASE-WA-6397",
+        "CASE-WA-6398",
+        "CASE-WA-6399",
+        "CASE-WA-6400",
+        "CASE-WA-6401"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "C L E O G A I N",
+      "distractors": [
+        "A R I N D E L",
+        "B E L M O R A",
+        "C A L D E R O",
+        "D E V I N A R",
+        "E L O R I A N",
+        "F A R E N T O",
+        "G A L V E R I",
+        "H E L I O R A",
+        "I V A R E N T",
+        "J O R E L I A",
+        "K A V E R I N",
+        "L O R E N T A",
+        "M A R I V E L",
+        "N E R O V I A",
+        "P A L E R I N"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "January 30, 2026",
+      "distractors": [
+        "January 15, 2026",
+        "January 16, 2026",
+        "January 19, 2026",
+        "January 20, 2026",
+        "January 21, 2026",
+        "January 22, 2026",
+        "January 23, 2026",
+        "January 26, 2026",
+        "January 27, 2026",
+        "January 28, 2026",
+        "January 29, 2026",
+        "February 2, 2026",
+        "February 3, 2026",
+        "February 4, 2026",
+        "February 5, 2026"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "727-555-0159",
+      "distractors": [
+        "727-555-0104",
+        "727-555-0107",
+        "727-555-0112",
+        "727-555-0116",
+        "727-555-0121",
+        "727-555-0128",
+        "727-555-0133",
+        "727-555-0137",
+        "727-555-0142",
+        "727-555-0148",
+        "727-555-0153",
+        "727-555-0164",
+        "727-555-0171",
+        "727-555-0176",
+        "727-555-0182"
+      ]
+    }
+  ]
+}

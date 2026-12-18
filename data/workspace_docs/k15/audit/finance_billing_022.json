@@ -1,0 +1,144 @@
+{
+  "audio_id": "finance_billing_022",
+  "domain": "finance_billing",
+  "scenario": "payroll_adjustment",
+  "workspace_title": "Payroll Adjustment Ledger",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 4,
+  "total_distractors": 60,
+  "word_count": 1311,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 944,
+    "completion_tokens": 2719,
+    "total_tokens": 3663,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "finance_billing_022",
+    "domain": "finance_billing",
+    "scenario": "payroll_adjustment",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "code_symbol",
+        "role": "payroll_rule_key",
+        "canonical": "overtime_daily_cap"
+      },
+      {
+        "target_index": 1,
+        "type": "reference_id",
+        "role": "payroll_case",
+        "canonical": "PR-05-17-6420"
+      },
+      {
+        "target_index": 2,
+        "type": "currency_amount",
+        "role": "gross_pay",
+        "canonical": "$6763.33"
+      },
+      {
+        "target_index": 3,
+        "type": "currency_amount",
+        "role": "deduction_amount",
+        "canonical": "$703.67"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "overtime_daily_cap",
+      "distractors": [
+        "shift_premium_evening",
+        "holiday_double_time",
+        "meal_penalty_credit",
+        "overtime_weekly_threshold",
+        "retro_base_rate_delta",
+        "standby_allowance_hourly",
+        "callback_minimum_pay",
+        "split_shift_premium",
+        "training_rate_override",
+        "union_dues_offset",
+        "garnishment_priority_limit",
+        "benefit_arrears_recovery",
+        "tax_equalization_credit",
+        "relocation_tax_grossup",
+        "commission_draw_reversal"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "PR-05-17-6420",
+      "distractors": [
+        "PR-05-11-6384",
+        "PR-05-12-6389",
+        "PR-05-13-6395",
+        "PR-05-14-6401",
+        "PR-05-15-6408",
+        "PR-05-16-6413",
+        "PR-05-18-6426",
+        "PR-05-19-6431",
+        "PR-05-20-6437",
+        "PR-05-21-6442",
+        "PR-05-22-6448",
+        "PR-05-23-6453",
+        "PR-05-24-6459",
+        "PR-05-25-6464",
+        "PR-05-26-6470"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "$6763.33",
+      "distractors": [
+        "$6124.18",
+        "$6288.42",
+        "$6410.75",
+        "$6532.09",
+        "$6598.64",
+        "$6661.20",
+        "$6819.47",
+        "$6944.02",
+        "$7015.88",
+        "$7136.55",
+        "$7248.91",
+        "$7390.16",
+        "$7462.70",
+        "$7588.05",
+        "$7699.31"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "$703.67",
+      "distractors": [
+        "$512.44",
+        "$548.19",
+        "$579.86",
+        "$604.25",
+        "$631.72",
+        "$659.08",
+        "$681.54",
+        "$728.90",
+        "$754.36",
+        "$781.11",
+        "$806.49",
+        "$832.75",
+        "$859.03",
+        "$884.62",
+        "$917.28"
+      ]
+    }
+  ]
+}

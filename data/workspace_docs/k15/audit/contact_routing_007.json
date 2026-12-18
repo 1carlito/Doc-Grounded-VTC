@@ -1,0 +1,117 @@
+{
+  "audio_id": "contact_routing_007",
+  "domain": "contact_routing",
+  "scenario": "callback_instructions",
+  "workspace_title": "Callback Routing Desk Reference",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 3,
+  "total_distractors": 45,
+  "word_count": 1488,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 913,
+    "completion_tokens": 2546,
+    "total_tokens": 3459,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "contact_routing_007",
+    "domain": "contact_routing",
+    "scenario": "callback_instructions",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "person_or_team_name",
+        "role": "requesting_organization_or_team",
+        "canonical": "BlackRock Client Services"
+      },
+      {
+        "target_index": 1,
+        "type": "phone_number",
+        "role": "callback_number",
+        "canonical": "213-555-0105"
+      },
+      {
+        "target_index": 2,
+        "type": "spelled_sequence",
+        "role": "requester_name_spelling",
+        "canonical": "D E V I Y E R"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "BlackRock Client Services",
+      "distractors": [
+        "Vanguard Client Services",
+        "Blackstone Client Services",
+        "State Street Client Services",
+        "Fidelity Client Services",
+        "Morgan Stanley Client Services",
+        "Goldman Sachs Client Services",
+        "J P Morgan Client Services",
+        "Charles Schwab Client Services",
+        "Northern Trust Client Services",
+        "BNY Mellon Client Services",
+        "Invesco Client Services",
+        "T Rowe Price Client Services",
+        "Franklin Templeton Client Services",
+        "PIMCO Client Services",
+        "UBS Client Services"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "213-555-0105",
+      "distractors": [
+        "213-555-0101",
+        "213-555-0102",
+        "213-555-0103",
+        "213-555-0104",
+        "213-555-0106",
+        "213-555-0107",
+        "213-555-0108",
+        "213-555-0109",
+        "213-555-0110",
+        "213-555-0111",
+        "213-555-0112",
+        "213-555-0113",
+        "213-555-0114",
+        "213-555-0115",
+        "213-555-0116"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "D E V I Y E R",
+      "distractors": [
+        "D E V A N E R",
+        "D E V E N E R",
+        "D E V I N E R",
+        "D E V Y E R A",
+        "D E V O N E R",
+        "D E V A Y E R",
+        "D E V I E R A",
+        "D E V I Y A R",
+        "D E V I Y O R",
+        "D E V I Y E N",
+        "D E V I Y E L",
+        "D E V I Y E S",
+        "D E V I Y E T",
+        "D E V I Y E M",
+        "D E V I Y E K"
+      ]
+    }
+  ]
+}

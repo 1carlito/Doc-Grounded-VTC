@@ -1,0 +1,171 @@
+{
+  "audio_id": "technical_it_dev_051",
+  "domain": "technical_it_dev",
+  "scenario": "incident_response",
+  "workspace_title": "Crateflow Incident Response Reference",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 5,
+  "total_distractors": 75,
+  "word_count": 1303,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 1000,
+    "completion_tokens": 3548,
+    "total_tokens": 4548,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "technical_it_dev_051",
+    "domain": "technical_it_dev",
+    "scenario": "incident_response",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "command",
+        "role": "mitigation_command",
+        "canonical": "aws wafv2 update-ip-set --name blocklist --lock-token WAF-6552"
+      },
+      {
+        "target_index": 1,
+        "type": "ip_address",
+        "role": "affected_ip",
+        "canonical": "192.0.2.32"
+      },
+      {
+        "target_index": 2,
+        "type": "port_number",
+        "role": "affected_port",
+        "canonical": "4554"
+      },
+      {
+        "target_index": 3,
+        "type": "url",
+        "role": "status_url",
+        "canonical": "https://status.crateflow.example.com/incidents/CRATE-2853"
+      },
+      {
+        "target_index": 4,
+        "type": "time",
+        "role": "incident_time",
+        "canonical": "4:50 PM PT"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "aws wafv2 update-ip-set --name blocklist --lock-token WAF-6552",
+      "distractors": [
+        "aws wafv2 update-ip-set --name blocklist --lock-token WAF-6418",
+        "aws wafv2 update-ip-set --name blocklist --lock-token WAF-6427",
+        "aws wafv2 update-ip-set --name blocklist --lock-token WAF-6460",
+        "aws wafv2 update-ip-set --name blocklist --lock-token WAF-6489",
+        "aws wafv2 update-ip-set --name blocklist --lock-token WAF-6501",
+        "aws wafv2 update-ip-set --name blocklist --lock-token WAF-6516",
+        "aws wafv2 update-ip-set --name blocklist --lock-token WAF-6538",
+        "aws wafv2 update-ip-set --name blocklist --lock-token WAF-6574",
+        "aws wafv2 update-ip-set --name blocklist --lock-token WAF-6599",
+        "aws wafv2 update-ip-set --name blocklist --lock-token WAF-6610",
+        "aws wafv2 update-ip-set --name blocklist --lock-token WAF-6635",
+        "aws wafv2 update-ip-set --name blocklist --lock-token WAF-6662",
+        "aws wafv2 update-ip-set --name blocklist --lock-token WAF-6681",
+        "aws wafv2 update-ip-set --name blocklist --lock-token WAF-6704",
+        "aws wafv2 update-ip-set --name blocklist --lock-token WAF-6729"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "192.0.2.32",
+      "distractors": [
+        "192.0.2.11",
+        "192.0.2.18",
+        "192.0.2.24",
+        "192.0.2.29",
+        "192.0.2.37",
+        "192.0.2.41",
+        "192.0.2.46",
+        "192.0.2.53",
+        "192.0.2.58",
+        "192.0.2.64",
+        "192.0.2.71",
+        "192.0.2.79",
+        "192.0.2.83",
+        "192.0.2.91",
+        "192.0.2.104"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "4554",
+      "distractors": [
+        "4501",
+        "4512",
+        "4520",
+        "4528",
+        "4533",
+        "4541",
+        "4548",
+        "4560",
+        "4567",
+        "4575",
+        "4582",
+        "4590",
+        "4598",
+        "4606",
+        "4614"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "https://status.crateflow.example.com/incidents/CRATE-2853",
+      "distractors": [
+        "https://status.crateflow.example.com/incidents/CRATE-2714",
+        "https://status.crateflow.example.com/incidents/CRATE-2742",
+        "https://status.crateflow.example.com/incidents/CRATE-2768",
+        "https://status.crateflow.example.com/incidents/CRATE-2791",
+        "https://status.crateflow.example.com/incidents/CRATE-2810",
+        "https://status.crateflow.example.com/incidents/CRATE-2826",
+        "https://status.crateflow.example.com/incidents/CRATE-2844",
+        "https://status.crateflow.example.com/incidents/CRATE-2867",
+        "https://status.crateflow.example.com/incidents/CRATE-2881",
+        "https://status.crateflow.example.com/incidents/CRATE-2895",
+        "https://status.crateflow.example.com/incidents/CRATE-2912",
+        "https://status.crateflow.example.com/incidents/CRATE-2930",
+        "https://status.crateflow.example.com/incidents/CRATE-2947",
+        "https://status.crateflow.example.com/incidents/CRATE-2961",
+        "https://status.crateflow.example.com/incidents/CRATE-2988"
+      ]
+    },
+    {
+      "target_index": 4,
+      "canonical": "4:50 PM PT",
+      "distractors": [
+        "3:05 PM PT",
+        "3:18 PM PT",
+        "3:27 PM PT",
+        "3:39 PM PT",
+        "3:46 PM PT",
+        "3:58 PM PT",
+        "4:07 PM PT",
+        "4:19 PM PT",
+        "4:31 PM PT",
+        "4:42 PM PT",
+        "5:03 PM PT",
+        "5:16 PM PT",
+        "5:28 PM PT",
+        "5:41 PM PT",
+        "5:55 PM PT"
+      ]
+    }
+  ]
+}

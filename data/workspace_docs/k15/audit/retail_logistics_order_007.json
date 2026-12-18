@@ -1,0 +1,117 @@
+{
+  "audio_id": "retail_logistics_order_007",
+  "domain": "retail_logistics_order",
+  "scenario": "order_status",
+  "workspace_title": "Meridian Retail Logistics Order Status Reference",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 3,
+  "total_distractors": 45,
+  "word_count": 785,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 929,
+    "completion_tokens": 2993,
+    "total_tokens": 3922,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "retail_logistics_order_007",
+    "domain": "retail_logistics_order",
+    "scenario": "order_status",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "phone_number",
+        "role": "customer_phone",
+        "canonical": "770-555-0148"
+      },
+      {
+        "target_index": 1,
+        "type": "postal_address",
+        "role": "ship_to_address",
+        "canonical": "6909 Junemont Lane, Floor 13, Charlotte, NC 28211"
+      },
+      {
+        "target_index": 2,
+        "type": "url",
+        "role": "tracking_url",
+        "canonical": "https://tracking.meridianlog.example.org/parcels/MER-1323"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "770-555-0148",
+      "distractors": [
+        "404-555-0182",
+        "404-555-0196",
+        "704-555-0119",
+        "704-555-0164",
+        "919-555-0137",
+        "984-555-0175",
+        "912-555-0106",
+        "336-555-0128",
+        "843-555-0151",
+        "904-555-0188",
+        "865-555-0142",
+        "615-555-0191",
+        "803-555-0167",
+        "706-555-0124",
+        "843-555-0109"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "6909 Junemont Lane, Floor 13, Charlotte, NC 28211",
+      "distractors": [
+        "6917 Junemont Lane, Floor 12, Charlotte, NC 28211",
+        "6901 Junemont Lane, Floor 14, Charlotte, NC 28211",
+        "4820 Fairview Road, Suite 210, Charlotte, NC 28210",
+        "4812 Fairview Road, Suite 205, Charlotte, NC 28210",
+        "1538 Providence Road, Unit 4B, Charlotte, NC 28207",
+        "1546 Providence Road, Unit 3A, Charlotte, NC 28207",
+        "2209 Selwyn Avenue, Apartment 6C, Charlotte, NC 28207",
+        "2217 Selwyn Avenue, Apartment 5D, Charlotte, NC 28207",
+        "8124 Mallard Creek Road, Building 2, Charlotte, NC 28262",
+        "8132 Mallard Creek Road, Building 3, Charlotte, NC 28262",
+        "3701 Wilkinson Boulevard, Dock 8, Charlotte, NC 28208",
+        "3715 Wilkinson Boulevard, Dock 6, Charlotte, NC 28208",
+        "10120 Park Cedar Drive, Suite 118, Charlotte, NC 28210",
+        "10136 Park Cedar Drive, Suite 122, Charlotte, NC 28210",
+        "6400 Monroe Road, Unit 9, Charlotte, NC 28212"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "https://tracking.meridianlog.example.org/parcels/MER-1323",
+      "distractors": [
+        "https://tracking.meridianlog.example.org/parcels/MER-1316",
+        "https://tracking.meridianlog.example.org/parcels/MER-1317",
+        "https://tracking.meridianlog.example.org/parcels/MER-1318",
+        "https://tracking.meridianlog.example.org/parcels/MER-1319",
+        "https://tracking.meridianlog.example.org/parcels/MER-1320",
+        "https://tracking.meridianlog.example.org/parcels/MER-1321",
+        "https://tracking.meridianlog.example.org/parcels/MER-1322",
+        "https://tracking.meridianlog.example.org/parcels/MER-1324",
+        "https://tracking.meridianlog.example.org/parcels/MER-1325",
+        "https://tracking.meridianlog.example.org/parcels/MER-1326",
+        "https://tracking.meridianlog.example.org/parcels/MER-1327",
+        "https://tracking.meridianlog.example.org/parcels/MER-1328",
+        "https://tracking.meridianlog.example.org/parcels/MER-1329",
+        "https://tracking.meridianlog.example.org/parcels/MER-1330",
+        "https://tracking.meridianlog.example.org/parcels/MER-1331"
+      ]
+    }
+  ]
+}

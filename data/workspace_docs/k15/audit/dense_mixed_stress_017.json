@@ -1,0 +1,225 @@
+{
+  "audio_id": "dense_mixed_stress_017",
+  "domain": "dense_mixed_stress",
+  "scenario": "finance_it_cutover",
+  "workspace_title": "PayBridge Cutover Reference",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 7,
+  "total_distractors": 105,
+  "word_count": 1537,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 1072,
+    "completion_tokens": 3874,
+    "total_tokens": 4946,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "dense_mixed_stress_017",
+    "domain": "dense_mixed_stress",
+    "scenario": "finance_it_cutover",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "reference_id",
+        "role": "change_request",
+        "canonical": "CHG-PAY-2026-07"
+      },
+      {
+        "target_index": 1,
+        "type": "reference_id",
+        "role": "invoice_id",
+        "canonical": "INV-2026-0918"
+      },
+      {
+        "target_index": 2,
+        "type": "command",
+        "role": "cutover_command",
+        "canonical": "./cutover.sh --window tonight --ticket CHG-3185"
+      },
+      {
+        "target_index": 3,
+        "type": "code_symbol",
+        "role": "job_name",
+        "canonical": "settlementRetryJob"
+      },
+      {
+        "target_index": 4,
+        "type": "percentage",
+        "role": "tax_rate",
+        "canonical": "6.7%"
+      },
+      {
+        "target_index": 5,
+        "type": "ip_address",
+        "role": "allowlist_ip",
+        "canonical": "10.43.63.83"
+      },
+      {
+        "target_index": 6,
+        "type": "port_number",
+        "role": "payment_port",
+        "canonical": "9200"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "CHG-PAY-2026-07",
+      "distractors": [
+        "CHG-PAY-2026-01",
+        "CHG-PAY-2026-02",
+        "CHG-PAY-2026-03",
+        "CHG-PAY-2026-04",
+        "CHG-PAY-2026-05",
+        "CHG-PAY-2026-06",
+        "CHG-PAY-2026-08",
+        "CHG-PAY-2026-09",
+        "CHG-PAY-2026-10",
+        "CHG-PAY-2026-11",
+        "CHG-PAY-2026-12",
+        "CHG-PAY-2026-13",
+        "CHG-PAY-2026-14",
+        "CHG-PAY-2026-15",
+        "CHG-PAY-2026-16"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "INV-2026-0918",
+      "distractors": [
+        "INV-2026-0904",
+        "INV-2026-0905",
+        "INV-2026-0906",
+        "INV-2026-0907",
+        "INV-2026-0908",
+        "INV-2026-0909",
+        "INV-2026-0910",
+        "INV-2026-0911",
+        "INV-2026-0912",
+        "INV-2026-0913",
+        "INV-2026-0914",
+        "INV-2026-0915",
+        "INV-2026-0916",
+        "INV-2026-0917",
+        "INV-2026-0919"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "./cutover.sh --window tonight --ticket CHG-3185",
+      "distractors": [
+        "./cutover.sh --window morning --ticket CHG-3179",
+        "./cutover.sh --window midday --ticket CHG-3180",
+        "./cutover.sh --window afternoon --ticket CHG-3181",
+        "./cutover.sh --window evening --ticket CHG-3182",
+        "./cutover.sh --window overnight --ticket CHG-3183",
+        "./cutover.sh --window weekend --ticket CHG-3184",
+        "./cutover.sh --window tomorrow --ticket CHG-3186",
+        "./cutover.sh --window friday --ticket CHG-3187",
+        "./cutover.sh --window saturday --ticket CHG-3188",
+        "./cutover.sh --window sunday --ticket CHG-3189",
+        "./cutover.sh --window holiday --ticket CHG-3190",
+        "./cutover.sh --window freeze --ticket CHG-3191",
+        "./cutover.sh --window thaw --ticket CHG-3192",
+        "./cutover.sh --window emergency --ticket CHG-3193",
+        "./cutover.sh --window rehearsal --ticket CHG-3194"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "settlementRetryJob",
+      "distractors": [
+        "invoiceImportJob",
+        "invoiceValidationJob",
+        "paymentCaptureJob",
+        "paymentVoidJob",
+        "settlementOpenJob",
+        "settlementCloseJob",
+        "settlementArchiveJob",
+        "reconciliationLoadJob",
+        "reconciliationMatchJob",
+        "reconciliationExceptionJob",
+        "taxRateRefreshJob",
+        "payoutReleaseJob",
+        "chargebackSyncJob",
+        "auditEvidenceJob",
+        "complianceExportJob"
+      ]
+    },
+    {
+      "target_index": 4,
+      "canonical": "6.7%",
+      "distractors": [
+        "5.9%",
+        "6.0%",
+        "6.1%",
+        "6.2%",
+        "6.3%",
+        "6.4%",
+        "6.5%",
+        "6.6%",
+        "6.8%",
+        "6.9%",
+        "7.0%",
+        "7.1%",
+        "7.2%",
+        "7.3%",
+        "7.4%"
+      ]
+    },
+    {
+      "target_index": 5,
+      "canonical": "10.43.63.83",
+      "distractors": [
+        "10.43.63.71",
+        "10.43.63.72",
+        "10.43.63.73",
+        "10.43.63.74",
+        "10.43.63.75",
+        "10.43.63.76",
+        "10.43.63.77",
+        "10.43.63.78",
+        "10.43.63.79",
+        "10.43.63.80",
+        "10.43.63.81",
+        "10.43.63.82",
+        "10.43.63.84",
+        "10.43.63.85",
+        "10.43.63.86"
+      ]
+    },
+    {
+      "target_index": 6,
+      "canonical": "9200",
+      "distractors": [
+        "9188",
+        "9189",
+        "9190",
+        "9191",
+        "9192",
+        "9193",
+        "9194",
+        "9195",
+        "9196",
+        "9197",
+        "9198",
+        "9199",
+        "9201",
+        "9202",
+        "9203"
+      ]
+    }
+  ]
+}

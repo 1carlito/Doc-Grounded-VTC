@@ -1,0 +1,144 @@
+{
+  "audio_id": "technical_it_dev_034",
+  "domain": "technical_it_dev",
+  "scenario": "release_validation",
+  "workspace_title": "GearRoute Release Validation",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 4,
+  "total_distractors": 60,
+  "word_count": 1265,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 948,
+    "completion_tokens": 2960,
+    "total_tokens": 3908,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "technical_it_dev_034",
+    "domain": "technical_it_dev",
+    "scenario": "release_validation",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "version",
+        "role": "release_version",
+        "canonical": "v6.13.13"
+      },
+      {
+        "target_index": 1,
+        "type": "url",
+        "role": "healthcheck_url",
+        "canonical": "https://health.gearroute.example.com/probes/orders/live"
+      },
+      {
+        "target_index": 2,
+        "type": "command",
+        "role": "validation_command",
+        "canonical": "npm run validate -- --config release.json --profile staging"
+      },
+      {
+        "target_index": 3,
+        "type": "cli_flag",
+        "role": "config_flag",
+        "canonical": "--config-path"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "v6.13.13",
+      "distractors": [
+        "v6.13.05",
+        "v6.13.06",
+        "v6.13.07",
+        "v6.13.08",
+        "v6.13.09",
+        "v6.13.10",
+        "v6.13.11",
+        "v6.13.12",
+        "v6.13.14",
+        "v6.13.15",
+        "v6.13.16",
+        "v6.14.00",
+        "v6.14.01",
+        "v6.14.02",
+        "v6.14.03"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "https://health.gearroute.example.com/probes/orders/live",
+      "distractors": [
+        "https://health.gearroute.example.com/probes/orders/ready",
+        "https://health.gearroute.example.com/probes/orders/deep",
+        "https://health.gearroute.example.com/probes/orders/cache",
+        "https://health.gearroute.example.com/probes/orders/queue",
+        "https://health.gearroute.example.com/probes/orders/db",
+        "https://health.gearroute.example.com/probes/routing/live",
+        "https://health.gearroute.example.com/probes/routing/ready",
+        "https://health.gearroute.example.com/probes/routing/deep",
+        "https://health.gearroute.example.com/probes/inventory/live",
+        "https://health.gearroute.example.com/probes/inventory/ready",
+        "https://health.gearroute.example.com/probes/inventory/deep",
+        "https://health.gearroute.example.com/probes/payments/live",
+        "https://health.gearroute.example.com/probes/payments/ready",
+        "https://health.gearroute.example.com/probes/fulfillment/live",
+        "https://health.gearroute.example.com/probes/fulfillment/ready"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "npm run validate -- --config release.json --profile staging",
+      "distractors": [
+        "npm run validate -- --config release.json --profile dev",
+        "npm run validate -- --config release.json --profile qa",
+        "npm run validate -- --config release.json --profile canary",
+        "npm run validate -- --config release.json --profile production",
+        "npm run validate -- --config release.json --profile smoke",
+        "npm run validate -- --config release.json --profile regression",
+        "npm run validate -- --config release.json --profile perf",
+        "npm run validate -- --config release.json --profile security",
+        "npm run validate -- --config release.json --profile compliance",
+        "npm run validate -- --config release.json --profile rollback",
+        "npm run validate -- --config release.json --profile blue",
+        "npm run validate -- --config release.json --profile green",
+        "npm run validate -- --config release.json --profile shadow",
+        "npm run validate -- --config release.json --profile nightly",
+        "npm run validate -- --config release.json --profile weekly"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "--config-path",
+      "distractors": [
+        "--profile",
+        "--config",
+        "--manifest-path",
+        "--artifact-dir",
+        "--report-format",
+        "--timeout-ms",
+        "--retry-count",
+        "--probe-url",
+        "--release-tag",
+        "--baseline-tag",
+        "--dry-run",
+        "--strict",
+        "--skip-probes",
+        "--skip-migrations",
+        "--emit-summary"
+      ]
+    }
+  ]
+}

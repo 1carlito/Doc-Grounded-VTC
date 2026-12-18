@@ -1,0 +1,117 @@
+{
+  "audio_id": "contact_routing_008",
+  "domain": "contact_routing",
+  "scenario": "support_escalation",
+  "workspace_title": "BrightDesk Contact Routing Escalation Reference",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 3,
+  "total_distractors": 45,
+  "word_count": 1456,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 910,
+    "completion_tokens": 3045,
+    "total_tokens": 3955,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "contact_routing_008",
+    "domain": "contact_routing",
+    "scenario": "support_escalation",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "spelled_sequence",
+        "role": "customer_name_spelling",
+        "canonical": "P I A M O R"
+      },
+      {
+        "target_index": 1,
+        "type": "phone_number",
+        "role": "callback_number",
+        "canonical": "718-555-0106"
+      },
+      {
+        "target_index": 2,
+        "type": "email_address",
+        "role": "primary_email",
+        "canonical": "pia-mor@brightdesk.example.com"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "P I A M O R",
+      "distractors": [
+        "M A R I N E",
+        "T O R V A L",
+        "L E N O R A",
+        "B R I G H T",
+        "C A S T E L",
+        "R O S E N T",
+        "D E L A N O",
+        "V A L E R A",
+        "N O R E L L",
+        "S A M O R A",
+        "K I R A N T",
+        "A M A R I S",
+        "P E R A L T",
+        "O R I A N A",
+        "G A L V E Z"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "718-555-0106",
+      "distractors": [
+        "718-555-0101",
+        "718-555-0102",
+        "718-555-0103",
+        "718-555-0104",
+        "718-555-0105",
+        "718-555-0107",
+        "718-555-0108",
+        "718-555-0109",
+        "718-555-0110",
+        "718-555-0111",
+        "718-555-0112",
+        "718-555-0113",
+        "718-555-0114",
+        "718-555-0115",
+        "718-555-0116"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "pia-mor@brightdesk.example.com",
+      "distractors": [
+        "mia-lor@brightdesk.example.com",
+        "pia-more@brightdesk.example.com",
+        "piamor@brightdesk.example.com",
+        "pia-mora@brightdesk.example.com",
+        "pia-morales@brightdesk.example.com",
+        "ria-mor@brightdesk.example.com",
+        "pia-nor@brightdesk.example.com",
+        "pia-mar@brightdesk.example.com",
+        "pia-mor1@brightdesk.example.com",
+        "p-mor@brightdesk.example.com",
+        "pia.mor@brightdesk.example.com",
+        "pia_mor@brightdesk.example.com",
+        "support-pia-mor@brightdesk.example.com",
+        "pia-mor-support@brightdesk.example.com",
+        "piya-mor@brightdesk.example.com"
+      ]
+    }
+  ]
+}

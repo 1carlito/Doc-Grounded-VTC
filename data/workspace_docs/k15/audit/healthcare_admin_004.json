@@ -1,0 +1,117 @@
+{
+  "audio_id": "healthcare_admin_004",
+  "domain": "healthcare_admin",
+  "scenario": "pharmacy_call",
+  "workspace_title": "Pharmacy Administration Reference Binder",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 3,
+  "total_distractors": 45,
+  "word_count": 1423,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 901,
+    "completion_tokens": 2489,
+    "total_tokens": 3390,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "healthcare_admin_004",
+    "domain": "healthcare_admin",
+    "scenario": "pharmacy_call",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "measurement",
+        "role": "supply_amount",
+        "canonical": "30 mL"
+      },
+      {
+        "target_index": 1,
+        "type": "product_code",
+        "role": "drug_code",
+        "canonical": "NDC-0002-8215-01"
+      },
+      {
+        "target_index": 2,
+        "type": "measurement",
+        "role": "dose",
+        "canonical": "12.5 mg"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "30 mL",
+      "distractors": [
+        "2 mL",
+        "5 mL",
+        "10 mL",
+        "15 mL",
+        "20 mL",
+        "25 mL",
+        "45 mL",
+        "50 mL",
+        "60 mL",
+        "75 mL",
+        "90 mL",
+        "100 mL",
+        "120 mL",
+        "150 mL",
+        "240 mL"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "NDC-0002-8215-01",
+      "distractors": [
+        "NDC-0002-1433-01",
+        "NDC-0002-2145-01",
+        "NDC-0002-3188-01",
+        "NDC-0002-4210-01",
+        "NDC-0002-5367-01",
+        "NDC-0002-6422-01",
+        "NDC-0002-7350-01",
+        "NDC-0002-9044-01",
+        "NDC-0003-1180-01",
+        "NDC-0003-2265-01",
+        "NDC-0003-3377-01",
+        "NDC-0003-4489-01",
+        "NDC-0003-5591-01",
+        "NDC-0003-6602-01",
+        "NDC-0003-7714-01"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "12.5 mg",
+      "distractors": [
+        "0.25 mg",
+        "0.5 mg",
+        "1 mg",
+        "2 mg",
+        "2.5 mg",
+        "5 mg",
+        "7.5 mg",
+        "10 mg",
+        "15 mg",
+        "20 mg",
+        "25 mg",
+        "37.5 mg",
+        "50 mg",
+        "75 mg",
+        "100 mg"
+      ]
+    }
+  ]
+}

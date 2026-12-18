@@ -1,0 +1,144 @@
+{
+  "audio_id": "finance_billing_008",
+  "domain": "finance_billing",
+  "scenario": "payment_dispute",
+  "workspace_title": "LedgerBridge Disputes",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 4,
+  "total_distractors": 60,
+  "word_count": 1046,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 948,
+    "completion_tokens": 2407,
+    "total_tokens": 3355,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "finance_billing_008",
+    "domain": "finance_billing",
+    "scenario": "payment_dispute",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "acronym_or_initialism",
+        "role": "card_network",
+        "canonical": "CN77"
+      },
+      {
+        "target_index": 1,
+        "type": "file_path",
+        "role": "receipt_file",
+        "canonical": "receipts/chargebacks/ch_9081.jpg"
+      },
+      {
+        "target_index": 2,
+        "type": "code_symbol",
+        "role": "dispute_reason_code",
+        "canonical": "duplicate_charge"
+      },
+      {
+        "target_index": 3,
+        "type": "version",
+        "role": "payment_api_version",
+        "canonical": "API-2027-12-24"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "CN77",
+      "distractors": [
+        "CN42",
+        "CN58",
+        "CN63",
+        "CN71",
+        "CN80",
+        "CN84",
+        "CN91",
+        "CN96",
+        "CN102",
+        "CN118",
+        "CN124",
+        "CN139",
+        "CN145",
+        "CN152",
+        "CN166"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "receipts/chargebacks/ch_9081.jpg",
+      "distractors": [
+        "receipts/chargebacks/ch_9012.jpg",
+        "receipts/chargebacks/ch_9027.jpg",
+        "receipts/chargebacks/ch_9044.jpg",
+        "receipts/chargebacks/ch_9059.jpg",
+        "receipts/chargebacks/ch_9066.jpg",
+        "receipts/chargebacks/ch_9073.jpg",
+        "receipts/chargebacks/ch_9094.jpg",
+        "receipts/chargebacks/ch_9108.jpg",
+        "receipts/chargebacks/ch_9120.jpg",
+        "receipts/chargebacks/ch_9135.jpg",
+        "receipts/chargebacks/ch_9149.jpg",
+        "receipts/chargebacks/ch_9162.jpg",
+        "receipts/chargebacks/ch_9177.jpg",
+        "receipts/chargebacks/ch_9190.jpg",
+        "receipts/chargebacks/ch_9206.jpg"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "duplicate_charge",
+      "distractors": [
+        "authorization_missing",
+        "cardholder_unrecognized",
+        "incorrect_amount",
+        "merchandise_not_received",
+        "service_not_rendered",
+        "credit_not_processed",
+        "canceled_recurring",
+        "fraudulent_transaction",
+        "late_presentment",
+        "invalid_account_number",
+        "currency_mismatch",
+        "paid_by_other_means",
+        "processing_error",
+        "subscription_overlap",
+        "partial_goods_returned"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "API-2027-12-24",
+      "distractors": [
+        "API-2026-09-15",
+        "API-2026-11-30",
+        "API-2027-01-18",
+        "API-2027-03-05",
+        "API-2027-04-22",
+        "API-2027-06-10",
+        "API-2027-07-29",
+        "API-2027-09-14",
+        "API-2027-10-31",
+        "API-2028-02-08",
+        "API-2028-03-27",
+        "API-2028-05-12",
+        "API-2028-06-30",
+        "API-2028-08-16",
+        "API-2028-10-04"
+      ]
+    }
+  ]
+}

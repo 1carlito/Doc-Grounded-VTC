@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+.venv/
+.gpu_scratch/
+gpu_bundle_*.tar.gz
+voice-code-bench/
+docs/audio/
+runs/
+logs/
+data/*.lock
+__pycache__/
+*.pyc
+.DS_Store

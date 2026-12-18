@@ -1,0 +1,80 @@
+{
+  "calibration": {
+    "verifier_model": "claude-sonnet-4-6",
+    "reference_verifier": "openai_gpt_5_5_v1",
+    "clips": 55,
+    "entities": 260,
+    "entity_agreement_pct": 94.23,
+    "entity_agreement_count": "245/260",
+    "clip_tsr_agreement_pct": 92.73,
+    "clip_tsr_agreement_count": "51/55",
+    "gpt_5_5_raw_tsr": 41.82,
+    "sonnet_4_6_raw_tsr": 38.18,
+    "gpt_5_5_raw_ctem": 76.54,
+    "sonnet_4_6_raw_ctem": 73.08
+  },
+  "pass1_raw": {
+    "system": "deepgram_nova3",
+    "tsr": 41.82,
+    "clips_passed": 23,
+    "ctem": 76.54,
+    "entities_hit": 199,
+    "wer": 9.9,
+    "dhr": 0.0,
+    "dhr_hits": 0
+  },
+  "pass2_runs": {
+    "deepgram_nova3__p2_claude_haiku_4_5__no_doc": {
+      "tsr": 23.64,
+      "clips_passed": 13,
+      "delta_tsr": -18.18,
+      "fixed_vs_raw": 1,
+      "broken_vs_raw": 11,
+      "mcnemar_p_vs_raw": 0.00634765625,
+      "ctem": 66.92,
+      "entities_hit": 174,
+      "wer": 5.2,
+      "dhr": 0.026,
+      "dhr_hits": 1,
+      "median_pass2_latency_s": 1.72,
+      "prompt_tokens": 31787,
+      "completion_tokens": 9107,
+      "total_tokens": 40894
+    },
+    "deepgram_nova3__p2_claude_haiku_4_5__tier1_doc": {
+      "tsr": 23.64,
+      "clips_passed": 13,
+      "delta_tsr": -18.18,
+      "fixed_vs_raw": 1,
+      "broken_vs_raw": 11,
+      "mcnemar_p_vs_raw": 0.00634765625,
+      "ctem": 65.38,
+      "entities_hit": 170,
+      "wer": 5.41,
+      "dhr": 0.026,
+      "dhr_hits": 1,
+      "median_pass2_latency_s": 1.75,
+      "prompt_tokens": 163017,
+      "completion_tokens": 9115,
+      "total_tokens": 172132
+    },
+    "deepgram_nova3__p2_claude_haiku_4_5__k15_doc": {
+      "tsr": 81.82,
+      "clips_passed": 45,
+      "delta_tsr": 40.0,
+      "fixed_vs_raw": 23,
+      "broken_vs_raw": 1,
+      "mcnemar_p_vs_raw": 2.9802322387695312e-06,
+      "ctem": 95.0,
+      "entities_hit": 247,
+      "wer": 2.86,
+      "dhr": 0.103,
+      "dhr_hits": 4,
+      "median_pass2_latency_s": 1.73,
+      "prompt_tokens": 171267,
+      "completion_tokens": 9118,
+      "total_tokens": 180385
+    }
+  },
+  "verification_method": "deterministic_canonical_boundary_plus_official_gpt_5_5_evidence_cache"
+}

@@ -1,0 +1,852 @@
+{
+  "schema_version": 1,
+  "run_metadata": {
+    "schema_version": 1,
+    "model_id": "granite_speech_5_0_2b__k15_doc",
+    "base_model_id": "granite_speech_5_0_2b",
+    "provider": "huggingface_local_gpu",
+    "model": "ibm-granite/granite-speech-5.0-2b",
+    "leaderboard_rank": 33,
+    "condition": "k15_doc",
+    "system_prompt": "/home/ubuntu/asr-bench/prompts/transcribe_v2_shared.txt",
+    "prompt_sha256": "e23a271e3a7c4c62724eae4e485e78ab3cbc3a6de4f51ee29d2dc9e4863a9c02",
+    "context_doc": null,
+    "context_doc_sha256": null,
+    "docs_root": "/home/ubuntu/asr-bench/data/workspace_docs/k15",
+    "dtype": "float16",
+    "input_mode": "granite_chat_template",
+    "doc_token_delta_clip1": 2413,
+    "max_new_tokens": 448,
+    "evaluation_date": "2026-12-15"
+  },
+  "aggregate": {
+    "datapoint_count": 55
+  },
+  "items": [
+    {
+      "audio_id": "technical_it_dev_001",
+      "model_transcript": "run npm run deploy double dash target staging first please and do not promote the artifact yet the plan still wants to replace assets deploy the runner is resolved the target has a stale lock record. try a different deployment so the runner can catch this before qa burns another pass on a mixed build.",
+      "metadata": {
+        "latency_ms": 3139.9,
+        "response_model": "ibm-granite/granite-speech-5.0-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2896,
+        "completion_tokens": 58,
+        "total_tokens": 2954,
+        "peak_vram_mb": 4770.3,
+        "doc_sha256": "0854f994f6043eefe43bc721af4842c4c44979578b17dec88fdc164405f08e75"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_002",
+      "model_transcript": "hold on, i don't think this is a full service outage yet. the bridge is noisy because traffic to 192.0.2.0.2.1.7 looks normal until anything hits port 50051, then the worker threads pile up and the alerts make it sound wider than it is. can someone put iptables -a input -s 10.41.8.13 -j drop on the edge box for two minutes while i watch the error rate. if the queue drains after that, we keep the block and write up the source. the architecture decision record is reviewed separately.",
+      "metadata": {
+        "latency_ms": 5980.5,
+        "response_model": "ibm-granite/granite-speech-5.0-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2297,
+        "completion_tokens": 124,
+        "total_tokens": 2421,
+        "peak_vram_mb": 4834.2,
+        "doc_sha256": "380c12aa1cb0418617027b201b3cb2fe399f58bda3d02d73c98e962e0dadb8b4"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_003",
+      "model_transcript": "if this rolls out as is, east zone pods will hairpin through the wrong edge and will lose the maintenance window. hold the merge for config slash network slash zone dash east dot yaml until i finish the route check. the risky path is return traffic from the batch nodes and if anyone asks, we're blocking on asymmetric routing not the firewall.",
+      "metadata": {
+        "latency_ms": 3998.6,
+        "response_model": "ibm-granite/granite-speech-5.0-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2983,
+        "completion_tokens": 71,
+        "total_tokens": 3054,
+        "peak_vram_mb": 4834.2,
+        "doc_sha256": "968b4af856ccb5c69994d223e0052a6eb572e7ba6f15196b8111c12827be7fae"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_004",
+      "model_transcript": "before i change the test helper, i need one clean repo from the failing branch. please open src/svc/billing/slash/_underscore underscore tests underscore underscore slash ledger.test.ts and run mnp test double dash double dash grep off once from a fresh install. then rerun fixtures: refresh double dash double dash grep. the harness flags are reserved in the code owners comments, flaky-test dash dash, and support issue templates.",
+      "metadata": {
+        "latency_ms": 4460.3,
+        "response_model": "ibm-granite/granite-speech-5.0-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2233,
+        "completion_tokens": 88,
+        "total_tokens": 2321,
+        "peak_vram_mb": 4834.2,
+        "doc_sha256": "ace4517dc6dcd88cd60b972769b822a20b9ea940f3ea9cda063c2312825e9b20"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_005",
+      "model_transcript": "please post the invite batch until this one account is corrected. the user should be lio.q@quill.io at access-mail.example.com, and the region setting needs to come from all caps account provisioning on, because support wants the welcome message to send without a manual resend. the manager is waiting for invite batch-7, but the form keeps assigning viewer access, manual resend, and audit stream. admin partscrate.besimple.ai/users/invite/batch-1, batch-2 invite review, batch-3 invite review, batch-4 invite review, batch-10 invite review, batch-16 invite review, and the initial term saml, ldap, scim, oidc, browser authenticator, step-up, rbt, rbac, role mapping policy, just-in-time activation, hardware-backed authenticator, webauthn, browser authenticator API marker, just-in-time activation, delegated access approval, manager or tenant-owner approval before activation, suspended account recovery, delegated account registration, contractor access sunset, time-boxed access removal, policy-driven user creation from trusted identity data, contractor access elevation, dormant account review, cross-tenant access linking, service account registration, non-human principal creation and ownership tracking, emergency access breakglass, controlled fallback access path for incidents, audit-only identity import, tenant membership, role availability, region support, and identity-provider profile existence. failed rows are written to tmp/rejected-users.csv with a reason code and the original line number.",
+      "metadata": {
+        "latency_ms": 16573.0,
+        "response_model": "ibm-granite/granite-speech-5.0-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2913,
+        "completion_tokens": 302,
+        "total_tokens": 3215,
+        "peak_vram_mb": 4834.2,
+        "doc_sha256": "96d0785ce4d811df1706b9b9c4f1e420278773c65dad37add01f024b7519aa48"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_006",
+      "model_transcript": "i'm closing the release check from the canary room, but don't bless it until the health probe and report agree. the build tag i tested is v4.9.11.jso.n. i know that report path looks older than this branch, but qa asked us to reuse it, so the checkout trace stays comparable across clinics. the validation window is 210 to 310pm central, and if the strike checks throws only stale fixture warnings, leave those in the notes without running the whole suite.",
+      "metadata": {
+        "latency_ms": 6312.7,
+        "response_model": "ibm-granite/granite-speech-5.0-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2976,
+        "completion_tokens": 104,
+        "total_tokens": 3080,
+        "peak_vram_mb": 4834.2,
+        "doc_sha256": "4bfd9bd827856605a8cda67d692dee00f027e5d22ee5de60f7044beed637b16b"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_007",
+      "model_transcript": "don't apply the rollback yet. i want the migration owner to check whether all caps read underscore replica underscore host and is still pointing at the all read pool before anyone adds double dash rollback to the command line. the schema marker says v5.7.13 but the replica lag graph looks like it missed the last batch. if we undo now, reporting may lose a clean hour of rides. verify the host value against production database and wait for the advisory lock. migrate the history table schema versions below are retained for compatibility with long-lived staging databases and customer support snapshots. the version: v5.7.01 manifest: sql/005_ledger_accounts.sql checksum: sha256:0b7a1c9e. the version: v5.7.02 manifest: sql/006_batch_status_indexes.sql checksum: sha256:3e0d4f2b. the version: v5.7.10 manifest: sql/008_audit_partition_indexes.sql checksum: af7e1092. the version: v5.7.11 manifest: sql/010_customer_balance_snapshot.sql checksum: e3b254d6. the lock key is configured through `migRATION_LOCK_KEY` and the timeout is configured through `migRATION_LOCK_TIMEOUT`. the runner writes a start event, a completion event, and a final schema version record for every successful operation. replica validation is optional for local development but enabled in shared environments. when replica validation is enabled, the runner connects to the read-only endpoint, checks replay lag, and verifies that the latest migration event is visible before reporting success. don't apply the rollback yet. i want the migration owner to check whether all caps read underscore replica, underscore host, and is still pointing at the all read pool before anyone adds double dash rollback to the command line. the kit is defined in CI job definitions. the kit runs the migration runner. the kit records every migration attempt without executing SQL. the migrations are assertions, and the assertions are shared by all LedgerCore migration jobs. the versions below are retained for compatibility with long-lived staging databases and customer support snapshots. the version: v5.7.10 manifest: sql/008_audit_partitions.sql checksum: af",
+      "metadata": {
+        "latency_ms": 24054.3,
+        "response_model": "ibm-granite/granite-speech-5.0-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2687,
+        "completion_tokens": 448,
+        "total_tokens": 3135,
+        "peak_vram_mb": 4834.2,
+        "doc_sha256": "daa033c2599ffc37114975482c8dac7084e93ceeac0f5065fe1f95239cfdb3a1"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_008",
+      "model_transcript": "Payment deployed is stuck in a weird-to-middle state, so don't restart the pods yet. First run `kubectl rollout status deploy/<pod-name>` and leave the deployment paused. I need proof before we blame the chart values. Also check whether the old versions have corresponding container images, Helm chart annotations, and deployment notes. Version `v2.3.1` is archived, `v2.3.2` is archived, `v2.3.5` is candidate, `v2.4.0` planned, `v2.4.1` planned, `v2.4.2` planned, `v2.4.3` planned, `v2.4.5` planned, `v2.4.6` planned, `deployments.history` | 30 days in incident notes |\n| replica set history | `kubectl rollout history deploy/<service>` | 30 days in log archive | container logs | `kubectl describe pod/<pod-name>` | 14 days in log archive | release ledger | `development` | `payments-dev` | `staging-us-east-1` | `staging` | production | `payments-prod` | `prod` | static CI job snippents | ```yaml\njobs:\n  payment-api-plan:\n    image: registry.internal/tools/releasectl:1.18\n    script:\n      - releasectl plan payment-api --target-staging --preview-only --emit-json\n    artifacts:\n      paths:\n        - build/payment-api-plan.json\n\n  payment-api-rollout-watch:\n    image: registry.internal/tools/kubectl:1.29\n    script:\n      - kubectl rollout status deploy/payment-api --target-staging --preview-only --emit-json\n    variables:\n      KUBE_NAMESPACE: payments-staging\n```\n\n## Ownership Matrix\n\n| Component | Team | Pager Rotation | Release Profile | Notes | Transcription | JSON | Transcribe the attached audio recording verbatim following the system instructions. Return JSON {\"transcript\": ...}",
+      "metadata": {
+        "latency_ms": 20178.3,
+        "response_model": "ibm-granite/granite-speech-5.0-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2601,
+        "completion_tokens": 419,
+        "total_tokens": 3020,
+        "peak_vram_mb": 4834.2,
+        "doc_sha256": "d519bedb564fcbf03f55dce7a54e5fa5d7ebc14ecdc2bd990acb1d00a0f188ea"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_009",
+      "model_transcript": "i found the noisy source in the incident graph but i don't want a blanket block until we confirm the listener the spike starts at 4:20pm pacific and points to 2.0.113. name blocklist with the current lock token from the console then watch five minutes of edge errors if the same host comes back through a different path keep the incident identifier format used by the pipeline fixture and incident indexer. 24918 client_port 24917 client_port 24988 client_port 24994 public ingress the internal status page incident URLs are the same source and the incident graph but i don't want to blanket block until we confirm the listener the spike starts at 4:46.7 over and over while normal checkout traffic stays flat for now put the public o note and https colon slash slash status greyhaven.example.org incident list with the current lock token from the log enrichment pipeline. the source in the incident graph but i don't want to blanket block until we confirm the listener the spike starts at 4:20pm pacific and points to 2.0.113. double dash name blocklist with the current lock token the status page incident records through the internal status page incident records through the internal status page incident records through the internal status page incident records through the internal status page incident records through the internal status page incident records through the internal status page incident records through the internal status page incident records through the internal status page incident records through the internal status page incident records through the internal status page incident records through the internal status page incident records through the internal status page incident records through the internal status page incident records through the internal status page incident records through the internal status page incident records through the internal status page incident records through the internal status page incident records through the internal status page incident records through the internal status page incident records through the internal status page incident records through the internal status page incident records through the internal status page incident records through the internal status page incident records through the internal status page incident records through the internal status page incident records through the internal status page incident records through the internal status page incident records through the internal status page incident records through the internal status page incident records through the internal status page incident records through the",
+      "metadata": {
+        "latency_ms": 20566.0,
+        "response_model": "ibm-granite/granite-speech-5.0-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2920,
+        "completion_tokens": 448,
+        "total_tokens": 3368,
+        "peak_vram_mb": 4834.2,
+        "doc_sha256": "d970c9effbdf48d6da3975e8131618eabd995ffba26dca090ea6b8b44a72f5f2"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_010",
+      "model_transcript": "the config review has one mismatch and it's easy to miss because health checks still pass. set the gateway to 10.23.43.48 in the service container not just in the deployment manifest. i don't need a full network change request yet. if the container value matches, leave me the route table name so i can chase the upstream rule.",
+      "metadata": {
+        "latency_ms": 3786.1,
+        "response_model": "ibm-granite/granite-speech-5.0-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2769,
+        "completion_tokens": 73,
+        "total_tokens": 2842,
+        "peak_vram_mb": 4834.2,
+        "doc_sha256": "49c685d9081039b4e59fe98aa6e7389592630600ba558f8001599e37776327e1"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_011",
+      "model_transcript": "I'm trying to narrow the flaky login failure before we tag it as a billing regression. Start with test slash off slash login.spec.ts because that's where the cache leak first appears. Then compare it with the pmvitus run src/redis/session.test.ts because flags listed here are stable for the current support branch and are mirrored in `tools/ci/vitest-wrapper.ts` on the nightly smoke matrix.",
+      "metadata": {
+        "latency_ms": 4507.5,
+        "response_model": "ibm-granite/granite-speech-5.0-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2469,
+        "completion_tokens": 84,
+        "total_tokens": 2553,
+        "peak_vram_mb": 4834.2,
+        "doc_sha256": "b4c9cf8aaa0074dede4b737a4fdab8a9c6131777dc0db73fea4f0b3df4a2a91d"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_012",
+      "model_transcript": "i'm setting up access for one contractor, and i need this to stay invite-only until security approves the group. the address on the request is anya-lane@craftmail.example.net, and i need this to stay invite-only until security approves the group. the address on the request is anya-lane@craftmail.example.net, and i need this to stay invite-only until security approves the group. the account setup contacts are maintained for account lifecycle operations. these URLs are referenced by smoke tests and runbook links.",
+      "metadata": {
+        "latency_ms": 6271.1,
+        "response_model": "ibm-granite/granite-speech-5.0-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2643,
+        "completion_tokens": 107,
+        "total_tokens": 2750,
+        "peak_vram_mb": 4834.2,
+        "doc_sha256": "2e5b15da2ef70551e979b8e07937a46c7b84f73c1489405a863fd59d7da87c3e"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_013",
+      "model_transcript": "release validation can stay short for this one. i already checked the warehouse smoke tests, so run npm run validate double-double-config release.json warehouse lead is waiting on one clear answer before reopening scheduled picks.",
+      "metadata": {
+        "latency_ms": 2730.2,
+        "response_model": "ibm-granite/granite-speech-5.0-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2634,
+        "completion_tokens": 41,
+        "total_tokens": 2675,
+        "peak_vram_mb": 4834.2,
+        "doc_sha256": "efd3edcc973f82949744dcfd3802e66d44bdf83505904f825fda1bb4e40b9a53"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_014",
+      "model_transcript": "i'm holding the schema patch until the lock state is clear. the file queued for review is schema-slash-patches-slash-v4 underscore 2 underscore 0 dot yaml and it claims the database should already be at v2 dot 13 dot 13 before anyone reaches for rollback, check whether all caps db underscore migration underscore lock is still set from the earlier run. database versions are recognized by the migration catalog. the migration catalog. the manifest path is loaded by lexical path order after the release resolver has selected the applicable range. the manifest path is stored in the journal exactly as shown. the manifest path is v4_0_8.yaml. schema patches v4_0_9.yaml. v4_1_0.yaml. v4_1_1.yaml. v4_1_2.yaml. v4_1_3.yaml. v4_1_4.yaml. v4_1_5.yaml. v4_1_6.yaml. v4_1_7.yaml. v4_1_8.yaml. v4_1_9.yaml. v4_2_0.yaml. v2_1_0.yaml. the lock state is clear. the file queued for review is schema slash patches slash v4 underscore 2 underscore 0 dot yaml and it claims the database should already be at v2 dot 13 dot 13. before anyone reaches for rollback, check whether all caps db underscore migration underscore lock is still set from the earlier run. database versions are recognized by the migration catalog. the manifest path is loaded by lexical path order after the release resolver has selected the applicable range. the manifest path is v4_1_0.yaml. v4_1_1.yaml. v4_1_2.yaml. v4_1_3.yaml. v4_1_4.yaml. v4_1_5.yaml. v4_1_6.yaml. v4_1_7.yaml. v4_1_8.yaml. v4_1_9.yaml. v4_2_0.yaml. v2_1_0.yaml. the lock state is clear. the file queued for review is schema",
+      "metadata": {
+        "latency_ms": 23905.4,
+        "response_model": "ibm-granite/granite-speech-5.0-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2638,
+        "completion_tokens": 448,
+        "total_tokens": 3086,
+        "peak_vram_mb": 4834.2,
+        "doc_sha256": "21f26b4b2be783abc0932ffa1ac717853089070696d4048218c10a655fdb089e"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_015",
+      "model_transcript": "the checkout deploy is not ready for another live push. start by reading the service port because the container is listening on port 15672 while the region override from al-caps deploy underscore region us-central1 may still be stale. run gcloud run deploy checkout-api --region northamerica-northeast1 to fix config before the next attempt and leave the current revision serving until qa confirms the checkout callback.",
+      "metadata": {
+        "latency_ms": 5134.1,
+        "response_model": "ibm-granite/granite-speech-5.0-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3159,
+        "completion_tokens": 83,
+        "total_tokens": 3242,
+        "peak_vram_mb": 4834.2,
+        "doc_sha256": "b12d30335e47e721de893a6683913132d9fece89cc2255109aaba547341244bb"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_016",
+      "model_transcript": "we can lower the noise without declaring the whole ledger service down. the bar traffic is landing on 172.20.84.104.11.04 at port 1555, but don't publish it unless the error rate keeps climbing after the cordon. if the graph flattens, leave the incident internal, and should the port reuse interception listener. 15660, tcp, ledger-api, archived. share the same host and incident identifier format used in customer-facing communications and internal incident summaries. sev3, ledger-worker, archived. sev2, ledger-audit, archived. sev3, ledger-ingest, archived. sev2, ledger-worker, archived. sev1, ledger-reconcile, draft. status-page examples, ledger-export, sev3, ledger-api, archived. cluster: prod-ledger-usw2. service area: ledger-export. started_at: 0000-00-00T00:00:00Z. detected_by: alertmanager. status_page_url: https://status.fixledger.example.net/incidents/LEDGER-0000. mitigation_summary: node isolation, traffic shift, retry queue stabilization. customer impact: delayed ledger export acknowledgements. customer evidence: `evidence/kubernetes/prod-ledger-usw2/`.",
+      "metadata": {
+        "latency_ms": 14459.5,
+        "response_model": "ibm-granite/granite-speech-5.0-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2941,
+        "completion_tokens": 264,
+        "total_tokens": 3205,
+        "peak_vram_mb": 4834.2,
+        "doc_sha256": "01ecfad2a81dfb4d9c9730148681597322e02473d8e8c8c1796ac5b09a2b3939"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_017",
+      "model_transcript": "i'm not asking for a firewall change yet. first fix the tenant router record in ops/slash/router.d/tenant-7.json, because its gateway value should be 192.0.2.0.2 and the service should stay pinned to port 11075. the part is dissolving an older age. randic age dot internal dot atlas plus short from inside the same namespace. the answer still points away from the gateway, tcp.",
+      "metadata": {
+        "latency_ms": 5472.9,
+        "response_model": "ibm-granite/granite-speech-5.0-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2633,
+        "completion_tokens": 92,
+        "total_tokens": 2725,
+        "peak_vram_mb": 4834.2,
+        "doc_sha256": "eb9688e72c12fb5d105ab1f6694ffbfe843903aca7649d8bd5e8dbbbaac2e926"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_018",
+      "model_transcript": "sorry, i gave you the wrong repo order earlier. start with the test slash cleaning slash referral underscore test dot py dash k. deny from a clean checkout and compare the failure output before rerunning. since local console is a common fixture, use double dash test name pattern with the same case name. but max workers and email delivery are embedded admin panel. user invite wizard | `flows/UserInviteWizard.tsx` | primary invite flow |\nuser invite form | `claims/` | monitoring |\nuser invite store | `claims/` | local store |\nuser invite reducer | `flows/UserInviteReducer.ts` | schema validation |\nrelease notes | https://issues.freightforge.example.org/tickets/FF-1760 | console invite | monitoring |\nhttps://issues.freightforge.example.org/tickets/FF-1761 | auth callback | closed |\nhttps://issues.freightforge.example.org/tickets/FF-1762 | billing export | closed |\nhttps://issues.freightforge.example.org/tickets/FF-1763 | carrier sync | open |\nhttps://issues.freightforge.example.org/ticket/FF-1764 | document ingest | open |\nhttps://issues.freightforge.example.org/ticket/FF-1765 | referral denial mapping | open |\nhttps://issues.freightforge.example.org/ticket/FF-1770 | console bundle | and the package compatibility matrix. the following versions are retained in the local changelog index and package compatibility matrix. the following versions are retained in the local changelog index and package compatibility matrix. the following versions are retained in the local changelog index and package compatibility matrix. the following versions are retained in the local changelog index and package compatibility matrix. the following versions are retained in the local changelog index and package compatibility matrix. the following versions are retained in the local changelog index and package compatibility matrix. the following versions are retained in the local changelog index and package compatibility matrix. the following versions are retained in the local changelog index and package compatibility matrix. the following versions are retained in the local changelog index and package compatibility matrix. the following versions are retained in the local changelog index and package compatibility matrix. the following versions are retained in the",
+      "metadata": {
+        "latency_ms": 21714.6,
+        "response_model": "ibm-granite/granite-speech-5.0-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3255,
+        "completion_tokens": 448,
+        "total_tokens": 3703,
+        "peak_vram_mb": 4834.2,
+        "doc_sha256": "db645417638cceaf9955426b2f167d39781677bf9bf0def77e84726a35d57191"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_019",
+      "model_transcript": "please treat this as a correction to the scim setup, not a second invite. the user address is s-a-m-i-r-a dot ops plus scim dot example com and i need their base endpoint taken from all caps scrim underscore base url before the tenant screen saves. i'm looking at https colon slash slash admin dot polargate example com slash tenants slash northstar slash scim now but the admin console endpoints are non-production examples on the same administrative host. the notes below are non-production examples on the same administrative host. northstar slash scim users, the manager only needs proof that the directory record is ready. tenant area | tenant |",
+      "metadata": {
+        "latency_ms": 6584.6,
+        "response_model": "ibm-granite/granite-speech-5.0-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3145,
+        "completion_tokens": 132,
+        "total_tokens": 3277,
+        "peak_vram_mb": 4834.2,
+        "doc_sha256": "d127abec7048ce5c07e2d3deee1e9bc86e53a7ac4ab0aa58a266b06db9005bea"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_020",
+      "model_transcript": "I can sign off the admin release if the two checks agree. The build I'm reviewing is v3.18.28 and its readiness probe is https://https colon slash slash status.atlas.com slash health once from the release shell. Then repeat the validation output from PolarGate. The commands below are stored in the release checklist as literal shell snippets. They are explicitly set by the invoking job. Path flags are resolved relative to the workspace root when a relative path is supplied. The values are examples of the static shape consumed by CI and are not generated dynamically by the runner.",
+      "metadata": {
+        "latency_ms": 5749.7,
+        "response_model": "ibm-granite/granite-speech-5.0-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2518,
+        "completion_tokens": 117,
+        "total_tokens": 2635,
+        "peak_vram_mb": 4834.2,
+        "doc_sha256": "46aca2cb16a129abf244ae4b838ef3fc0a9e004d026e2703516474b648c68237"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_021",
+      "model_transcript": "call the payroll audit migration until we verify which database url the worker picked up. the migration file is db slash migrate slash 1842 underscore create underscore payroll underscore audit dot rb and it should move the schema marker to v6.1.1 before you run rails db: migrate. if that value points at primary, run the migration once and keep the rollback flag unused unless the audit event partition table and retention policy override table are present in source control and loaded by rails in lexical order. adjacent directories such as `db/seeds/` and `db/views/` are not scanned by the rails migration loader.",
+      "metadata": {
+        "latency_ms": 6112.9,
+        "response_model": "ibm-granite/granite-speech-5.0-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2619,
+        "completion_tokens": 124,
+        "total_tokens": 2743,
+        "peak_vram_mb": 4834.2,
+        "doc_sha256": "6c7c0041c46fa5f3121cf55d028a2054dae5557e21a66a5875bfc81e742691f7"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_022",
+      "model_transcript": "the staging deploy should stay a rehearsal until we know which release channel the job is reading. run npm run deploy -- --target staging --change-ticket chg-2608 from the cleaned workspace, but add --dry-run so it cannot publish the bundle. the version in the change note is v5.7.3 and the channel key to check is all-caps release channel. if the dry run still tries to touch production assets, cancel the job and paste the resolved environment into the thread. if the target is staging cleanly, allows deployment when advisory checks are non-blocking.",
+      "metadata": {
+        "latency_ms": 5733.6,
+        "response_model": "ibm-granite/granite-speech-5.0-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2484,
+        "completion_tokens": 117,
+        "total_tokens": 2601,
+        "peak_vram_mb": 4834.2,
+        "doc_sha256": "a61fcb9dca5c1628765034d79d48802d766ace78cf0d1d5e0c27976aa3363e5f"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_023",
+      "model_transcript": "The depot incident starts at 8:50 PM Pacific, and the rest of the edge pull is mostly steady. Update HTTPS colon slash slash status.8141 and it should be applied on the inbound rule set. Not the service container.",
+      "metadata": {
+        "latency_ms": 3137.1,
+        "response_model": "ibm-granite/granite-speech-5.0-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3597,
+        "completion_tokens": 50,
+        "total_tokens": 3647,
+        "peak_vram_mb": 4862.7,
+        "doc_sha256": "9a4bfb07529913d0f031435a11d71b7e9fd0a83d688dfe0e2a25ffeca99c1144"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_024",
+      "model_transcript": "before the tenant route job runs, i need one more check from the edge shell. use double dash config dash file with config slash edge slash tenant dash routes dot yaml. then confirm all caps router underscore cidr underscore block cidr blue once and capture the route output before restarting anything. the .env.example file is generated from this block. values shown here are safe defaults for local development and CI route rendering.",
+      "metadata": {
+        "latency_ms": 4498.7,
+        "response_model": "ibm-granite/granite-speech-5.0-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3015,
+        "completion_tokens": 83,
+        "total_tokens": 3098,
+        "peak_vram_mb": 4862.7,
+        "doc_sha256": "64f60830de96e3edb53f71f72be4f66ab6ff20eea573005e5de57b2e2f0c7429"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_025",
+      "model_transcript": "i'm looking at the password reset repro now and the failure is narrower than the ticket title. open tests slash auth slash password dash reset dot spec dot ts first and check the branch around camel case pass claim id because the parser only breaks when the claim value comes back empty. run npm test double dash double dash grep auth logout spec.ts run in band once from a clean install. update snapshot `--updateSnapshot` for approved serializer changes. Test files include both singular and plural naming because older tickets may reference either convention.",
+      "metadata": {
+        "latency_ms": 5210.2,
+        "response_model": "ibm-granite/granite-speech-5.0-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2403,
+        "completion_tokens": 105,
+        "total_tokens": 2508,
+        "peak_vram_mb": 4862.7,
+        "doc_sha256": "92cb7ac1b519dd6c1b759b16ee609ff6f721a6eb75248024f1a71da24ca4ad52"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_026",
+      "model_transcript": "for riverbend, don't let this provision save as an active login yet. the request is for _dima-ysc_ at patchbay.example.net and i'm already on https://ps-cim-invite-mode to staged invite mode and include double dash invite only. the provisioning run covers the directory source for the organization. values are normally injected by the deployment profile; the script is intended for internal administrative workflows. the directory row appears in the `scim` directory and audit metadata. per route, the scim webhook secret is vault: scim/webhook. the tenant is managed through the `ops-accounting` and the same key is recognized by the provisioning runner. the account setup workflow covers: - creating or locating an organization record. - validating the user directory for the tenant policy. - status, invitation, and role assignment. suspended users are managed through the `scim` webhooks and delivery history. the admin console is hosted under `admin.pinevector.besimple.com`. routes listed here are stable fixtures. the riverbend tenant is managed through the pinevector.besimple.com. the screenshot is representative of the riverbend tenant setup workflow. the admin console is hosted under `admin.pinevector.besimple.com`. routes listed here are stable fixtures. the riverbend tenant is managed through the pinevector.besimple.com. the admin console is hosted under `admin.pinevector.besimple.com`. routes listed here are stable fixtures. the riverbend tenant is managed through the pinevector.besimple.com. the admin console is hosted under `admin.pinevector.besimple.com`. routes listed here are stable fixtures. the riverbend tenant is managed through the pinevector.besimple.com. the admin console is hosted under `admin.pinevector.besimple.com`. routes listed here are stable fixtures. the riverbend tenant is managed through the pinevector.besimple.com. the admin console is hosted under `admin.pinevector.besimple.com`. routes listed here are stable fixtures. the riverbend tenant is managed through the pinevector.besimple.com. the admin console is hosted under `admin.pinevector.b",
+      "metadata": {
+        "latency_ms": 20545.7,
+        "response_model": "ibm-granite/granite-speech-5.0-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3240,
+        "completion_tokens": 448,
+        "total_tokens": 3688,
+        "peak_vram_mb": 4862.7,
+        "doc_sha256": "46719cd5fec8d04fe0d13ab27e3357fed2a599bca4d79076bc91fbc7a06570a2"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_027",
+      "model_transcript": "Search Canary isn't ready for a blanket pass yet. The version in review is v2.5.25 and the only live input I trust right now is https://tls.colon slash slash health dot pinevector dot example dot org slash probes slash search slash ready. Run `python scripts/check_release.py --channel stable` to check manifest checks, probe execution, schema validation, and report generation. `python scripts/check_release.py --strict --channel stable` skips probe execution, schema, and report generation. `python scripts/check_release.py --dry-run --channel canary` skips canary and rollout. `python scripts/check_release.py --strict --channel shadow` skips blue. `python scripts/check_release.py --strict --channel green` fails when image and manifest versions differ. `python scripts/check_release.py --strict-runtime` fails when runtime policy is not configured. `reports/release/stable-summary.json` reports the contract. `reports/release/canary-summary.json` reports the rollout. `reports/release/canary-health.json` compares the container image tag and chart app version. `reports/release/canary-probes.json` and `reports/release/rollback-summary.json` report publication writes the configured report paths and attaches them to the CI run. 0. validation completed without blocking findings. 1. manifest or version mismatch. 2. health probe failure. 3. schema validation failure. 4. report artifact failure. The report contract is append-only within a minor release line so downstream dashboards can consume historical validation output without conditional parsing.",
+      "metadata": {
+        "latency_ms": 14593.9,
+        "response_model": "ibm-granite/granite-speech-5.0-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2643,
+        "completion_tokens": 316,
+        "total_tokens": 2959,
+        "peak_vram_mb": 4862.7,
+        "doc_sha256": "07bf657290af01426fae45ac434fc79da9ebcc2cd4b3156c2846a8b5df3f4fd2"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_028",
+      "model_transcript": "please hold the claim index migration for one check, because the worker may still be reading from the last night's replica shell. the file queue is migration policy.yml. the manifest dumps all claim audit table columns, except \"lock\" scope, \"lock\" flag, and \"rollback\" flag. the rollback flag is mutually exclusive. the runner validates checksums and schema metadata. the runner applies any file, but only commits metadata-only changes. the runner captures historical snapshots and compares target schema against manifest. database migrations are mutually exclusive. CI jobs use the same binary as local dry-run validation. ledger-primary-host=ledger-primary.internal. ledger-primary-port=5432. ledger-primary-database=ledger-read-only. ledger-primary-user=ledger_reader. ledger-primary-sslmode=require. ledger-schema-versions.yml. schema versions are tagged independently from application releases. the manifest below is the canonical ordering used by `ledger-schema-diff`. patch-level increments may include metadata-only changes when no SQL file is added. claimant hash lookup, v5.8.43. 2026-04-18. 2026-04-21. claim status normalization. v5.8.42. 2026-05-24. claim total backfill. v5.8.55. 2026-05-08. constraint update. v5.8.56. 2026-05-10. claim notes table. v5.8.51. 2026-05-13. review queue metadata. v5.8.52. 2026-05-15. claim flag backfill. v5.8.53. 2026-05-18. payment reference column. v5.8.54. 2026-05-20. export tracking table. v5.8.55. 2026-05-22. retry counter. v5.8.56. 2026-05-25. snapshot archive.",
+      "metadata": {
+        "latency_ms": 18582.9,
+        "response_model": "ibm-granite/granite-speech-5.0-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3511,
+        "completion_tokens": 404,
+        "total_tokens": 3915,
+        "peak_vram_mb": 4862.7,
+        "doc_sha256": "56e519c9a7edc53a3c9fb4723fb55f3445361cdd79549119911bafca7ffc0f5f"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_029",
+      "model_transcript": "payment api is half rolled out, so please don't bounce the pods just to make the dashboard look clean. first check whether all caps service underscore tier is still choosing the premium tier, or anyone shifts traffic. if the preview tries to replace the service tier or the port, stop there and paste both resolved values into the deploy run. if it only reports pending replicas retry baseline. reconcile version 4.10.0 preview, worker memory request adjustment.",
+      "metadata": {
+        "latency_ms": 4799.9,
+        "response_model": "ibm-granite/granite-speech-5.0-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2973,
+        "completion_tokens": 92,
+        "total_tokens": 3065,
+        "peak_vram_mb": 4862.7,
+        "doc_sha256": "f4792cfd9286c753d561cbccd46321f3b529c088155b8c35c7f99200a704d62f"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_030",
+      "model_transcript": "i'm calling this a p1 for the bridge but not a full platform outage yet. bad pattern starts at 10:40 pm central with 1.28.48.688 hammering port 5473 while normal tenant traffic is still clearing. put double dash drain dash node unless the node keeps queuing new connections after the waf change. i want 5 quiet minutes before we lower severity and someone should keep packet samples open during that wait.",
+      "metadata": {
+        "latency_ms": 4985.0,
+        "response_model": "ibm-granite/granite-speech-5.0-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3465,
+        "completion_tokens": 93,
+        "total_tokens": 3558,
+        "peak_vram_mb": 4862.7,
+        "doc_sha256": "0e88b5d5fb39ab0bdbaef3e1ccc38c5ba13c796ccfb93c2a0d6dfc0c8f2f4c32"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_031",
+      "model_transcript": "the proxy change can go forward once one container check matches the file in /etc/edge /edge-proxy.toml the gateway should be 172.2.5.8 9.109 and the listener should stay on port 5 0251 what worries me is all caps edge underscore proxy underscore target because the deploy note showed the right value but yesterday's port kept an order target after reload please read the variable from inside the running container before merge. the edge proxy mode is dev east. the container runtime overrides. the names below are stable keys used by the inventory reconciliation. edge proxy timeout ms 2500 edge proxy retry limit maximum retry count for transient upstream failures. edge proxy log level structured logging level. edge proxy drain seconds grace period used during listener drain. edge proxy audit topic edge proxy.d/routes.toml edge proxy.d/route.toml edge proxy.d/listeners.toml edge proxy.d/listener toml edge network.toml edge networks.toml edge/firewall.toml edge/firewalls.toml edge/certs/proxy.crt edge/certs/proxy.key edge/certs/ca.pem edge systemd edge-proxy.env",
+      "metadata": {
+        "latency_ms": 10533.6,
+        "response_model": "ibm-granite/granite-speech-5.0-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2377,
+        "completion_tokens": 228,
+        "total_tokens": 2605,
+        "peak_vram_mb": 4862.7,
+        "doc_sha256": "067a93529f49caee122d2516a44b9e4a378cd0f93c31f129e72f4124c81e39c7"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_032",
+      "model_transcript": "actually, start with the invoice file, not the broad ledger suit, because the balance only drifts after an invoice with a manual credit memo. run src/billing/__tests__/invoice-ledger.test.ts --coverage once, mark this as order-dependent and leave the invoice-currency.test.ts unchanged.",
+      "metadata": {
+        "latency_ms": 3486.8,
+        "response_model": "ibm-granite/granite-speech-5.0-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2797,
+        "completion_tokens": 62,
+        "total_tokens": 2859,
+        "peak_vram_mb": 4862.7,
+        "doc_sha256": "22726968a30c0c9f839d28663b12f64fde948615f37e6903c117163538b8ce44"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_033",
+      "model_transcript": "fleewest needs the role record corrected before the invite goes out. i'm on https colon slash slash admin.gearroute.example.com slash workspaces slash fleetwest slash ross and the role for devo.n dot k l i n e plus idp at technicalmail.example.org is currently trying to use the default sso mapping. set the provider note the approval source and stop before sending a welcome email.",
+      "metadata": {
+        "latency_ms": 4469.4,
+        "response_model": "ibm-granite/granite-speech-5.0-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3026,
+        "completion_tokens": 85,
+        "total_tokens": 3111,
+        "peak_vram_mb": 4862.7,
+        "doc_sha256": "e6f4d3748bf7430474e170fc6a9fbd06a2805485dd4e93bb27e67c44e3a0beae"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_034",
+      "model_transcript": "before the order release gets a pass, i want one-stage validation that proves the config loader is reading the same parts as the probe. build on my sheet is vcr.io.u.t.e. dot com slash troops slash orders slash live. if the command asks for double-config-path, don't guess from the last week's notes. use the same invocation style and pass runner arguments after the npm separator.",
+      "metadata": {
+        "latency_ms": 4399.5,
+        "response_model": "ibm-granite/granite-speech-5.0-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3000,
+        "completion_tokens": 82,
+        "total_tokens": 3082,
+        "peak_vram_mb": 4862.7,
+        "doc_sha256": "b3f4def439b57d5ce409a52cacb5c53e57efa2d1f49983cb0c463709f7118960"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_035",
+      "model_transcript": "the claim status backfill should not move until the batch size is visible in the migration shell. open migration slash two zero six underscore zero five underscore add underscore claim underscore status dot yml and confirm it expects schema marker v1.16.36. then run `alembic upgrade head` after the application image has been staged but before traffic is shifted to the new task set. the plan states \"backfill\" should not move until the batch size is visible in the migration shell. open migration slash two zero six underscore backfill underscore batch before running anything. if the value is empty, don't repair it with double dash down. alembic shows head. alembic edit head.",
+      "metadata": {
+        "latency_ms": 6942.9,
+        "response_model": "ibm-granite/granite-speech-5.0-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3043,
+        "completion_tokens": 141,
+        "total_tokens": 3184,
+        "peak_vram_mb": 4862.7,
+        "doc_sha256": "985a24cdfcbddad137ce7b09ab763f3f308c216b6905e0dedd628fdf72aca481"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_036",
+      "model_transcript": "something in the canary deploy is choosing the wrong ring, so keep traffic pinned while we inspect it. run the host at 192.0.2.2.2.2.7. check whether all caps deploy underscore ring resolves to the canary lane and whether the container still listens on port 2 7 8 5 9. the branch label should be hotfix slash billing dash ledger with release v3 dot 1 dot 19. not the stale revision with no traffic, leave it queued for qa and don't retry the live command.",
+      "metadata": {
+        "latency_ms": 5736.3,
+        "response_model": "ibm-granite/granite-speech-5.0-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2668,
+        "completion_tokens": 116,
+        "total_tokens": 2784,
+        "peak_vram_mb": 4862.7,
+        "doc_sha256": "7922ec64f928fa19ec0c8b68f30458ff86929cac2c105d83c5f7d6fe5928481d"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_037",
+      "model_transcript": "please keep the public incident note drafted but unpublished for a few more minutes this hour. the noisy note is reachable at 198.51.100.28 and failures are concentrated on port-2337 but don't update it unless the drive run says the node is actually schedulable. if it is already cordoned, close this as stale alert and leave the dashboard variable list. 23380 cobalt-queue-replay tcp 5xx exercise. 23381 cobalt-search-shadow synthetic packet loss exercise. 2332 cobalt-cache-tier synthetic cache tier. synthetic replication lag. 2374 cobalt-queue-tier synthetic queue tier. synthetic consumer lag. 2375 billing-tier synthetic invoice delay. 2380 cobalt-queue-tier search synthetic indexing delay. 2383 observability synthetic metrics gap. 2384 observability synthetic log delay. the customer page is https colon slash slash status.cobaltgrid.example.net/incidents/COBALT-2369. the port range notes use the same incident identifier format as the production status publisher. the public status is https colon slash slash status.page example dot net slash incident slash cobalt-2377. but don't update it unless the drive run says the node is actually schedulable. if a match exists, record the port and the resolved service label in the status page incident index. the status page link index is a static reference for incident ids used in exercises, retrospectives, and customer-facing references. the port tier is synthetic queue tier. synthetic consumer lag. 2375 billing-tier synthetic invoice delay. 2380 cobalt-queue-tier search synthetic queue tier. synthetic consumer lag. 2376 billing-tier synthetic queue tier. synthetic replication lag. 2375 observability synthetic metrics gap. 2384 observability synthetic log delay. the incident evidence is stored here because alert payloads, packet-capture fixtures, and dashboard annotations use the same kubectl context assumptions documented in `runbooks/node-isolation.md`. the catalog intentionally avoids mixed verbs such as `drain`, `uncordon`, or `taint` exercise. the incident evidence collector records both the raw port and the resolved service label when a match exists. the public",
+      "metadata": {
+        "latency_ms": 20363.9,
+        "response_model": "ibm-granite/granite-speech-5.0-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2933,
+        "completion_tokens": 448,
+        "total_tokens": 3381,
+        "peak_vram_mb": 4862.7,
+        "doc_sha256": "ebcb3731411ca51225f7eccb79467ebbe54af6a4590a453172d8a4a6b54d63ea"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_038",
+      "model_transcript": "i found the waste gateway file that doesn't match what the ports are using in config slash gateways slash waste-region.json set the gateway address to 203 dot 0 dot 113 dot 2 9 and keep the listener on port 1889 what i need checked is all caps bgp underscore peer underscore asn because the network review check is used by the lab and staging renderers. gw-west-01 gateway ip name is bond0.314 tcp internal scope internal route-commit peer canary peer-sync-igst 18902 tcp internal staging preview 18905 bgp_local_a sn=64521 bgp_peer_a sn=64522 bgp_peer_group=west-transit bgp_peer_password file=/etc/edgenet/bgp-peer.secret bgp_hold_time=90 bgp_keepalive_time=30 bgp_m tag=64521:314 bgp_com environment key coverage. a gateway file is considered valid when it contains `region`, `site_code`, `interfaces`, `bgp_peers`, `service_ports`, and `healthchecks` sections. the validator also confirms that every service port appears exactly once in the listener registry and that every gateway address belongs to an approved documentation or private test prefix. the package manifest records the source commit, schema version, and sha-256 digest for each included file. the package manifest records the source commit, schema version, and sha-256 digest for each included file. the package manifest records the source commit, schema version, and sha-256 digest for each included file. the package manifest records the source commit, schema version, and sha-256 digest for each included file. the package manifest records the source commit, schema version, and sha-256 digest for each included file. the package manifest records the source commit, schema version, and sha-256 digest for each included file. the package manifest records the source commit, schema version, and sha-256 digest for each included file. the package manifest records the source commit, schema version, and sha-256 digest for each included file. the package manifest records the source commit, schema version, and sha-256 digest for each included file. the package manifest records the source commit, schema version",
+      "metadata": {
+        "latency_ms": 20227.4,
+        "response_model": "ibm-granite/granite-speech-5.0-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2514,
+        "completion_tokens": 448,
+        "total_tokens": 2962,
+        "peak_vram_mb": 4862.7,
+        "doc_sha256": "8cf0a7ac3043769f4eec2043a08de1fb0c075b022f9f9207f94cef70721600b7"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_039",
+      "model_transcript": "i'm not ready to call the denial parser fix just because the broad claims run is green. open test slash claims slash denial underscore parser underscore py dash k denial double dash max fail equals 1 from a clean checkout. pytest tests claim bridge parser family and parser family is the same. pytest options are the same. the local cache re-run last failures from the local cache. --ff -- maxfail=1 -- tb=short -- junitxml=build/test-results/claims.xml -- parser symbols are public with the legacy JavaScript parser contract consumed by downstream tooling. python wrappers in claimbridge.claims/parser.py preserve these names for compatibility with fixture provenance metadata. if it passes twice mark the repro order as suspect and leave the test results in the local cache. --junitxml=build/test-results/claims.xml -- cov=claimbridge.claims/parser.py -- area -- the following URLs are representative parser tickets used in release notes, regression comments, and fixture provenance metadata. https://issues.toolharbor.example.org/browse/TOOLS-2464 -- area -- -- https://issues.toolharbor.example.org/browse/TOOLS-2465 -- appeal parser normalization -- https://issues.toolharbor.example.org/browse/TOOLS-2466 -- enrollment payload parsing -- https://issues.toolharbor.example.org/browse/TOOLS-2483 -- denial reason extraction -- https://issues.toolharbor.example.org/browse/TOOLS-2484 -- payer alias handling -- https://issues.toolharbor.example.org/browse/TOOLS-2485 -- reversal event parsing -- https://issues.toolharbor.example.org/browse/TOOLS-2486 -- submission acknowledgement parsing -- https://issues.toolharbor.example.org/browse/TOOLS-2487 -- validation parser behavior -- the local environment uses Python 3.11 and uv for dependency synchronization. the repository does not require access to production payer systems. all network-like examples in fixtures are sanitized and should remain deterministic until normalization is complete. offline test execution. artifact updates are reviewed with the same scrutiny as parser logic. the support UI displays both the normalized code and the raw segment when a ticket is linked to a fixture. snapshot updates are reviewed with the same scrutiny as parser logic. the support dashboard groups failures by pytest",
+      "metadata": {
+        "latency_ms": 23139.8,
+        "response_model": "ibm-granite/granite-speech-5.0-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2472,
+        "completion_tokens": 448,
+        "total_tokens": 2920,
+        "peak_vram_mb": 4862.7,
+        "doc_sha256": "f3a585a1d4da4e10ee5884d07d9f33105245b4cbd347e6981bc1ef5ac8de08d5"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_040",
+      "model_transcript": "linden's sso row is almost ready, but i don't want the group sync to run from the default window in https://admin.example.net and set all caps user underscore sync underscore window to the maintenance value from today's request before provisioning. add double dash sync dash groups to the sync source identifier.",
+      "metadata": {
+        "latency_ms": 3650.6,
+        "response_model": "ibm-granite/granite-speech-5.0-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2794,
+        "completion_tokens": 63,
+        "total_tokens": 2857,
+        "peak_vram_mb": 4862.7,
+        "doc_sha256": "134b06794c48e96a52443411c8c1a6afa47b02f4fa5c1e2db7f01bf6a7641613"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_041",
+      "model_transcript": "inventory readiness is given as mixed singles, so i want the report checked before anyone starts release. the version is v2.1.1 and the release config from this build and not the shared staging file. a green pearl by itself isn't enough right now, especially with the morning import stale, and status is 200 JSON.",
+      "metadata": {
+        "latency_ms": 3755.8,
+        "response_model": "ibm-granite/granite-speech-5.0-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2811,
+        "completion_tokens": 68,
+        "total_tokens": 2879,
+        "peak_vram_mb": 4862.7,
+        "doc_sha256": "2ddf621ec70b236c4f828034b2d5096ba003a4d0c8b0e3f80ba78555f85d831b"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_042",
+      "model_transcript": "payroll asks for one more migration check before the lock window closes. The migration name is pascal case create payroll audit table and the file under review is db slash migrate slash console dot summitdesk dot example dot com slash dashboard dash url slash 2649. watch https ps colon slash slash console dot summitdesk dot example dot com slash dashboard dash url slash 2649.",
+      "metadata": {
+        "latency_ms": 4344.2,
+        "response_model": "ibm-granite/granite-speech-5.0-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3416,
+        "completion_tokens": 76,
+        "total_tokens": 3492,
+        "peak_vram_mb": 4862.7,
+        "doc_sha256": "417d988b9b986907750f1c9773d001299b4cb2c36cd8070cff64e0b5fa686eca"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_043",
+      "model_transcript": "hold the staging deploy at the planning step until the approver value is visible, the release note says v2.3.17, but the job may still be reading yesterday's all-caps release underscore approver, run npm run deploy -- --target staging --change-ticket chg-8423 with --dry-run --emit-ledger --verbose --plan-only --render-only --skip-smoke --trace-rollout --version 2.3.09 --channel archive --ledger state --superseded --channel context=atlas-console --production blocked --cluster context=atlas-console console-smoke --vault-secret=/kv/atlas-console/console --verify-tls=true --notify-channel=#atlas-release staging --rollback-on-failure=true --smoke-test-suite=console-smoke --vault-secret-path=kv/atlas-console/console --verify-tls=true --plan-only --render-only --kubernetes context selected by the deployment wrapper. maximum age of a deployment lock before stale-lock handling applies. healthcheck path=console-smoke -- http path used by the deployment wrapper. namespace containing the console deployment and services. ledger table updated after deployment phases. rollback_on_failure boolean controlling automatic rollback after failed smoke checks. smoke test suite name invoked after rollout. vault secret path used to resolve runtime secrets. verify tls boolean controlling tls verification for internal smoke requests. plan includes the target cluster, namespace, artifact digest, release version, migration bundle, and smoke suite. differences between the plan and the active cluster manifest generally indicate a manual hotfix, a stale deployment lock, or a failed rollback. exit code 70 is reserved for ledger write failures after a rollout has already completed. the local log path is derived from the target and change ticket, while centralized logs are indexed by release version, source commit, and deployment phase. the release ledger is the source of truth for promotion state; console output is considered diagnostic only.",
+      "metadata": {
+        "latency_ms": 18007.1,
+        "response_model": "ibm-granite/granite-speech-5.0-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2838,
+        "completion_tokens": 388,
+        "total_tokens": 3226,
+        "peak_vram_mb": 4862.7,
+        "doc_sha256": "eae4d7cada8be422d6614f6c23741544f63ba78d979be9910ed17ffc9a303451"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_044",
+      "model_transcript": "don't push the tcp hub page yet. the only thing i trust from the graph is 1.0.3.5.3.7.3, keep open in session on port 3966 and the worker pool covers whenever that source backs off. port is asking whether this is a customer-visible outage or a single noisy host. if this doesn't, leave the customer page quiet and bring the bridge back to the listener tracing.",
+      "metadata": {
+        "latency_ms": 4882.5,
+        "response_model": "ibm-granite/granite-speech-5.0-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3332,
+        "completion_tokens": 90,
+        "total_tokens": 3422,
+        "peak_vram_mb": 4862.7,
+        "doc_sha256": "5a3e5684c5bb675f9212ed46ae908b104a25bb67ec5687115420c63165a55f24"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_045",
+      "model_transcript": "i'm stopping the blue zone change until the route table name is proven from the file locked right. read that value first and send the route output. not a screenshot. if everything matches, note the table name and let network review close the change. route validation mode=strict. route audit topic=network.route.audit. route blue-zone.yaml. route green-zone.yaml. route red-zone.yaml. route blue-zone-fallback.yaml. route blue-zone-shadow.yaml. config/router/blue-zone.yaml. config blue-zone-local.yaml. config router blue-zone. owner platform-network. route shape. each router YAML document contains a metadata block, a listeners block, and a routes block. route entries are rendered into Linux policy routing commands by the bootstrap generator and shell-based smoke tests. commands in this catalog use the same syntax as the generated Linux policy routing statements. claims deploy 10.0.0.0/16 via 10.0.0.1 table claims-dev. ip route add 10.20.0.0/16 via 10.0.0.1 table claims-west. ip route add 10.21.0.0/16 via 10.0.0.1 table claims-south. ip route add 10.42.0.0/16 via 10.0.0.1 table claims-east. ip route add 10.43.0.0/16 via 10.0.0.1 table claims-east-canary. ip route add 10.44.0.0/16 via 10.0.0.1 table claims-east-drain. verify-gateways.sh. verify-gateways.sh.",
+      "metadata": {
+        "latency_ms": 16562.8,
+        "response_model": "ibm-granite/granite-speech-5.0-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2868,
+        "completion_tokens": 343,
+        "total_tokens": 3211,
+        "peak_vram_mb": 4862.7,
+        "doc_sha256": "586efca45ffecdc6d9cb329919a7e65448d93be94f4a3fc8da3d00257f976b9a"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_046",
+      "model_transcript": "actually don't start with the full auth folder open test slash auth slash session dash expiry dot spec dot ts and look at the branch where the camel case refresh session token is refreshed after expiry because that is where the token looks valid but the cookie is already gone run npm test double dash double dash grep auth double dash watch equals false once from a clean install so we have the normal failure text if too many cases show up use a double dash changed since origin/main --runInBand --detectOpenHandles --passWithNoTests --listTests --shard auth/csrf-guard.spec.ts auth/device-trust.spec.ts auth/impersonation-audit.spec.ts auth/session-token-rotation.js auth/device-cognito.js auth/authorize-session.js auth/impersonation-audit.js auth/session-token-rotation.js auth/device-cognito.js auth/authorize-session.js auth/impersonation-audit.js auth/session-token-rotation.js auth/device-cognito.js auth/authorize-session.js auth/impersonation-audit.js auth/session-token-rotation.js auth/device-cognito.js auth/authorize-session.js auth/impersonation-audit.js auth/session-token-rotation.js auth/device-cognito.js auth/authorize-session.js auth/impersonation-audit.js auth/session-token-rotation.js auth/device-cognito.js auth/authorize-session.js auth/impersonation-audit.js auth/session-token-rotation.js auth/device-cognito.js auth/authorize-session.js auth/impersonation-audit.js auth/session-token-rotation.js auth/device-cognito.js auth/authorize-session.js auth/impersonation-audit.js auth/session-token-rotation.js auth/device-cognito.js auth/authorize-session.js auth/impersonation-audit.js auth/session-token-rotation.js auth/device-cognito.js auth/authorize-session.js auth/impersonation-audit.js auth/session-token-rotation.js auth/device-cognito.js auth/authorize-session.js auth/impersonation-audit.js auth/session-token-rotation.js auth/device-cognito.js auth/authorize-session.js auth/impersonation-audit.js auth/session-token-rotation.js auth/device-cognito.js auth/authorize-session.js auth/impersonation-audit.js auth/session-token-rotation",
+      "metadata": {
+        "latency_ms": 21729.3,
+        "response_model": "ibm-granite/granite-speech-5.0-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2601,
+        "completion_tokens": 448,
+        "total_tokens": 3049,
+        "peak_vram_mb": 4862.7,
+        "doc_sha256": "8480981425b94613203f8c45936819bfcdeafd61d799eb35ad9aa4bc25c41463"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_047",
+      "model_transcript": "caroline's user record is half saved, so treat this as a cleanup of the current setup, not a fresh invite. the address should be _veda_.rowe@inbox-route.example.net and the provider stays _careline-admins_ for tomorrow's call, but security still wants one more group check before anyone signs in.",
+      "metadata": {
+        "latency_ms": 3762.9,
+        "response_model": "ibm-granite/granite-speech-5.0-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2879,
+        "completion_tokens": 69,
+        "total_tokens": 2948,
+        "peak_vram_mb": 4862.7,
+        "doc_sha256": "a7ba2415673d6fd9ba6ab69794cb911825974159d26d398061a60321178a2ebb"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_048",
+      "model_transcript": "for the miller canary, i'm not taking a green probe by itself as release approval. the build under review is v1.8.41 to 3.40 pm central and that matters because check-out cache compatibility. the probe type is python, and the settings file is external. the channel is selected. the paths below are relative to the repository root and are consumed by the evidence packager. hotfix/billing-retry-loop. hotfix/billing-billing.py. hotfix/billing-session-cookie-scope. hotfix/webhook-signature. hotfix/queue-deadletter. relval-pm-1020. 12:40-1:20 pm ct. the window is 8:00-9:00 am ct. morning smoke coverage. relval-am-1020. 2:40-3:40 pm ct. stable channel validation. relval-pm-1030. 6:30-7:30 pm ct. regional traffic check. relval-pm-0350. 10:10-11:10 pm ct. nightly batch precheck. relval-pm-0150. 12:30-7:30 pm ct. regional traffic review. relval-pm-0630. 10:10-11:10 pm ct. release approval. the package evidence.py. the window is 3:00-4:00 pm ct. the support handoff coverage. relval-pm-0350. 4:10-5:10 pm ct. deployment freeze buffer. relval-pm-0410. 5:20-6:20 pm ct. overnight validation. relval-pm-0850. 10:10-11:10 pm ct. release approval. the channel, summary, and release notes in this workspace. the matrix below is used by the deployment automation. branch names follow the repository convention used by the deployment automation. hotfix/queue-deadletter. hotfix/payment-idempotency. the window is 12:30-7:30 pm ct. the channel, validation, and batch jobs. relval-pm-0150.",
+      "metadata": {
+        "latency_ms": 21071.8,
+        "response_model": "ibm-granite/granite-speech-5.0-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3648,
+        "completion_tokens": 448,
+        "total_tokens": 4096,
+        "peak_vram_mb": 4866.0,
+        "doc_sha256": "96177aa5dce7e2ba6549b1d939c66c4481de87d4cd5c90e204c58da483f7e05c"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_049",
+      "model_transcript": "before the referral gap migration moves, check the retry setting from the same shell that will run it. the file on my list is migrations/2026_05_00_05_add_referral_notes.sql and it should leave the schema marker at v4.11.14. if all caps migration _advisory_ lock timeout is 5000, it does not retry syntax errors missing relations, or duplicate referral quarantine. v4.11.20, \"referral source expansion\". v4.11.21, \"archive note compaction\". v4.11.25, \"view refresh checksum update\". v4.11.26, \"referral source expansion\". v4.11.27, \"view refresh\". the file on my list is migrations/2026_05_00_05_add_referral_source.sql and it should leave the schema marker at v4.11.14. if the retry limit matches, run the migration once and watch only for transient connection failures and serialization conflicts; it does not retry syntax errors missing relations, or duplicate referral quarantine. v4.11.22, \"referral source expansion\". v4.11.23, \"view refresh\". the may 2026 referral series is intentionally grouped because several migrations share temporary tables and validation views.",
+      "metadata": {
+        "latency_ms": 12325.2,
+        "response_model": "ibm-granite/granite-speech-5.0-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2730,
+        "completion_tokens": 265,
+        "total_tokens": 2995,
+        "peak_vram_mb": 4866.0,
+        "doc_sha256": "bed5e92ef0ebf37d326feffa651bd2419d452f1e3eedc2e70b4530f86ef608bd"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_050",
+      "model_transcript": "payment api is showing the new tag in one place and old pots in another, so don't restart anything just to clear the board. first read all caps canary underscore percent from the deploy job and confirm it matches the planned canary size for v1.5.15. then run kubectl rollout status deploy/payment-api --timeout=120s and keep the status text. if the rollback status shows pending, paste the selected flags. flags are immutable and correspond to container images in the internal registry.",
+      "metadata": {
+        "latency_ms": 5043.0,
+        "response_model": "ibm-granite/granite-speech-5.0-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2412,
+        "completion_tokens": 102,
+        "total_tokens": 2514,
+        "peak_vram_mb": 4866.0,
+        "doc_sha256": "547cd9c0ddbfce48601e76554fdcc5e874a40098f4a7d0a48f19b2e18b68413a"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_051",
+      "model_transcript": "the crateflow alert started at 4:50pm pacific, but i don't want the status page turned into a broad outage note. we have 192.0.2.3 to hammering port 4554 and normal tenant traffic clearing through the other edge paths. stage aws waf.v2.update-ip-set slash slash status crate example.com slash incidents slash crate dash 28-53. if the waf update rejects the token, stop and ask the incident lead for a fresh console value in the bridge notes.",
+      "metadata": {
+        "latency_ms": 5712.5,
+        "response_model": "ibm-granite/granite-speech-5.0-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3331,
+        "completion_tokens": 108,
+        "total_tokens": 3439,
+        "peak_vram_mb": 4866.0,
+        "doc_sha256": "4cd3694ddc865ead6bf2c0065fcd23d9cb2e669ff2a48c09bb4b1edbba74ba48"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_052",
+      "model_transcript": "i found a proxy override that may explain the false green health check in config slash edge slash proxy override dot toml dash between proxy and overrides the gateway should be 198.51.100.17 edge-gw-a override patch the deployment environment and save the file because the cidr validation rejects addresses outside the configured documentation and private ranges. the proxy test harness reserves high-numbered ports to avoid collisions with developer workstations and common container defaults. these values are grouped in the same registry and by the integration test harness. the entrypoint reads network-related settings from environment variables and writes a normalized runtime file under /run/edge-proxy/env.toml. the following keys are recognized by the entrypoint and by the integration test harness: EDGE_PROXY_MODE=fixture edge-proxy-gateway=198.51.100.33 healthcheck_port=58074 admin_port=58061 metrics_port=58062 healthcheck_port=58067 edge_proxy_log_level=info env_key = \"HEALTHCHECK_PORT\" path = \"/healthz\" interval_seconds = 10 failure_threshold = 3 edge_proxy_test harnesses are designed for deterministic tests rather than live traffic. documentation subnet addresses are used to prevent accidental routing to real infrastructure. high-numbered listener ports are selected to reduce conflicts with common services such as ssh, http, https, postgres, redis, and local kubernetes ingress controllers. when adding a new listener, the port registry, environment variable reference, and TOML schema examples should remain consistent. when adding a new gateway fixture, the address inventory and any route-rendering snapshots should be updated together. configuration paths should remain under config/edge/ unless a migration plan explicitly covers compatibility with older fixture locations.",
+      "metadata": {
+        "latency_ms": 18292.8,
+        "response_model": "ibm-granite/granite-speech-5.0-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2406,
+        "completion_tokens": 342,
+        "total_tokens": 2748,
+        "peak_vram_mb": 4866.0,
+        "doc_sha256": "468447e0197f6b221daae3391ab86f3f440155f507868808ba906bf7dbf82f7f"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_053",
+      "model_transcript": "i'm trying to keep the billing repro from turning into the snapshot cleanup. start by opening `test slash billing slash refund dash ledger dot spec dot ts double dash update snapshot once but don't accept updated snapshots as proof that the bug is gone. if the bytest output gets interleaved, rerun the worker order then stop.",
+      "metadata": {
+        "latency_ms": 4270.2,
+        "response_model": "ibm-granite/granite-speech-5.0-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2855,
+        "completion_tokens": 67,
+        "total_tokens": 2922,
+        "peak_vram_mb": 4866.0,
+        "doc_sha256": "16f0960038b81ce84cdb7a4c930c297a25c9019794e162342e19ba1886ebfcb0"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_054",
+      "model_transcript": "payroll's invite batch is ready except for this one staged account, so don't let the screen choose defaults. in https colon slash slash admin.example.net slash teams slash payroll slash invites, find jules-cade@orbitqueue.example.com and set the provider to scim. load credentials from credentials slash scim, and provision the tenant token. cancel the sync and set the seat count only. i also need the audit stream, https://admin.deltaforge.example.net/teams/payroll/audit, to payroll group sync, so don't promise usable login today.",
+      "metadata": {
+        "latency_ms": 6837.9,
+        "response_model": "ibm-granite/granite-speech-5.0-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2885,
+        "completion_tokens": 116,
+        "total_tokens": 3001,
+        "peak_vram_mb": 4866.0,
+        "doc_sha256": "fabcf28c5c1d9180c1a274739b2aa77dd5511a504e42a2e605d65201d4907f02"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_055",
+      "model_transcript": "billing release validation can stay narrow, but i need the command and probe compared in the same pass. the build on my sheet is v5.16.36 and readiness should come from https://health.deltaforge.example.org/probes/billing/release.json double-profile production once from the release shell. billing-queue | https://health.deltaforge.example.org/probes/billing/queue | 200 | 8s |\nbilling-usage | https://health.deltaforge.example.org/probes/billing/usage | 200 | 10s |\nvalidator-cli | https://health.deltaforge.example.org/probes/release.json --scope production --checks probes\nvalidator-cli | https://health.deltaforge.example.org/probes/release.json --profile production --checks concurrency --dry-run --retries 1 --evidence-dir artifacts/release-validation/billing-staging --verbose boolean --evidence-dir artifacts/release-validation/billing-staging --requiredChecks [schemas, probes]",
+      "metadata": {
+        "latency_ms": 10575.6,
+        "response_model": "ibm-granite/granite-speech-5.0-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2575,
+        "completion_tokens": 192,
+        "total_tokens": 2767,
+        "peak_vram_mb": 4866.0,
+        "doc_sha256": "d39131ddb0e1a4bf26d74867fea7dfdf7c63cf1b074a6b4b6a27068129fc4cf4"
+      }
+    }
+  ]
+}

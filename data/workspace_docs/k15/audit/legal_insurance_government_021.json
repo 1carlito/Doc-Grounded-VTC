@@ -1,0 +1,171 @@
+{
+  "audio_id": "legal_insurance_government_021",
+  "domain": "legal_insurance_government",
+  "scenario": "policy_change",
+  "workspace_title": "CivicRisk Policy Change Register",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 5,
+  "total_distractors": 75,
+  "word_count": 1473,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 984,
+    "completion_tokens": 2846,
+    "total_tokens": 3830,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "legal_insurance_government_021",
+    "domain": "legal_insurance_government",
+    "scenario": "policy_change",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "account_or_record_number",
+        "role": "policy_number",
+        "canonical": "LIAB-CA-5510"
+      },
+      {
+        "target_index": 1,
+        "type": "reference_id",
+        "role": "endorsement_request",
+        "canonical": "END-UM-5508"
+      },
+      {
+        "target_index": 2,
+        "type": "date",
+        "role": "effective_date",
+        "canonical": "March 23, 2027"
+      },
+      {
+        "target_index": 3,
+        "type": "currency_amount",
+        "role": "premium_change",
+        "canonical": "$392.43"
+      },
+      {
+        "target_index": 4,
+        "type": "percentage",
+        "role": "rate_change",
+        "canonical": "3.4%"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "LIAB-CA-5510",
+      "distractors": [
+        "LIAB-CA-5488",
+        "LIAB-CA-5492",
+        "LIAB-CA-5497",
+        "LIAB-CA-5501",
+        "LIAB-CA-5504",
+        "LIAB-CA-5506",
+        "LIAB-CA-5509",
+        "LIAB-CA-5512",
+        "LIAB-CA-5515",
+        "LIAB-CA-5518",
+        "LIAB-CA-5520",
+        "LIAB-CA-5523",
+        "LIAB-CA-5527",
+        "LIAB-CA-5531",
+        "LIAB-CA-5534"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "END-UM-5508",
+      "distractors": [
+        "END-UM-5489",
+        "END-UM-5491",
+        "END-UM-5496",
+        "END-UM-5499",
+        "END-UM-5502",
+        "END-UM-5505",
+        "END-UM-5507",
+        "END-UM-5511",
+        "END-UM-5514",
+        "END-UM-5516",
+        "END-UM-5519",
+        "END-UM-5522",
+        "END-UM-5526",
+        "END-UM-5529",
+        "END-UM-5533"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "March 23, 2027",
+      "distractors": [
+        "March 3, 2027",
+        "March 5, 2027",
+        "March 8, 2027",
+        "March 10, 2027",
+        "March 12, 2027",
+        "March 15, 2027",
+        "March 17, 2027",
+        "March 19, 2027",
+        "March 22, 2027",
+        "March 24, 2027",
+        "March 26, 2027",
+        "March 29, 2027",
+        "March 31, 2027",
+        "April 2, 2027",
+        "April 5, 2027"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "$392.43",
+      "distractors": [
+        "$318.06",
+        "$327.18",
+        "$341.72",
+        "$356.09",
+        "$364.55",
+        "$371.80",
+        "$384.27",
+        "$405.16",
+        "$417.92",
+        "$426.38",
+        "$439.04",
+        "$451.67",
+        "$468.25",
+        "$482.90",
+        "$497.31"
+      ]
+    },
+    {
+      "target_index": 4,
+      "canonical": "3.4%",
+      "distractors": [
+        "2.1%",
+        "2.3%",
+        "2.5%",
+        "2.7%",
+        "2.9%",
+        "3.0%",
+        "3.1%",
+        "3.2%",
+        "3.3%",
+        "3.5%",
+        "3.6%",
+        "3.8%",
+        "4.0%",
+        "4.2%",
+        "4.5%"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "audio_id": "technical_it_dev_033",
+  "domain": "technical_it_dev",
+  "scenario": "account_setup",
+  "workspace_title": "GearRoute Account Setup Reference",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 5,
+  "total_distractors": 75,
+  "word_count": 1120,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 991,
+    "completion_tokens": 3186,
+    "total_tokens": 4177,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "technical_it_dev_033",
+    "domain": "technical_it_dev",
+    "scenario": "account_setup",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "email_address",
+        "role": "user_email",
+        "canonical": "devon.kline+idp@technicalmail.example.org"
+      },
+      {
+        "target_index": 1,
+        "type": "environment_variable",
+        "role": "account_env_var",
+        "canonical": "SAML_CALLBACK_URL"
+      },
+      {
+        "target_index": 2,
+        "type": "url",
+        "role": "admin_url",
+        "canonical": "https://admin.gearroute.example.com/workspaces/fleetwest/roles"
+      },
+      {
+        "target_index": 3,
+        "type": "cli_flag",
+        "role": "provision_flag",
+        "canonical": "--role"
+      },
+      {
+        "target_index": 4,
+        "type": "acronym_or_initialism",
+        "role": "identity_provider",
+        "canonical": "LDAP"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "devon.kline+idp@technicalmail.example.org",
+      "distractors": [
+        "maya.ortiz+idp@technicalmail.example.org",
+        "noah.patel+idp@technicalmail.example.org",
+        "iris.chen+idp@technicalmail.example.org",
+        "lena.morris+idp@technicalmail.example.org",
+        "theo.banks+idp@technicalmail.example.org",
+        "priya.singh+idp@technicalmail.example.org",
+        "omar.reed+idp@technicalmail.example.org",
+        "elise.nguyen+idp@technicalmail.example.org",
+        "marco.silva+idp@technicalmail.example.org",
+        "hannah.lee+idp@technicalmail.example.org",
+        "victor.hale+idp@technicalmail.example.org",
+        "sara.owens+idp@technicalmail.example.org",
+        "julian.price+idp@technicalmail.example.org",
+        "nina.ross+idp@technicalmail.example.org",
+        "caleb.frost+idp@technicalmail.example.org"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "SAML_CALLBACK_URL",
+      "distractors": [
+        "ACCOUNT_SETUP_MODE",
+        "ACCOUNT_WORKSPACE_SLUG",
+        "ACCOUNT_DEFAULT_ROLE",
+        "ACCOUNT_INVITE_TTL_HOURS",
+        "ACCOUNT_AUDIT_STREAM",
+        "SAML_ENTITY_ID",
+        "SAML_METADATA_URL",
+        "SAML_CERTIFICATE_PATH",
+        "SAML_SIGNING_ALGORITHM",
+        "SAML_NAMEID_FORMAT",
+        "SAML_GROUP_ATTRIBUTE",
+        "SAML_CLOCK_SKEW_SECONDS",
+        "SAML_SESSION_MAX_AGE_SECONDS",
+        "SAML_FORCE_AUTHN",
+        "SAML_LOGOUT_URL"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "https://admin.gearroute.example.com/workspaces/fleetwest/roles",
+      "distractors": [
+        "https://admin.gearroute.example.com/workspaces/fleetwest/overview",
+        "https://admin.gearroute.example.com/workspaces/fleetwest/members",
+        "https://admin.gearroute.example.com/workspaces/fleetwest/invites",
+        "https://admin.gearroute.example.com/workspaces/fleetwest/groups",
+        "https://admin.gearroute.example.com/workspaces/fleetwest/identity",
+        "https://admin.gearroute.example.com/workspaces/fleetwest/saml",
+        "https://admin.gearroute.example.com/workspaces/fleetwest/oidc",
+        "https://admin.gearroute.example.com/workspaces/fleetwest/audit",
+        "https://admin.gearroute.example.com/workspaces/fleetwest/access-reviews",
+        "https://admin.gearroute.example.com/workspaces/fleetwest/service-accounts",
+        "https://admin.gearroute.example.com/workspaces/fleetwest/api-tokens",
+        "https://admin.gearroute.example.com/workspaces/fleetwest/billing",
+        "https://admin.gearroute.example.com/workspaces/fleetwest/notifications",
+        "https://admin.gearroute.example.com/workspaces/fleetwest/scim",
+        "https://admin.gearroute.example.com/workspaces/fleetwest/security"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "--role",
+      "distractors": [
+        "--email",
+        "--workspace",
+        "--group",
+        "--idp",
+        "--dry-run",
+        "--send-invite",
+        "--skip-invite",
+        "--expires-in",
+        "--ticket",
+        "--manager",
+        "--department",
+        "--cost-center",
+        "--audit-note",
+        "--force-sync",
+        "--json"
+      ]
+    },
+    {
+      "target_index": 4,
+      "canonical": "LDAP",
+      "distractors": [
+        "SAML",
+        "OIDC",
+        "SCIM",
+        "AD",
+        "Kerberos",
+        "OAuth2",
+        "MFA",
+        "RBAC",
+        "ABAC",
+        "SSO",
+        "IdP",
+        "SP",
+        "JWT",
+        "JIT",
+        "TOTP"
+      ]
+    }
+  ]
+}

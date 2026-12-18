@@ -1,0 +1,117 @@
+{
+  "audio_id": "technical_it_dev_002",
+  "domain": "technical_it_dev",
+  "scenario": "incident_response",
+  "workspace_title": "Edge Gateway Incident Runbook",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 3,
+  "total_distractors": 45,
+  "word_count": 1078,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 911,
+    "completion_tokens": 2436,
+    "total_tokens": 3347,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "technical_it_dev_002",
+    "domain": "technical_it_dev",
+    "scenario": "incident_response",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "command",
+        "role": "mitigation_command",
+        "canonical": "iptables -A INPUT -s 10.41.8.9 -j DROP"
+      },
+      {
+        "target_index": 1,
+        "type": "ip_address",
+        "role": "affected_ip",
+        "canonical": "192.0.2.17"
+      },
+      {
+        "target_index": 2,
+        "type": "port_number",
+        "role": "affected_port",
+        "canonical": "50051"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "iptables -A INPUT -s 10.41.8.9 -j DROP",
+      "distractors": [
+        "iptables -A INPUT -s 10.41.8.3 -j DROP",
+        "iptables -A INPUT -s 10.41.8.4 -j DROP",
+        "iptables -A INPUT -s 10.41.8.5 -j DROP",
+        "iptables -A INPUT -s 10.41.8.6 -j DROP",
+        "iptables -A INPUT -s 10.41.8.7 -j DROP",
+        "iptables -A INPUT -s 10.41.8.8 -j DROP",
+        "iptables -A INPUT -s 10.41.8.10 -j DROP",
+        "iptables -A INPUT -s 10.41.8.11 -j DROP",
+        "iptables -A INPUT -s 10.41.8.12 -j DROP",
+        "iptables -A INPUT -s 10.41.8.13 -j DROP",
+        "iptables -A INPUT -s 10.41.8.14 -j DROP",
+        "iptables -A INPUT -s 10.41.8.15 -j DROP",
+        "iptables -A INPUT -s 10.41.8.16 -j DROP",
+        "iptables -A INPUT -s 10.41.8.17 -j DROP",
+        "iptables -A INPUT -s 10.41.8.18 -j DROP"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "192.0.2.17",
+      "distractors": [
+        "192.0.2.11",
+        "192.0.2.12",
+        "192.0.2.13",
+        "192.0.2.14",
+        "192.0.2.15",
+        "192.0.2.16",
+        "192.0.2.18",
+        "192.0.2.19",
+        "192.0.2.20",
+        "192.0.2.21",
+        "192.0.2.22",
+        "192.0.2.23",
+        "192.0.2.24",
+        "192.0.2.25",
+        "192.0.2.26"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "50051",
+      "distractors": [
+        "50045",
+        "50046",
+        "50047",
+        "50048",
+        "50049",
+        "50050",
+        "50052",
+        "50053",
+        "50054",
+        "50055",
+        "50056",
+        "50057",
+        "50058",
+        "50059",
+        "50060"
+      ]
+    }
+  ]
+}

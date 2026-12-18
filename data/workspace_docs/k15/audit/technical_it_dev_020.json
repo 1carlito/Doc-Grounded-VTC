@@ -1,0 +1,144 @@
+{
+  "audio_id": "technical_it_dev_020",
+  "domain": "technical_it_dev",
+  "scenario": "release_validation",
+  "workspace_title": "PolarGate Release Validation",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 4,
+  "total_distractors": 60,
+  "word_count": 953,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 949,
+    "completion_tokens": 2657,
+    "total_tokens": 3606,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "technical_it_dev_020",
+    "domain": "technical_it_dev",
+    "scenario": "release_validation",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "version",
+        "role": "release_version",
+        "canonical": "v3.18.28"
+      },
+      {
+        "target_index": 1,
+        "type": "url",
+        "role": "healthcheck_url",
+        "canonical": "https://health.polargate.example.net/probes/admin/ready"
+      },
+      {
+        "target_index": 2,
+        "type": "command",
+        "role": "validation_command",
+        "canonical": "curl -f https://status.atlas.com/health"
+      },
+      {
+        "target_index": 3,
+        "type": "cli_flag",
+        "role": "config_flag",
+        "canonical": "--settings-file"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "v3.18.28",
+      "distractors": [
+        "v3.18.13",
+        "v3.18.14",
+        "v3.18.15",
+        "v3.18.16",
+        "v3.18.17",
+        "v3.18.18",
+        "v3.18.19",
+        "v3.18.20",
+        "v3.18.21",
+        "v3.18.22",
+        "v3.18.23",
+        "v3.18.24",
+        "v3.18.25",
+        "v3.18.26",
+        "v3.18.27"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "https://health.polargate.example.net/probes/admin/ready",
+      "distractors": [
+        "https://health.polargate.example.net/probes/admin/live",
+        "https://health.polargate.example.net/probes/admin/startup",
+        "https://health.polargate.example.net/probes/admin/dependencies",
+        "https://health.polargate.example.net/probes/admin/database",
+        "https://health.polargate.example.net/probes/admin/cache",
+        "https://health.polargate.example.net/probes/admin/queue",
+        "https://health.polargate.example.net/probes/admin/search",
+        "https://health.polargate.example.net/probes/admin/auth",
+        "https://health.polargate.example.net/probes/admin/config",
+        "https://health.polargate.example.net/probes/admin/metrics",
+        "https://health.polargate.example.net/probes/admin/scheduler",
+        "https://health.polargate.example.net/probes/admin/workers",
+        "https://health.polargate.example.net/probes/admin/replication",
+        "https://health.polargate.example.net/probes/admin/storage",
+        "https://health.polargate.example.net/probes/admin/audit"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "curl -f https://status.atlas.com/health",
+      "distractors": [
+        "curl -f https://status.atlas.com/ping",
+        "curl -f https://status.atlas.com/ready",
+        "curl -f https://status.atlas.com/live",
+        "curl -f https://status.atlas.com/healthz",
+        "curl -f https://status.atlas.com/status",
+        "curl -f https://status.atlas.com/version",
+        "curl -f https://status.atlas.com/metrics",
+        "curl -f https://status.atlas.com/dependencies",
+        "curl -f https://status.atlas.com/database",
+        "curl -f https://status.atlas.com/cache",
+        "curl -f https://status.atlas.com/queue",
+        "curl -f https://status.atlas.com/search",
+        "curl -f https://status.atlas.com/auth",
+        "curl -f https://status.atlas.com/config",
+        "curl -f https://status.atlas.com/build"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "--settings-file",
+      "distractors": [
+        "--config-file",
+        "--profile-file",
+        "--secrets-file",
+        "--manifest-file",
+        "--inventory-file",
+        "--probe-file",
+        "--report-file",
+        "--summary-file",
+        "--baseline-file",
+        "--override-file",
+        "--policy-file",
+        "--schema-file",
+        "--state-file",
+        "--lock-file",
+        "--trace-file"
+      ]
+    }
+  ]
+}

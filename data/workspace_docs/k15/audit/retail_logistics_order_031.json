@@ -1,0 +1,144 @@
+{
+  "audio_id": "retail_logistics_order_031",
+  "domain": "retail_logistics_order",
+  "scenario": "order_status",
+  "workspace_title": "SpareShelf Order Status Reference",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 4,
+  "total_distractors": 60,
+  "word_count": 1019,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 957,
+    "completion_tokens": 2414,
+    "total_tokens": 3371,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "retail_logistics_order_031",
+    "domain": "retail_logistics_order",
+    "scenario": "order_status",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "url",
+        "role": "tracking_url",
+        "canonical": "https://tracking.spareshelf.example.net/orders/SS-2071"
+      },
+      {
+        "target_index": 1,
+        "type": "acronym_or_initialism",
+        "role": "carrier_code",
+        "canonical": "DHL"
+      },
+      {
+        "target_index": 2,
+        "type": "product_code",
+        "role": "sku",
+        "canonical": "SKU-PRK-319"
+      },
+      {
+        "target_index": 3,
+        "type": "spelled_sequence",
+        "role": "recipient_name_spelling",
+        "canonical": "E L I R U S K"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "https://tracking.spareshelf.example.net/orders/SS-2071",
+      "distractors": [
+        "https://tracking.spareshelf.example.net/orders/SS-2064",
+        "https://tracking.spareshelf.example.net/orders/SS-2065",
+        "https://tracking.spareshelf.example.net/orders/SS-2066",
+        "https://tracking.spareshelf.example.net/orders/SS-2067",
+        "https://tracking.spareshelf.example.net/orders/SS-2068",
+        "https://tracking.spareshelf.example.net/orders/SS-2069",
+        "https://tracking.spareshelf.example.net/orders/SS-2070",
+        "https://tracking.spareshelf.example.net/orders/SS-2072",
+        "https://tracking.spareshelf.example.net/orders/SS-2073",
+        "https://tracking.spareshelf.example.net/orders/SS-2074",
+        "https://tracking.spareshelf.example.net/orders/SS-2075",
+        "https://tracking.spareshelf.example.net/orders/SS-2076",
+        "https://tracking.spareshelf.example.net/orders/SS-2077",
+        "https://tracking.spareshelf.example.net/orders/SS-2078",
+        "https://tracking.spareshelf.example.net/orders/SS-2079"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "DHL",
+      "distractors": [
+        "UPS",
+        "FDX",
+        "USPS",
+        "DPD",
+        "GLS",
+        "TNT",
+        "YRC",
+        "XPO",
+        "LTL",
+        "AMZL",
+        "ONTRAC",
+        "LASER",
+        "CANPAR",
+        "PUROLATOR",
+        "ROYALMAIL"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "SKU-PRK-319",
+      "distractors": [
+        "SKU-PRK-304",
+        "SKU-PRK-305",
+        "SKU-PRK-306",
+        "SKU-PRK-307",
+        "SKU-PRK-308",
+        "SKU-PRK-309",
+        "SKU-PRK-310",
+        "SKU-PRK-311",
+        "SKU-PRK-312",
+        "SKU-PRK-313",
+        "SKU-PRK-314",
+        "SKU-PRK-315",
+        "SKU-PRK-316",
+        "SKU-PRK-317",
+        "SKU-PRK-318"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "E L I R U S K",
+      "distractors": [
+        "A N D E R S",
+        "B R I N L E Y",
+        "C A R V E N",
+        "D O R I A N",
+        "F A R R E L L",
+        "G R A N T O N",
+        "H A L V E R",
+        "I V E R S O N",
+        "J A S P E R",
+        "K E L L A N",
+        "L O R E N Z",
+        "M A R I S O L",
+        "N O V A K",
+        "O R L A N D O",
+        "P E T R O V"
+      ]
+    }
+  ]
+}

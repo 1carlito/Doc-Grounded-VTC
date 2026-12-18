@@ -1,0 +1,144 @@
+{
+  "audio_id": "retail_logistics_order_020",
+  "domain": "retail_logistics_order",
+  "scenario": "return_authorization",
+  "workspace_title": "HarborStock Returns Operations Reference",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 4,
+  "total_distractors": 60,
+  "word_count": 1162,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 969,
+    "completion_tokens": 2815,
+    "total_tokens": 3784,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "retail_logistics_order_020",
+    "domain": "retail_logistics_order",
+    "scenario": "return_authorization",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "url",
+        "role": "return_portal_url",
+        "canonical": "https://returns.harborstock.example.com/rma/HS-1697/photos"
+      },
+      {
+        "target_index": 1,
+        "type": "acronym_or_initialism",
+        "role": "return_reason_code",
+        "canonical": "RMA-DMG"
+      },
+      {
+        "target_index": 2,
+        "type": "product_code",
+        "role": "serial_number",
+        "canonical": "SN-Q4M-7318"
+      },
+      {
+        "target_index": 3,
+        "type": "spelled_sequence",
+        "role": "serial_suffix_spelling",
+        "canonical": "O S W 1 1 4"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "https://returns.harborstock.example.com/rma/HS-1697/photos",
+      "distractors": [
+        "https://returns.harborstock.example.com/rma/HS-1689/photos",
+        "https://returns.harborstock.example.com/rma/HS-1690/photos",
+        "https://returns.harborstock.example.com/rma/HS-1691/photos",
+        "https://returns.harborstock.example.com/rma/HS-1692/photos",
+        "https://returns.harborstock.example.com/rma/HS-1693/photos",
+        "https://returns.harborstock.example.com/rma/HS-1694/photos",
+        "https://returns.harborstock.example.com/rma/HS-1695/photos",
+        "https://returns.harborstock.example.com/rma/HS-1696/photos",
+        "https://returns.harborstock.example.com/rma/HS-1698/photos",
+        "https://returns.harborstock.example.com/rma/HS-1699/photos",
+        "https://returns.harborstock.example.com/rma/HS-1700/photos",
+        "https://returns.harborstock.example.com/rma/HS-1701/photos",
+        "https://returns.harborstock.example.com/rma/HS-1702/photos",
+        "https://returns.harborstock.example.com/rma/HS-1703/photos",
+        "https://returns.harborstock.example.com/rma/HS-1704/photos"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "RMA-DMG",
+      "distractors": [
+        "RMA-SIZ",
+        "RMA-CLR",
+        "RMA-WRG",
+        "RMA-DEF",
+        "RMA-MIS",
+        "RMA-LAT",
+        "RMA-DUP",
+        "RMA-CHG",
+        "RMA-EXP",
+        "RMA-OPN",
+        "RMA-NOT",
+        "RMA-TRN",
+        "RMA-FRD",
+        "RMA-EXC",
+        "RMA-OTH"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "SN-Q4M-7318",
+      "distractors": [
+        "SN-Q4M-7309",
+        "SN-Q4M-7310",
+        "SN-Q4M-7311",
+        "SN-Q4M-7312",
+        "SN-Q4M-7313",
+        "SN-Q4M-7314",
+        "SN-Q4M-7315",
+        "SN-Q4M-7316",
+        "SN-Q4M-7317",
+        "SN-Q4M-7319",
+        "SN-Q4M-7320",
+        "SN-Q4M-7321",
+        "SN-Q4M-7322",
+        "SN-Q4M-7323",
+        "SN-Q4M-7324"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "O S W 1 1 4",
+      "distractors": [
+        "O S W 1 0 9",
+        "O S W 1 1 0",
+        "O S W 1 1 1",
+        "O S W 1 1 2",
+        "O S W 1 1 3",
+        "O S W 1 1 5",
+        "O S W 1 1 6",
+        "O S W 1 1 7",
+        "O S W 1 1 8",
+        "O S W 1 1 9",
+        "O S W 1 2 0",
+        "O S W 1 2 1",
+        "O S W 1 2 2",
+        "O S W 1 2 3",
+        "O S W 1 2 4"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "audio_id": "technical_it_dev_028",
+  "domain": "technical_it_dev",
+  "scenario": "database_migration",
+  "workspace_title": "Ledger Migration Toolkit",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 4,
+  "total_distractors": 60,
+  "word_count": 1336,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 943,
+    "completion_tokens": 3552,
+    "total_tokens": 4495,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "technical_it_dev_028",
+    "domain": "technical_it_dev",
+    "scenario": "database_migration",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "cli_flag",
+        "role": "rollback_flag",
+        "canonical": "--rollback"
+      },
+      {
+        "target_index": 1,
+        "type": "environment_variable",
+        "role": "database_env_var",
+        "canonical": "LEDGER_REPLICA_HOST"
+      },
+      {
+        "target_index": 2,
+        "type": "version",
+        "role": "schema_version",
+        "canonical": "v5.8.48"
+      },
+      {
+        "target_index": 3,
+        "type": "file_path",
+        "role": "migration_file",
+        "canonical": "migrations/20260506_add_claim_index.sql"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "--rollback",
+      "distractors": [
+        "--plan",
+        "--apply",
+        "--dry-run",
+        "--verify",
+        "--status",
+        "--baseline",
+        "--repair",
+        "--checksum",
+        "--lock-check",
+        "--unlock",
+        "--seed",
+        "--snapshot",
+        "--diff",
+        "--promote",
+        "--audit"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "LEDGER_REPLICA_HOST",
+      "distractors": [
+        "LEDGER_PRIMARY_HOST",
+        "LEDGER_PRIMARY_PORT",
+        "LEDGER_PRIMARY_DATABASE",
+        "LEDGER_PRIMARY_USER",
+        "LEDGER_PRIMARY_SSLMODE",
+        "LEDGER_REPLICA_PORT",
+        "LEDGER_REPLICA_DATABASE",
+        "LEDGER_REPLICA_USER",
+        "LEDGER_REPLICA_SSLMODE",
+        "LEDGER_MIGRATION_SCHEMA",
+        "LEDGER_MIGRATION_LOCK_ID",
+        "LEDGER_MIGRATION_TIMEOUT_SECONDS",
+        "LEDGER_MIGRATION_BATCH_SIZE",
+        "LEDGER_AUDIT_BUCKET",
+        "LEDGER_SCHEMA_MANIFEST"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "v5.8.48",
+      "distractors": [
+        "v5.8.41",
+        "v5.8.42",
+        "v5.8.43",
+        "v5.8.44",
+        "v5.8.45",
+        "v5.8.46",
+        "v5.8.47",
+        "v5.8.49",
+        "v5.8.50",
+        "v5.8.51",
+        "v5.8.52",
+        "v5.8.53",
+        "v5.8.54",
+        "v5.8.55",
+        "v5.8.56"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "migrations/20260506_add_claim_index.sql",
+      "distractors": [
+        "migrations/20260418_create_claim_audit.sql",
+        "migrations/20260421_add_claim_status.sql",
+        "migrations/20260424_backfill_claim_totals.sql",
+        "migrations/20260427_create_claim_events.sql",
+        "migrations/20260430_add_claimant_hash.sql",
+        "migrations/20260502_rebuild_claim_summary.sql",
+        "migrations/20260504_add_claim_region.sql",
+        "migrations/20260508_update_claim_constraints.sql",
+        "migrations/20260511_create_claim_notes.sql",
+        "migrations/20260513_add_claim_review_queue.sql",
+        "migrations/20260515_backfill_claim_flags.sql",
+        "migrations/20260518_add_claim_payment_ref.sql",
+        "migrations/20260520_create_claim_exports.sql",
+        "migrations/20260522_add_claim_retry_count.sql",
+        "migrations/20260525_archive_claim_snapshots.sql"
+      ]
+    }
+  ]
+}

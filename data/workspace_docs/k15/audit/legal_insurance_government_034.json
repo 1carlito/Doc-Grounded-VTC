@@ -1,0 +1,144 @@
+{
+  "audio_id": "legal_insurance_government_034",
+  "domain": "legal_insurance_government",
+  "scenario": "court_filing",
+  "workspace_title": "CivicSure Court Filing Desk",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 4,
+  "total_distractors": 60,
+  "word_count": 1880,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 950,
+    "completion_tokens": 3410,
+    "total_tokens": 4360,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "legal_insurance_government_034",
+    "domain": "legal_insurance_government",
+    "scenario": "court_filing",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "reference_id",
+        "role": "docket_number",
+        "canonical": "DKT-NTC-3902"
+      },
+      {
+        "target_index": 1,
+        "type": "reference_id",
+        "role": "exhibit_label",
+        "canonical": "EX-L-44"
+      },
+      {
+        "target_index": 2,
+        "type": "date",
+        "role": "filing_date",
+        "canonical": "February 18, 2029"
+      },
+      {
+        "target_index": 3,
+        "type": "time",
+        "role": "hearing_time",
+        "canonical": "1:45 PM MT"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "DKT-NTC-3902",
+      "distractors": [
+        "DKT-NTC-3868",
+        "DKT-NTC-3874",
+        "DKT-NTC-3881",
+        "DKT-NTC-3889",
+        "DKT-NTC-3895",
+        "DKT-NTC-3910",
+        "DKT-NTC-3917",
+        "DKT-NTC-3924",
+        "DKT-NTC-3931",
+        "DKT-NTC-3938",
+        "DKT-NTC-3946",
+        "DKT-NTC-3953",
+        "DKT-NTC-3960",
+        "DKT-NTC-3967",
+        "DKT-NTC-3975"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "EX-L-44",
+      "distractors": [
+        "EX-L-29",
+        "EX-L-31",
+        "EX-L-33",
+        "EX-L-35",
+        "EX-L-36",
+        "EX-L-38",
+        "EX-L-40",
+        "EX-L-41",
+        "EX-L-42",
+        "EX-L-45",
+        "EX-L-47",
+        "EX-L-49",
+        "EX-L-50",
+        "EX-L-52",
+        "EX-L-54"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "February 18, 2029",
+      "distractors": [
+        "January 8, 2029",
+        "January 12, 2029",
+        "January 17, 2029",
+        "January 23, 2029",
+        "January 29, 2029",
+        "February 2, 2029",
+        "February 6, 2029",
+        "February 9, 2029",
+        "February 14, 2029",
+        "February 22, 2029",
+        "February 27, 2029",
+        "March 5, 2029",
+        "March 11, 2029",
+        "March 18, 2029",
+        "March 25, 2029"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "1:45 PM MT",
+      "distractors": [
+        "8:15 AM MT",
+        "8:45 AM MT",
+        "9:10 AM MT",
+        "9:30 AM MT",
+        "10:05 AM MT",
+        "10:40 AM MT",
+        "11:15 AM MT",
+        "11:50 AM MT",
+        "12:20 PM MT",
+        "12:55 PM MT",
+        "1:20 PM MT",
+        "2:15 PM MT",
+        "2:50 PM MT",
+        "3:25 PM MT",
+        "4:05 PM MT"
+      ]
+    }
+  ]
+}

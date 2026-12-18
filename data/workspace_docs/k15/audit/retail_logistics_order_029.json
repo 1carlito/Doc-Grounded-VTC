@@ -1,0 +1,171 @@
+{
+  "audio_id": "retail_logistics_order_029",
+  "domain": "retail_logistics_order",
+  "scenario": "inventory_update",
+  "workspace_title": "LakeRoute Retail Inventory Ops",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 5,
+  "total_distractors": 75,
+  "word_count": 1271,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 988,
+    "completion_tokens": 2803,
+    "total_tokens": 3791,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "retail_logistics_order_029",
+    "domain": "retail_logistics_order",
+    "scenario": "inventory_update",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "product_code",
+        "role": "item_code",
+        "canonical": "ITM-HOSE-44"
+      },
+      {
+        "target_index": 1,
+        "type": "plain_number",
+        "role": "on_hand_count",
+        "canonical": "64"
+      },
+      {
+        "target_index": 2,
+        "type": "plain_number",
+        "role": "reorder_count",
+        "canonical": "144"
+      },
+      {
+        "target_index": 3,
+        "type": "url",
+        "role": "inventory_url",
+        "canonical": "https://inventory.lakeroute.example.net/counts/west-2105"
+      },
+      {
+        "target_index": 4,
+        "type": "acronym_or_initialism",
+        "role": "warehouse_zone",
+        "canonical": "RACK9"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "ITM-HOSE-44",
+      "distractors": [
+        "ITM-HOSE-38",
+        "ITM-HOSE-39",
+        "ITM-HOSE-40",
+        "ITM-HOSE-41",
+        "ITM-HOSE-42",
+        "ITM-HOSE-43",
+        "ITM-HOSE-45",
+        "ITM-HOSE-46",
+        "ITM-HOSE-47",
+        "ITM-HOSE-48",
+        "ITM-HOSE-49",
+        "ITM-HOSE-50",
+        "ITM-HOSE-51",
+        "ITM-HOSE-52",
+        "ITM-HOSE-53"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "64",
+      "distractors": [
+        "52",
+        "56",
+        "60",
+        "62",
+        "63",
+        "65",
+        "66",
+        "68",
+        "70",
+        "72",
+        "76",
+        "80",
+        "84",
+        "88",
+        "92"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "144",
+      "distractors": [
+        "96",
+        "108",
+        "120",
+        "132",
+        "136",
+        "140",
+        "148",
+        "152",
+        "156",
+        "160",
+        "168",
+        "176",
+        "184",
+        "192",
+        "216"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "https://inventory.lakeroute.example.net/counts/west-2105",
+      "distractors": [
+        "https://inventory.lakeroute.example.net/counts/west-2098",
+        "https://inventory.lakeroute.example.net/counts/west-2099",
+        "https://inventory.lakeroute.example.net/counts/west-2100",
+        "https://inventory.lakeroute.example.net/counts/west-2101",
+        "https://inventory.lakeroute.example.net/counts/west-2102",
+        "https://inventory.lakeroute.example.net/counts/west-2103",
+        "https://inventory.lakeroute.example.net/counts/west-2104",
+        "https://inventory.lakeroute.example.net/counts/west-2106",
+        "https://inventory.lakeroute.example.net/counts/west-2107",
+        "https://inventory.lakeroute.example.net/counts/west-2108",
+        "https://inventory.lakeroute.example.net/counts/west-2109",
+        "https://inventory.lakeroute.example.net/counts/west-2110",
+        "https://inventory.lakeroute.example.net/counts/west-2111",
+        "https://inventory.lakeroute.example.net/counts/west-2112",
+        "https://inventory.lakeroute.example.net/counts/west-2113"
+      ]
+    },
+    {
+      "target_index": 4,
+      "canonical": "RACK9",
+      "distractors": [
+        "RACK1",
+        "RACK2",
+        "RACK3",
+        "RACK4",
+        "RACK5",
+        "RACK6",
+        "RACK7",
+        "RACK8",
+        "RACK10",
+        "RACK11",
+        "RACK12",
+        "RACK13",
+        "RACK14",
+        "RACK15",
+        "RACK16"
+      ]
+    }
+  ]
+}

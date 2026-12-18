@@ -1,0 +1,144 @@
+{
+  "audio_id": "legal_insurance_government_032",
+  "domain": "legal_insurance_government",
+  "scenario": "claim_update",
+  "workspace_title": "CivicSure Claim Update Reference",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 4,
+  "total_distractors": 60,
+  "word_count": 1455,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 948,
+    "completion_tokens": 2854,
+    "total_tokens": 3802,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "legal_insurance_government_032",
+    "domain": "legal_insurance_government",
+    "scenario": "claim_update",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "reference_id",
+        "role": "claim_number",
+        "canonical": "BI-2026-1190"
+      },
+      {
+        "target_index": 1,
+        "type": "account_or_record_number",
+        "role": "policy_number",
+        "canonical": "CYB-4402-Q"
+      },
+      {
+        "target_index": 2,
+        "type": "currency_amount",
+        "role": "claim_amount",
+        "canonical": "$41914.42"
+      },
+      {
+        "target_index": 3,
+        "type": "date",
+        "role": "loss_date",
+        "canonical": "December 12, 2025"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "BI-2026-1190",
+      "distractors": [
+        "BI-2026-1176",
+        "BI-2026-1177",
+        "BI-2026-1178",
+        "BI-2026-1179",
+        "BI-2026-1180",
+        "BI-2026-1181",
+        "BI-2026-1182",
+        "BI-2026-1183",
+        "BI-2026-1184",
+        "BI-2026-1185",
+        "BI-2026-1186",
+        "BI-2026-1187",
+        "BI-2026-1188",
+        "BI-2026-1189",
+        "BI-2026-1191"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "CYB-4402-Q",
+      "distractors": [
+        "CYB-4388-A",
+        "CYB-4389-B",
+        "CYB-4390-C",
+        "CYB-4391-D",
+        "CYB-4392-E",
+        "CYB-4393-F",
+        "CYB-4394-G",
+        "CYB-4395-H",
+        "CYB-4396-J",
+        "CYB-4397-K",
+        "CYB-4398-L",
+        "CYB-4399-M",
+        "CYB-4400-N",
+        "CYB-4401-P",
+        "CYB-4403-R"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "$41914.42",
+      "distractors": [
+        "$41899.10",
+        "$41902.75",
+        "$41905.00",
+        "$41908.33",
+        "$41910.25",
+        "$41912.80",
+        "$41916.05",
+        "$41918.90",
+        "$41921.11",
+        "$41924.64",
+        "$41927.30",
+        "$41930.00",
+        "$41933.58",
+        "$41936.72",
+        "$41939.99"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "December 12, 2025",
+      "distractors": [
+        "December 1, 2025",
+        "December 2, 2025",
+        "December 3, 2025",
+        "December 4, 2025",
+        "December 5, 2025",
+        "December 6, 2025",
+        "December 7, 2025",
+        "December 8, 2025",
+        "December 9, 2025",
+        "December 10, 2025",
+        "December 11, 2025",
+        "December 13, 2025",
+        "December 14, 2025",
+        "December 15, 2025",
+        "December 16, 2025"
+      ]
+    }
+  ]
+}

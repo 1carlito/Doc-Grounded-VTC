@@ -1,0 +1,198 @@
+{
+  "audio_id": "contact_routing_003",
+  "domain": "contact_routing",
+  "scenario": "department_routing",
+  "workspace_title": "Acme Care Contact Routing Directory",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 6,
+  "total_distractors": 90,
+  "word_count": 1657,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 1027,
+    "completion_tokens": 3259,
+    "total_tokens": 4286,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "contact_routing_003",
+    "domain": "contact_routing",
+    "scenario": "department_routing",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "spelled_sequence",
+        "role": "requester_name_spelling",
+        "canonical": "L U I S R E N"
+      },
+      {
+        "target_index": 1,
+        "type": "person_or_team_name",
+        "role": "destination_team",
+        "canonical": "billing operations"
+      },
+      {
+        "target_index": 2,
+        "type": "phone_number",
+        "role": "team_phone",
+        "canonical": "617-555-0102"
+      },
+      {
+        "target_index": 3,
+        "type": "phone_extension",
+        "role": "team_extension",
+        "canonical": "ext4821"
+      },
+      {
+        "target_index": 4,
+        "type": "email_address",
+        "role": "team_email",
+        "canonical": "billing-ops@acme-care.example.net"
+      },
+      {
+        "target_index": 5,
+        "type": "domain_term",
+        "role": "escalation_policy",
+        "canonical": "missed response escalation"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "L U I S R E N",
+      "distractors": [
+        "M A R I A V E L",
+        "T O N Y A L E E",
+        "D A R E N K O",
+        "N I C O R A Y",
+        "S A M I R A Q",
+        "E L I A N A P",
+        "R O B E R T K",
+        "J A N E T M O",
+        "C A R L O S V",
+        "P R I Y A N S",
+        "H A N N A R E",
+        "O M A R I Z",
+        "K E L L Y A N",
+        "V I C T O R E",
+        "A N I K A T O"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "billing operations",
+      "distractors": [
+        "member services",
+        "claims intake",
+        "provider relations",
+        "eligibility review",
+        "payment support",
+        "pharmacy helpdesk",
+        "care navigation",
+        "appeals coordination",
+        "enrollment services",
+        "prior authorization",
+        "wellness programs",
+        "technical support",
+        "retention outreach",
+        "fraud review",
+        "executive response"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "617-555-0102",
+      "distractors": [
+        "617-555-0100",
+        "617-555-0101",
+        "617-555-0103",
+        "617-555-0104",
+        "617-555-0105",
+        "617-555-0106",
+        "617-555-0107",
+        "617-555-0108",
+        "617-555-0109",
+        "617-555-0110",
+        "617-555-0111",
+        "617-555-0112",
+        "617-555-0113",
+        "617-555-0114",
+        "617-555-0115"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "ext4821",
+      "distractors": [
+        "ext4816",
+        "ext4817",
+        "ext4818",
+        "ext4819",
+        "ext4820",
+        "ext4822",
+        "ext4823",
+        "ext4824",
+        "ext4825",
+        "ext4826",
+        "ext4827",
+        "ext4828",
+        "ext4829",
+        "ext4830",
+        "ext4831"
+      ]
+    },
+    {
+      "target_index": 4,
+      "canonical": "billing-ops@acme-care.example.net",
+      "distractors": [
+        "member-services@acme-care.example.net",
+        "claims-intake@acme-care.example.net",
+        "provider-relations@acme-care.example.net",
+        "eligibility-review@acme-care.example.net",
+        "payment-support@acme-care.example.net",
+        "pharmacy-helpdesk@acme-care.example.net",
+        "care-navigation@acme-care.example.net",
+        "appeals-coordination@acme-care.example.net",
+        "enrollment-services@acme-care.example.net",
+        "prior-auth@acme-care.example.net",
+        "wellness-programs@acme-care.example.net",
+        "technical-support@acme-care.example.net",
+        "retention-outreach@acme-care.example.net",
+        "fraud-review@acme-care.example.net",
+        "executive-response@acme-care.example.net"
+      ]
+    },
+    {
+      "target_index": 5,
+      "canonical": "missed response escalation",
+      "distractors": [
+        "abandoned call escalation",
+        "overdue callback escalation",
+        "high balance escalation",
+        "duplicate ticket escalation",
+        "compliance hold escalation",
+        "after hours escalation",
+        "vip member escalation",
+        "provider dispute escalation",
+        "pharmacy denial escalation",
+        "appeal deadline escalation",
+        "enrollment lockout escalation",
+        "portal outage escalation",
+        "fraud alert escalation",
+        "executive complaint escalation",
+        "language access escalation"
+      ]
+    }
+  ]
+}

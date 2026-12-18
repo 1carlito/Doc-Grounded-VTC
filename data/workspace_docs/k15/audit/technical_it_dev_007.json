@@ -1,0 +1,117 @@
+{
+  "audio_id": "technical_it_dev_007",
+  "domain": "technical_it_dev",
+  "scenario": "database_migration",
+  "workspace_title": "LedgerCore Migration Kit",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 3,
+  "total_distractors": 45,
+  "word_count": 1050,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 898,
+    "completion_tokens": 2683,
+    "total_tokens": 3581,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "technical_it_dev_007",
+    "domain": "technical_it_dev",
+    "scenario": "database_migration",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "cli_flag",
+        "role": "rollback_flag",
+        "canonical": "--rollback"
+      },
+      {
+        "target_index": 1,
+        "type": "environment_variable",
+        "role": "database_env_var",
+        "canonical": "READ_REPLICA_HOST"
+      },
+      {
+        "target_index": 2,
+        "type": "version",
+        "role": "schema_version",
+        "canonical": "v5.7.13"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "--rollback",
+      "distractors": [
+        "--plan",
+        "--apply",
+        "--dry-run",
+        "--rollback-to",
+        "--verify",
+        "--verify-only",
+        "--force",
+        "--no-lock",
+        "--lock-timeout",
+        "--schema",
+        "--tenant",
+        "--batch-size",
+        "--skip-checks",
+        "--emit-json",
+        "--trace-sql"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "READ_REPLICA_HOST",
+      "distractors": [
+        "PRIMARY_DB_HOST",
+        "PRIMARY_DB_PORT",
+        "PRIMARY_DB_NAME",
+        "PRIMARY_DB_USER",
+        "PRIMARY_DB_PASSWORD",
+        "READ_REPLICA_PORT",
+        "READ_REPLICA_USER",
+        "READ_REPLICA_PASSWORD",
+        "MIGRATION_LOCK_KEY",
+        "MIGRATION_STATEMENT_TIMEOUT",
+        "MIGRATION_LOCK_TIMEOUT",
+        "MIGRATION_AUDIT_SCHEMA",
+        "MIGRATION_HISTORY_TABLE",
+        "MIGRATION_CHECKSUM_SALT",
+        "MIGRATION_LOG_LEVEL"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "v5.7.13",
+      "distractors": [
+        "v5.7.01",
+        "v5.7.02",
+        "v5.7.03",
+        "v5.7.04",
+        "v5.7.05",
+        "v5.7.06",
+        "v5.7.07",
+        "v5.7.08",
+        "v5.7.09",
+        "v5.7.10",
+        "v5.7.11",
+        "v5.7.12",
+        "v5.7.14",
+        "v5.7.15",
+        "v5.7.16"
+      ]
+    }
+  ]
+}

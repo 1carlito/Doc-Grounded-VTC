@@ -1,0 +1,144 @@
+{
+  "audio_id": "retail_logistics_order_022",
+  "domain": "retail_logistics_order",
+  "scenario": "warranty_claim",
+  "workspace_title": "PartGrid Warranty Claims Reference",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 4,
+  "total_distractors": 60,
+  "word_count": 1055,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 961,
+    "completion_tokens": 2612,
+    "total_tokens": 3573,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "retail_logistics_order_022",
+    "domain": "retail_logistics_order",
+    "scenario": "warranty_claim",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "url",
+        "role": "warranty_url",
+        "canonical": "https://warranty.partgrid.example.org/claims/hinge-1765"
+      },
+      {
+        "target_index": 1,
+        "type": "product_code",
+        "role": "device_serial",
+        "canonical": "DEV-ORION-22"
+      },
+      {
+        "target_index": 2,
+        "type": "product_code",
+        "role": "model_number",
+        "canonical": "MDL-XF-421"
+      },
+      {
+        "target_index": 3,
+        "type": "acronym_or_initialism",
+        "role": "warranty_status",
+        "canonical": "WTY-OPEN"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "https://warranty.partgrid.example.org/claims/hinge-1765",
+      "distractors": [
+        "https://warranty.partgrid.example.org/claims/hinge-1749",
+        "https://warranty.partgrid.example.org/claims/hinge-1750",
+        "https://warranty.partgrid.example.org/claims/hinge-1751",
+        "https://warranty.partgrid.example.org/claims/hinge-1752",
+        "https://warranty.partgrid.example.org/claims/hinge-1753",
+        "https://warranty.partgrid.example.org/claims/hinge-1754",
+        "https://warranty.partgrid.example.org/claims/hinge-1755",
+        "https://warranty.partgrid.example.org/claims/hinge-1756",
+        "https://warranty.partgrid.example.org/claims/hinge-1757",
+        "https://warranty.partgrid.example.org/claims/hinge-1758",
+        "https://warranty.partgrid.example.org/claims/hinge-1759",
+        "https://warranty.partgrid.example.org/claims/hinge-1760",
+        "https://warranty.partgrid.example.org/claims/hinge-1761",
+        "https://warranty.partgrid.example.org/claims/hinge-1762",
+        "https://warranty.partgrid.example.org/claims/hinge-1763"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "DEV-ORION-22",
+      "distractors": [
+        "DEV-ORION-07",
+        "DEV-ORION-08",
+        "DEV-ORION-09",
+        "DEV-ORION-10",
+        "DEV-ORION-11",
+        "DEV-ORION-12",
+        "DEV-ORION-13",
+        "DEV-ORION-14",
+        "DEV-ORION-15",
+        "DEV-ORION-16",
+        "DEV-ORION-17",
+        "DEV-ORION-18",
+        "DEV-ORION-19",
+        "DEV-ORION-20",
+        "DEV-ORION-21"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "MDL-XF-421",
+      "distractors": [
+        "MDL-XF-406",
+        "MDL-XF-407",
+        "MDL-XF-408",
+        "MDL-XF-409",
+        "MDL-XF-410",
+        "MDL-XF-411",
+        "MDL-XF-412",
+        "MDL-XF-413",
+        "MDL-XF-414",
+        "MDL-XF-415",
+        "MDL-XF-416",
+        "MDL-XF-417",
+        "MDL-XF-418",
+        "MDL-XF-419",
+        "MDL-XF-420"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "WTY-OPEN",
+      "distractors": [
+        "WTY-NEW",
+        "WTY-HOLD",
+        "WTY-PEND",
+        "WTY-APPR",
+        "WTY-DENY",
+        "WTY-RMA",
+        "WTY-PART",
+        "WTY-SHIP",
+        "WTY-CLOSE",
+        "WTY-VOID",
+        "WTY-ESC",
+        "WTY-RECHK",
+        "WTY-CRED",
+        "WTY-ARCH",
+        "WTY-FAIL"
+      ]
+    }
+  ]
+}

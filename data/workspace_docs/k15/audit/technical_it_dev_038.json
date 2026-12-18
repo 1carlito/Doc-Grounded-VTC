@@ -1,0 +1,144 @@
+{
+  "audio_id": "technical_it_dev_038",
+  "domain": "technical_it_dev",
+  "scenario": "network_configuration",
+  "workspace_title": "EdgeNet Gateway Configuration",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 4,
+  "total_distractors": 60,
+  "word_count": 1044,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 943,
+    "completion_tokens": 2605,
+    "total_tokens": 3548,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "technical_it_dev_038",
+    "domain": "technical_it_dev",
+    "scenario": "network_configuration",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "ip_address",
+        "role": "gateway_ip",
+        "canonical": "203.0.113.29"
+      },
+      {
+        "target_index": 1,
+        "type": "port_number",
+        "role": "service_port",
+        "canonical": "18898"
+      },
+      {
+        "target_index": 2,
+        "type": "environment_variable",
+        "role": "network_env_var",
+        "canonical": "BGP_PEER_ASN"
+      },
+      {
+        "target_index": 3,
+        "type": "file_path",
+        "role": "config_path",
+        "canonical": "config/gateways/west-region.json"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "203.0.113.29",
+      "distractors": [
+        "203.0.113.21",
+        "203.0.113.22",
+        "203.0.113.23",
+        "203.0.113.24",
+        "203.0.113.25",
+        "203.0.113.26",
+        "203.0.113.27",
+        "203.0.113.28",
+        "203.0.113.30",
+        "203.0.113.31",
+        "203.0.113.32",
+        "203.0.113.33",
+        "203.0.113.34",
+        "203.0.113.35",
+        "203.0.113.36"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "18898",
+      "distractors": [
+        "18890",
+        "18891",
+        "18892",
+        "18893",
+        "18894",
+        "18895",
+        "18896",
+        "18897",
+        "18899",
+        "18900",
+        "18901",
+        "18902",
+        "18903",
+        "18904",
+        "18905"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "BGP_PEER_ASN",
+      "distractors": [
+        "GATEWAY_REGION",
+        "GATEWAY_SITE_CODE",
+        "GATEWAY_CLUSTER_ID",
+        "GATEWAY_INTERFACE",
+        "GATEWAY_VLAN_ID",
+        "GATEWAY_VIP",
+        "BGP_LOCAL_ASN",
+        "BGP_PEER_GROUP",
+        "BGP_PEER_PASSWORD_FILE",
+        "BGP_HOLD_TIME",
+        "BGP_KEEPALIVE_TIME",
+        "BGP_GRACEFUL_RESTART",
+        "BGP_ROUTE_LIMIT",
+        "BGP_EXPORT_POLICY",
+        "BGP_IMPORT_POLICY"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "config/gateways/west-region.json",
+      "distractors": [
+        "config/gateways/central-region.json",
+        "config/gateways/east-region.json",
+        "config/gateways/north-region.json",
+        "config/gateways/northeast-region.json",
+        "config/gateways/northwest-region.json",
+        "config/gateways/south-region.json",
+        "config/gateways/southeast-region.json",
+        "config/gateways/southwest-region.json",
+        "config/gateways/west-regions.json",
+        "config/gateways/western-region.json",
+        "config/gateways/west-region.backup.json",
+        "config/gateways/west-region.local.json",
+        "config/gateways/west-region.staging.json",
+        "config/gateways/west-region-v2.json",
+        "config/gateways/west-region.old.json"
+      ]
+    }
+  ]
+}

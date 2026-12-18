@@ -1,0 +1,171 @@
+{
+  "audio_id": "legal_insurance_government_023",
+  "domain": "legal_insurance_government",
+  "scenario": "compliance_check",
+  "workspace_title": "CivicSure Compliance Review Ledger",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 5,
+  "total_distractors": 75,
+  "word_count": 1610,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 989,
+    "completion_tokens": 3333,
+    "total_tokens": 4322,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "legal_insurance_government_023",
+    "domain": "legal_insurance_government",
+    "scenario": "compliance_check",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "reference_id",
+        "role": "compliance_case",
+        "canonical": "CASE-FOIA-884"
+      },
+      {
+        "target_index": 1,
+        "type": "account_or_record_number",
+        "role": "applicant_id",
+        "canonical": "APP-TX-4098"
+      },
+      {
+        "target_index": 2,
+        "type": "date",
+        "role": "application_date",
+        "canonical": "May 17, 2027"
+      },
+      {
+        "target_index": 3,
+        "type": "date",
+        "role": "review_deadline",
+        "canonical": "June 18, 2026"
+      },
+      {
+        "target_index": 4,
+        "type": "percentage",
+        "role": "completion_percent",
+        "canonical": "89.6%"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "CASE-FOIA-884",
+      "distractors": [
+        "CASE-FOIA-872",
+        "CASE-FOIA-873",
+        "CASE-FOIA-874",
+        "CASE-FOIA-875",
+        "CASE-FOIA-876",
+        "CASE-FOIA-877",
+        "CASE-FOIA-878",
+        "CASE-FOIA-879",
+        "CASE-FOIA-880",
+        "CASE-FOIA-881",
+        "CASE-FOIA-882",
+        "CASE-FOIA-883",
+        "CASE-FOIA-885",
+        "CASE-FOIA-886",
+        "CASE-FOIA-887"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "APP-TX-4098",
+      "distractors": [
+        "APP-TX-4086",
+        "APP-TX-4087",
+        "APP-TX-4088",
+        "APP-TX-4089",
+        "APP-TX-4090",
+        "APP-TX-4091",
+        "APP-TX-4092",
+        "APP-TX-4093",
+        "APP-TX-4094",
+        "APP-TX-4095",
+        "APP-TX-4096",
+        "APP-TX-4097",
+        "APP-TX-4099",
+        "APP-TX-4100",
+        "APP-TX-4101"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "May 17, 2027",
+      "distractors": [
+        "May 5, 2027",
+        "May 6, 2027",
+        "May 7, 2027",
+        "May 8, 2027",
+        "May 9, 2027",
+        "May 10, 2027",
+        "May 11, 2027",
+        "May 12, 2027",
+        "May 13, 2027",
+        "May 14, 2027",
+        "May 15, 2027",
+        "May 16, 2027",
+        "May 18, 2027",
+        "May 19, 2027",
+        "May 20, 2027"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "June 18, 2026",
+      "distractors": [
+        "June 6, 2026",
+        "June 7, 2026",
+        "June 8, 2026",
+        "June 9, 2026",
+        "June 10, 2026",
+        "June 11, 2026",
+        "June 12, 2026",
+        "June 13, 2026",
+        "June 14, 2026",
+        "June 15, 2026",
+        "June 16, 2026",
+        "June 17, 2026",
+        "June 19, 2026",
+        "June 20, 2026",
+        "June 21, 2026"
+      ]
+    },
+    {
+      "target_index": 4,
+      "canonical": "89.6%",
+      "distractors": [
+        "88.4%",
+        "88.5%",
+        "88.6%",
+        "88.7%",
+        "88.8%",
+        "88.9%",
+        "89.0%",
+        "89.1%",
+        "89.2%",
+        "89.3%",
+        "89.4%",
+        "89.5%",
+        "89.7%",
+        "89.8%",
+        "89.9%"
+      ]
+    }
+  ]
+}

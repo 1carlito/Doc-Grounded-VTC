@@ -1,0 +1,117 @@
+{
+  "audio_id": "technical_it_dev_004",
+  "domain": "technical_it_dev",
+  "scenario": "developer_support",
+  "workspace_title": "Northstar API Developer Support Notes",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 3,
+  "total_distractors": 45,
+  "word_count": 964,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 901,
+    "completion_tokens": 2182,
+    "total_tokens": 3083,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "technical_it_dev_004",
+    "domain": "technical_it_dev",
+    "scenario": "developer_support",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "command",
+        "role": "test_command",
+        "canonical": "npm test -- --grep auth"
+      },
+      {
+        "target_index": 1,
+        "type": "cli_flag",
+        "role": "test_filter_flag",
+        "canonical": "-k"
+      },
+      {
+        "target_index": 2,
+        "type": "file_path",
+        "role": "test_file",
+        "canonical": "src/billing/__tests__/ledger.test.ts"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "npm test -- --grep auth",
+      "distractors": [
+        "npm test -- --grep billing",
+        "npm test -- --grep ledger",
+        "npm test -- --grep invoices",
+        "npm test -- --grep refunds",
+        "npm test -- --grep webhooks",
+        "npm test -- --grep sessions",
+        "npm test -- --grep permissions",
+        "npm test -- --grep catalog",
+        "npm test -- --grep notifications",
+        "npm test -- --grep retries",
+        "npm test -- --grep migrations",
+        "npm test -- --grep reconciliation",
+        "npm test -- --grep tax",
+        "npm test -- --grep subscriptions",
+        "npm test -- --grep entitlements"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "-k",
+      "distractors": [
+        "-q",
+        "-s",
+        "-x",
+        "-vv",
+        "-m",
+        "-rA",
+        "-ra",
+        "-n",
+        "-p",
+        "-c",
+        "-W",
+        "-l",
+        "-tb",
+        "-o",
+        "-v"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "src/billing/__tests__/ledger.test.ts",
+      "distractors": [
+        "src/billing/__tests__/invoice.test.ts",
+        "src/billing/__tests__/invoices.test.ts",
+        "src/billing/__tests__/ledgers.test.ts",
+        "src/billing/__tests__/refund.test.ts",
+        "src/billing/__tests__/refunds.test.ts",
+        "src/billing/__tests__/subscription.test.ts",
+        "src/billing/__tests__/subscriptions.test.ts",
+        "src/billing/__tests__/tax.test.ts",
+        "src/billing/__tests__/taxes.test.ts",
+        "src/billing/__tests__/payment.test.ts",
+        "src/billing/__tests__/payments.test.ts",
+        "src/billing/__tests__/reconciliation.test.ts",
+        "src/billing/__tests__/reconciliations.test.ts",
+        "src/billing/__tests__/entitlement.test.ts",
+        "src/billing/__tests__/entitlements.test.ts"
+      ]
+    }
+  ]
+}

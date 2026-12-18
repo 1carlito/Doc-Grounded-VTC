@@ -1,0 +1,2360 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "audio_id": "technical_it_dev_001",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "npm run deploy --target staging",
+          "present": true,
+          "evidence": "npm run deploy --target staging",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--plan",
+          "present": true,
+          "evidence": "--plan",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v3.1.9",
+          "present": true,
+          "evidence": "v3.1.9",
+          "reason": "Exact token-bounded canonical match in transcript."
+        }
+      ]
+    },
+    {
+      "audio_id": "technical_it_dev_002",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "iptables -A INPUT -s 10.41.8.9 -j DROP",
+          "present": true,
+          "evidence": "iptables -A INPUT -s 10.41.8.9 -j DROP",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 1,
+          "type": "ip_address",
+          "canonical": "192.0.2.17",
+          "present": true,
+          "evidence": "192.0.2.17",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 2,
+          "type": "port_number",
+          "canonical": "50051",
+          "present": true,
+          "evidence": "50051",
+          "reason": "Exact token-bounded canonical match in transcript."
+        }
+      ]
+    },
+    {
+      "audio_id": "technical_it_dev_003",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "ip_address",
+          "canonical": "198.51.100.18",
+          "present": true,
+          "evidence": "198.51.100.18",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 1,
+          "type": "port_number",
+          "canonical": "51840",
+          "present": true,
+          "evidence": "51840",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 2,
+          "type": "environment_variable",
+          "canonical": "ALLOWLIST_CIDR",
+          "present": false,
+          "evidence": "allow_list_cidr",
+          "reason": "Matched official cached gpt-5.5 entity judgment (present=False)."
+        },
+        {
+          "target_index": 3,
+          "type": "file_path",
+          "canonical": "config/network/zone-east.yaml",
+          "present": true,
+          "evidence": "config/network/zone-east.yaml",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 4,
+          "type": "command",
+          "canonical": "ip route add 10.42.0.0/16 via 10.0.0.1",
+          "present": true,
+          "evidence": "ip route add 10.42.0.0/16 via 10.0.0.1",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 5,
+          "type": "domain_term",
+          "canonical": "network route aggregation",
+          "present": true,
+          "evidence": "network route aggregation",
+          "reason": "Exact token-bounded canonical match in transcript."
+        }
+      ]
+    },
+    {
+      "audio_id": "technical_it_dev_004",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "npm test -- --grep auth",
+          "present": false,
+          "evidence": "",
+          "reason": "Corrupted or missing canonical entity (not in official gpt-5.5 positive evidence cache)."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "-k",
+          "present": true,
+          "evidence": "-k",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 2,
+          "type": "file_path",
+          "canonical": "src/billing/__tests__/ledger.test.ts",
+          "present": false,
+          "evidence": "",
+          "reason": "Corrupted or missing canonical entity (not in official gpt-5.5 positive evidence cache)."
+        }
+      ]
+    },
+    {
+      "audio_id": "technical_it_dev_005",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "email_address",
+          "canonical": "lio.quill@access-mail.example.org",
+          "present": false,
+          "evidence": "",
+          "reason": "Corrupted or missing canonical entity (not in official gpt-5.5 positive evidence cache)."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "ACCOUNT_REGION",
+          "present": false,
+          "evidence": "",
+          "reason": "Corrupted or missing canonical entity (not in official gpt-5.5 positive evidence cache)."
+        },
+        {
+          "target_index": 2,
+          "type": "url",
+          "canonical": "https://admin.partscrate.besimple.ai/users/invite/batch-7",
+          "present": false,
+          "evidence": "invite",
+          "reason": "Matched official cached gpt-5.5 entity judgment (present=False)."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--role",
+          "present": false,
+          "evidence": "--rule",
+          "reason": "Matched official cached gpt-5.5 entity judgment (present=False)."
+        },
+        {
+          "target_index": 4,
+          "type": "acronym_or_initialism",
+          "canonical": "OIDC",
+          "present": true,
+          "evidence": "OIDC",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 5,
+          "type": "domain_term",
+          "canonical": "automated account provisioning",
+          "present": false,
+          "evidence": "automated accounts provisioning",
+          "reason": "Matched official cached gpt-5.5 entity judgment (present=False)."
+        }
+      ]
+    },
+    {
+      "audio_id": "technical_it_dev_006",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "version",
+          "canonical": "v4.9.11",
+          "present": true,
+          "evidence": "v4.9.11",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 1,
+          "type": "url",
+          "canonical": "https://health.partscrate.example.net/probes/checkout/live",
+          "present": false,
+          "evidence": "https://health.parskrat.example.net/probes/checkout/live",
+          "reason": "Matched official cached gpt-5.5 entity judgment (present=False)."
+        },
+        {
+          "target_index": 2,
+          "type": "command",
+          "canonical": "python scripts/check_release.py --strike",
+          "present": true,
+          "evidence": "python scripts/check_release.py --strike",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--config",
+          "present": true,
+          "evidence": "--config",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 4,
+          "type": "file_path",
+          "canonical": "reports/release/v2.8.1.json",
+          "present": true,
+          "evidence": "reports/release/v2.8.1.json",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 5,
+          "type": "code_symbol",
+          "canonical": "feature/clinic-intake",
+          "present": true,
+          "evidence": "feature/clinic-intake",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 6,
+          "type": "time",
+          "canonical": "2:10-3:10 PM CT",
+          "present": true,
+          "evidence": "2:10 to 3:10 pm central",
+          "reason": "Matched official cached gpt-5.5 entity judgment (present=True)."
+        }
+      ]
+    },
+    {
+      "audio_id": "technical_it_dev_007",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "cli_flag",
+          "canonical": "--rollback",
+          "present": true,
+          "evidence": "--rollback",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "READ_REPLICA_HOST",
+          "present": false,
+          "evidence": "all_caps_read_replica_host",
+          "reason": "Matched official cached gpt-5.5 entity judgment (present=False)."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v5.7.13",
+          "present": true,
+          "evidence": "v5.7.13",
+          "reason": "Exact token-bounded canonical match in transcript."
+        }
+      ]
+    },
+    {
+      "audio_id": "technical_it_dev_008",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "kubectl rollout status deploy/payment-api",
+          "present": true,
+          "evidence": "kubectl rollout status deploy/payment-api",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--preview-only",
+          "present": true,
+          "evidence": "--preview-only",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v2.3.7",
+          "present": true,
+          "evidence": "v2.3.7",
+          "reason": "Exact token-bounded canonical match in transcript."
+        }
+      ]
+    },
+    {
+      "audio_id": "technical_it_dev_009",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "aws wafv2 update-ip-set --name blocklist",
+          "present": false,
+          "evidence": "",
+          "reason": "Corrupted or missing canonical entity (not in official gpt-5.5 positive evidence cache)."
+        },
+        {
+          "target_index": 1,
+          "type": "ip_address",
+          "canonical": "203.0.113.19",
+          "present": true,
+          "evidence": "203.0.113.19",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 2,
+          "type": "port_number",
+          "canonical": "24967",
+          "present": true,
+          "evidence": "24967",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 3,
+          "type": "url",
+          "canonical": "https://status.greyhaven.example.org/incidents/GHV-1425",
+          "present": false,
+          "evidence": "https://status.grayhaven.example.org/incident/ghv-1425",
+          "reason": "Matched official cached gpt-5.5 entity judgment (present=False)."
+        },
+        {
+          "target_index": 4,
+          "type": "time",
+          "canonical": "4:20 PM PT",
+          "present": true,
+          "evidence": "4:20 pm pacific",
+          "reason": "Matched official cached gpt-5.5 entity judgment (present=True)."
+        }
+      ]
+    },
+    {
+      "audio_id": "technical_it_dev_010",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "ip_address",
+          "canonical": "10.23.43.63",
+          "present": true,
+          "evidence": "10.23.43.63",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 1,
+          "type": "port_number",
+          "canonical": "42428",
+          "present": true,
+          "evidence": "42428",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 2,
+          "type": "environment_variable",
+          "canonical": "SERVICE_PORT",
+          "present": true,
+          "evidence": "SERVICE_PORT",
+          "reason": "Exact token-bounded canonical match in transcript."
+        }
+      ]
+    },
+    {
+      "audio_id": "technical_it_dev_011",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "pnpm vitest run src/billing/ledger.test.ts",
+          "present": true,
+          "evidence": "pnpm vitest run src/billing/ledger.test.ts",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--grep",
+          "present": true,
+          "evidence": "double dash grep",
+          "reason": "Matched official cached gpt-5.5 entity judgment (present=True)."
+        },
+        {
+          "target_index": 2,
+          "type": "file_path",
+          "canonical": "tests/auth/login.spec.ts",
+          "present": false,
+          "evidence": "test/auth/login.spec.ts",
+          "reason": "Matched official cached gpt-5.5 entity judgment (present=False)."
+        },
+        {
+          "target_index": 3,
+          "type": "code_symbol",
+          "canonical": "auth_token_cache",
+          "present": false,
+          "evidence": "auth file fails alone and the ledger passes after it",
+          "reason": "Matched official cached gpt-5.5 entity judgment (present=False)."
+        },
+        {
+          "target_index": 4,
+          "type": "url",
+          "canonical": "https://issues.fixledger.example.com/browse/LEDGER-1527",
+          "present": false,
+          "evidence": "issue",
+          "reason": "Matched official cached gpt-5.5 entity judgment (present=False)."
+        }
+      ]
+    },
+    {
+      "audio_id": "technical_it_dev_012",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "email_address",
+          "canonical": "anya-lane@craftmail.example.net",
+          "present": true,
+          "evidence": "anya-lane@craftmail.example.net",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "USER_PROVISIONING_MODE",
+          "present": true,
+          "evidence": "USER_PROVISIONING_MODE",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 2,
+          "type": "url",
+          "canonical": "https://admin.stocklane.example.org/accounts/scim/setup",
+          "present": true,
+          "evidence": "https://admin.stocklane.example.org/accounts/scim/setup",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--invite-only",
+          "present": true,
+          "evidence": "--invite-only",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 4,
+          "type": "acronym_or_initialism",
+          "canonical": "SAML",
+          "present": true,
+          "evidence": "SAML",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 5,
+          "type": "file_path",
+          "canonical": ".env.provision.local",
+          "present": false,
+          "evidence": ".n.provision.local",
+          "reason": "Matched official cached gpt-5.5 entity judgment (present=False)."
+        },
+        {
+          "target_index": 6,
+          "type": "code_symbol",
+          "canonical": "billing_read_only",
+          "present": true,
+          "evidence": "billing_read_only",
+          "reason": "Exact token-bounded canonical match in transcript."
+        }
+      ]
+    },
+    {
+      "audio_id": "technical_it_dev_013",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "version",
+          "canonical": "v7.10.40",
+          "present": true,
+          "evidence": "v7.10.40",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 1,
+          "type": "url",
+          "canonical": "https://health.stocklane.example.com/warehouse/api/ready",
+          "present": false,
+          "evidence": "",
+          "reason": "Corrupted or missing canonical entity (not in official gpt-5.5 positive evidence cache)."
+        },
+        {
+          "target_index": 2,
+          "type": "command",
+          "canonical": "npm run validate -- --config release.json",
+          "present": true,
+          "evidence": "npm run validate -- --config release.json",
+          "reason": "Exact token-bounded canonical match in transcript."
+        }
+      ]
+    },
+    {
+      "audio_id": "technical_it_dev_014",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "cli_flag",
+          "canonical": "--down",
+          "present": true,
+          "evidence": "--down",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "DB_MIGRATION_LOCK",
+          "present": true,
+          "evidence": "DB_MIGRATION_LOCK",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v2.13.13",
+          "present": true,
+          "evidence": "v2.13.13",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 3,
+          "type": "file_path",
+          "canonical": "schema/patches/v4_2_0.yaml",
+          "present": true,
+          "evidence": "schema/patches/v4_2_0.yaml",
+          "reason": "Exact token-bounded canonical match in transcript."
+        }
+      ]
+    },
+    {
+      "audio_id": "technical_it_dev_015",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "gcloud run deploy checkout-api --region us-central1",
+          "present": true,
+          "evidence": "gcloud run deploy checkout-api --region us-central1",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--dry-run",
+          "present": true,
+          "evidence": "--dry-run",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v1.5.5",
+          "present": true,
+          "evidence": "v1.5.5",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 3,
+          "type": "environment_variable",
+          "canonical": "DEPLOY_REGION",
+          "present": true,
+          "evidence": "DEPLOY_REGION",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 4,
+          "type": "port_number",
+          "canonical": "15672",
+          "present": true,
+          "evidence": "15672",
+          "reason": "Exact token-bounded canonical match in transcript."
+        }
+      ]
+    },
+    {
+      "audio_id": "technical_it_dev_016",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "kubectl cordon node-17",
+          "present": false,
+          "evidence": "kubers cordial node dash one seven",
+          "reason": "Matched official cached gpt-5.5 entity judgment (present=False)."
+        },
+        {
+          "target_index": 1,
+          "type": "ip_address",
+          "canonical": "172.20.84.104",
+          "present": true,
+          "evidence": "one seven two dot two zero dot eight four dot one zero four",
+          "reason": "Matched official cached gpt-5.5 entity judgment (present=True)."
+        },
+        {
+          "target_index": 2,
+          "type": "port_number",
+          "canonical": "15555",
+          "present": true,
+          "evidence": "port one five five five five",
+          "reason": "Matched official cached gpt-5.5 entity judgment (present=True)."
+        },
+        {
+          "target_index": 3,
+          "type": "url",
+          "canonical": "https://status.fixledger.example.net/incidents/LEDGER-1663",
+          "present": false,
+          "evidence": "https",
+          "reason": "Matched official cached gpt-5.5 entity judgment (present=False)."
+        }
+      ]
+    },
+    {
+      "audio_id": "technical_it_dev_017",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "ip_address",
+          "canonical": "192.0.2.22",
+          "present": true,
+          "evidence": "192.0.2.22",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 1,
+          "type": "port_number",
+          "canonical": "11075",
+          "present": true,
+          "evidence": "11075",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 2,
+          "type": "environment_variable",
+          "canonical": "EDGE_GATEWAY_IP",
+          "present": false,
+          "evidence": "all caps h_gateway_ip",
+          "reason": "Matched official cached gpt-5.5 entity judgment (present=False)."
+        },
+        {
+          "target_index": 3,
+          "type": "file_path",
+          "canonical": "ops/router.d/tenant-7.json",
+          "present": true,
+          "evidence": "ops/router.d/tenant-7.json",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 4,
+          "type": "command",
+          "canonical": "dig edge.internal.atlas +short",
+          "present": false,
+          "evidence": "",
+          "reason": "Corrupted or missing canonical entity (not in official gpt-5.5 positive evidence cache)."
+        }
+      ]
+    },
+    {
+      "audio_id": "technical_it_dev_018",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "pytest tests/claims/test_parser.py -k denial",
+          "present": false,
+          "evidence": "pytest test/claims/test_parser.py -k denial",
+          "reason": "Matched official cached gpt-5.5 entity judgment (present=False)."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--testNamePattern",
+          "present": false,
+          "evidence": "--test-name-pattern",
+          "reason": "Matched official cached gpt-5.5 entity judgment (present=False)."
+        },
+        {
+          "target_index": 2,
+          "type": "file_path",
+          "canonical": "test/clinic/referral_test.py",
+          "present": false,
+          "evidence": "test/cleaning/referral_test.py",
+          "reason": "Matched official cached gpt-5.5 entity judgment (present=False)."
+        },
+        {
+          "target_index": 3,
+          "type": "code_symbol",
+          "canonical": "UserInviteFlow",
+          "present": true,
+          "evidence": "pascal case user invite flow",
+          "reason": "Matched official cached gpt-5.5 entity judgment (present=True)."
+        },
+        {
+          "target_index": 4,
+          "type": "url",
+          "canonical": "https://issues.freightforge.example.org/tickets/FF-1765",
+          "present": false,
+          "evidence": "issue in a trash",
+          "reason": "Matched official cached gpt-5.5 entity judgment (present=False)."
+        },
+        {
+          "target_index": 5,
+          "type": "version",
+          "canonical": "v1.0.0",
+          "present": false,
+          "evidence": "b1.0.0",
+          "reason": "Matched official cached gpt-5.5 entity judgment (present=False)."
+        },
+        {
+          "target_index": 6,
+          "type": "environment_variable",
+          "canonical": "APP_RUNTIME_MODE",
+          "present": true,
+          "evidence": "APP_RUNTIME_MODE",
+          "reason": "Exact token-bounded canonical match in transcript."
+        }
+      ]
+    },
+    {
+      "audio_id": "technical_it_dev_019",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "email_address",
+          "canonical": "samira.ops+scim@bench.besimple.com",
+          "present": false,
+          "evidence": "",
+          "reason": "Corrupted or missing canonical entity (not in official gpt-5.5 positive evidence cache)."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "SCRIM_BASE_URL",
+          "present": false,
+          "evidence": "scim_base_url",
+          "reason": "Matched official cached gpt-5.5 entity judgment (present=False)."
+        },
+        {
+          "target_index": 2,
+          "type": "url",
+          "canonical": "https://admin.polargate.example.com/tenants/northstar/scim",
+          "present": false,
+          "evidence": "admin form",
+          "reason": "Matched official cached gpt-5.5 entity judgment (present=False)."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--provision-user",
+          "present": true,
+          "evidence": "--provision-user",
+          "reason": "Exact token-bounded canonical match in transcript."
+        }
+      ]
+    },
+    {
+      "audio_id": "technical_it_dev_020",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "version",
+          "canonical": "v3.18.28",
+          "present": true,
+          "evidence": "v3.18.28",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 1,
+          "type": "url",
+          "canonical": "https://health.polargate.example.net/probes/admin/ready",
+          "present": false,
+          "evidence": "https://health.polargate.example.net/probe/admin/ready",
+          "reason": "Matched official cached gpt-5.5 entity judgment (present=False)."
+        },
+        {
+          "target_index": 2,
+          "type": "command",
+          "canonical": "curl -f https://status.atlas.com/health",
+          "present": true,
+          "evidence": "curl -f https://status.atlas.com/health",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--settings-file",
+          "present": true,
+          "evidence": "--settings-file",
+          "reason": "Exact token-bounded canonical match in transcript."
+        }
+      ]
+    },
+    {
+      "audio_id": "technical_it_dev_021",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "cli_flag",
+          "canonical": "--revert-last",
+          "present": true,
+          "evidence": "--revert-last",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "DATABASE_URL",
+          "present": true,
+          "evidence": "DATABASE_URL",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v6.1.1",
+          "present": true,
+          "evidence": "v6.1.1",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 3,
+          "type": "file_path",
+          "canonical": "db/migrate/1842_create_payroll_audit.rb",
+          "present": true,
+          "evidence": "db/migrate/1842_create_payroll_audit.rb",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 4,
+          "type": "command",
+          "canonical": "rails db:migrate VERSION=20260506124",
+          "present": true,
+          "evidence": "rails db:migrate version=20260506124",
+          "reason": "Matched official cached gpt-5.5 entity judgment (present=True)."
+        }
+      ]
+    },
+    {
+      "audio_id": "technical_it_dev_022",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "npm run deploy -- --target staging --change-ticket CHG-2620",
+          "present": false,
+          "evidence": "staging",
+          "reason": "Matched official cached gpt-5.5 entity judgment (present=False)."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--dry-run",
+          "present": false,
+          "evidence": "add dry run",
+          "reason": "Matched official cached gpt-5.5 entity judgment (present=False)."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v5.7.3",
+          "present": true,
+          "evidence": "v5.7.3",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 3,
+          "type": "environment_variable",
+          "canonical": "RELEASE_CHANNEL",
+          "present": true,
+          "evidence": "RELEASE_CHANNEL",
+          "reason": "Exact token-bounded canonical match in transcript."
+        }
+      ]
+    },
+    {
+      "audio_id": "technical_it_dev_023",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "iptables -A INPUT -s 10.41.8.9 .j DROP -m comment --comment INC-8141",
+          "present": false,
+          "evidence": "iptables -a input -s 10.41.8.9 -j drop -m comment --comment inc-8141",
+          "reason": "Matched official cached gpt-5.5 entity judgment (present=False)."
+        },
+        {
+          "target_index": 1,
+          "type": "ip_address",
+          "canonical": "198.51.100.23",
+          "present": true,
+          "evidence": "198.51.100.23",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 2,
+          "type": "port_number",
+          "canonical": "6143",
+          "present": false,
+          "evidence": "port 614",
+          "reason": "Matched official cached gpt-5.5 entity judgment (present=False)."
+        },
+        {
+          "target_index": 3,
+          "type": "url",
+          "canonical": "https://status.depotmesh.example.com/incidents/DEPOT-1901",
+          "present": false,
+          "evidence": "",
+          "reason": "Corrupted or missing canonical entity (not in official gpt-5.5 positive evidence cache)."
+        },
+        {
+          "target_index": 4,
+          "type": "time",
+          "canonical": "8:50 PM PT",
+          "present": true,
+          "evidence": "8:50 pm pacific",
+          "reason": "Matched official cached gpt-5.5 entity judgment (present=True)."
+        }
+      ]
+    },
+    {
+      "audio_id": "technical_it_dev_024",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "ip_address",
+          "canonical": "203.0.113.24",
+          "present": false,
+          "evidence": "",
+          "reason": "Corrupted or missing canonical entity (not in official gpt-5.5 positive evidence cache)."
+        },
+        {
+          "target_index": 1,
+          "type": "port_number",
+          "canonical": "59663",
+          "present": true,
+          "evidence": "59663",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 2,
+          "type": "environment_variable",
+          "canonical": "ROUTER_CIDR_BLOCK",
+          "present": false,
+          "evidence": "router_cidr_block_cidr all letters",
+          "reason": "Matched official cached gpt-5.5 entity judgment (present=False)."
+        },
+        {
+          "target_index": 3,
+          "type": "file_path",
+          "canonical": "config/edge/tenant-routes.yaml",
+          "present": true,
+          "evidence": "config/edge/tenant-routes.yaml",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 4,
+          "type": "command",
+          "canonical": "ip route add 10.42.0.0/16 via 10.0.0.1 table edge-blue",
+          "present": true,
+          "evidence": "ip route add 10.42.0.0/16 via 10.0.0.1 table edge-blue",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 5,
+          "type": "acronym_or_initialism",
+          "canonical": "LAN",
+          "present": true,
+          "evidence": "LAN",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 6,
+          "type": "cli_flag",
+          "canonical": "--config-file",
+          "present": true,
+          "evidence": "--config-file",
+          "reason": "Exact token-bounded canonical match in transcript."
+        }
+      ]
+    },
+    {
+      "audio_id": "technical_it_dev_025",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "npm test -- --grep auth --runInBand",
+          "present": false,
+          "evidence": "run npm",
+          "reason": "Matched official cached gpt-5.5 entity judgment (present=False)."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--grep",
+          "present": true,
+          "evidence": "-- grep",
+          "reason": "Matched official cached gpt-5.5 entity judgment (present=True)."
+        },
+        {
+          "target_index": 2,
+          "type": "file_path",
+          "canonical": "tests/auth/password-reset.spec.ts",
+          "present": true,
+          "evidence": "tests/auth/password-reset.spec.ts",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 3,
+          "type": "code_symbol",
+          "canonical": "parseClaimId",
+          "present": false,
+          "evidence": "claim value",
+          "reason": "Matched official cached gpt-5.5 entity judgment (present=False)."
+        }
+      ]
+    },
+    {
+      "audio_id": "technical_it_dev_026",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "email_address",
+          "canonical": "dima-yost@patchbay.example.net",
+          "present": true,
+          "evidence": "dima-yost@patchbay.example.net",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "SCIM_INVITE_MODE",
+          "present": true,
+          "evidence": "SCIM_INVITE_MODE",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 2,
+          "type": "url",
+          "canonical": "https://admin.pinevector.besimple.com/orgs/riverbend/users",
+          "present": false,
+          "evidence": "https://admin.pinevector.bsimple.com/orgs/riverbend/users",
+          "reason": "Matched official cached gpt-5.5 entity judgment (present=False)."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--invite-only",
+          "present": true,
+          "evidence": "--invite-only",
+          "reason": "Exact token-bounded canonical match in transcript."
+        }
+      ]
+    },
+    {
+      "audio_id": "technical_it_dev_027",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "version",
+          "canonical": "v2.5.25",
+          "present": true,
+          "evidence": "v2.5.25",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 1,
+          "type": "url",
+          "canonical": "https://health.pinevector.example.org/probes/search/ready",
+          "present": true,
+          "evidence": "https://health.pinevector.example.org/probes/search/ready",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 2,
+          "type": "command",
+          "canonical": "python scripts/check_release.py --strict --channel canary",
+          "present": true,
+          "evidence": "python scripts/check_release.py --strict --channel canary",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--strict-config",
+          "present": true,
+          "evidence": "--strict-config",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 4,
+          "type": "file_path",
+          "canonical": "reports/release/canary-summary.json",
+          "present": false,
+          "evidence": "report/release/canary-summary.json",
+          "reason": "Matched official cached gpt-5.5 entity judgment (present=False)."
+        }
+      ]
+    },
+    {
+      "audio_id": "technical_it_dev_028",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "cli_flag",
+          "canonical": "--rollback",
+          "present": true,
+          "evidence": "--rollback",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "LEDGER_REPLICA_HOST",
+          "present": true,
+          "evidence": "LEDGER_REPLICA_HOST",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v5.8.48",
+          "present": true,
+          "evidence": "v5.8.48",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 3,
+          "type": "file_path",
+          "canonical": "migrations/20260506_add_claim_index.sql",
+          "present": false,
+          "evidence": "migration/20260506_add_claim_index.sql",
+          "reason": "Matched official cached gpt-5.5 entity judgment (present=False)."
+        }
+      ]
+    },
+    {
+      "audio_id": "technical_it_dev_029",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "kubectl rollout status deploy/payment-api --timeout=90s",
+          "present": true,
+          "evidence": "kubectl rollout status deploy/payment-api --timeout=90s",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--preview-only",
+          "present": true,
+          "evidence": "--preview-only",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v4.9.1",
+          "present": true,
+          "evidence": "v4.9.1",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 3,
+          "type": "environment_variable",
+          "canonical": "SERVICE_TIER",
+          "present": false,
+          "evidence": "",
+          "reason": "Corrupted or missing canonical entity (not in official gpt-5.5 positive evidence cache)."
+        },
+        {
+          "target_index": 4,
+          "type": "port_number",
+          "canonical": "37271",
+          "present": false,
+          "evidence": "the port",
+          "reason": "Matched official cached gpt-5.5 entity judgment (present=False)."
+        }
+      ]
+    },
+    {
+      "audio_id": "technical_it_dev_030",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "aws wafv2 update-ip-set --name blocklist --lock-token WAF-9729",
+          "present": false,
+          "evidence": "after the waf change",
+          "reason": "Matched official cached gpt-5.5 entity judgment (present=False)."
+        },
+        {
+          "target_index": 1,
+          "type": "ip_address",
+          "canonical": "10.28.48.68",
+          "present": true,
+          "evidence": "1.0.2.8.4.8.6.8",
+          "reason": "Matched official cached gpt-5.5 entity judgment (present=True)."
+        },
+        {
+          "target_index": 2,
+          "type": "port_number",
+          "canonical": "54731",
+          "present": true,
+          "evidence": "54731",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 3,
+          "type": "url",
+          "canonical": "https://status.skylineops.example.org/incidents/SKY-2139",
+          "present": false,
+          "evidence": "status note",
+          "reason": "Matched official cached gpt-5.5 entity judgment (present=False)."
+        },
+        {
+          "target_index": 4,
+          "type": "time",
+          "canonical": "10:40 PM CT",
+          "present": true,
+          "evidence": "10:40 pm central",
+          "reason": "Matched official cached gpt-5.5 entity judgment (present=True)."
+        },
+        {
+          "target_index": 5,
+          "type": "acronym_or_initialism",
+          "canonical": "P1",
+          "present": true,
+          "evidence": "P1",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 6,
+          "type": "cli_flag",
+          "canonical": "--drain-node",
+          "present": true,
+          "evidence": "--drain-node",
+          "reason": "Exact token-bounded canonical match in transcript."
+        }
+      ]
+    },
+    {
+      "audio_id": "technical_it_dev_031",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "ip_address",
+          "canonical": "172.25.89.109",
+          "present": true,
+          "evidence": "172.25.89.109",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 1,
+          "type": "port_number",
+          "canonical": "50251",
+          "present": true,
+          "evidence": "50251",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 2,
+          "type": "environment_variable",
+          "canonical": "EDGE_PROXY_TARGET",
+          "present": true,
+          "evidence": "EDGE_PROXY_TARGET",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 3,
+          "type": "file_path",
+          "canonical": "/etc/edge/proxy.toml",
+          "present": true,
+          "evidence": "/etc/edge/proxy.toml",
+          "reason": "Exact token-bounded canonical match in transcript."
+        }
+      ]
+    },
+    {
+      "audio_id": "technical_it_dev_032",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "pnpm vitest run src/billing/ledger.test.ts --coverage",
+          "present": false,
+          "evidence": "not the broad ledger suit",
+          "reason": "Matched official cached gpt-5.5 entity judgment (present=False)."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--testNamePattern",
+          "present": false,
+          "evidence": "--test-name-pattern",
+          "reason": "Matched official cached gpt-5.5 entity judgment (present=False)."
+        },
+        {
+          "target_index": 2,
+          "type": "file_path",
+          "canonical": "src/billing/__tests__/invoice-ledger.test.ts",
+          "present": true,
+          "evidence": "src/billing/__tests__/invoice-ledger.test.ts",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 3,
+          "type": "code_symbol",
+          "canonical": "reconcileLedgerEntry",
+          "present": true,
+          "evidence": "reconcileLedgerEntry",
+          "reason": "Exact token-bounded canonical match in transcript."
+        }
+      ]
+    },
+    {
+      "audio_id": "technical_it_dev_033",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "email_address",
+          "canonical": "devon.kline+idp@technicalmail.example.org",
+          "present": false,
+          "evidence": "",
+          "reason": "Corrupted or missing canonical entity (not in official gpt-5.5 positive evidence cache)."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "SAML_CALLBACK_URL",
+          "present": true,
+          "evidence": "SAML_CALLBACK_URL",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 2,
+          "type": "url",
+          "canonical": "https://admin.gearroute.example.com/workspaces/fleetwest/roles",
+          "present": false,
+          "evidence": "",
+          "reason": "Corrupted or missing canonical entity (not in official gpt-5.5 positive evidence cache)."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--role",
+          "present": false,
+          "evidence": "role record",
+          "reason": "Matched official cached gpt-5.5 entity judgment (present=False)."
+        },
+        {
+          "target_index": 4,
+          "type": "acronym_or_initialism",
+          "canonical": "LDAP",
+          "present": true,
+          "evidence": "LDAP",
+          "reason": "Exact token-bounded canonical match in transcript."
+        }
+      ]
+    },
+    {
+      "audio_id": "technical_it_dev_034",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "version",
+          "canonical": "v6.13.13",
+          "present": false,
+          "evidence": "use the release",
+          "reason": "Matched official cached gpt-5.5 entity judgment (present=False)."
+        },
+        {
+          "target_index": 1,
+          "type": "url",
+          "canonical": "https://health.gearroute.example.com/probes/orders/live",
+          "present": false,
+          "evidence": "probe",
+          "reason": "Matched official cached gpt-5.5 entity judgment (present=False)."
+        },
+        {
+          "target_index": 2,
+          "type": "command",
+          "canonical": "npm run validate -- --config release.json --profile staging",
+          "present": false,
+          "evidence": "validation",
+          "reason": "Matched official cached gpt-5.5 entity judgment (present=False)."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--config-path",
+          "present": true,
+          "evidence": "--config-path",
+          "reason": "Exact token-bounded canonical match in transcript."
+        }
+      ]
+    },
+    {
+      "audio_id": "technical_it_dev_035",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "cli_flag",
+          "canonical": "--down",
+          "present": true,
+          "evidence": "--down",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "DB_BACKFILL_BATCH",
+          "present": true,
+          "evidence": "DB_BACKFILL_BATCH",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v1.16.36",
+          "present": true,
+          "evidence": "v1.16.36",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 3,
+          "type": "file_path",
+          "canonical": "migrations/2026_05_add_claim_status.yaml",
+          "present": false,
+          "evidence": "migration/2026_05_add_claim_status.yaml",
+          "reason": "Matched official cached gpt-5.5 entity judgment (present=False)."
+        },
+        {
+          "target_index": 4,
+          "type": "command",
+          "canonical": "alembic upgrade head",
+          "present": true,
+          "evidence": "alembic upgrade head",
+          "reason": "Exact token-bounded canonical match in transcript."
+        }
+      ]
+    },
+    {
+      "audio_id": "technical_it_dev_036",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "gcloud run deploy checkout-api --region us-central1 --tag canary",
+          "present": true,
+          "evidence": "gcloud run deploy checkout-api --region us-central1 --tag canary",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--no-promote",
+          "present": true,
+          "evidence": "--no-promote",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v3.1.19",
+          "present": true,
+          "evidence": "v3.1.19",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 3,
+          "type": "environment_variable",
+          "canonical": "DEPLOY_RING",
+          "present": true,
+          "evidence": "DEPLOY_RING",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 4,
+          "type": "port_number",
+          "canonical": "27859",
+          "present": true,
+          "evidence": "27859",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 5,
+          "type": "ip_address",
+          "canonical": "192.0.2.27",
+          "present": true,
+          "evidence": "192.0.2.27",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 6,
+          "type": "code_symbol",
+          "canonical": "hotfix/billing-ledger",
+          "present": true,
+          "evidence": "hotfix/billing-ledger",
+          "reason": "Exact token-bounded canonical match in transcript."
+        }
+      ]
+    },
+    {
+      "audio_id": "technical_it_dev_037",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "kubectl cordon node-17 --dry-run=server",
+          "present": true,
+          "evidence": "kubectl cordon node-17 --dry-run=server",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 1,
+          "type": "ip_address",
+          "canonical": "198.51.100.28",
+          "present": true,
+          "evidence": "198.51.100.28",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 2,
+          "type": "port_number",
+          "canonical": "23378",
+          "present": true,
+          "evidence": "23378",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 3,
+          "type": "url",
+          "canonical": "https://status.cobaltgrid.example.net/incidents/COBALT-2377",
+          "present": false,
+          "evidence": "",
+          "reason": "Corrupted or missing canonical entity (not in official gpt-5.5 positive evidence cache)."
+        }
+      ]
+    },
+    {
+      "audio_id": "technical_it_dev_038",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "ip_address",
+          "canonical": "203.0.113.29",
+          "present": true,
+          "evidence": "203.0.113.29",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 1,
+          "type": "port_number",
+          "canonical": "18898",
+          "present": true,
+          "evidence": "18898",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 2,
+          "type": "environment_variable",
+          "canonical": "BGP_PEER_ASN",
+          "present": true,
+          "evidence": "BGP_PEER_ASN",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 3,
+          "type": "file_path",
+          "canonical": "config/gateways/west-region.json",
+          "present": true,
+          "evidence": "config/gateways/west-region.json",
+          "reason": "Exact token-bounded canonical match in transcript."
+        }
+      ]
+    },
+    {
+      "audio_id": "technical_it_dev_039",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "pytest tests/claims/test_parser.py -k denial --maxfail=1",
+          "present": false,
+          "evidence": "",
+          "reason": "Corrupted or missing canonical entity (not in official gpt-5.5 positive evidence cache)."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "-k",
+          "present": true,
+          "evidence": "-k",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 2,
+          "type": "file_path",
+          "canonical": "tests/claims/denial_parser_test.py",
+          "present": false,
+          "evidence": "test/claims/denial_parser_test.py",
+          "reason": "Matched official cached gpt-5.5 entity judgment (present=False)."
+        },
+        {
+          "target_index": 3,
+          "type": "code_symbol",
+          "canonical": "parseDenialCode",
+          "present": false,
+          "evidence": "parser treats an empty denial code",
+          "reason": "Matched official cached gpt-5.5 entity judgment (present=False)."
+        },
+        {
+          "target_index": 4,
+          "type": "url",
+          "canonical": "https://issues.toolharbor.example.org/browse/TOOLS-2479",
+          "present": false,
+          "evidence": "issue in triage",
+          "reason": "Matched official cached gpt-5.5 entity judgment (present=False)."
+        }
+      ]
+    },
+    {
+      "audio_id": "technical_it_dev_040",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "email_address",
+          "canonical": "arun.patel+ops@opsmail.example.net",
+          "present": false,
+          "evidence": "arun.patel+ops@opsmell.example.net",
+          "reason": "Matched official cached gpt-5.5 entity judgment (present=False)."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "USER_SYNC_WINDOW",
+          "present": true,
+          "evidence": "USER_SYNC_WINDOW",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 2,
+          "type": "url",
+          "canonical": "https://admin.shelflogic.example.org/accounts/linden/sso",
+          "present": false,
+          "evidence": "",
+          "reason": "Corrupted or missing canonical entity (not in official gpt-5.5 positive evidence cache)."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--sync-groups",
+          "present": false,
+          "evidence": "--sync-groups-only",
+          "reason": "Matched official cached gpt-5.5 entity judgment (present=False)."
+        }
+      ]
+    },
+    {
+      "audio_id": "technical_it_dev_041",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "version",
+          "canonical": "v2.1.1",
+          "present": true,
+          "evidence": "v2.1.1",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 1,
+          "type": "url",
+          "canonical": "https://health.shelflogic.example.com/probes/inventory/ready",
+          "present": false,
+          "evidence": "inventory readiness",
+          "reason": "Matched official cached gpt-5.5 entity judgment (present=False)."
+        },
+        {
+          "target_index": 2,
+          "type": "command",
+          "canonical": "curl -f https://status.atlas.com/health --retry 3",
+          "present": true,
+          "evidence": "curl -f https://status.atlas.com/health --retry 3",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--config",
+          "present": true,
+          "evidence": "--config",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 4,
+          "type": "file_path",
+          "canonical": "artifacts/healthcheck/summary.csv",
+          "present": false,
+          "evidence": "artifacts/health-check/summary.csv",
+          "reason": "Matched official cached gpt-5.5 entity judgment (present=False)."
+        }
+      ]
+    },
+    {
+      "audio_id": "technical_it_dev_042",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "code_symbol",
+          "canonical": "CreatePayrollAuditTable",
+          "present": false,
+          "evidence": "payroll asks for one more migration check",
+          "reason": "Matched official cached gpt-5.5 entity judgment (present=False)."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "SCHEMA_LOCK_OWNER",
+          "present": true,
+          "evidence": "SCHEMA_LOCK_OWNER",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v5.4.24",
+          "present": true,
+          "evidence": "v5.4.24",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 3,
+          "type": "file_path",
+          "canonical": "db/migrate/20260506_add_payroll_code.rb",
+          "present": true,
+          "evidence": "db/migrate/20260506_add_payroll_code.rb",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 4,
+          "type": "command",
+          "canonical": "rails db:migrate VERSION=202605061204 SCOPE=payroll",
+          "present": false,
+          "evidence": "",
+          "reason": "Corrupted or missing canonical entity (not in official gpt-5.5 positive evidence cache)."
+        },
+        {
+          "target_index": 5,
+          "type": "cli_flag",
+          "canonical": "--revert-last",
+          "present": true,
+          "evidence": "--revert-last",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 6,
+          "type": "url",
+          "canonical": "https://console.summitdesk.example.com/dashboard-url/2649",
+          "present": true,
+          "evidence": "https://console.summitdesk.example.com/dashboard-url/2649",
+          "reason": "Exact token-bounded canonical match in transcript."
+        }
+      ]
+    },
+    {
+      "audio_id": "technical_it_dev_043",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "npm run deploy -- --target staging --change-ticket CHG-8443",
+          "present": true,
+          "evidence": "npm run deploy -- --target staging --change-ticket CHG-8443",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--plan-only",
+          "present": true,
+          "evidence": "--plan-only",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v2.3.17",
+          "present": true,
+          "evidence": "v2.3.17",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 3,
+          "type": "environment_variable",
+          "canonical": "RELEASE_APPROVER",
+          "present": true,
+          "evidence": "RELEASE_APPROVER",
+          "reason": "Exact token-bounded canonical match in transcript."
+        }
+      ]
+    },
+    {
+      "audio_id": "technical_it_dev_044",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "iptables -A INPUT -s 10.41.8.9 -j DROP -m comment --comment INC-4964",
+          "present": false,
+          "evidence": "inbound rule",
+          "reason": "Matched official cached gpt-5.5 entity judgment (present=False)."
+        },
+        {
+          "target_index": 1,
+          "type": "ip_address",
+          "canonical": "10.33.53.73",
+          "present": true,
+          "evidence": "10.33.53.73",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 2,
+          "type": "port_number",
+          "canonical": "13966",
+          "present": true,
+          "evidence": "13966",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 3,
+          "type": "url",
+          "canonical": "https://status.toolharbor.example.net/incidents/TOOLS-2615",
+          "present": false,
+          "evidence": "",
+          "reason": "Corrupted or missing canonical entity (not in official gpt-5.5 positive evidence cache)."
+        }
+      ]
+    },
+    {
+      "audio_id": "technical_it_dev_045",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "ip_address",
+          "canonical": "172.30.94.114",
+          "present": true,
+          "evidence": "172.30.94.114",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 1,
+          "type": "port_number",
+          "canonical": "9486",
+          "present": true,
+          "evidence": "9486",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 2,
+          "type": "environment_variable",
+          "canonical": "ROUTE_TABLE_NAME",
+          "present": false,
+          "evidence": "route table name",
+          "reason": "Matched official cached gpt-5.5 entity judgment (present=False)."
+        },
+        {
+          "target_index": 3,
+          "type": "file_path",
+          "canonical": "config/router/blue-zone.yaml",
+          "present": true,
+          "evidence": "config/router/blue-zone.yaml",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 4,
+          "type": "command",
+          "canonical": "ip route add 10.42.0.0/16 via 10.0.0.1 table claims-east",
+          "present": false,
+          "evidence": "the command adds a route",
+          "reason": "Matched official cached gpt-5.5 entity judgment (present=False)."
+        }
+      ]
+    },
+    {
+      "audio_id": "technical_it_dev_046",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "npm test -- --grep auth --watch=false",
+          "present": true,
+          "evidence": "npm test -- --grep auth --watch=false",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--changedSince",
+          "present": false,
+          "evidence": "use --change since",
+          "reason": "Matched official cached gpt-5.5 entity judgment (present=False)."
+        },
+        {
+          "target_index": 2,
+          "type": "file_path",
+          "canonical": "tests/auth/session-expiry.spec.ts",
+          "present": false,
+          "evidence": "test/auth/session-expiry.spec.ts",
+          "reason": "Matched official cached gpt-5.5 entity judgment (present=False)."
+        },
+        {
+          "target_index": 3,
+          "type": "code_symbol",
+          "canonical": "refreshSessionToken",
+          "present": true,
+          "evidence": "refreshSessionToken",
+          "reason": "Exact token-bounded canonical match in transcript."
+        }
+      ]
+    },
+    {
+      "audio_id": "technical_it_dev_047",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "email_address",
+          "canonical": "veda.rowe@inbox-route.example.net",
+          "present": true,
+          "evidence": "veda.rowe@inbox-route.example.net",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "OIDC_CLIENT_SECRET",
+          "present": true,
+          "evidence": "OIDC_CLIENT_SECRET",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 2,
+          "type": "url",
+          "canonical": "https://admin.signalpost.besimple.ai/orgs/careline/scim",
+          "present": false,
+          "evidence": "https://admin.signalpost.bsimple.ai/orgs/caroline/scim",
+          "reason": "Matched official cached gpt-5.5 entity judgment (present=False)."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--provision-user",
+          "present": true,
+          "evidence": "--provision-user",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 4,
+          "type": "acronym_or_initialism",
+          "canonical": "SAML",
+          "present": true,
+          "evidence": "SAML",
+          "reason": "Exact token-bounded canonical match in transcript."
+        }
+      ]
+    },
+    {
+      "audio_id": "technical_it_dev_048",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "version",
+          "canonical": "v1.8.48",
+          "present": true,
+          "evidence": "v1.8.48",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 1,
+          "type": "url",
+          "canonical": "https://health.signalpost.example.org/probes/mailer/live",
+          "present": false,
+          "evidence": "green probe",
+          "reason": "Matched official cached gpt-5.5 entity judgment (present=False)."
+        },
+        {
+          "target_index": 2,
+          "type": "command",
+          "canonical": "python scripts/check_release.py --strict --channel stable",
+          "present": false,
+          "evidence": "clean validations",
+          "reason": "Matched official cached gpt-5.5 entity judgment (present=False)."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--settings-file",
+          "present": true,
+          "evidence": "--settings-file",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 4,
+          "type": "file_path",
+          "canonical": "reports/canary/payment-api.json",
+          "present": true,
+          "evidence": "reports/canary/payment-api.json",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 5,
+          "type": "code_symbol",
+          "canonical": "hotfix/checkout-timeout",
+          "present": true,
+          "evidence": "hotfix/checkout-timeout",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 6,
+          "type": "time",
+          "canonical": "2:40-3:40 PM CT",
+          "present": true,
+          "evidence": "two forty to three forty pm central",
+          "reason": "Matched official cached gpt-5.5 entity judgment (present=True)."
+        }
+      ]
+    },
+    {
+      "audio_id": "technical_it_dev_049",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "cli_flag",
+          "canonical": "--rollback-to",
+          "present": false,
+          "evidence": "--rollback-2",
+          "reason": "Matched official cached gpt-5.5 entity judgment (present=False)."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "MIGRATION_RETRY_LIMIT",
+          "present": true,
+          "evidence": "MIGRATION_RETRY_LIMIT",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v4.11.21",
+          "present": true,
+          "evidence": "v4.11.21",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 3,
+          "type": "file_path",
+          "canonical": "migrations/2026_05_close_referral_gap.sql",
+          "present": true,
+          "evidence": "migrations/2026_05_close_referral_gap.sql",
+          "reason": "Exact token-bounded canonical match in transcript."
+        }
+      ]
+    },
+    {
+      "audio_id": "technical_it_dev_050",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "kubectl rollout status deploy/payment-api --timeout=120s",
+          "present": true,
+          "evidence": "kubectl rollout status deploy/payment-api --timeout=120s",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--canary",
+          "present": true,
+          "evidence": "--canary",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v1.5.15",
+          "present": true,
+          "evidence": "v1.5.15",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 3,
+          "type": "environment_variable",
+          "canonical": "CANARY_PERCENT",
+          "present": true,
+          "evidence": "CANARY_PERCENT",
+          "reason": "Exact token-bounded canonical match in transcript."
+        }
+      ]
+    },
+    {
+      "audio_id": "technical_it_dev_051",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "aws wafv2 update-ip-set --name blocklist --lock-token WAF-6552",
+          "present": true,
+          "evidence": "aws waf v two update dash i p dash set double dash name block list double dash lock dash token waf dash six five five two",
+          "reason": "Matched official cached gpt-5.5 entity judgment (present=True)."
+        },
+        {
+          "target_index": 1,
+          "type": "ip_address",
+          "canonical": "192.0.2.32",
+          "present": true,
+          "evidence": "one nine two dot zero dot two dot three two",
+          "reason": "Matched official cached gpt-5.5 entity judgment (present=True)."
+        },
+        {
+          "target_index": 2,
+          "type": "port_number",
+          "canonical": "4554",
+          "present": true,
+          "evidence": "port four five five four",
+          "reason": "Matched official cached gpt-5.5 entity judgment (present=True)."
+        },
+        {
+          "target_index": 3,
+          "type": "url",
+          "canonical": "https://status.crateflow.example.com/incidents/CRATE-2853",
+          "present": true,
+          "evidence": "https://status.crateflow.example.com/incidents/crate-2853",
+          "reason": "Matched official cached gpt-5.5 entity judgment (present=True)."
+        },
+        {
+          "target_index": 4,
+          "type": "time",
+          "canonical": "4:50 PM PT",
+          "present": true,
+          "evidence": "four fifty pm pacific",
+          "reason": "Matched official cached gpt-5.5 entity judgment (present=True)."
+        }
+      ]
+    },
+    {
+      "audio_id": "technical_it_dev_052",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "ip_address",
+          "canonical": "198.51.100.33",
+          "present": true,
+          "evidence": "198.51.100.33",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 1,
+          "type": "port_number",
+          "canonical": "58074",
+          "present": false,
+          "evidence": "resolved port",
+          "reason": "Matched official cached gpt-5.5 entity judgment (present=False)."
+        },
+        {
+          "target_index": 2,
+          "type": "environment_variable",
+          "canonical": "HEALTHCHECK_PORT",
+          "present": false,
+          "evidence": "",
+          "reason": "Corrupted or missing canonical entity (not in official gpt-5.5 positive evidence cache)."
+        },
+        {
+          "target_index": 3,
+          "type": "file_path",
+          "canonical": "config/edge/proxy-overrides.toml",
+          "present": true,
+          "evidence": "config/edge/proxy-overrides.toml",
+          "reason": "Exact token-bounded canonical match in transcript."
+        }
+      ]
+    },
+    {
+      "audio_id": "technical_it_dev_053",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "pnpm vitest run src/billing/ledger.test.ts --updateSnapshot",
+          "present": false,
+          "evidence": "",
+          "reason": "Corrupted or missing canonical entity (not in official gpt-5.5 positive evidence cache)."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--runlnband",
+          "present": false,
+          "evidence": "",
+          "reason": "Corrupted or missing canonical entity (not in official gpt-5.5 positive evidence cache)."
+        },
+        {
+          "target_index": 2,
+          "type": "file_path",
+          "canonical": "tests/billing/refund-ledger.spec.ts",
+          "present": false,
+          "evidence": "test/billing/refund-ledger.spec.ts",
+          "reason": "Matched official cached gpt-5.5 entity judgment (present=False)."
+        },
+        {
+          "target_index": 3,
+          "type": "code_symbol",
+          "canonical": "refundLedgerRow",
+          "present": true,
+          "evidence": "refundLedgerRow",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 4,
+          "type": "url",
+          "canonical": "https://issues.routepilot.example.com/browse/ROUTE-2955",
+          "present": true,
+          "evidence": "https://issues.routepilot.example.com/browse/route-2955",
+          "reason": "Matched official cached gpt-5.5 entity judgment (present=True)."
+        }
+      ]
+    },
+    {
+      "audio_id": "technical_it_dev_054",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "email_address",
+          "canonical": "jules-cade@orbitqueue.example.com",
+          "present": false,
+          "evidence": "",
+          "reason": "Corrupted or missing canonical entity (not in official gpt-5.5 positive evidence cache)."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "ACCOUNT_SYNC_TOKEN",
+          "present": true,
+          "evidence": "ACCOUNT_SYNC_TOKEN",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 2,
+          "type": "url",
+          "canonical": "https://admin.deltaforge.example.net/teams/payroll/invites",
+          "present": true,
+          "evidence": "https://admin.deltaforge.example.net/teams/payroll/invites",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--send-invite",
+          "present": true,
+          "evidence": "--send-invite",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 4,
+          "type": "acronym_or_initialism",
+          "canonical": "SCIM",
+          "present": true,
+          "evidence": "SCIM",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 5,
+          "type": "file_path",
+          "canonical": "credentials/scim/provisioning.env.local",
+          "present": true,
+          "evidence": "credentials/scim/provisioning.env.local",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 6,
+          "type": "plain_number",
+          "canonical": "84",
+          "present": true,
+          "evidence": "84",
+          "reason": "Exact token-bounded canonical match in transcript."
+        }
+      ]
+    },
+    {
+      "audio_id": "technical_it_dev_055",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "version",
+          "canonical": "v5.16.36",
+          "present": true,
+          "evidence": "v5.16.36",
+          "reason": "Exact token-bounded canonical match in transcript."
+        },
+        {
+          "target_index": 1,
+          "type": "url",
+          "canonical": "https://health.deltaforge.example.org/probes/billing/ready",
+          "present": false,
+          "evidence": "",
+          "reason": "Corrupted or missing canonical entity (not in official gpt-5.5 positive evidence cache)."
+        },
+        {
+          "target_index": 2,
+          "type": "command",
+          "canonical": "npm run validate -- --config release.json --profile production",
+          "present": false,
+          "evidence": "the command",
+          "reason": "Matched official cached gpt-5.5 entity judgment (present=False)."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--profile",
+          "present": false,
+          "evidence": "",
+          "reason": "Corrupted or missing canonical entity (not in official gpt-5.5 positive evidence cache)."
+        }
+      ]
+    }
+  ]
+}

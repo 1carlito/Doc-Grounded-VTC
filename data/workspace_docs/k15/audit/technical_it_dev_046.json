@@ -1,0 +1,144 @@
+{
+  "audio_id": "technical_it_dev_046",
+  "domain": "technical_it_dev",
+  "scenario": "developer_support",
+  "workspace_title": "Atlas Web Developer Support Notes",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 4,
+  "total_distractors": 60,
+  "word_count": 1244,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 941,
+    "completion_tokens": 2660,
+    "total_tokens": 3601,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "technical_it_dev_046",
+    "domain": "technical_it_dev",
+    "scenario": "developer_support",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "command",
+        "role": "test_command",
+        "canonical": "npm test -- --grep auth --watch=false"
+      },
+      {
+        "target_index": 1,
+        "type": "cli_flag",
+        "role": "test_filter_flag",
+        "canonical": "--changedSince"
+      },
+      {
+        "target_index": 2,
+        "type": "file_path",
+        "role": "test_file",
+        "canonical": "tests/auth/session-expiry.spec.ts"
+      },
+      {
+        "target_index": 3,
+        "type": "code_symbol",
+        "role": "failing_symbol",
+        "canonical": "refreshSessionToken"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "npm test -- --grep auth --watch=false",
+      "distractors": [
+        "npm test -- --grep login --watch=false",
+        "npm test -- --grep logout --watch=false",
+        "npm test -- --grep session --watch=false",
+        "npm test -- --grep token --watch=false",
+        "npm test -- --grep refresh --watch=false",
+        "npm test -- --grep expiry --watch=false",
+        "npm test -- --grep cookie --watch=false",
+        "npm test -- --grep csrf --watch=false",
+        "npm test -- --grep oauth --watch=false",
+        "npm test -- --grep mfa --watch=false",
+        "npm test -- --grep password --watch=false",
+        "npm test -- --grep redirect --watch=false",
+        "npm test -- --grep permissions --watch=false",
+        "npm test -- --grep impersonation --watch=false",
+        "npm test -- --grep recovery --watch=false"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "--changedSince",
+      "distractors": [
+        "--runInBand",
+        "--testNamePattern",
+        "--testPathPattern",
+        "--changedFilesWithAncestor",
+        "--findRelatedTests",
+        "--onlyChanged",
+        "--lastCommit",
+        "--selectProjects",
+        "--ignoreProjects",
+        "--listTests",
+        "--shard",
+        "--maxWorkers",
+        "--bail",
+        "--detectOpenHandles",
+        "--passWithNoTests"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "tests/auth/session-expiry.spec.ts",
+      "distractors": [
+        "tests/auth/login-form.spec.ts",
+        "tests/auth/logout-flow.spec.ts",
+        "tests/auth/session-refresh.spec.ts",
+        "tests/auth/token-rotation.spec.ts",
+        "tests/auth/cookie-persistence.spec.ts",
+        "tests/auth/csrf-guard.spec.ts",
+        "tests/auth/oauth-callback.spec.ts",
+        "tests/auth/mfa-challenge.spec.ts",
+        "tests/auth/password-reset.spec.ts",
+        "tests/auth/redirect-after-login.spec.ts",
+        "tests/auth/permission-cache.spec.ts",
+        "tests/auth/impersonation-audit.spec.ts",
+        "tests/auth/recovery-code.spec.ts",
+        "tests/auth/device-trust.spec.ts",
+        "tests/auth/sso-linking.spec.ts"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "refreshSessionToken",
+      "distractors": [
+        "createSessionToken",
+        "decodeSessionToken",
+        "validateSessionToken",
+        "revokeSessionToken",
+        "rotateRefreshToken",
+        "persistSessionCookie",
+        "clearSessionCookie",
+        "readSessionCookie",
+        "buildAuthRedirectUrl",
+        "parseAuthCallback",
+        "verifyCsrfState",
+        "issueMfaChallenge",
+        "consumeRecoveryCode",
+        "loadPermissionCache",
+        "invalidatePermissionCache"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "audio_id": "finance_billing_035",
+  "domain": "finance_billing",
+  "scenario": "tax_preparation",
+  "workspace_title": "LedgerTax Prep Workspace",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 5,
+  "total_distractors": 75,
+  "word_count": 1289,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 979,
+    "completion_tokens": 2710,
+    "total_tokens": 3689,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "finance_billing_035",
+    "domain": "finance_billing",
+    "scenario": "tax_preparation",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "account_or_record_number",
+        "role": "taxpayer_id_tail",
+        "canonical": "****9241"
+      },
+      {
+        "target_index": 1,
+        "type": "reference_id",
+        "role": "filing_reference",
+        "canonical": "Q4-FUTA-7712"
+      },
+      {
+        "target_index": 2,
+        "type": "currency_amount",
+        "role": "estimated_tax",
+        "canonical": "$24439.17"
+      },
+      {
+        "target_index": 3,
+        "type": "currency_amount",
+        "role": "penalty_amount",
+        "canonical": "$159.09"
+      },
+      {
+        "target_index": 4,
+        "type": "percentage",
+        "role": "interest_rate",
+        "canonical": "9.1%"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "****9241",
+      "distractors": [
+        "****3186",
+        "****7402",
+        "****1059",
+        "****8627",
+        "****4760",
+        "****5938",
+        "****2814",
+        "****6675",
+        "****0392",
+        "****8146",
+        "****2507",
+        "****7093",
+        "****1368",
+        "****4825",
+        "****9570"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "Q4-FUTA-7712",
+      "distractors": [
+        "Q4-FUTA-4386",
+        "Q4-FUTA-9025",
+        "Q4-FUTA-1174",
+        "Q4-FUTA-6508",
+        "Q4-FUTA-2841",
+        "Q4-FUTA-5390",
+        "Q4-FUTA-8063",
+        "Q4-FUTA-1927",
+        "Q4-FUTA-4756",
+        "Q4-FUTA-3289",
+        "Q4-FUTA-6140",
+        "Q4-FUTA-7531",
+        "Q4-FUTA-0698",
+        "Q4-FUTA-5874",
+        "Q4-FUTA-9406"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "$24439.17",
+      "distractors": [
+        "$18742.63",
+        "$30118.44",
+        "$9650.28",
+        "$41207.91",
+        "$15803.72",
+        "$27691.05",
+        "$33450.86",
+        "$12074.39",
+        "$49882.10",
+        "$22136.54",
+        "$36709.33",
+        "$14328.97",
+        "$28904.61",
+        "$45216.08",
+        "$19975.42"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "$159.09",
+      "distractors": [
+        "$42.18",
+        "$318.77",
+        "$96.40",
+        "$205.63",
+        "$74.25",
+        "$481.12",
+        "$127.56",
+        "$263.84",
+        "$38.91",
+        "$352.06",
+        "$118.73",
+        "$229.45",
+        "$67.32",
+        "$404.98",
+        "$185.60"
+      ]
+    },
+    {
+      "target_index": 4,
+      "canonical": "9.1%",
+      "distractors": [
+        "7.4%",
+        "8.0%",
+        "8.6%",
+        "6.9%",
+        "7.8%",
+        "9.5%",
+        "10.2%",
+        "5.7%",
+        "6.3%",
+        "8.9%",
+        "9.8%",
+        "10.6%",
+        "7.1%",
+        "8.3%",
+        "6.6%"
+      ]
+    }
+  ]
+}

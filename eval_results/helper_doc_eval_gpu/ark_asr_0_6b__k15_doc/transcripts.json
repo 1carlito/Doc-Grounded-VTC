@@ -1,0 +1,852 @@
+{
+  "schema_version": 1,
+  "run_metadata": {
+    "schema_version": 1,
+    "model_id": "ark_asr_0_6b__k15_doc",
+    "base_model_id": "ark_asr_0_6b",
+    "provider": "huggingface_local_gpu",
+    "model": "Edge0/ARK-ASR-0.6B",
+    "leaderboard_rank": 35,
+    "condition": "k15_doc",
+    "system_prompt": "/home/ubuntu/asr-bench/prompts/transcribe_v2_shared.txt",
+    "prompt_sha256": "e23a271e3a7c4c62724eae4e485e78ab3cbc3a6de4f51ee29d2dc9e4863a9c02",
+    "context_doc": null,
+    "context_doc_sha256": null,
+    "docs_root": "/home/ubuntu/asr-bench/data/workspace_docs/k15",
+    "dtype": "float16",
+    "input_mode": "arkasr.system_plus_trigger",
+    "doc_token_delta_clip1": 2420,
+    "max_new_tokens": 448,
+    "evaluation_date": "2026-12-15"
+  },
+  "aggregate": {
+    "datapoint_count": 55
+  },
+  "items": [
+    {
+      "audio_id": "technical_it_dev_001",
+      "model_transcript": "Run NPM run deploy double dash target staging first, please, and do it from the clean checkout before N1 retrys the release job. I need the preview only, so add double dash plan, not dash p, and do not promote the artifact yet. The failure started right after V3.1.9 went up, and staging is showing the old bundle on one node while the health check says green. If the plan still wants to replace assets, stop there and paste the diff into the deploy thread. I'm trying to catch this before QA burns another pass on a mixed build.",
+      "metadata": {
+        "latency_ms": 4277.5,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3267,
+        "completion_tokens": 121,
+        "total_tokens": 3388,
+        "peak_vram_mb": 3282.4,
+        "doc_sha256": "0854f994f6043eefe43bc721af4842c4c44979578b17dec88fdc164405f08e75"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_002",
+      "model_transcript": "Hold on. I don't think this is a full service outage yet. The bridge is noisy because traffic to 192.0.2.17 looks normal until anything hits port 500.41.8.9-J drop on the edge box for two minutes while I watch the error rate. If the queue drains after that, we keep the block and write up the source. If it doesn't move, I'll stop blaming that host and we reopen the gRPC listener check.",
+      "metadata": {
+        "latency_ms": 3840.0,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 2804,
+        "completion_tokens": 105,
+        "total_tokens": 2909,
+        "peak_vram_mb": 3511.0,
+        "doc_sha256": "380c12aa1cb0418617027b201b3cb2fe399f58bda3d02d73c98e962e0dadb8b4"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_003",
+      "model_transcript": "If this rolls out as is, East Zone pods will hairpin through the wrong edge and will lose the maintenance window. Hold the merge for config slash network slash zone dash east dot zero dot zero slash sixteen V I A ten dot zero dot one on the Bastion and wait for network route aggregation before reopening",
+      "metadata": {
+        "latency_ms": 2812.2,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3719,
+        "completion_tokens": 62,
+        "total_tokens": 3781,
+        "peak_vram_mb": 3511.0,
+        "doc_sha256": "968b4af856ccb5c69994d223e0052a6eb572e7ba6f15196b8111c12827be7fae"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_004",
+      "model_transcript": "Before I change the test helper, I need one clean rep from the failing branch. Please open src/slash/",
+      "metadata": {
+        "latency_ms": 1239.6,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 2629,
+        "completion_tokens": 24,
+        "total_tokens": 2653,
+        "peak_vram_mb": 3511.0,
+        "doc_sha256": "ace4517dc6dcd88cd60b972769b822a20b9ea940f3ea9cda063c2312825e9b20"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_005",
+      "model_transcript": "Please post the invite badge until this one account is corrected. The user should be L I O dot K U I L L at access dash mail dot example dot o r g n, and the region supports one the welcome message to send without a manual password reset. The manager is waiting for access before a draining call to treat this as a correction to the current badge, not a new request. Once it lands, just mark the badge as repaired and don't send a second invite.",
+      "metadata": {
+        "latency_ms": 4320.7,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3404,
+        "completion_tokens": 98,
+        "total_tokens": 3502,
+        "peak_vram_mb": 3511.0,
+        "doc_sha256": "96d0785ce4d811df1706b9b9c4f1e420278773c65dad37add01f024b7519aa48"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_006",
+      "model_transcript": "I'm closing the release check from the canary room, but don't bless it until the health probe and report agree. Run Python scripts slash health dot py colon slash checkout slash live. The validation window is 2:10 to 3:10 p.m. Central. And if the strike checks throws only stale fixture warnings, leave those in the notes instead of rerunning the whole suite. If checkout latency rises during that window, hold promotion and ask release ops to review the branch diff first. Otherwise, I can sign off before the next gate.",
+      "metadata": {
+        "latency_ms": 4947.1,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3512,
+        "completion_tokens": 115,
+        "total_tokens": 3627,
+        "peak_vram_mb": 3511.0,
+        "doc_sha256": "4bfd9bd827856605a8cda67d692dee00f027e5d22ee5de60f7044beed637b16b"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_007",
+      "model_transcript": "Don't apply the rollback。",
+      "metadata": {
+        "latency_ms": 654.8,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3158,
+        "completion_tokens": 7,
+        "total_tokens": 3165,
+        "peak_vram_mb": 3511.0,
+        "doc_sha256": "daa033c2599ffc37114975482c8dac7084e93ceeac0f5065fe1f95239cfdb3a1"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_008",
+      "model_transcript": "Payment deploy is stuck in a weird middle state, so don't restart the pod yet. First, run kubcuttle rollout status deploy slash payment dash API, and tell me whether the new replica set ever becomes available. The rollout was supposed to be a preview only change, with double dash preview dash only. But v2.3.7 is already showing in one dashboard tile. If status stays pending, capture the pod event text and leave the deployment paused. Because finance is watching duplicate charges.",
+      "metadata": {
+        "latency_ms": 3774.3,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 2969,
+        "completion_tokens": 102,
+        "total_tokens": 3071,
+        "peak_vram_mb": 3511.0,
+        "doc_sha256": "d519bedb564fcbf03f55dce7a54e5fa5d7ebc14ecdc2bd990acb1d00a0f188ea"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_009",
+      "model_transcript": "I found the noisy source in the incident graph, but I don't want to blanket block until we confirm the listener. The spike port two four nine six seven over and over. Will normal checkout traffic stays flat for now. Put the public note at https: status. grayhaven. example. org/ incident/ name block list with the current lock token from the console. Then watch five minutes of edge errors. If the same host comes back through a different path, keep the incident open and call abuse traffic, not a platform outage.",
+      "metadata": {
+        "latency_ms": 4438.8,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3487,
+        "completion_tokens": 109,
+        "total_tokens": 3596,
+        "peak_vram_mb": 3511.0,
+        "doc_sha256": "d970c9effbdf48d6da3975e8131618eabd995ffba26dca090ea6b8b44a72f5f2"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_010",
+      "model_transcript": "The config review has one mismatch, and it's easy to miss because health checks still pass. Set the gateway to 10.23.43.63, then make sure all cap service underscore port resolves to port 42428 in the service container, not just in the deployment manifest. I don't need a full network change request yet. If the container value is wrong, patch that and rerun the readiness",
+      "metadata": {
+        "latency_ms": 3237.9,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3370,
+        "completion_tokens": 91,
+        "total_tokens": 3461,
+        "peak_vram_mb": 3511.0,
+        "doc_sha256": "49c685d9081039b4e59fe98aa6e7389592630600ba558f8001599e37776327e1"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_011",
+      "model_transcript": "I'm trying to narrow the flaky login failure before we tag it as a billing regression. Start with test slash log in dot spec dot ts because that's where the cache leak first appears. Otherwise, the report hides the issue yet. If the auth file fails alone and the ledger passes after it, the bug is test isolation, not product behavior. Capture the worker order and the random seed because I need those before touching shared fixtures.",
+      "metadata": {
+        "latency_ms": 3791.0,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 2933,
+        "completion_tokens": 89,
+        "total_tokens": 3022,
+        "peak_vram_mb": 3511.0,
+        "doc_sha256": "b4c9cf8aaa0074dede4b737a4fdab8a9c6131777dc0db73fea4f0b3df4a2a91d"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_012",
+      "model_transcript": "I'm setting up access only until security approves the group.",
+      "metadata": {
+        "latency_ms": 1196.5,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3072,
+        "completion_tokens": 13,
+        "total_tokens": 3085,
+        "peak_vram_mb": 3511.0,
+        "doc_sha256": "2e5b15da2ef70551e979b8e07937a46c7b84f73c1489405a863fd59d7da87c3e"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_013",
+      "model_transcript": "Release.",
+      "metadata": {
+        "latency_ms": 637.1,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3074,
+        "completion_tokens": 3,
+        "total_tokens": 3077,
+        "peak_vram_mb": 3511.0,
+        "doc_sha256": "efd3edcc973f82949744dcfd3802e66d44bdf83505904f825fda1bb4e40b9a53"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_014",
+      "model_transcript": "I'm holding the schema patch until the lock state is clear. The file queued for review is schema slash patches slash v4 underscore two underscore zero dot y a m l, and it claims the database should already be at v2 dot thirteen dot thirteen. Before anyone reaches for rollback, check whether all caps db underscore migration underscore lock is still set from the earlier run. Because finances comparing totals against yesterday's export.",
+      "metadata": {
+        "latency_ms": 3214.6,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3057,
+        "completion_tokens": 84,
+        "total_tokens": 3141,
+        "peak_vram_mb": 3511.0,
+        "doc_sha256": "21f26b4b2be783abc0932ffa1ac717853089070696d4048218c10a655fdb089e"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_015",
+      "model_transcript": "Checkout deploy is not ready for another push. Run gcloud run deploy checkout dash region.",
+      "metadata": {
+        "latency_ms": 1551.8,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3657,
+        "completion_tokens": 20,
+        "total_tokens": 3677,
+        "peak_vram_mb": 3511.0,
+        "doc_sha256": "b12d30335e47e721de893a6683913132d9fece89cc2255109aaba547341244bb"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_016",
+      "model_transcript": "We can lower the noise without declaring the whole ledger service down. The bad traffic is landing on 155.84.104 at port 15555, but don't publish it unless the error rate keeps climbing after the cordon. If the graph flattens, leave the incident internal and add the node name to the post-motem notes. Within time, the queue started recovering.",
+      "metadata": {
+        "latency_ms": 3437.8,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3565,
+        "completion_tokens": 87,
+        "total_tokens": 3652,
+        "peak_vram_mb": 3511.0,
+        "doc_sha256": "01ecfad2a81dfb4d9c9730148681597322e02473d8e8c8c1796ac5b09a2b3939"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_017",
+      "model_transcript": "I'm not asking for a firewall change yet. First, fix the tenant router record in op slash router dot d slash tenant dash seven dot json because its gateway value should be one nine two dot zero dot two dot two. And the service should dissolve being an older age. Run digage dot internal dot atlas plus short from inside the same namespace after the file is updated. If the answer still points away from the gateway, leave me the resolver output, not just a screenshot of the configuration. That will tell us whether this is bad data or a cache route.",
+      "metadata": {
+        "latency_ms": 4969.7,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3188,
+        "completion_tokens": 114,
+        "total_tokens": 3302,
+        "peak_vram_mb": 3511.0,
+        "doc_sha256": "eb9688e72c12fb5d105ab1f6694ffbfe843903aca7649d8bd5e8dbbbaac2e926"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_018",
+      "model_transcript": "Start with the test slash cleaning slash referral underscore test dot py dash slash denial from a clean checkout and compare the package under review is b1 dot zero dot zero. Also check all caps app underscore runtime underscore mode before rerunning. Since local mode hides the failure, I only want the first failing assertion and the runtime value, not a snapshot update. If both commands pass, close my request as under reproduced and leave the issue in a trash for tomorrow.",
+      "metadata": {
+        "latency_ms": 4158.9,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3828,
+        "completion_tokens": 93,
+        "total_tokens": 3921,
+        "peak_vram_mb": 3511.0,
+        "doc_sha256": "db645417638cceaf9955426b2f167d39781677bf9bf0def77e84726a35d57191"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_019",
+      "model_transcript": "Please treat this as a second invite. The user address is s a m i r a dot o p s plus s c i m at bench dot b simple dot com slash tenants slash northstar slash s c i m now. But the admin form keeps leaving the account staged unless the run includes double dash provision dash user. Once the provision call finishes, check that the identity row exists and stop there. Don't send a welcome email yet because security still has to approve the group mapping. The manager only needs proof that the directory record is ready.",
+      "metadata": {
+        "latency_ms": 4838.1,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3564,
+        "completion_tokens": 111,
+        "total_tokens": 3675,
+        "peak_vram_mb": 3511.0,
+        "doc_sha256": "d127abec7048ce5c07e2d3deee1e9bc86e53a7ac4ab0aa58a266b06db9005bea"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_020",
+      "model_transcript": "I can sign off the admin release if the two checks agree. The build I'm reviewing is v3.18.28, and its readiness probe is https://health. Atlas. example.net death.",
+      "metadata": {
+        "latency_ms": 1958.1,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 2951,
+        "completion_tokens": 44,
+        "total_tokens": 2995,
+        "peak_vram_mb": 3511.0,
+        "doc_sha256": "46aca2cb16a129abf244ae4b838ef3fc0a9e004d026e2703516474b648c68237"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_021",
+      "model_transcript": "Hold the payroll audit migration until we verify which database URL the worker picked up. The migration file is db/slash, migrate/slash, eighteen forty two underscore create underscore payroll underscore audit dot r b, and it should move the schema database underscore U R L. That is U R L at the end from the same shell that will execute it. If that value points at primary, run the payroll once and keep the rollback flag unused unless the audit table fails to create. I need the log line before payroll starts its nightly export.",
+      "metadata": {
+        "latency_ms": 4535.3,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3224,
+        "completion_tokens": 108,
+        "total_tokens": 3332,
+        "peak_vram_mb": 3511.0,
+        "doc_sha256": "6c7c0041c46fa5f3121cf55d028a2054dae5557e21a66a5875bfc81e742691f7"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_022",
+      "model_transcript": "The staging deploy should stay a rehearsal until we know which release channel the job is reading. Run NPM run deploy double dash double dash target staging double dash change run so it cannot publish the bundle. The version in the change note is V5.7.3, and the channel key to check is all caps release underscore channel. If it targets staging cleanly, leave the actual deploy queued for release ops. I want the mistake caught before the release ticket gets approved.",
+      "metadata": {
+        "latency_ms": 3398.9,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 2954,
+        "completion_tokens": 95,
+        "total_tokens": 3049,
+        "peak_vram_mb": 3511.0,
+        "doc_sha256": "a61fcb9dca5c1628765034d79d48802d766ace78cf0d1d5e0c27976aa3363e5f"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_023",
+      "model_transcript": "The depot incident started at 8:50 p.m. Pacific, and the noisy source is narrower than the alert title makes it sound. Traffic from 198.51.1000 that example.",
+      "metadata": {
+        "latency_ms": 2313.6,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 4344,
+        "completion_tokens": 47,
+        "total_tokens": 4391,
+        "peak_vram_mb": 3638.3,
+        "doc_sha256": "9a4bfb07529913d0f031435a11d71b7e9fd0a83d688dfe0e2a25ffeca99c1144"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_024",
+      "model_transcript": "Before the tenant route job runs, I need one more check from the edge shell. Use double dash config dash file with config slash edge slash tenant dash routes dot YAML. Then confirm the route is resolved before restarting anything. The last deploy passed health checks while return traffic went the wrong way. Because a brief success from the bastion fooled us last night. Leave the release paused until the route table and config file agree.",
+      "metadata": {
+        "latency_ms": 3754.9,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3736,
+        "completion_tokens": 85,
+        "total_tokens": 3821,
+        "peak_vram_mb": 3638.3,
+        "doc_sha256": "64f60830de96e3edb53f71f72be4f66ab6ff20eea573005e5de57b2e2f0c7429"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_025",
+      "model_transcript": "I'm looking at the password reset repro now, and the failure is narrower than the ticket title. Open NPM test double dash double dash grep dot spec dot ts first, and use double dash grep only if the full auth pass gets buried by unrelated signup tests. Please don't update snapshots or rename the helper yet. I need the first stack line, the seed, and whether the same case fails when the reset token is created by the fixture instead of the API.",
+      "metadata": {
+        "latency_ms": 3392.3,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 2832,
+        "completion_tokens": 95,
+        "total_tokens": 2927,
+        "peak_vram_mb": 3638.3,
+        "doc_sha256": "92cb7ac1b519dd6c1b759b16ee609ff6f721a6eb75248024f1a71da24ca4ad52"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_026",
+      "model_transcript": "For Riverbend, don't let this provision save as an active login yet. The request is for D I M A dash Y O S T at PatchBay dot example dot net, and I'm already on H T T P S colon slash slash admin dot pine vector dot b simple dot com slash",
+      "metadata": {
+        "latency_ms": 2446.4,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3725,
+        "completion_tokens": 62,
+        "total_tokens": 3787,
+        "peak_vram_mb": 3638.3,
+        "doc_sha256": "46719cd5fec8d04fe0d13ab27e3357fed2a599bca4d79076bc91fbc7a06570a2"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_027",
+      "model_transcript": "Search Canary isn't ready for a blanket pass yet. The version in review is https://health. pinevector. example. ready. Run Python scripts slash release slash canary dash summary. dot json. If readiness is green, but the report shows stale shard counts, leave the gate waiting and paste both values into the release thread. If they match on the first clean pass, mark search ready and skip the older browser smoke pack.",
+      "metadata": {
+        "latency_ms": 3283.6,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3119,
+        "completion_tokens": 88,
+        "total_tokens": 3207,
+        "peak_vram_mb": 3638.3,
+        "doc_sha256": "07bf657290af01426fae45ac434fc79da9ebcc2cd4b3156c2846a8b5df3f4fd2"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_028",
+      "model_transcript": "Please hold the claim index migration for one check, because the worker may still be reading from the last replica.",
+      "metadata": {
+        "latency_ms": 1398.7,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 4221,
+        "completion_tokens": 23,
+        "total_tokens": 4244,
+        "peak_vram_mb": 3638.3,
+        "doc_sha256": "56e519c9a7edc53a3c9fb4723fb55f3445361cdd79549119911bafca7ffc0f5f"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_029",
+      "model_transcript": "Payment API is half rolled out, so please don't bounce the caps.",
+      "metadata": {
+        "latency_ms": 1204.9,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3479,
+        "completion_tokens": 16,
+        "total_tokens": 3495,
+        "peak_vram_mb": 3638.3,
+        "doc_sha256": "f4792cfd9286c753d561cbccd46321f3b529c088155b8c35c7f99200a704d62f"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_030",
+      "model_transcript": "I'm calling this a P1 for the bridge, but not a full platform outage yet. Put the customer wording at H T T P S colon slash slash status dot Sky dash two one three nine. From the incident shell, and do not add double dash drain dash node unless the node keeps queuing. New connections after the W A F change. I want five quiet minutes before we lower severity, and someone should keep the bridge open. Call it targeted abuse and leave the status note in investigating instead of resolved.",
+      "metadata": {
+        "latency_ms": 3764.9,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 4193,
+        "completion_tokens": 105,
+        "total_tokens": 4298,
+        "peak_vram_mb": 3638.3,
+        "doc_sha256": "0e88b5d5fb39ab0bdbaef3e1ccc38c5ba13c796ccfb93c2a0d6dfc0c8f2f4c32"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_031",
+      "model_transcript": "The proxy should be 172.25.89.109, and the listener should stay on port 50251. What worries me is our caps edge underscore proxy underscore target, because the deploying note showed the right value, but yesterday's pod kept an other target after reload. Please read the variable from inside the running container before you merge. If it matches the file, add the route table name to the ticket and let release continue. If it doesn't, patch the environment first and leave the network request in draft.",
+      "metadata": {
+        "latency_ms": 3710.9,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 2935,
+        "completion_tokens": 115,
+        "total_tokens": 3050,
+        "peak_vram_mb": 3638.3,
+        "doc_sha256": "067a93529f49caee122d2516a44b9e4a378cd0f93c31f129e72f4124c81e39c7"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_032",
+      "model_transcript": "Actually, start with the invoice file, not the broad ledger suit. Open SRC slash billing slash tests dot ts. Double dash coverage one. So we will have coverage output. Then rerun the single failing name with double dash test name pattern if the report is too crowded. Don't rewrite fixtures yet. I need the before and after ledger amount plus whether the same entry reconciles when coverage is off. If both runs pass, mark this as order dependent and leave the billing ticket in triage.",
+      "metadata": {
+        "latency_ms": 3918.8,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3252,
+        "completion_tokens": 102,
+        "total_tokens": 3354,
+        "peak_vram_mb": 3638.3,
+        "doc_sha256": "22726968a30c0c9f839d28663b12f64fde948615f37e6903c117163538b8ce44"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_033",
+      "model_transcript": "Fleet West needs the default default admin.",
+      "metadata": {
+        "latency_ms": 995.6,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3481,
+        "completion_tokens": 10,
+        "total_tokens": 3491,
+        "peak_vram_mb": 3638.3,
+        "doc_sha256": "e6f4d3748bf7430474e170fc6a9fbd06a2805485dd4e93bb27e67c44e3a0beae"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_034",
+      "model_transcript": "Before the build, the build is running the same part as the build. The build is running the same part as the build. The build is running the same part as the build. The build is running the same part as the build. The build is running the same part as the build. The build is running the same part as the build. The build is running the same part as the build. The build is running the same part as the build. The build is running the same part as the build. The build is running the same part as the build. The build is running the same part as the build. The build is running the same part as the build. The build is running the same part as the build. The build is running the same part as the build. The build is running the same part as the build. The build is running the same part as the build. The build is running the same part as the build. The build is running the same part as the build. The build is running the same",
+      "metadata": {
+        "latency_ms": 7203.2,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3537,
+        "completion_tokens": 209,
+        "total_tokens": 3746,
+        "peak_vram_mb": 3638.3,
+        "doc_sha256": "b3f4def439b57d5ce409a52cacb5c53e57efa2d1f49983cb0c463709f7118960"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_035",
+      "model_transcript": "The claim status backfill shouldn't move until the batch size is visible in the migration.",
+      "metadata": {
+        "latency_ms": 1341.2,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3656,
+        "completion_tokens": 19,
+        "total_tokens": 3675,
+        "peak_vram_mb": 3638.3,
+        "doc_sha256": "985a24cdfcbddad137ce7b09ab763f3f308c216b6905e0dedd628fdf72aca481"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_036",
+      "model_transcript": "Something in the canary deploy is choosing the wrong ring, so keep traffic pinned while we inspect it. The host at 192.0.2.27. Check whether all caps deploy underscore ring results to the canary lane from yesterday. Run G Cloud, run deploy. Check out the resolved service before any promotion. Also keep the old revision serving during this check because check out callbacks are still landing from the overnight queue. If the preview changes region or port, stop and paste those two values. If it only creates a tagged revision with no traffic, leave it queued for QA and don't retry the live command.",
+      "metadata": {
+        "latency_ms": 4555.3,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3196,
+        "completion_tokens": 129,
+        "total_tokens": 3325,
+        "peak_vram_mb": 3638.3,
+        "doc_sha256": "7922ec64f928fa19ec0c8b68f30458ff86929cac2c105d83c5f7d6fe5928481d"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_037",
+      "model_transcript": "Please run Cube control cordon node dash 100.28, and failures are concentrated on port 23378. Not across the whole cluster. Run cube control cordon node dash 100.200.",
+      "metadata": {
+        "latency_ms": 2231.2,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3518,
+        "completion_tokens": 52,
+        "total_tokens": 3570,
+        "peak_vram_mb": 3638.3,
+        "doc_sha256": "ebcb3731411ca51225f7eccb79467ebbe54af6a4590a453172d8a4a6b54d63ea"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_038",
+      "model_transcript": "I found the West Gateway file that doesn't match what the ports are using. In config slash gateways slash west dash region dot JSON, set the gateway address to 203.0.113.29 and keep the listener on port 18898. What I need checked is all caps BGP underscore peer underscore a s n because the runtime value may still point to the old peer even after the file saves. Don't open a firewall request yet. Read that variable from a running port. Then compare it with the file. If they merge, send me the port name and I can clear the network review.",
+      "metadata": {
+        "latency_ms": 4561.4,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3090,
+        "completion_tokens": 132,
+        "total_tokens": 3222,
+        "peak_vram_mb": 3638.3,
+        "doc_sha256": "8cf0a7ac3043769f4eec2043a08de1fb0c075b022f9f9207f94cef70721600b7"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_039",
+      "model_transcript": "I'm not ready to call the denial parser fix just because the broad claims run is green. Open test slash claims slash denial underscore parser underscore test dot py dash k denial double dash max fail equals one from a clean checkout. Use dash k only for the first failing value and whether the parser treats an empty denial code differently from a missing field in the fixture. If it passes twice, mark the repro order as suspect and leave the issue in triage.",
+      "metadata": {
+        "latency_ms": 3428.0,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 2914,
+        "completion_tokens": 93,
+        "total_tokens": 3007,
+        "peak_vram_mb": 3638.3,
+        "doc_sha256": "f3a585a1d4da4e10ee5884d07d9f33105245b4cbd347e6981bc1ef5ac8de08d5"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_040",
+      "model_transcript": "Linden's SSO row is almost ready, but I don't want the group sync to run from the default window. In https://",
+      "metadata": {
+        "latency_ms": 1552.3,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3218,
+        "completion_tokens": 29,
+        "total_tokens": 3247,
+        "peak_vram_mb": 3638.3,
+        "doc_sha256": "134b06794c48e96a52443411c8c1a6afa47b02f4fa5c1e2db7f01bf6a7641613"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_041",
+      "model_transcript": "Inventory。",
+      "metadata": {
+        "latency_ms": 891.2,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3298,
+        "completion_tokens": 3,
+        "total_tokens": 3301,
+        "peak_vram_mb": 3638.3,
+        "doc_sha256": "2ddf621ec70b236c4f828034b2d5096ba003a4d0c8b0e3f80ba78555f85d831b"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_042",
+      "model_transcript": "Payroll asks for one more migration check before the lock window closes. And that the migration version equals two zero two six zero five zero six one two zero six one two zero six one two zero six one two zero six one two zero six one two zero six one two zero six one two zero six one two zero six one two zero six one two zero six one two zero six one two zero six one two zero six one two zero six one two zero six one two zero six one two zero six one two zero six one two zero six one two zero six one two zero six one two zero six one two zero six one two zero six one two zero six one two zero six one two zero six one two zero six one two zero six one two zero six one two zero six one two zero six one two zero six one two zero six one two zero six one two zero six one two zero six one two zero six one two zero six one two zero six one two zero six one two zero six one two zero six one two zero six one two zero six one two zero six one two zero six one two zero six one two zero six one two zero six one two zero six one two zero six one two zero six one two zero six one two zero six one two zero six one two zero six one two zero six one two zero six one two zero six one two zero six one two zero six one two zero six one two zero six one two zero six one two zero six one two zero six one two zero six one two zero six one two zero six one two zero six one two zero six one two zero six one two zero six one two zero six one two",
+      "metadata": {
+        "latency_ms": 10372.9,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 4240,
+        "completion_tokens": 335,
+        "total_tokens": 4575,
+        "peak_vram_mb": 3638.3,
+        "doc_sha256": "417d988b9b986907750f1c9773d001299b4cb2c36cd8070cff64e0b5fa686eca"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_043",
+      "model_transcript": "Hold the staging deploy at the planning step until the job may still be reading yesterday's all caps release underscore approver. Run in pm run deploy double dash double dash target staging double dash change dash ticket chg dash eight four four three with double dash plan dash only so it only prints the plan. If it matches the release from, attach the plan output and let Ops decide when to run the live deploy. I don't need pod restarts and don't change the serving revision today during this check.",
+      "metadata": {
+        "latency_ms": 3197.0,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3287,
+        "completion_tokens": 102,
+        "total_tokens": 3389,
+        "peak_vram_mb": 3638.3,
+        "doc_sha256": "eae4d7cada8be422d6614f6c23741544f63ba78d979be9910ed17ffc9a303451"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_044",
+      "model_transcript": "Don't push the top of the page yet. The only P you trust from the graph is 10.33.53.73 keeps opening sessions on part 13966. And the incident slash status dot two hundred. Dot example dot net slash incident slash two six one five with a narrow investigation note. If this doesn't, leave the customer page quiet and bring the bridge back to listener tracing.",
+      "metadata": {
+        "latency_ms": 3369.3,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 4047,
+        "completion_tokens": 89,
+        "total_tokens": 4136,
+        "peak_vram_mb": 3638.3,
+        "doc_sha256": "5a3e5684c5bb675f9212ed46ae908b104a25bb67ec5687115420c63165a55f24"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_045",
+      "model_transcript": "I'm stopping the blue zone change until the router's blue zone name is only supposed to answer on port 9486. If the command adds a route but returns traffic still airpins, leave the deploy pause and send the route output, not a screenshot. If everything matches, note the table name and let network review close the change.",
+      "metadata": {
+        "latency_ms": 2719.5,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3535,
+        "completion_tokens": 71,
+        "total_tokens": 3606,
+        "peak_vram_mb": 3638.3,
+        "doc_sha256": "586efca45ffecdc6d9cb329919a7e65448d93be94f4a3fc8da3d00257f976b9a"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_046",
+      "model_transcript": "Actually, don't start with the full auth folder. Open tests/slash session dash expiry dot spec dot ts and look at the branch where the camel case refresh session token is refreshed after expiry, because that is where the token looks valid, but the cookie is already gone. Run npm test double dash change since for the second pass and keep the output narrow. Please don't rename the helper yet. I need the first assertion line, the seed, and whether the same case fails when watch mode is off.",
+      "metadata": {
+        "latency_ms": 3200.0,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 2991,
+        "completion_tokens": 103,
+        "total_tokens": 3094,
+        "peak_vram_mb": 3638.3,
+        "doc_sha256": "8480981425b94613203f8c45936819bfcdeafd61d799eb35ad9aa4bc25c41463"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_047",
+      "model_transcript": "Caroline's user record is half saved, so treat this as a cleanup of the current setup. Even though the admin page is nudging the default directory, I'm on https://. admin.",
+      "metadata": {
+        "latency_ms": 1770.3,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3302,
+        "completion_tokens": 41,
+        "total_tokens": 3343,
+        "peak_vram_mb": 3638.3,
+        "doc_sha256": "a7ba2415673d6fd9ba6ab69794cb911825974159d26d398061a60321178a2ebb"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_048",
+      "model_transcript": "For the Miller canary, I'm not taking a green pro by itself as release approval. The build on the review is 2.8.48, and the release time out only showed up during the release overlap yesterday. If the pro passes, but the report has still Q depth, leave the gate waiting and paste both values into release chat. If the canary command only complains about fixture age, keep that one in the note and don't return the whole suit. I need one clear comparison, not three partial clean validations.",
+      "metadata": {
+        "latency_ms": 3845.2,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 4263,
+        "completion_tokens": 110,
+        "total_tokens": 4373,
+        "peak_vram_mb": 3638.3,
+        "doc_sha256": "96177aa5dce7e2ba6549b1d939c66c4481de87d4cd5c90e204c58da483f7e05c"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_049",
+      "model_transcript": "Before the referral gap migration moves, check the retry setting from the same shell that will run it. The file on my list is migrations/2026_05_ly close/21. If all caps migration underscore retry underscore limit is still higher than the change ticket allows, run the migration once and watch only the first closeout batch. I need the row count plus whether any referral stayed open after the script finished.",
+      "metadata": {
+        "latency_ms": 2996.1,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3361,
+        "completion_tokens": 89,
+        "total_tokens": 3450,
+        "peak_vram_mb": 3638.3,
+        "doc_sha256": "bed5e92ef0ebf37d326feffa651bd2419d452f1e3eedc2e70b4530f86ef608bd"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_050",
+      "model_transcript": "Payment API is showing the new cap in one place and old pods in another. So don't restart anything just to clear the board. First, read all caps Canary underscore percent from the deploy job and confirm it matches the planned status for V1. Dot five. Dot fifteen. Then run Kibiti rollout status deploy slash",
+      "metadata": {
+        "latency_ms": 2279.5,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 2929,
+        "completion_tokens": 66,
+        "total_tokens": 2995,
+        "peak_vram_mb": 3638.3,
+        "doc_sha256": "547cd9c0ddbfce48601e76554fdcc5e874a40098f4a7d0a48f19b2e18b68413a"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_051",
+      "model_transcript": "The crate flow alert started at 4:50 p.m. Pacific, but I don't want the status page turned into a broad outage note. We have 192.0.2.3 to hammering port 4552. With the current lock token, then post and ask the incident lead for a fresh console value instead of retrying blindly. If the block lands and resets drop, keep the severity up and call it targeted abuse in the bridge notes.",
+      "metadata": {
+        "latency_ms": 3428.8,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3970,
+        "completion_tokens": 100,
+        "total_tokens": 4070,
+        "peak_vram_mb": 3638.3,
+        "doc_sha256": "4cd3694ddc865ead6bf2c0065fcd23d9cb2e669ff2a48c09bb4b1edbba74ba48"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_052",
+      "model_transcript": "I found a proxy override that may explain the false green health check in config/edge/ proxy-dash overrides. dot t o m l dash between proxy and overrides. The service probe should use all caps health check underscore port four port five eight zero seven four. Please read the variable from a running edge container before saving the file, because the last reload kept an older listener value in memory. If the runtime port and the file disagree, patch the patch.",
+      "metadata": {
+        "latency_ms": 2990.6,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 2992,
+        "completion_tokens": 93,
+        "total_tokens": 3085,
+        "peak_vram_mb": 3638.3,
+        "doc_sha256": "468447e0197f6b221daae3391ab86f3f440155f507868808ba906bf7dbf82f7f"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_053",
+      "model_transcript": "I'm trying to keep the billing repro from turning into the snapshot cleanup. Start by opening test slash billing slash refund dash ledger dot spec dot double dash update snapshot once, but don't accept updated snapshots as proof that the bug is gone. If the issue is not interleaved, until we know whether this is a test order or a real rounding problem, I need the first mismatch amount and the worker order, then stop.",
+      "metadata": {
+        "latency_ms": 3040.2,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3344,
+        "completion_tokens": 86,
+        "total_tokens": 3430,
+        "peak_vram_mb": 3638.3,
+        "doc_sha256": "16f0960038b81ce84cdb7a4c930c297a25c9019794e162342e19ba1886ebfcb0"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_054",
+      "model_transcript": "Payroll's invite batch is ready, except for this one staged account. So, J U L E S dash C A D E at orbitq dot example dot com, and set the provider to S C I M. Cancel the provide and seat count only. I also need the audit note to say this was a correction to the existing batch, not a new payroll tenant. Security still needs to approve payroll group sync, so don't promise usable login today.",
+      "metadata": {
+        "latency_ms": 3323.1,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3383,
+        "completion_tokens": 94,
+        "total_tokens": 3477,
+        "peak_vram_mb": 3638.3,
+        "doc_sha256": "fabcf28c5c1d9180c1a274739b2aa77dd5511a504e42a2e605d65201d4907f02"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_055",
+      "model_transcript": "Billing release validation can stay narrow, but I need the command and probe compared in the same pass. The build npm run validate double dash double dash config release dot json slash profile profile. Once from the release shell, then use double dash profile only if the command asks which profile loaded. If the profile lookup fails, before the release,",
+      "metadata": {
+        "latency_ms": 2328.1,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3022,
+        "completion_tokens": 69,
+        "total_tokens": 3091,
+        "peak_vram_mb": 3638.3,
+        "doc_sha256": "d39131ddb0e1a4bf26d74867fea7dfdf7c63cf1b074a6b4b6a27068129fc4cf4"
+      }
+    }
+  ]
+}

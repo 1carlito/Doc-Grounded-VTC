@@ -1,0 +1,198 @@
+{
+  "audio_id": "education_workplace_003",
+  "domain": "education_workplace",
+  "scenario": "facilities_request",
+  "workspace_title": "Campus Facilities Request Ledger",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 6,
+  "total_distractors": 90,
+  "word_count": 1507,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 1023,
+    "completion_tokens": 2904,
+    "total_tokens": 3927,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "education_workplace_003",
+    "domain": "education_workplace",
+    "scenario": "facilities_request",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "reference_id",
+        "role": "facilities_ticket",
+        "canonical": "FAC-REQ-7782"
+      },
+      {
+        "target_index": 1,
+        "type": "product_code",
+        "role": "room_number",
+        "canonical": "RM-109D"
+      },
+      {
+        "target_index": 2,
+        "type": "date",
+        "role": "requested_date",
+        "canonical": "October 10, 2026"
+      },
+      {
+        "target_index": 3,
+        "type": "time",
+        "role": "access_window",
+        "canonical": "11:58 AM-12:58 PM MT"
+      },
+      {
+        "target_index": 4,
+        "type": "phone_extension",
+        "role": "requester_extension",
+        "canonical": "ext1475"
+      },
+      {
+        "target_index": 5,
+        "type": "domain_term",
+        "role": "facilities_service",
+        "canonical": "air handler preventive maintenance"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "FAC-REQ-7782",
+      "distractors": [
+        "FAC-REQ-7768",
+        "FAC-REQ-7769",
+        "FAC-REQ-7770",
+        "FAC-REQ-7771",
+        "FAC-REQ-7772",
+        "FAC-REQ-7773",
+        "FAC-REQ-7774",
+        "FAC-REQ-7775",
+        "FAC-REQ-7776",
+        "FAC-REQ-7777",
+        "FAC-REQ-7778",
+        "FAC-REQ-7779",
+        "FAC-REQ-7780",
+        "FAC-REQ-7781",
+        "FAC-REQ-7783"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "RM-109D",
+      "distractors": [
+        "RM-101A",
+        "RM-102B",
+        "RM-103C",
+        "RM-104D",
+        "RM-105A",
+        "RM-106B",
+        "RM-107C",
+        "RM-108A",
+        "RM-110B",
+        "RM-111C",
+        "RM-112A",
+        "RM-113B",
+        "RM-114C",
+        "RM-115D",
+        "RM-116A"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "October 10, 2026",
+      "distractors": [
+        "October 1, 2026",
+        "October 2, 2026",
+        "October 3, 2026",
+        "October 4, 2026",
+        "October 5, 2026",
+        "October 6, 2026",
+        "October 7, 2026",
+        "October 8, 2026",
+        "October 9, 2026",
+        "October 11, 2026",
+        "October 12, 2026",
+        "October 13, 2026",
+        "October 14, 2026",
+        "October 15, 2026",
+        "October 16, 2026"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "11:58 AM-12:58 PM MT",
+      "distractors": [
+        "8:00 AM-9:00 AM MT",
+        "8:15 AM-9:15 AM MT",
+        "8:30 AM-9:30 AM MT",
+        "9:00 AM-10:00 AM MT",
+        "9:30 AM-10:30 AM MT",
+        "10:00 AM-11:00 AM MT",
+        "10:30 AM-11:30 AM MT",
+        "11:00 AM-12:00 PM MT",
+        "11:30 AM-12:30 PM MT",
+        "12:00 PM-1:00 PM MT",
+        "12:30 PM-1:30 PM MT",
+        "1:00 PM-2:00 PM MT",
+        "1:30 PM-2:30 PM MT",
+        "2:00 PM-3:00 PM MT",
+        "2:30 PM-3:30 PM MT"
+      ]
+    },
+    {
+      "target_index": 4,
+      "canonical": "ext1475",
+      "distractors": [
+        "ext1460",
+        "ext1461",
+        "ext1462",
+        "ext1463",
+        "ext1464",
+        "ext1465",
+        "ext1466",
+        "ext1467",
+        "ext1468",
+        "ext1469",
+        "ext1470",
+        "ext1471",
+        "ext1472",
+        "ext1473",
+        "ext1474"
+      ]
+    },
+    {
+      "target_index": 5,
+      "canonical": "air handler preventive maintenance",
+      "distractors": [
+        "air diffuser balancing",
+        "air filter replacement",
+        "boiler loop inspection",
+        "chilled water valve adjustment",
+        "classroom thermostat calibration",
+        "condensate drain clearing",
+        "duct sensor verification",
+        "exhaust fan belt replacement",
+        "fan coil cleaning",
+        "heat pump diagnostics",
+        "outside air damper testing",
+        "return grille cleaning",
+        "rooftop unit inspection",
+        "supply vent noise review",
+        "variable air volume box tuning"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "audio_id": "contact_routing_027",
+  "domain": "contact_routing",
+  "scenario": "department_routing",
+  "workspace_title": "Aurora Contact Routing Directory",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 5,
+  "total_distractors": 75,
+  "word_count": 1450,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 987,
+    "completion_tokens": 2883,
+    "total_tokens": 3870,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "contact_routing_027",
+    "domain": "contact_routing",
+    "scenario": "department_routing",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "spelled_sequence",
+        "role": "requester_name_spelling",
+        "canonical": "I R I S B R Y N"
+      },
+      {
+        "target_index": 1,
+        "type": "person_or_team_name",
+        "role": "destination_team",
+        "canonical": "inventory control"
+      },
+      {
+        "target_index": 2,
+        "type": "phone_number",
+        "role": "team_phone",
+        "canonical": "512-555-0125"
+      },
+      {
+        "target_index": 3,
+        "type": "phone_extension",
+        "role": "team_extension",
+        "canonical": "ext5937"
+      },
+      {
+        "target_index": 4,
+        "type": "email_address",
+        "role": "team_email",
+        "canonical": "inventory.control@auroramail.example.net"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "I R I S B R Y N",
+      "distractors": [
+        "A L I A M O R E N",
+        "N O R A V A L E",
+        "T E S S A K L I N E",
+        "M A R C O D E L L",
+        "E L I O T R A N E",
+        "S A M I R P A T E L",
+        "L U C Y H A R T",
+        "O W E N B L A K E",
+        "M I R A S T O N E",
+        "C A L E B R O S S",
+        "V E R A N O L A N",
+        "J U N E M A R S H",
+        "R E M Y C O L E",
+        "D A N A P I K E",
+        "H A N A L E E"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "inventory control",
+      "distractors": [
+        "customer care",
+        "order support",
+        "warehouse receiving",
+        "inventory planning",
+        "returns processing",
+        "billing operations",
+        "vendor relations",
+        "shipping coordination",
+        "facilities desk",
+        "procurement services",
+        "compliance review",
+        "field dispatch",
+        "account services",
+        "quality assurance",
+        "technical support"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "512-555-0125",
+      "distractors": [
+        "512-555-0108",
+        "512-555-0110",
+        "512-555-0112",
+        "512-555-0114",
+        "512-555-0116",
+        "512-555-0118",
+        "512-555-0120",
+        "512-555-0122",
+        "512-555-0127",
+        "512-555-0129",
+        "512-555-0131",
+        "512-555-0133",
+        "512-555-0135",
+        "512-555-0137",
+        "512-555-0139"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "ext5937",
+      "distractors": [
+        "ext5901",
+        "ext5908",
+        "ext5914",
+        "ext5920",
+        "ext5926",
+        "ext5931",
+        "ext5934",
+        "ext5940",
+        "ext5943",
+        "ext5946",
+        "ext5949",
+        "ext5952",
+        "ext5955",
+        "ext5958",
+        "ext5961"
+      ]
+    },
+    {
+      "target_index": 4,
+      "canonical": "inventory.control@auroramail.example.net",
+      "distractors": [
+        "customer.care@auroramail.example.net",
+        "order.support@auroramail.example.net",
+        "warehouse.receiving@auroramail.example.net",
+        "inventory.planning@auroramail.example.net",
+        "returns.processing@auroramail.example.net",
+        "billing.operations@auroramail.example.net",
+        "vendor.relations@auroramail.example.net",
+        "shipping.coordination@auroramail.example.net",
+        "facilities.desk@auroramail.example.net",
+        "procurement.services@auroramail.example.net",
+        "compliance.review@auroramail.example.net",
+        "field.dispatch@auroramail.example.net",
+        "account.services@auroramail.example.net",
+        "quality.assurance@auroramail.example.net",
+        "technical.support@auroramail.example.net"
+      ]
+    }
+  ]
+}

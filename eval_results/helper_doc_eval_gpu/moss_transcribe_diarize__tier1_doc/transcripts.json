@@ -1,0 +1,852 @@
+{
+  "schema_version": 1,
+  "run_metadata": {
+    "schema_version": 1,
+    "model_id": "moss_transcribe_diarize__tier1_doc",
+    "base_model_id": "moss_transcribe_diarize",
+    "provider": "huggingface_local_gpu",
+    "model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+    "leaderboard_rank": 40,
+    "condition": "tier1_doc",
+    "system_prompt": "/home/ubuntu/asr-bench/prompts/transcribe_v2_shared.txt",
+    "prompt_sha256": "e23a271e3a7c4c62724eae4e485e78ab3cbc3a6de4f51ee29d2dc9e4863a9c02",
+    "context_doc": "/home/ubuntu/asr-bench/prompts/context_tier1_general_cs_v1.md",
+    "context_doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9",
+    "docs_root": null,
+    "dtype": "float16",
+    "input_mode": "processor.apply_chat_template",
+    "doc_token_delta_clip1": 2202,
+    "max_new_tokens": 448,
+    "evaluation_date": "2026-12-15"
+  },
+  "aggregate": {
+    "datapoint_count": 55
+  },
+  "items": [
+    {
+      "audio_id": "technical_it_dev_001",
+      "model_transcript": "[1.56-7.08]Run npm run deploy --target staging first please[7.56-11.88]and do it from the clean checkout before anyone retries the release job.[12.38-19.73]I need the preview only, so add --plan, not -p and do not promote the artifact yet.[20.23-29.06]The failure started right after v3.1.9 went up and staging is showing the old bundle on one node while the[29.06-37.08]health check says green. If the plan still wants to replace assets, stop there and paste the diff into[37.08-43.68]the deploy thread. I'm trying to catch this before QA burns another pass on a mixed build.[43.68-45.12]END REFERENCE CONTEXT",
+      "metadata": {
+        "latency_ms": 9184.2,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3078,
+        "completion_tokens": 202,
+        "total_tokens": 3280,
+        "peak_vram_mb": 2150.5,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_002",
+      "model_transcript": "[2.00-4.90]J: Hold on, I don't think this is a full service outage yet.[5.26-15.00]The bridge is noisy because traffic to 192 dot 0 dot 2 dot 17 looks normal until anything hits port 50051.[15.33-19.26]Then the worker threads pile up and the alerts make it sound wider than it is.[19.66-31.33]Can someone put \"ip tables -a input -s 10 dot 41 dot 8 dot 9 dash j drop on the edge box for 2 minutes while I watch the error rate?\"[31.86-41.26]If the queue drains after that, we keep the block and write up the source. If it doesn't move, I'll stop blaming that host and we reopen the GRPC listener check.",
+      "metadata": {
+        "latency_ms": 8297.8,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3042,
+        "completion_tokens": 208,
+        "total_tokens": 3250,
+        "peak_vram_mb": 2193.8,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_003",
+      "model_transcript": "[0.39-2.88]If this rolls out as is,[2.88-10.32]EastZonePods will hairpin through the wrong edge and will lose the maintenance window.[10.32-24.48]Hold the merge for config/network/zone-east.yaml until I finish the route check.[24.48-34.72]Gateway should stay 198.51.100.18.[34.72-41.28]Service traffic only on port 51840.[41.28-48.00]And all caps allowlist underscore C I D R[48.00-53.44]needs the narrow office range, not the whole partner block.[53.44-64.08]After that, run ip route add 10 dot 42 dot zero dot zero slash[64.08-74.56]16 v i a 10 dot zero dot zero dot one on the Bastion[74.56-80.56]and wait for network route aggregation before reopening the health gate.[80.56-87.12]Don't let the deploy queue mark this clean just because pinged passes.[87.12-92.08]The risky path is return traffic from the batch nodes.[92.08-98.40]And if anyone asks, we're blocking on asymmetric routing, not the firewall.",
+      "metadata": {
+        "latency_ms": 15498.4,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3765,
+        "completion_tokens": 345,
+        "total_tokens": 4110,
+        "peak_vram_mb": 2244.4,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_004",
+      "model_transcript": "[1.45-3.88]Before I change the test helper,[3.88-7.58]I need one clean repro from the failing branch.[7.98-18.41]Please open src/billing/tests/ledger-test.txt[18.41-26.41]and run mpn test double dash double dash grep off once from a fresh install.[27.01-34.11]Then rerun only the matching case with dash k if the suit still passes too much noise.[34.84-39.84]The bug shows up when the mock ledger balance keeps state between auth checks.[40.01-42.18]So don't update snapshots yet.[42.84-46.01]Just paste the first assertion failure and the seed.[46.58-50.91]If it goes green twice, close my request with that note.",
+      "metadata": {
+        "latency_ms": 9943.9,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3163,
+        "completion_tokens": 215,
+        "total_tokens": 3378,
+        "peak_vram_mb": 2244.4,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_005",
+      "model_transcript": "[1.08-6.36]Please post the invite badge until this one account is corrected.[6.96-17.00]The user should be lio dot q u i l l at access-mail dot example dot o r u g.[17.64-27.44]And their region: certain needs to come from all caps accounts underscore region, not the default Office mapping.[28.20-46.00]I already in HTTPS colon slash slash admin dot path create dot B simple dot e i slash users slash invite slash badge dash seven.[46.64-52.88]But the form keeps assigning viewer access unless I add double dash rule during the run.[54.40-61.00]Keep the identity source as OIDC and leave automated account provisioning on.[61.76-68.59]Because support wants the welcome message to send without a manual password reset.[69.80-74.04]The manager is waiting for access before a draining call.[75.04-81.76]So treat this as a correction to the current badge, not a new request.[82.72-90.12]Once it lands, just mark the badge as repaired and don't send a second invite.",
+      "metadata": {
+        "latency_ms": 13575.6,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3669,
+        "completion_tokens": 292,
+        "total_tokens": 3961,
+        "peak_vram_mb": 2244.4,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_006",
+      "model_transcript": "[1.05-3.96]I'm closing the release check from the Canary Room,[4.43-8.33]but don't bless it until the health probe and report agree.[9.43-18.00]The build tag I tested is v4 dot 9 dot 11 and the live probe is[18.30-29.06]https://health.parscratексample.net/probes/checkout/live.[29.96-35.46]Run Python scripts / check_release.py[36.13-43.26]double-dash strike from feature slash clinic dash intake[43.73-54.46]with double-dash config pointing at reports slash release slash v2 dot 8 dot 1 dot JSON.[56.16-63.20]I know that report path looks older than this branch, but QA asked us to reuse it[63.53-68.36]so the checkout trace stays comparable across clinics.[68.96-74.66]The validation window is 2:10 to 3:10 PM Central.[75.30-77.93]And if the strike checks[79.56-85.60]throws only stale fixture warnings, leave those in the notes instead of rerunning the whole suite.[86.10-92.96]If checkout latency rises during that window, hold promotion and ask release ops to review the branch diff first.[93.36-95.70]Otherwise, I can sign off before the next gate.",
+      "metadata": {
+        "latency_ms": 17132.9,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3745,
+        "completion_tokens": 371,
+        "total_tokens": 4116,
+        "peak_vram_mb": 2244.4,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_007",
+      "model_transcript": "[1.20-3.00]Don't apply the rollback yet.[3.00-7.30]I want the migration owner to check whether all caps read underscore replica[7.76-14.66]underscore host and is still pointing at the all read pool before anyone adds double dash rollback to the command line.[15.53-20.13]The schema marker says v5 dot 7 dot 13[20.63-24.13]but the replica lack graph looks like it missed the last batch.[24.60-28.40]If we undo now, reporting may lose a clean hour of writes.[28.86-31.43]Please verify the host value against production.[31.86-37.66]Then leave the deploy blocked until I confirm the replica cut up and the read jobs are quiet.[38.00-39.00]END REFERENCE CONTEXT",
+      "metadata": {
+        "latency_ms": 10187.1,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 2995,
+        "completion_tokens": 220,
+        "total_tokens": 3215,
+        "peak_vram_mb": 2244.4,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_008",
+      "model_transcript": "[0.62-3.00]Pam: Payment deploy is stuck in a weird middle state.[3.33-4.88]So don't restart the pods yet.[5.28-11.00]First, run a kubcuttle rollout status deploy slash payment dash API[11.43-14.63]and tell me whether the new replica set ever becomes available.[15.43-17.80]The rollout was supposed to be a preview-only change[18.20-20.13]with double dash preview dash only.[20.83-26.03]But v2 dot 3 dot 7 is already showing in one dashboard tile.[26.80-32.00]If status stays pending, capture the pod event text and leave the deployment paused.[32.60-34.80]I need proof before we blame the chart values.[35.40-39.00]Also check whether the old pods are still taking rights[39.83-42.23]because finance is watching duplicate charges.[42.23-43.23]End REFERENCE CONTEXT ---[43.23-44.23]END",
+      "metadata": {
+        "latency_ms": 13251.8,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3051,
+        "completion_tokens": 288,
+        "total_tokens": 3339,
+        "peak_vram_mb": 2244.4,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_009",
+      "model_transcript": "[3.08-5.56]I found the noisy source in the incident graph,[5.56-8.32]but I don't want to blanket block until we confirm the listener.[8.68-17.00]The spike starts at 4:20 PM Pacific and points to 203 dot o dot 1 13 dot 19[17.00-22.64]hitting port 24967 over and over while normal checkout traffic stays flat for now.[23.24-37.00]Put the public note at https://status.grahavenексample.org/incident/ghv-1425 only after the mitigation is queued.[37.44-47.80]For the actual block, run aws-wafv2-update-i p-set double-dash name blocklist with the current lock token from the console.[48.08-50.00]Then watch five minutes of edge errors.[50.08-56.00]If the same host comes back through a different path, keep the incident open and call it \"abuse traffic\", not a \"platform outage\".",
+      "metadata": {
+        "latency_ms": 12277.8,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3227,
+        "completion_tokens": 266,
+        "total_tokens": 3493,
+        "peak_vram_mb": 2244.4,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_010",
+      "model_transcript": "[1.50-6.30]The config review has one mismatch and it's easy to miss because health checks still pass.[6.80-11.80]Set the gateway to 1.0.23.43.63[12.20-18.50]Then make sure all cap service underscore port resolves to port 42428[18.80-22.30]in the service container, not just in the deployment manifest.[22.70-25.20]I don't need a full network change request yet.[25.60-30.10]If the container value is wrong, patch that and rerun the readiness check before lunch.[30.60-35.30]If both values match, leave me the root table name so I can chase the upstream rule.[35.80-37.80]End REFERENCE CONTEXT",
+      "metadata": {
+        "latency_ms": 8654.2,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 2970,
+        "completion_tokens": 213,
+        "total_tokens": 3183,
+        "peak_vram_mb": 2244.4,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_011",
+      "model_transcript": "[1.56-6.44]I'm trying to narrow the flaky login failure before we tag it as a billing regression.[6.76-14.12]Start with test/ auth/ login.spec.ts because that's where the cache leak first appears.[14.56-22.96]Then compare it with the pmpm vitus run src/billing/ledger-test.ts on the ledger test.[23.60-29.40]Use double dash grep only for the auth case, otherwise the report hides the order problem.[29.96-34.40]The symbol I'm watching is auth underscore token underscore cache.[34.92-48.48]I link the notes at https://issues fixedledger example.com/browls/ledger-1527.[48.92-50.92]But please don't move the issue yet.[51.48-55.52]If the auth file fails alone and the ledger passes after it,[55.88-59.84]the bug is test isolation, not product behavior.[60.24-67.23]Capture the worker order and the random seed because I need those before touching shared fixtures.[67.80-68.80]End REFERENCE CONTEXT",
+      "metadata": {
+        "latency_ms": 12084.5,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3370,
+        "completion_tokens": 300,
+        "total_tokens": 3670,
+        "peak_vram_mb": 2244.4,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_012",
+      "model_transcript": "[0.93-2.04]I'm setting up access[2.04-3.48]for one contractor[3.48-4.23]and I need this[4.23-5.88]to stay invite-only[5.88-7.62]until security approves the group.[8.16-9.60]The address on the request is[9.60-17.40]anyalane@craftmail-example.net.[17.40-28.80]In https://admin stocklane example.org/accounts/scim/setup[29.28-31.80]choose saml[31.80-33.06]as the identity provider[33.06-37.71]and load credentials from .nprovision.locals.[38.36-42.21]Set all caps and user underscore provisioning underscore[42.21-43.86]mode to stage mode[43.86-45.57]before you run the provision step.[46.02-48.66]Then add double dash invite dash[48.66-51.12]only so the account doesn't activate immediately.[51.96-56.10]The requested role is billing underscore read underscore only[56.76-59.67]and that's intentionally narrower than the warehouse template.[60.30-62.64]The manager may ask why nothing works yet[62.64-65.09]so add a note that this is a security hold[65.45-66.54]not a broken invite.[67.26-70.14]If the admin screen offers full analysis access[70.41-73.17]cancel the save and leave the invite pending for approval.[73.68-",
+      "metadata": {
+        "latency_ms": 17742.8,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3505,
+        "completion_tokens": 448,
+        "total_tokens": 3953,
+        "peak_vram_mb": 2244.4,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_013",
+      "model_transcript": "[1.26-3.80]The user: \"Release validation can stay short for this one.[4.30-11.90]I already checked the warehouse smoke tests, so run npm run validate --config[12.16-26.73]release.json once and compare the result with https://health stock lane dot example dot com slash warehouse slash api slash ready.[27.23-35.13]The version under review is v7.10.40 and I only care whether readiness flips during the first clean pass.[35.83-41.00]If the command fails on config parsing, stop there and attach the output.[41.46-46.36]If it passes, mark the release node as validated and don't rerun the older inventory probes.[46.96-51.23]The warehouse lead is waiting on one clear answer before reopening scheduled picks.\"",
+      "metadata": {
+        "latency_ms": 8505.7,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3163,
+        "completion_tokens": 212,
+        "total_tokens": 3375,
+        "peak_vram_mb": 2244.4,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_014",
+      "model_transcript": "[0.81-4.41]I'm holding the schema patch until the lock state is clear.[4.88-15.51]The file queued for review is schema/patches/v4_2_0.yaml[15.84-22.52]and it claims the database should already be at v2.13.13.[23.08-25.40]Before anyone reaches for rollback,[25.80-32.61]check whether all caps db_migration-lock is still set from the earlier run.[33.11-41.20]If that variable is active, adding double dash down will only make the audit trail harder to read.[41.76-48.68]I need one clean note saying the lock is gone or that we're leaving the migration paused for the morning[49.08-53.36]because finance is comparing totals against yesterday's export.[53.36-54.00]END REFERENCE CONTEXT",
+      "metadata": {
+        "latency_ms": 10310.4,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3191,
+        "completion_tokens": 234,
+        "total_tokens": 3425,
+        "peak_vram_mb": 2244.4,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_015",
+      "model_transcript": "[3.32-8.00]The checkout deploy is not ready for another live push.[8.44-17.00]Start by reading the service port because the container is listening on port 15672.[17.28-24.56]While the region override (from all caps deploy underscore region) may still be stale.[25.08-37.56]Run gcloud run deploy checkout dash API double dash region US dash central one in a scratch terminal.[37.84-45.72]Then repeat it only as a preview with double dash dry dash run before touching traffic.[46.32-54.96]The release label should be v1 dot 5 dot 5, not the value left in the rollback note.[55.60-63.40]If the preview changes the target region, stop and paste the command output into the deploy channel[63.68-73.48]so we can fix config before the next attempt and leave the current revision serving until QA confirms the checkout callback.",
+      "metadata": {
+        "latency_ms": 11348.6,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3517,
+        "completion_tokens": 244,
+        "total_tokens": 3761,
+        "peak_vram_mb": 2244.4,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_016",
+      "model_transcript": "[1.12-5.00]We can lower the noise without declaring the whole ledger service down.[5.24-16.12]The bad traffic is landing on 172.20.84.104 at port 15555.[16.55-20.04]And the rest of the pool still answers \"help checks\".[20.48-26.64]Please run KUBERT's CORDIAL node -17 on that node first.[26.92-32.00]Then wait to alert circles before draining anything else.[32.40-48.72]I already drafted the customer notes at https://status fixed ledger dot example dot net slash incident slash ledger dash 1663.[49.32-54.88]But don't publish it unless the error rate keeps climbing after the CORDON.[55.64-67.80]If the graph flattens, leave the incident internal and add the node name to the post-mortem notes within time the queue started recovering.",
+      "metadata": {
+        "latency_ms": 11653.5,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3389,
+        "completion_tokens": 250,
+        "total_tokens": 3639,
+        "peak_vram_mb": 2244.4,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_017",
+      "model_transcript": "[1.45-4.51]I'm not asking for a firewall change yet.[5.01-13.56]First fix the tenant router record in ops/router.d/tenant-7.json[14.06-22.11]because its gateway value should be 192.0.2.22[22.61-28.86]and the service should stay pinned to port 11075.[29.71-38.86]The confusing part is that all caps H underscore gateway underscore IP looks right in the deployment notes[39.36-42.36]but the port is resolving an older age.[43.06-52.41]Run dig H dot internal dot atlas plus short from inside the same namespace after the file is updated.[53.26-61.11]If the answer still points away from the gateway, leave the release blocked and send me the resolve or output[61.61-64.31]not just a screenshot of the configuration.[65.41-69.56]That will tell us whether this is bad data or a cached route.",
+      "metadata": {
+        "latency_ms": 10979.4,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3402,
+        "completion_tokens": 271,
+        "total_tokens": 3673,
+        "peak_vram_mb": 2244.4,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_018",
+      "model_transcript": "[1.50-5.00]Sorry, I gave you the wrong repo order earlier.[5.66-12.00]Start with the test/cleaning/ referral test.py[12.33-19.66]because the referral test is where Pascal K's user invite flow gets a stale invite state.[20.43-27.40]Run pytest test / claim / test-parser.py-k[27.80-35.63]Denial from A clean checkout and compare the denial output before changing fixtures.[36.30-44.26]If you need to narrow that JavaScript site, use double dash test name pattern with the same case name[44.73-49.16]but don't mix it into the Python run.[50.43-59.43]The tickets with the notes is https://issues.flightforge example.org/ticket/ff1765[73.83-80.56]The package under review is v1.0.0.0[81.96-94.60]Also check \"all caps\" app runtime mode before rerunning since local mode hides the failure.[95.53-102.73]I only want the first failing assertion and the runtime value, not a snapshot update.[103.23-113.86]If both commands pass, close my request as \"under reproduced\" and leave the issue in a triage for tomorrow.",
+      "metadata": {
+        "latency_ms": 15087.6,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3989,
+        "completion_tokens": 342,
+        "total_tokens": 4331,
+        "peak_vram_mb": 2275.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_019",
+      "model_transcript": "[0.88-7.00]Please treat this as a correction to the SCIM setup, not a second invite.[7.64-19.96]The user address is samira OPS plus SCIM at bench.b simple dot com.[20.68-30.04]And I need their base endpoint taken from all caps, scrim underscore base underscore URL before the tenant screen saves.[30.56-42.16]I'm looking at https colon slash slash admin dot polar gate dot example dot com slash tenants slash north star slash SCIM now.[42.64-49.24]But the admin form keeps leaving the account staged unless the run includes double dash provision dash user.[49.84-54.96]Once the provision call finishes, check that the identity row exists and stop there.[55.40-60.72]Don't send a welcome email yet because security still has to approve the group mapping.[61.08-64.88]The manager only needs proof that the directory record is ready.[65.00-66.64]End REFERENCE CONTEXT",
+      "metadata": {
+        "latency_ms": 11944.9,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3355,
+        "completion_tokens": 257,
+        "total_tokens": 3612,
+        "peak_vram_mb": 2275.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_020",
+      "model_transcript": "[1.28-5.32]I can sign off the admin release if the two checks agree.[5.92-10.00]The build I'm reviewing is v3.18.28[10.32-19.84]and its readiness probe is https://health.polargate-example.net/probe/admin/ready/[20.64-28.96]Run curl -f https://status.atlas.com/health once from the release shell[29.44-36.88]Then repeat the validation only if the response changes after you pass double-dash settings-dash file to the config loader.[37.60-44.16]If the command fails before it reaches the health endpoint, leave the release in waiting and attach the parser output.[44.72-50.40]If both checks return clear, mark the gate ready and don't rerun the older smoke pack.[51.04-53.68]Product only needs this one answer today.[56.00-56.50]END REFERENCE CONTEXT",
+      "metadata": {
+        "latency_ms": 11582.8,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3225,
+        "completion_tokens": 251,
+        "total_tokens": 3476,
+        "peak_vram_mb": 2275.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_021",
+      "model_transcript": "[2.80-9.00]#1: Hold the payroll audit migration until we verify which database URL the worker picked up.[9.80-19.90]The migration file is db/migrate/1842 create_payroll audit dot rb[20.20-24.10]and it should move the schema marker to v6 dot 1 dot 1.[24.70-33.00]Before you run Rails, db call in migrate version = 20260506124[33.50-42.50]print all caps database underscore url that is url at the end from the same shell that we executed.[43.00-48.70]If that value points at the reporting replica, don't try to fix it with double dash revert dash last.[49.20-53.20]Leave the deploy pause and send the variable output to the data channel.[53.70-61.40]If it points at primary, run the migration once and keep the rollback flag unused unless the audit table fails to create.[62.00-65.80]I need the log line before payroll starts its nightly export.",
+      "metadata": {
+        "latency_ms": 12944.5,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3360,
+        "completion_tokens": 279,
+        "total_tokens": 3639,
+        "peak_vram_mb": 2275.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_022",
+      "model_transcript": "[0.42-7.26]The staging deploy should stay a rehearsal until we know which release channel the job is reading.[7.95-18.69]Run npm run deploy -- target staging -- change -- ticket chg 2620 from the clean workspace, but add -- run -- dry -- so it cannot publish the bundle.[19.11-29.01]The version in the change note is v5.7.3 and the channel key to check is all caps release underscore channel.[30.00-39.81]If the dry run still tries to touch production assets, cancel the job and paste the resolved environment into the thread.[40.38-48.57]If it targets staging cleanly, leave the actual deploy queued for release ops. I want the mistake caught before the change ticket gets approved.[50.01-59.16]You are a high-precision speech-to-text system. Your only task is to listen to and transcribe the audio provided in the audio file and insert the appropriate tags and formatting into the output.[59.16-60.16]The provided ASR is a high-precision, verbatim transcription of the audio provided in the audio file. It is the most accurate, word-for-word, with all due care.[60.16-69.16]The output must be JSON, not a transcript. It should contain only the text and tags.[69.16-70.16]The ASR is a high-precision, verbatim transcription of the audio provided in the audio file. It is the most accurate, word-for-word, with all due care.[70.16-71.16]The output must be JSON, not a transcript.",
+      "metadata": {
+        "latency_ms": 16948.3,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3264,
+        "completion_tokens": 391,
+        "total_tokens": 3655,
+        "peak_vram_mb": 2275.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_023",
+      "model_transcript": "[1.12-6.24]The depot incident started at 8:50 PM Pacific.[6.24-11.68]And the noisy source is narrower than the alert title makes it sound.[11.68-22.72]Traffic from 198.51.100.23 keeps hitting port 614,[22.72-26.88]while the rest of the edge pool is mostly steady.[26.88-37.60]Update HTTPS colon slash slash status dot depot mesh dot example dot com[37.60-47.68]slash incidents slash depot slash 1901 only after the block is staged[47.68-52.56]because support is watching that page for customer warning.[52.56-66.64]The command I want is iptables dash a input dash s10 dot 41 dot 8 dot 9 dot j drop dash m[66.64-74.72]comment double dash comment INC dash 8141[74.72-81.04]and it should be applied on the inbound rule set, not the service container.[81.04-86.64]After it lands, watch five minutes of connection resets.[86.64-91.92]If the same address comes back through another route,[91.92-99.28]keep the incident open as a \"beep\" and leave platform outage out of this server.",
+      "metadata": {
+        "latency_ms": 16432.1,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3775,
+        "completion_tokens": 356,
+        "total_tokens": 4131,
+        "peak_vram_mb": 2275.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_024",
+      "model_transcript": "[2.48-8.11]Before the tenant route job runs, I need one more check from the edge shell.[9.28-18.00]Use double dash config dash file with config slash edge slash tenant dash routes dot yml.[18.88-26.08]Then confirm all caps router underscore C I D R underscore block C I D R.[26.64-30.32]All letters still resolves to the office block we approved.[31.76-39.36]Gateway stays 023 dot 0 dot 113 dot 24[39.92-48.72]and service listeners should only answer on port 59663 for the LAN slide.[49.84-50.96]If the table is missing,[53.60-64.00]run ip route add 10 dot 42 dot 0 dot 0 slash 16 via 10 dot 0 dot 0 dot 1.[64.00-69.68]Table edge dash blue once and capture the route output[69.68-71.28]before restarting anything.[72.16-77.20]The last deploy passed health checks while return traffic went the wrong way.[78.08-80.56]So don't close this as a firewall issue.[81.04-85.36]I also want the old route left in place until the new one is visible from a pod[86.40-90.48]because a brief success from the bastion fooled[90.48-91.36]us last night.[92.08-96.72]Leave the release paused until the route table and config file agree.[99.04-100.00]End REFERENCE CONTEXT",
+      "metadata": {
+        "latency_ms": 19654.9,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3775,
+        "completion_tokens": 435,
+        "total_tokens": 4210,
+        "peak_vram_mb": 2275.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_025",
+      "model_transcript": "[0.88-4.00]I'm looking at the password reset repro now[4.32-7.76]and the failure is narrower than the ticket title.[8.16-17.84]Open tests/ auth/ password-dash reset dot spec dot ts first[18.00-23.20]and check the branch around camel case parse claim ID[23.60-28.80]because the parser only breaks when the claim value comes back empty.[29.28-38.08]Run npm test double dash double dash grep auth double dash run in band[38.40-40.72]once from a clean install[41.12-48.08]then use double dash grep only if the full auth pass gets buried[48.08-50.48]by unrelated signup tests.[51.04-56.16]Please don't update snapshots or rename the helper yet.[56.72-60.16]I need the first stack line, the seed[60.48-68.96]and whether the same case fails when the reset token is created by the fixture instead of the API.[69.12-70.12]END REFERENCE CONTEXT",
+      "metadata": {
+        "latency_ms": 13120.3,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3387,
+        "completion_tokens": 297,
+        "total_tokens": 3684,
+        "peak_vram_mb": 2275.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_026",
+      "model_transcript": "[0.62-6.00]For Riverbend, don't let this provision save as an active login yet.[6.30-17.00]The request is for \"D I M A dash Y O S T at patchbay dot example dot net\".[17.20-38.00]And I'm already on \"https colon slash slash admin dot pinevector dot b simple dot com slash orgs slash riverbend slash users\" with the user row half-created.[38.40-57.90]Before you press save, set all caps \"SCIM underscore invite underscore mode\" to staged invite mode and include double dash \"invite dash only\" on the provisioning run.[58.10-67.00]The admin page may still show a welcome email preview, but that is fine as long as credentials aren't usable.[67.30-79.30]After the directory row appears, stop and leave a note that access is waiting on manager approval, not on a broken SCIM sync.",
+      "metadata": {
+        "latency_ms": 9155.3,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3523,
+        "completion_tokens": 231,
+        "total_tokens": 3754,
+        "peak_vram_mb": 2275.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_027",
+      "model_transcript": "[1.18-4.50]Search Canary isn't ready for a blanket pass yet.[5.06-12.00]The version in review is v2.5.25 and the only live input I trust right now is[12.00-22.66]https://health.pinevector example.org/probes/search/ready.[23.20-34.00]Run Python scripts / check_release.py --strict -channel canary from the release shell.[34.43-43.93]Then add --strict --config only for the second pass so we can tell config errors apart from probe drift.[44.93-51.86]The report should land at report/release/ canary-survey.json.[52.40-61.96]If readiness is green but the report shows stale shard counts, leave the gate waiting and paste both values into the release thread.[62.56-69.66]If they match on the first clean pass, mark search ready and skip the older browser smoke pack.",
+      "metadata": {
+        "latency_ms": 9616.7,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3429,
+        "completion_tokens": 245,
+        "total_tokens": 3674,
+        "peak_vram_mb": 2275.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_028",
+      "model_transcript": "[1.33-4.45]Please hold the claim index migration for one check[4.95-9.03]because the worker may still be reading from the last night's replica shell.[10.03-23.05]The file queued is migration/20260506 underscore add underscore claim underscore index dot sql[23.66-32.05]and it should move the schema marker to v5 dot 8 dot 48 before anyone adds double dash rollback.[32.72-42.05]print all caps ledger underscore replica underscore host from the same terminal that will run the migration.[42.63-50.25]If the host is a replica, leave the deploy post and send me the value instead of trying to repair it in place.[50.88-59.53]If it points at primary, run the migration once and keep the rollback flag unused unless the index creation fails.",
+      "metadata": {
+        "latency_ms": 9096.4,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3270,
+        "completion_tokens": 219,
+        "total_tokens": 3489,
+        "peak_vram_mb": 2275.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_029",
+      "model_transcript": "[2.76-9.24]--- Payment API is half rolled out, so please don't bounce the pods just to make the dashboard look clean.[10.00-21.28]First, check whether all caps service underscore tier is still choosing the premium tier while the container listens on port 37271.[21.92-29.20]The release label should read \"the4.9.1\", not yesterday's rollback tag.[29.92-40.08]Run cube control rollout status deploy slash payment dash API double dash timeout equals 90s and keep the output.[40.56-48.64]Then repeat the deploy plan with double dash preview dash only before anyone shifts traffic.[49.28-58.08]If the preview tries to replace the service tier or the port, stop there and paste both resolved values into the deploy room.[58.64-69.04]If it only reports pending replicas, leave the current revision serving and ask QA for one checkout callback before the next push.",
+      "metadata": {
+        "latency_ms": 11037.2,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3433,
+        "completion_tokens": 242,
+        "total_tokens": 3675,
+        "peak_vram_mb": 2275.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_030",
+      "model_transcript": "[2.04-6.33]I'm calling this a P1 for the bridge, but not a full platform outage yet.[6.96-19.76]The bad pattern starts at 10:40 PM Central with 10.28.48.68 hammering port 54731[19.96-22.36]while normal tenant traffic is still clearing.[23.13-38.73]Put the customer wording at https://status skyslineops.example.org/incidents/sky-2139[38.93-43.63]only after mitigation is staged because support will mirror whatever we publish.[44.73-58.23]For the block, run AWS WAFv2 update --ip --set --name --blocklist --lock --token[58.53-68.03]waf-9729 from the incident shell and do not add --double-dash --drain --node[68.06-73.03]unless the node keeps queuing new connections after the WAF change.[73.76-80.83]I want five quiet minutes before we lower severity and someone should keep packet samples open during that wait.[81.80-85.40]If the source shifts to another listener, keep the bridge open,[85.73-91.53]call it targeted abuse and leave the status note in investigating instead of resolved.",
+      "metadata": {
+        "latency_ms": 15487.3,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3690,
+        "completion_tokens": 343,
+        "total_tokens": 4033,
+        "peak_vram_mb": 2275.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_031",
+      "model_transcript": "[1.23-5.01]The proxy chain can go forward once one container check matches the file.[5.94-10.14]In /etc/edge/proxy/tomo,[10.74-17.43]the gateway should be 172.25.89.109[17.97-21.42]and the listener should stay on port 502.51.[22.80-27.21]What worries me is all caps \"edge__proxy__target\",[28.02-33.18]because the deploy notes show the right value but yesterday's port kept on other target after reload.[34.61-38.15]Please read the variable from inside the running container before you merge.[38.94-43.74]If it matches the file, add the route table name to the ticket and let release continue.[44.67-49.38]If it doesn't, patch the environment first and leave the network request in draft.",
+      "metadata": {
+        "latency_ms": 10429.5,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3148,
+        "completion_tokens": 246,
+        "total_tokens": 3394,
+        "peak_vram_mb": 2275.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_032",
+      "model_transcript": "[2.00-8.00]Actually, start with the invoice file, not the broad ledger suit.[8.00-19.00]Open src/billing/tests/invoice-ledger-test.ts[24.00-30.00]and look at the calls into camel case reconcile ledger entry[30.00-35.00]because the balance only drifts after an invoice with a manual credit.[35.00-49.00]Run pnpm vitest run src/billing/ledger-test.ts double dash coverage once so we will have coverage output.[49.00-63.00]Then rerun the single failing name with double dash test name pattern if the report is too crowded. Don't rewrite fixtures yet. I need the before and after ledger amount plus whether the same entry reconciles when coverage is off.[73.00-80.00]If both runs pass, mark this as order dependent and leave the billing ticket in triage.",
+      "metadata": {
+        "latency_ms": 9871.5,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3531,
+        "completion_tokens": 228,
+        "total_tokens": 3759,
+        "peak_vram_mb": 2275.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_033",
+      "model_transcript": "[0.45-3.99]Flea West needs the role record corrected before the invite goes out.[4.98-17.58]I'm on https://admin.gearout.g example.com/workspaces/fleawest/roles[18.27-26.01]and the role for dev.kline.idp@technicalmail.g example.org[26.67-32.94]is currently trying to use the default SSO mapping.[33.42-45.48]Set the provider to LDAP, then make sure all caps saml callback URL points back to the workspace callback we approved.[46.53-53.55]When you run provisioning, include double dash role with the dispatch analyst role, but don't grant a broader admin group.[54.27-58.56]If the page complains that the callback is missing, cancel the save and leave the user staged.[59.07-65.73]If it accepts the role, record the provider, note the approval source, and stop before sending an welcome email.[65.73-66.81]End REFERENCE CONTEXT",
+      "metadata": {
+        "latency_ms": 10346.2,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3346,
+        "completion_tokens": 263,
+        "total_tokens": 3609,
+        "peak_vram_mb": 2275.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_034",
+      "model_transcript": "[0.66-3.30]Before the orders release get a path,[3.50-6.13]I want to want stage to validation that proves[6.23-10.53]the config loader is reading the same path as the probe.[11.03-16.20]The build on my sheet is vcs.tartan.tartan.[16.86-26.43]Run npm run validate double dash double dash config release dot JSON double dash[27.23-31.20]profile staging first from the staging share.[32.16-38.33]Then compare its result with https://health.gearroute.[40.26-48.53]dot example dot com slash probes slash orders slash like.[57.03-61.66]If the command asks for double dash config dash path,[62.23-64.90]don't guess from the last week's notes.[65.40-69.06]Use the release path attached to this change.[69.76-72.80]A clean probe is enough for me today.[72.96-79.00]If either side disagrees, leave the gate waiting and paste only the config error.",
+      "metadata": {
+        "latency_ms": 12166.5,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3529,
+        "completion_tokens": 300,
+        "total_tokens": 3829,
+        "peak_vram_mb": 2275.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_035",
+      "model_transcript": "[0.96-8.08]The claim status backfill shouldn't move until the batch size is visible in the migration shell.[8.72-23.20]Open migration/2026_05_addुरुकुमुरुकुमुरुकुमुरुकुमुरुकुमुरुकुमुरुकुमुरुकुमुरुकुमुरुकुमुरुकुमुरुकुमुरुकुमुरुकुमुरुकुमुरुकुमुरुकुमुरुकुमुरुकुमुरुकुमुरुकुमुरुकुमुरुकुमुरुकुमुरुकुमुरुकुमुरुकुमुरुकुमुरुकुमुरुकुमुरुकुमुरुकुमुरुकुमुरुकुमुरुकुमुरुकुमुरुकुमुरुकुमुरुकुमुरुकुमुरुकुमुरुकुमुरुकुमुरुकुमुरुकुमुरुकुमुरुकुमुरुकुमुरुकुमुरुकुमुरुकुमुरुकुमुरुकुमुरुकुमुरुकुमुरुकुमुरुकुमुरुकुमुरुकुमुरुकुमुरुकुमुरुकुमुरुकुमुरुकुमुरुकुमुरुकु",
+      "metadata": {
+        "latency_ms": 18239.7,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3435,
+        "completion_tokens": 448,
+        "total_tokens": 3883,
+        "peak_vram_mb": 2275.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_036",
+      "model_transcript": "[0.26-2.80]Something in the canary deploy is choosing the wrong ring.[3.16-4.96]So keep traffic pinned while we inspect it.[5.80-10.30]On the host at 192.0.2.27,[10.70-13.06]check whether all caps deploy underscore ring[13.40-14.73]results to the canary lane[14.86-18.46]and whether the container still listens on port 27859.[19.20-22.40]The branch label should be hotfix slash billing dash ledger[22.80-25.46]with release v3 dot 1 dot 19[25.96-27.83]not the stale billing patch from yesterday.[28.40-30.06]Run gcloud or run deploy[30.26-34.96]checkout dash API double dash region US dash central[35.36-38.86]one double dash tag canary only with double dash[39.06-40.56]no dash promote added.[41.10-43.80]Then read the result service before any promotion.[44.43-47.16]Also keep the old revision serving during this check[47.66-50.66]because checkout callbacks are still landing from the overnight queue.[51.30-53.23]If the preview changes region or port,[53.53-55.26]stop and paste those two valleys.[55.63-58.00]If it only creates a tagged revision with no traffic,[58.33-61.60]leave it queued for QA and don't retry the live command.",
+      "metadata": {
+        "latency_ms": 17173.5,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3298,
+        "completion_tokens": 438,
+        "total_tokens": 3736,
+        "peak_vram_mb": 2275.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_037",
+      "model_transcript": "[0.96-2.88]Please keep the public incident node drafted[2.88-5.04]but unpublished for a few more minutes this hour.[5.68-12.00]The noisy node is reachable at 198.51.100.28[12.32-16.96]and failures are concentrated on port 233.78[17.28-18.72]not across the whole cluster.[19.52-23.04]Run kubecontrol cordon node-17[23.36-26.16]double-dash dry-dash run[26.16-29.28]equals server as a server side-check first[29.76-33.52]then tell me whether the cordon would touch any active checkout pods.[34.32-41.04]The customer page is https://status.cobaltgrid察/ example.net/ incidents/cobalt-2377[41.04-47.76]but don't update it unless the dry run says the node is actually schedulable.[53.20-58.48]If it is already cordoned, close this as a stale alert and leave the bridge internal.[60.48-61.48]End REFERENCE CONTEXT",
+      "metadata": {
+        "latency_ms": 12410.7,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3278,
+        "completion_tokens": 320,
+        "total_tokens": 3598,
+        "peak_vram_mb": 2275.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_038",
+      "model_transcript": "[0.84-5.00]I found the West Gateway file that doesn't match what the ports are using.[5.23-10.00]In config/ Gateways/West-Region.json[10.00-16.00]Set the gateway address to 203.0.11.3.29[16.00-19.88]and keep the listener on port 18898.[20.23-24.84]What I need checked is all caps bgp_ peer_ asn[24.96-30.44]because the runtime value may still point to the old peer even after the file saves.[30.84-33.11]Don't open a firewall requested.[33.40-36.28]Read that variable from a running port.[36.84-38.71]Then compare it with the file.[38.92-43.84]If they differ, patch the deployment environment and leave the root change post.[44.11-49.03]If they match, send me the port name and I can clear the network review.",
+      "metadata": {
+        "latency_ms": 11092.8,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3127,
+        "completion_tokens": 277,
+        "total_tokens": 3404,
+        "peak_vram_mb": 2275.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_039",
+      "model_transcript": "[0.84-5.61]I'm not ready to call the denial parser fixed just because the broad claims run is green.[6.09-11.31]Open test/claims/ denial underscore parser underscore test dot py[11.88-15.18]and look at the branch around camel case parsnail code[15.51-22.47]then run py test test slash claims slash test underscore parser dot py dash k denial[22.86-26.46]double dash max fail equals one from a clean checkout.[27.06-32.49]Use dash k only for the denial case if the first failure is buried by set of noise.[32.88-47.49]The issue notes live at https://slash issues dot tool harbor dot example dot org slash browse slash tools dash two four seven nine but don't move that ticket yet.[48.03-54.93]I need the first failing value and whether the parser treats an empty denial code differently from a missing field in the fixture.[55.41-60.96]If it passes twice, mark the repro order as suspect and leave the issue in triage.[61.11-61.12]End REFERENCE CONTEXT",
+      "metadata": {
+        "latency_ms": 11351.3,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3284,
+        "completion_tokens": 291,
+        "total_tokens": 3575,
+        "peak_vram_mb": 2275.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_040",
+      "model_transcript": "[1.90-4.50]Lyndon's SSO row is almost ready.[4.80-8.00]But I don't want the group sync to run from the default window.[8.50-17.10]In https://admin.shelflogic-example.org/accounts/lyndon/sso,[17.40-29.30]find ARUN.PATEL.OPS@opsmail-example.net[33.10-42.10]and set all caps user underscore sync underscore window to the maintenance value from today's request before provisioning.[42.60-51.70]Add double dash sync dash groups only after the user record shows the right tenant and the group preview finishes.[52.20-56.50]If the screen tries to send a welcome message, leave it disabled for now.[57.10-64.90]The goal is a synced account with no duplicate invite, so stop once the group list appears and note the window that you used.[65.80-67.00]You may now disconnect.[67.00-69.00]You may now disconnect.",
+      "metadata": {
+        "latency_ms": 10414.8,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3346,
+        "completion_tokens": 266,
+        "total_tokens": 3612,
+        "peak_vram_mb": 2275.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_041",
+      "model_transcript": "[1.65-4.13]Inventories ready is giving us mixed signals.[4.13-7.33]So I want to report check before anyone starts release.[7.88-12.56]The version is v2.1.1.[13.10-29.91]And the live probe to compare is https://health.shelflogic-example.com/probes/inventories/ready.[30.97-45.00]Run curl -f https://status atlas.com/health retry three once.[45.36-52.33]And save summary to artifacts/health-check/summary.csv.[53.28-56.85]If the command asks for double dash config,[57.41-62.21]use the release config from this build and not the share staging file.[62.63-65.48]A green probe by itself isn't enough right now,[65.48-71.45]especially with the morning import still settling and warehouse specs already queued.[72.51-76.33]If the summary shows stale counts, leave the gate waiting[76.33-80.63]and pace the probe status beside the report path.",
+      "metadata": {
+        "latency_ms": 11421.5,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3549,
+        "completion_tokens": 292,
+        "total_tokens": 3841,
+        "peak_vram_mb": 2275.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_042",
+      "model_transcript": "[1.73-6.73]Pascal: Payroll asks for one more migration check before the lock window closes.[7.26-11.76]The migration name is PascalCaseCreatePayrollAuditTable[12.36-29.03]and the file under review is db/migrate/20260506 add_payerlcode.rb.[29.66-40.46]Before rails db/migrate version = 202605061204[40.46-43.73]scope = payroll runs[44.10-51.03]verify all caps schema lock owner belongs to our deploy shell[51.33-57.50]and that the schema marker is still v5.4.24[58.33-76.53]watch https://console.summitdesk.example.com/dashboard-url/2649[76.53-86.50]while the first table create starts and keep the payroll export worker stopped until that page shows a fresh row count.[87.30-99.03]If the owner is somebody else, don't add double dash revert dash last because that would make the lock history harder to explain.[99.93-106.06]Leave the migration paused and send the owner value to payrollops.[106.73-116.00]If it is ours, run it once, copy the final migration log line and stop cleanly after the audit table appears.",
+      "metadata": {
+        "latency_ms": 14116.6,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 4017,
+        "completion_tokens": 360,
+        "total_tokens": 4377,
+        "peak_vram_mb": 2280.3,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_043",
+      "model_transcript": "[1.00-3.60]Hold the staging deploy at the planning step[3.60-5.86]until the approver value is visible.[6.26-10.26]The release note says v2.3.17,[10.50-15.53]but the job may still be reading yesterday's all caps release underscore approver.[16.00-21.36]Run npm run deploy -- target[21.36-27.93]staging -- change -- ticket CHG-8443[28.10-32.70]with -- plan -- only so it only prints the plan.[33.03-38.03]If the resolved approver is blank, cancel there and leave the change ticket untouched.[38.26-44.20]If it matches the release from, attach the plan output and let ops decide when to run the live deploy.[44.43-49.56]I don't need pod restarts and don't change the serving revision today during this check.\"",
+      "metadata": {
+        "latency_ms": 9815.2,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3171,
+        "completion_tokens": 253,
+        "total_tokens": 3424,
+        "peak_vram_mb": 2280.3,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_044",
+      "model_transcript": "[2.86-5.04]Don't post a \"talkabout\" page yet.[6.12-18.64]The only thing I trust from the graph is 1.0.33.53.73 keeps opening sessions on port 13966.[19.64-24.32]And the worker pool recovers whenever that source backs off.[25.82-39.52]Put it table dash A, input dash S, 10 dot 41 dot A dot 9 dash J, drop dash M, command double dash, command INC,[39.88-45.28]dash 4964 on the inbound rule for a short watch.[46.28-50.00]Then compare errors before touching any pods.[51.62-62.48]I need the mitigation log as temporary because support is asking whether this is a customer visible outrage or a single noisy host.[64.84-79.98]If the block holds for two alert cycles, update https://status dot twoherbor dot example dot net slash incidents slash tools dash 2615 with a narrow investigation note.[89.36-97.16]If this doesn't, leave the customer page quiet and bring the bridge back to listener tracing.",
+      "metadata": {
+        "latency_ms": 11936.5,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3768,
+        "completion_tokens": 303,
+        "total_tokens": 4071,
+        "peak_vram_mb": 2280.3,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_045",
+      "model_transcript": "[1.45-7.00]I'm stopping the blue zone change until the route table name is proven[7.00-9.26]from the same router shell.[9.26-15.86]In config/router-blue-zone.yml[15.86-24.60]the gateway should be 172.30.94.114[24.60-30.73]and the listener is only supposed to answer on port 9486.[30.73-36.79]What worries me is all caps route underscore table underscore name[36.79-46.63]because yesterday's pod kept a stale table even after the file locked right.[46.63-51.46]Read that value first then run ip route at[51.46-66.23]10.42.0.0/16 via 10.0.0.1 table claims dash east only if the file has runtime agree.[66.23-71.16]If the command adds a route but return traffic still airpins[71.16-76.46]leave the deploy pause and send the route output, not a screenshot.[76.46-84.63]If everything matches, note the table name and let network review close the change.",
+      "metadata": {
+        "latency_ms": 12499.0,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3586,
+        "completion_tokens": 319,
+        "total_tokens": 3905,
+        "peak_vram_mb": 2280.3,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_046",
+      "model_transcript": "[1.96-5.00]-- ASR: Actually, don't start with the full auth folder.[5.00-11.30]Open tests auth session expiry spec dot ts[11.30-17.56]and look at the branch where the camel case refresh session token is refreshed after expiry[17.56-22.16]because that is where the token looks valid but the cookie is already gone.[22.16-29.16]Run npm test double-dash double-dash grep auth double-dash watch equals false[29.16-33.86]once from a clean install so we have the normal failure text.[33.86-39.43]If too many cases show up, use double-dash change since for the second pass[39.43-43.46]and keep the output narrow. Please don't rename the helper yet.[43.46-49.83]I need the first assertion line, the seed, and whether the same case fails when watch mode is off.",
+      "metadata": {
+        "latency_ms": 9657.3,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3162,
+        "completion_tokens": 248,
+        "total_tokens": 3410,
+        "peak_vram_mb": 2280.3,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_047",
+      "model_transcript": "[0.84-3.00]Caroline's user record is half-saved,[3.00-5.66]so treat this as a cleanup of the current setup,[5.66-7.48]not a fresh invite.[7.48-16.03]The address should be veda.roe@inbox-route example.net[16.03-23.88]and the provider stays SAML even though the admin page is nudging the default directory.[23.88-37.47]I'm on https://admin.signalpost.bsimple.ai/orgs/Caroline/SCIM[37.47-46.26]but it won't complete unless all caps OIDC_Client_Secret is present in the provisioning shell.[46.26-52.21]Add double dash provision dash user only after the secret is loaded.[52.21-55.88]Then stop when the identity row appears.[55.88-59.82]If the screen offers a welcome email, leave it off.[59.82-63.34]The team needs access staged for tomorrow's call,[63.34-68.00]but security still wants one more group check before anyone signs in.[68.00-69.00]End REFERENCE CONTEXT",
+      "metadata": {
+        "latency_ms": 12182.9,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3384,
+        "completion_tokens": 313,
+        "total_tokens": 3697,
+        "peak_vram_mb": 2280.3,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_048",
+      "model_transcript": "[1.50-6.36]For the Miller Canary, I am not taking a green probe by itself as release approval.[6.86-10.56]The build on the review is v1.8.48[10.96-21.80]and the live check is https://healthสิ่งนะ post dot example dot org slash probes/millar/live[22.43-36.16]Run Python script / check_ release dot py --street -- channel stable from branch hotfix/checkout-timingout[36.56-41.73]with --settings --file pointing at the release setting[42.80-51.80]Then save the summary to reports/canary/payments/API.json --API[52.86-58.36]The window is 240 to 340 PM Central[59.26-67.43]and that matters because checkout timeout only showed up during the payment overlap yesterday.[68.00-77.16]If the probe passes but the report has still queue depth, leave the gate waiting and paste both values into release chat.[77.83-86.26]If the street command only complains about fixture age, keep that warning in the notes and don't return the whole suite.[86.80-91.86]I need one clear comparison, not three partial clean validations.\"",
+      "metadata": {
+        "latency_ms": 12965.7,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3692,
+        "completion_tokens": 331,
+        "total_tokens": 4023,
+        "peak_vram_mb": 2280.3,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_049",
+      "model_transcript": "[1.00-3.80]Before the referral gap migration moves,[3.80-7.60]check the retry setting from the same shell that will run it.[8.30-19.30]The file on my list is migrations/2026_05_close_ referral_gap.sql[21.50-27.90]and it should leave the schema marker at v4.11.21.[28.80-36.60]If all caps migration retry limit is still higher than the change ticket allows,[37.00-43.50]don't try to paper over the first run with double dash rollback dash two.[44.70-50.20]Pause there and send the variable value to dataops.[50.70-57.80]If the retry limit matches, run the migration once and watch only the first closeout batch.[58.50-64.70]I need the row count plus whether any referral stayed open after the script finished.[65.00-67.00]END REFERENCE CONTEXT",
+      "metadata": {
+        "latency_ms": 10134.7,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3341,
+        "completion_tokens": 259,
+        "total_tokens": 3600,
+        "peak_vram_mb": 2280.3,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_050",
+      "model_transcript": "[0.88-8.16]#01: Paying API is showing the new tag in one place and old pods in another. So don't[8.16-14.48]restart anything just to clear the board. First, read all caps canary underscore percent from[14.48-21.28]the deploy job and confirm it matches the planned canary size for v1 dot five dot 15.[22.32-29.60]Then run kibbity rollout status deploy slash payment dash API double dash timeout[29.60-36.56]equals 120 s and keep the status text. If you need to inspect the staged path,[36.56-41.12]add double dash canary but don't shift traffic from the current revision.[42.16-48.56]If rollout status stays pending, paste the replica message and leave QA on the old callback.[49.44-55.84]If it completes cleanly, ask release ops whether the canary percentage is international before promotion.[57.12-57.28]End REFERENCE CONTEXT",
+      "metadata": {
+        "latency_ms": 10433.7,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3234,
+        "completion_tokens": 266,
+        "total_tokens": 3500,
+        "peak_vram_mb": 2280.3,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_051",
+      "model_transcript": "[1.23-5.04]The CrateFlow alert started at 4:50 PM Pacific,[5.04-9.68]but I don't want the status page turned into a broad outage note.[9.68-18.32]We have 192 dot zero dot 2 dot 32 hammering port 4554,[18.32-22.64]and normal tenant traffic is still clearing through the other edge paths.[22.64-38.56]Stage AWS WAFV2: update --ip --set --name blocklist --lock --token --WAF-6552[38.56-40.72]with the current lock token.[40.72-57.52]Then wait for two graphs before posting anything to https://status.crateflow-example.com/incidents/crate-2853.[57.52-60.72]If the WAF update rejects the token,[60.72-66.40]stop and ask the incident lead for a fresh console value instead of retrying blindly.[66.40-71.20]If the block lands and resets drop, keep the public wording narrow.[71.20-74.40]If the same address comes back through another listener,[74.40-79.28]leave severity up and call it targeted abuse in the bridge notes.",
+      "metadata": {
+        "latency_ms": 12973.5,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3518,
+        "completion_tokens": 333,
+        "total_tokens": 3851,
+        "peak_vram_mb": 2280.3,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_052",
+      "model_transcript": "[1.92-6.16]I found a proxy override that may explain the false green health check.[6.80-15.20]In config/edge/proxy-overrides/toml\\* between proxy and overrides[15.44-23.04]the gateway should be 198.51.100.33[23.60-32.64]and the service probe should use all caps health check underscore port 4 port 58074[33.20-38.08]Please read the variable from a running edge container before saving the file[38.47-42.88]because the last reload kept an older listener value in memory.[43.28-48.64]If the runtime port and the file disagree, patch the deployment environment[48.64-50.64]and leave the route review open.[51.20-57.12]If they match, send me the pod name and the resolved port so I can clear the network ticket.[58.40-59.84]END REFERENCE CONTEXT",
+      "metadata": {
+        "latency_ms": 10247.2,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3249,
+        "completion_tokens": 264,
+        "total_tokens": 3513,
+        "peak_vram_mb": 2280.3,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_053",
+      "model_transcript": "[2.00-7.14]I'm trying to keep the billing repro from turning into the snapshot cleanup.[7.46-14.98]Start by opening test slash billing slash refund dash ledger dot spec dot TS and watch the call[15.30-21.36]that builds camel case refund ledger row. Because the refund row only goes wrong[21.62-25.18]after the ledger tests mutates shared state.[25.82-36.06]Run pnpm vibe test, run src slash billing slash ledger dot test dot ts double dash[36.61-43.98]update snapshot once but don't accept updated snapshots as proof that the bug is gone.[44.34-53.82]If the buy test output gets interleaved, rerun the double dash run ln band and capture the same seed.[54.06-67.12]The notes are at https://issues.ropeilot.example.com/brow slash route dash two nine five five.[67.23-74.81]But leave the issue in triage until we know whether this is a test order or a real rounding problem.[75.12-80.86]I need the first mismatch amount and the worker order then stop.",
+      "metadata": {
+        "latency_ms": 11537.7,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3548,
+        "completion_tokens": 295,
+        "total_tokens": 3843,
+        "peak_vram_mb": 2280.3,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_054",
+      "model_transcript": "[0.88-3.12]--- 1. Payroll's invite batch is ready[3.12-5.60]except for this one staged account[6.00-8.88]so don't let the screen choose defaults[9.44-18.00]in https://admin.deltaforgeексample.net[18.00-21.84]slash teams slash payroll slash invites[21.84-31.28]find J U L E S dash C A D E at orbitq dot example dot com[31.28-34.40]and set the provider to SCIM[35.04-43.92]load credentials from credentials slash SCIM slash provisioning dot ENV dot local[43.92-50.24]then make sure all caps account underscore sync underscore token is present[50.24-53.76]before adding double dash send dash invite[54.40-59.04]the seat count should say 84 not the full department total[59.04-60.96]from the older request[60.96-65.68]if the admin page tries to send the invite before the token loads[65.68-68.95]cancel the save and leave the row staged[68.95-73.68]if it accepts the values record the provider and seat count only[74.08-79.76]i also need the audit note to say this was a correction to the existing batch[79.76-81.68]not a new payroll tenant[82.16-88.08]security still needs to approve payroll group sync so don't promise usable login today[88.08-89.08]END REFERENCE CONTEXT ---[89.08-98.96]You are an accurate,",
+      "metadata": {
+        "latency_ms": 18273.5,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3636,
+        "completion_tokens": 448,
+        "total_tokens": 4084,
+        "peak_vram_mb": 2280.3,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_055",
+      "model_transcript": "[0.69-3.12]BILLY: Billing release validation can stay narrow,[3.24-6.24]but I need the command and probe compared in the same path.[6.57-10.32]The build on my sheet is v5.16.36[10.56-22.48]and readiness should come from https://health.deltaforgeексample.org/probes/billing/ready.[23.04-30.00]Run npm run validate --double-dash double-dash config release.json[30.24-34.88]--double-dash profile production once from the release shell,[34.88-38.79]then use --double-dash profile only if the command asks which profile loaded.[38.79-41.52]If the profile lookup fails before the health check,[41.52-44.00]leave the gate waiting and attach just that error.[44.39-48.72]If both results agree, mark billing ready and skip the older smoke pack.[48.72-52.24]Product is waiting for one clear answer, not another full rehearsal.[52.24-54.24]END REFERENCE CONTEXT",
+      "metadata": {
+        "latency_ms": 11476.6,
+        "response_model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+        "dtype": "float16",
+        "input_mode": "processor.apply_chat_template",
+        "prompt_tokens": 3172,
+        "completion_tokens": 297,
+        "total_tokens": 3469,
+        "peak_vram_mb": 2280.3,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    }
+  ]
+}

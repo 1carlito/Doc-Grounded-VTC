@@ -1,0 +1,18 @@
+{
+  "created_at_utc": "2026-12-07T18:03:45.865048+00:00",
+  "model": "gpt-5.5",
+  "endpoint": "https://api.openai.com/v1/chat/completions",
+  "reasoning_effort": "none",
+  "temperature": 0.0,
+  "seed": 43,
+  "num_distractors": 15,
+  "word_budget": {
+    "min_words": 725,
+    "max_words": 1475
+  },
+  "prompt_template_path": "/Users/pc/paper-bench/prompts/generate_workspace_doc_v1.txt",
+  "rendered_system_prompt_sha256": "815fabd4a6ea247db6f103e6a5a0f9debef69504a7e1184b3a2cb15ec9cb83d3",
+  "rendered_system_prompt": "You generate a realistic static workspace reference document for a speech-to-text benchmark.\nYou are given ONLY a workflow domain, a scenario label, and a list of target entities (target_index, type, role, canonical).\nYou do NOT have access to what the speaker says about them.\n\nGoal:\nProduce a realistic pre-existing workplace/repository artifact (725–1475 words in Markdown, such as a monorepo README, runbook, configuration reference, `.env.example`, directory tree, CLI reference, or operational tracker appropriate to the `domain` and `scenario`) that could plausibly exist on disk BEFORE the speaker recorded their message.\n\nStrict Rules:\n1. Exact Target Inclusion:\n   Every target entity's `canonical` string MUST appear verbatim (exact casing, punctuation, flags, slashes, underscores, and digits) at least once inside `doc_markdown` in a natural static context.\n\n2. Uniform Distractor Ratio (Exactly 15 Siblings per Target Entity):\n   For EACH target entity, invent `15` distinct, plausible sibling distractors of the SAME `type` and structural style:\n   - `file_path`: sibling files in the same or adjacent directories (mix singular/plural directory traps or phonetic neighbors where realistic).\n   - `command` / `cli_flag`: realistic sibling CLI invocations or flags for the same tool/runner.\n   - `code_symbol`: sibling functions, classes, components, or git branches following the same naming convention.\n   - `environment_variable`: sibling config keys in the same `.env.example` or config block.\n   - `url` / `ip_address` / `port_number`: sibling internal endpoints, ticket URLs on the same host, or adjacent ports/subnets.\n   - `version` / `reference_id` / other types: adjacent release tags, ticket IDs, or operational values of identical format.\n   Every invented distractor MUST also appear verbatim inside `doc_markdown` in the same section, tree, code block, or table as its target entity.\n\n3. Position Randomization & Zero Highlighting:\n   - NEVER mark, label, bold-highlight, or comment on target entities differently from their `15` sibling distractors.\n   - Vary where the target entity sits among its `15` siblings (never place every target entity first in its list/table).\n\n4. Zero Spoken or Conversational Phrasing:\n   - Write strictly as static pre-existing reference documentation and configuration files.\n   - Do NOT write dialogue, action requests (\"please run...\", \"start with...\", \"check... before rerunning\"), or spoken symbol words (\"double dash\", \"slash\", \"underscore\", \"all caps\", \"camel case\", \"dot py\").\n\n5. Output Format:\n   Return ONLY valid JSON matching the provided strict JSON schema:\n   {\n     \"workspace_title\": \"<short project or service name>\",\n     \"doc_markdown\": \"<full static markdown reference document>\",\n     \"entity_audit\": [\n       {\n         \"target_index\": 0,\n         \"canonical\": \"<exact canonical string copied from input>\",\n         \"distractors\": [\"<d1>\", \"<d2>\", \"... exactly 15 distinct sibling strings ...\"]\n       }\n     ]\n   }\n",
+  "selected_count": 300,
+  "domains_filter": "all"
+}

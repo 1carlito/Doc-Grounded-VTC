@@ -1,0 +1,852 @@
+{
+  "schema_version": 1,
+  "run_metadata": {
+    "schema_version": 1,
+    "model_id": "granite_4_0_1b_speech__tier1_doc",
+    "base_model_id": "granite_4_0_1b_speech",
+    "provider": "huggingface_local_gpu",
+    "model": "ibm-granite/granite-4.0-1b-speech",
+    "leaderboard_rank": 57,
+    "condition": "tier1_doc",
+    "system_prompt": "/home/ubuntu/asr-bench/prompts/transcribe_v2_shared.txt",
+    "prompt_sha256": "e23a271e3a7c4c62724eae4e485e78ab3cbc3a6de4f51ee29d2dc9e4863a9c02",
+    "context_doc": "/home/ubuntu/asr-bench/prompts/context_tier1_general_cs_v1.md",
+    "context_doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9",
+    "docs_root": null,
+    "dtype": "float32",
+    "input_mode": "granite_chat_template",
+    "doc_token_delta_clip1": 2270,
+    "max_new_tokens": 448,
+    "evaluation_date": "2026-12-15"
+  },
+  "aggregate": {
+    "datapoint_count": 55
+  },
+  "items": [
+    {
+      "audio_id": "technical_it_dev_001",
+      "model_transcript": "# 1.",
+      "metadata": {
+        "latency_ms": 3046.4,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2754,
+        "completion_tokens": 5,
+        "total_tokens": 2759,
+        "peak_vram_mb": 9509.5,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_002",
+      "model_transcript": "# 1.",
+      "metadata": {
+        "latency_ms": 3074.0,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2727,
+        "completion_tokens": 5,
+        "total_tokens": 2732,
+        "peak_vram_mb": 9607.8,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_003",
+      "model_transcript": "# 1.",
+      "metadata": {
+        "latency_ms": 4351.2,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3288,
+        "completion_tokens": 5,
+        "total_tokens": 3293,
+        "peak_vram_mb": 9638.4,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_004",
+      "model_transcript": "# 1.",
+      "metadata": {
+        "latency_ms": 3432.4,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2820,
+        "completion_tokens": 5,
+        "total_tokens": 2825,
+        "peak_vram_mb": 9638.4,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_005",
+      "model_transcript": "# 1.",
+      "metadata": {
+        "latency_ms": 4345.3,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3213,
+        "completion_tokens": 5,
+        "total_tokens": 3218,
+        "peak_vram_mb": 9638.4,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_006",
+      "model_transcript": "# 1.",
+      "metadata": {
+        "latency_ms": 4297.2,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3270,
+        "completion_tokens": 5,
+        "total_tokens": 3275,
+        "peak_vram_mb": 9638.4,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_007",
+      "model_transcript": "# 1. spelling, punctuation, and capitalization",
+      "metadata": {
+        "latency_ms": 3424.3,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2691,
+        "completion_tokens": 12,
+        "total_tokens": 2703,
+        "peak_vram_mb": 9638.4,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_008",
+      "model_transcript": "# 1. general software engineering and programming",
+      "metadata": {
+        "latency_ms": 3324.9,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2733,
+        "completion_tokens": 10,
+        "total_tokens": 2743,
+        "peak_vram_mb": 9638.4,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_009",
+      "model_transcript": "# 1.",
+      "metadata": {
+        "latency_ms": 3502.9,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2871,
+        "completion_tokens": 5,
+        "total_tokens": 2876,
+        "peak_vram_mb": 9638.4,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_010",
+      "model_transcript": "# 1. config review",
+      "metadata": {
+        "latency_ms": 2973.6,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2670,
+        "completion_tokens": 7,
+        "total_tokens": 2677,
+        "peak_vram_mb": 9638.4,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_011",
+      "model_transcript": "# 1.",
+      "metadata": {
+        "latency_ms": 3726.5,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2982,
+        "completion_tokens": 5,
+        "total_tokens": 2987,
+        "peak_vram_mb": 9638.4,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_012",
+      "model_transcript": "# 1.",
+      "metadata": {
+        "latency_ms": 3929.8,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3087,
+        "completion_tokens": 5,
+        "total_tokens": 3092,
+        "peak_vram_mb": 9638.4,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_013",
+      "model_transcript": "# 1.",
+      "metadata": {
+        "latency_ms": 3429.6,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2820,
+        "completion_tokens": 5,
+        "total_tokens": 2825,
+        "peak_vram_mb": 9638.4,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_014",
+      "model_transcript": "# 1.",
+      "metadata": {
+        "latency_ms": 3418.5,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2844,
+        "completion_tokens": 5,
+        "total_tokens": 2849,
+        "peak_vram_mb": 9638.4,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_015",
+      "model_transcript": "# 1.",
+      "metadata": {
+        "latency_ms": 3936.9,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3096,
+        "completion_tokens": 5,
+        "total_tokens": 3101,
+        "peak_vram_mb": 9638.4,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_016",
+      "model_transcript": "# 1.",
+      "metadata": {
+        "latency_ms": 3887.1,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2997,
+        "completion_tokens": 5,
+        "total_tokens": 3002,
+        "peak_vram_mb": 9638.4,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_017",
+      "model_transcript": "# 1.",
+      "metadata": {
+        "latency_ms": 3904.0,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3006,
+        "completion_tokens": 5,
+        "total_tokens": 3011,
+        "peak_vram_mb": 9638.4,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_018",
+      "model_transcript": "# 1.",
+      "metadata": {
+        "latency_ms": 4645.1,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3456,
+        "completion_tokens": 5,
+        "total_tokens": 3461,
+        "peak_vram_mb": 9677.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_019",
+      "model_transcript": "# 1.",
+      "metadata": {
+        "latency_ms": 3739.9,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2970,
+        "completion_tokens": 5,
+        "total_tokens": 2975,
+        "peak_vram_mb": 9677.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_020",
+      "model_transcript": "# 1.",
+      "metadata": {
+        "latency_ms": 3506.4,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2868,
+        "completion_tokens": 5,
+        "total_tokens": 2873,
+        "peak_vram_mb": 9677.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_021",
+      "model_transcript": "# 1.",
+      "metadata": {
+        "latency_ms": 3737.8,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2973,
+        "completion_tokens": 5,
+        "total_tokens": 2978,
+        "peak_vram_mb": 9677.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_022",
+      "model_transcript": "# 1.",
+      "metadata": {
+        "latency_ms": 3624.7,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2898,
+        "completion_tokens": 5,
+        "total_tokens": 2903,
+        "peak_vram_mb": 9677.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_023",
+      "model_transcript": "# 1. spelling and punctuation",
+      "metadata": {
+        "latency_ms": 4491.5,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3297,
+        "completion_tokens": 8,
+        "total_tokens": 3305,
+        "peak_vram_mb": 9677.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_024",
+      "model_transcript": "# 1.",
+      "metadata": {
+        "latency_ms": 4341.9,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3297,
+        "completion_tokens": 5,
+        "total_tokens": 3302,
+        "peak_vram_mb": 9677.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_025",
+      "model_transcript": "# 1.",
+      "metadata": {
+        "latency_ms": 3847.3,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2994,
+        "completion_tokens": 5,
+        "total_tokens": 2999,
+        "peak_vram_mb": 9677.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_026",
+      "model_transcript": "# 1.",
+      "metadata": {
+        "latency_ms": 3958.0,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3099,
+        "completion_tokens": 5,
+        "total_tokens": 3104,
+        "peak_vram_mb": 9677.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_027",
+      "model_transcript": "# 1.",
+      "metadata": {
+        "latency_ms": 3930.7,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3027,
+        "completion_tokens": 5,
+        "total_tokens": 3032,
+        "peak_vram_mb": 9677.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_028",
+      "model_transcript": "# 1.",
+      "metadata": {
+        "latency_ms": 3698.4,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2904,
+        "completion_tokens": 5,
+        "total_tokens": 2909,
+        "peak_vram_mb": 9677.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_029",
+      "model_transcript": "# 1.",
+      "metadata": {
+        "latency_ms": 3864.2,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3030,
+        "completion_tokens": 5,
+        "total_tokens": 3035,
+        "peak_vram_mb": 9677.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_030",
+      "model_transcript": "# 1. spelling and punctuation",
+      "metadata": {
+        "latency_ms": 4511.5,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3228,
+        "completion_tokens": 8,
+        "total_tokens": 3236,
+        "peak_vram_mb": 9677.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_031",
+      "model_transcript": "# 1.",
+      "metadata": {
+        "latency_ms": 3095.4,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2808,
+        "completion_tokens": 5,
+        "total_tokens": 2813,
+        "peak_vram_mb": 9677.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_032",
+      "model_transcript": "# 1.",
+      "metadata": {
+        "latency_ms": 4005.1,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3105,
+        "completion_tokens": 5,
+        "total_tokens": 3110,
+        "peak_vram_mb": 9677.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_033",
+      "model_transcript": "# 1.",
+      "metadata": {
+        "latency_ms": 3832.4,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2961,
+        "completion_tokens": 5,
+        "total_tokens": 2966,
+        "peak_vram_mb": 9677.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_034",
+      "model_transcript": "# 1.",
+      "metadata": {
+        "latency_ms": 4013.1,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3102,
+        "completion_tokens": 5,
+        "total_tokens": 3107,
+        "peak_vram_mb": 9677.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_035",
+      "model_transcript": "# 1.",
+      "metadata": {
+        "latency_ms": 3862.6,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3030,
+        "completion_tokens": 5,
+        "total_tokens": 3035,
+        "peak_vram_mb": 9677.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_036",
+      "model_transcript": "``",
+      "metadata": {
+        "latency_ms": 3488.2,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2925,
+        "completion_tokens": 3,
+        "total_tokens": 2928,
+        "peak_vram_mb": 9677.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_037",
+      "model_transcript": "# 1.",
+      "metadata": {
+        "latency_ms": 3620.3,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2910,
+        "completion_tokens": 5,
+        "total_tokens": 2915,
+        "peak_vram_mb": 9677.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_038",
+      "model_transcript": "# 1.",
+      "metadata": {
+        "latency_ms": 3183.0,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2793,
+        "completion_tokens": 5,
+        "total_tokens": 2798,
+        "peak_vram_mb": 9677.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_039",
+      "model_transcript": "# 1.",
+      "metadata": {
+        "latency_ms": 3643.0,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2913,
+        "completion_tokens": 5,
+        "total_tokens": 2918,
+        "peak_vram_mb": 9677.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_040",
+      "model_transcript": "# 1.",
+      "metadata": {
+        "latency_ms": 3774.8,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2961,
+        "completion_tokens": 5,
+        "total_tokens": 2966,
+        "peak_vram_mb": 9677.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_041",
+      "model_transcript": "# 1.",
+      "metadata": {
+        "latency_ms": 3957.2,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3120,
+        "completion_tokens": 5,
+        "total_tokens": 3125,
+        "peak_vram_mb": 9677.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_042",
+      "model_transcript": "# 1.",
+      "metadata": {
+        "latency_ms": 4993.5,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3480,
+        "completion_tokens": 5,
+        "total_tokens": 3485,
+        "peak_vram_mb": 9684.1,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_043",
+      "model_transcript": "# 1.",
+      "metadata": {
+        "latency_ms": 3466.2,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2826,
+        "completion_tokens": 5,
+        "total_tokens": 2831,
+        "peak_vram_mb": 9684.1,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_044",
+      "model_transcript": "# 1.",
+      "metadata": {
+        "latency_ms": 4405.7,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3291,
+        "completion_tokens": 5,
+        "total_tokens": 3296,
+        "peak_vram_mb": 9684.1,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_045",
+      "model_transcript": "# 1.",
+      "metadata": {
+        "latency_ms": 4085.0,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3150,
+        "completion_tokens": 5,
+        "total_tokens": 3155,
+        "peak_vram_mb": 9684.1,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_046",
+      "model_transcript": "# 1.",
+      "metadata": {
+        "latency_ms": 3498.8,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2820,
+        "completion_tokens": 5,
+        "total_tokens": 2825,
+        "peak_vram_mb": 9684.1,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_047",
+      "model_transcript": "# 1.",
+      "metadata": {
+        "latency_ms": 3769.7,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2991,
+        "completion_tokens": 5,
+        "total_tokens": 2996,
+        "peak_vram_mb": 9684.1,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_048",
+      "model_transcript": "# 1.",
+      "metadata": {
+        "latency_ms": 4354.6,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3231,
+        "completion_tokens": 5,
+        "total_tokens": 3236,
+        "peak_vram_mb": 9684.1,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_049",
+      "model_transcript": "# 1.",
+      "metadata": {
+        "latency_ms": 3813.1,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2958,
+        "completion_tokens": 5,
+        "total_tokens": 2963,
+        "peak_vram_mb": 9684.1,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_050",
+      "model_transcript": "# 1.",
+      "metadata": {
+        "latency_ms": 3578.1,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2874,
+        "completion_tokens": 5,
+        "total_tokens": 2879,
+        "peak_vram_mb": 9684.1,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_051",
+      "model_transcript": "# 1.",
+      "metadata": {
+        "latency_ms": 3990.5,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3096,
+        "completion_tokens": 5,
+        "total_tokens": 3101,
+        "peak_vram_mb": 9684.1,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_052",
+      "model_transcript": "# 1.",
+      "metadata": {
+        "latency_ms": 3661.5,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2889,
+        "completion_tokens": 5,
+        "total_tokens": 2894,
+        "peak_vram_mb": 9684.1,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_053",
+      "model_transcript": "# 1.",
+      "metadata": {
+        "latency_ms": 3990.0,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3120,
+        "completion_tokens": 5,
+        "total_tokens": 3125,
+        "peak_vram_mb": 9684.1,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_054",
+      "model_transcript": "# 1.",
+      "metadata": {
+        "latency_ms": 3934.7,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3189,
+        "completion_tokens": 5,
+        "total_tokens": 3194,
+        "peak_vram_mb": 9684.1,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_055",
+      "model_transcript": "# 1.",
+      "metadata": {
+        "latency_ms": 3424.0,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2829,
+        "completion_tokens": 5,
+        "total_tokens": 2834,
+        "peak_vram_mb": 9684.1,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    }
+  ]
+}

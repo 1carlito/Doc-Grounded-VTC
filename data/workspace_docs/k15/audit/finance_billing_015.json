@@ -1,0 +1,171 @@
+{
+  "audio_id": "finance_billing_015",
+  "domain": "finance_billing",
+  "scenario": "budget_update",
+  "workspace_title": "FinPlan Budget Workspace",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 5,
+  "total_distractors": 75,
+  "word_count": 1022,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 3499,
+    "completion_tokens": 2472,
+    "total_tokens": 5971,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "finance_billing_015",
+    "domain": "finance_billing",
+    "scenario": "budget_update",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "file_path",
+        "role": "budget_file",
+        "canonical": "planning/capex/BR-4820.csv"
+      },
+      {
+        "target_index": 1,
+        "type": "code_symbol",
+        "role": "budget_key",
+        "canonical": "dept_capex_limit"
+      },
+      {
+        "target_index": 2,
+        "type": "environment_variable",
+        "role": "budget_env_var",
+        "canonical": "FORECAST_LOCK_DATE"
+      },
+      {
+        "target_index": 3,
+        "type": "percentage",
+        "role": "variance_percent",
+        "canonical": "2.1%"
+      },
+      {
+        "target_index": 4,
+        "type": "percentage",
+        "role": "allocation_percent",
+        "canonical": "18%"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "planning/capex/BR-4820.csv",
+      "distractors": [
+        "planning/capex/BR-4798.csv",
+        "planning/capex/BR-4801.csv",
+        "planning/capex/BR-4807.csv",
+        "planning/capex/BR-4812.csv",
+        "planning/capex/BR-4816.csv",
+        "planning/capex/BR-4819.csv",
+        "planning/capex/BR-4824.csv",
+        "planning/capex/BR-4829.csv",
+        "planning/capex/BR-4833.csv",
+        "planning/capex/BR-4838.csv",
+        "planning/capex/BR-4841.csv",
+        "planning/capex/BR-4846.csv",
+        "planning/capex/BR-4850.csv",
+        "planning/capex/BR-4855.csv",
+        "planning/capex/BR-4862.csv"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "dept_capex_limit",
+      "distractors": [
+        "regional_opex_limit",
+        "dept_travel_limit",
+        "vendor_commitment_cap",
+        "cloud_reserved_spend",
+        "facilities_refresh_pool",
+        "payroll_backfill_limit",
+        "software_renewal_cap",
+        "hardware_refresh_limit",
+        "contractor_services_cap",
+        "marketing_program_pool",
+        "support_tools_budget",
+        "security_audit_reserve",
+        "data_platform_allowance",
+        "finance_ops_buffer",
+        "legal_review_reserve"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "FORECAST_LOCK_DATE",
+      "distractors": [
+        "BILLING_LEDGER_SCHEMA",
+        "FORECAST_SOURCE_BUCKET",
+        "FORECAST_ARCHIVE_BUCKET",
+        "FORECAST_OPEN_DATE",
+        "FORECAST_CLOSE_DATE",
+        "FORECAST_TIMEZONE",
+        "BUDGET_VALIDATION_MODE",
+        "BUDGET_VARIANCE_WINDOW",
+        "CAPEX_APPROVAL_QUEUE",
+        "OPEX_APPROVAL_QUEUE",
+        "LEDGER_EXPORT_PREFIX",
+        "ALLOCATION_EXPORT_PREFIX",
+        "VARIANCE_EXPORT_PREFIX",
+        "FINANCE_ALERT_TOPIC",
+        "BILLING_RECONCILE_ENABLED"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "2.1%",
+      "distractors": [
+        "0.4%",
+        "0.8%",
+        "1.2%",
+        "1.6%",
+        "1.9%",
+        "2.4%",
+        "2.8%",
+        "3.2%",
+        "3.6%",
+        "4.1%",
+        "4.7%",
+        "5.3%",
+        "6.0%",
+        "6.8%",
+        "7.5%"
+      ]
+    },
+    {
+      "target_index": 4,
+      "canonical": "18%",
+      "distractors": [
+        "4%",
+        "6%",
+        "8%",
+        "10%",
+        "12%",
+        "14%",
+        "16%",
+        "20%",
+        "22%",
+        "24%",
+        "26%",
+        "28%",
+        "30%",
+        "32%",
+        "34%"
+      ]
+    }
+  ]
+}

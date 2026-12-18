@@ -1,0 +1,14 @@
+{
+  "verifier_model": "claude-sonnet-4-6",
+  "reference_verifier": "openai_gpt_5_5_v1",
+  "clips": 55,
+  "entities": 260,
+  "entity_agreement_pct": 94.62,
+  "entity_agreement_count": "246/260",
+  "clip_tsr_agreement_pct": 85.45,
+  "clip_tsr_agreement_count": "47/55",
+  "gpt_5_5_raw_tsr": 41.82,
+  "sonnet_4_6_raw_tsr": 30.91,
+  "gpt_5_5_raw_ctem": 76.54,
+  "sonnet_4_6_raw_ctem": 72.69
+}

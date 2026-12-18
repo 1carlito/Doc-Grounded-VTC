@@ -1,0 +1,252 @@
+{
+  "audio_id": "dense_mixed_stress_010",
+  "domain": "dense_mixed_stress",
+  "scenario": "legal_case_update",
+  "workspace_title": "LA Coverage Litigation Tracker",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 8,
+  "total_distractors": 120,
+  "word_count": 1884,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 1107,
+    "completion_tokens": 3982,
+    "total_tokens": 5089,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "dense_mixed_stress_010",
+    "domain": "dense_mixed_stress",
+    "scenario": "legal_case_update",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "reference_id",
+        "role": "case_number",
+        "canonical": "CASE-LA-26-184"
+      },
+      {
+        "target_index": 1,
+        "type": "reference_id",
+        "role": "docket_number",
+        "canonical": "2:26-CV-00914"
+      },
+      {
+        "target_index": 2,
+        "type": "reference_id",
+        "role": "exhibit_label",
+        "canonical": "PX-118"
+      },
+      {
+        "target_index": 3,
+        "type": "account_or_record_number",
+        "role": "policy_number",
+        "canonical": "CGL-8842-77"
+      },
+      {
+        "target_index": 4,
+        "type": "currency_amount",
+        "role": "claim_amount",
+        "canonical": "$12766.98"
+      },
+      {
+        "target_index": 5,
+        "type": "percentage",
+        "role": "coverage_percent",
+        "canonical": "48.1%"
+      },
+      {
+        "target_index": 6,
+        "type": "date",
+        "role": "filing_date",
+        "canonical": "August 27, 2026"
+      },
+      {
+        "target_index": 7,
+        "type": "time",
+        "role": "hearing_time",
+        "canonical": "9:05 AM CT"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "CASE-LA-26-184",
+      "distractors": [
+        "CASE-LA-26-171",
+        "CASE-LA-26-172",
+        "CASE-LA-26-173",
+        "CASE-LA-26-174",
+        "CASE-LA-26-175",
+        "CASE-LA-26-176",
+        "CASE-LA-26-177",
+        "CASE-LA-26-178",
+        "CASE-LA-26-179",
+        "CASE-LA-26-180",
+        "CASE-LA-26-181",
+        "CASE-LA-26-182",
+        "CASE-LA-26-183",
+        "CASE-LA-26-185",
+        "CASE-LA-26-186"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "2:26-CV-00914",
+      "distractors": [
+        "2:26-CV-00899",
+        "2:26-CV-00900",
+        "2:26-CV-00901",
+        "2:26-CV-00902",
+        "2:26-CV-00903",
+        "2:26-CV-00904",
+        "2:26-CV-00905",
+        "2:26-CV-00906",
+        "2:26-CV-00907",
+        "2:26-CV-00908",
+        "2:26-CV-00909",
+        "2:26-CV-00910",
+        "2:26-CV-00911",
+        "2:26-CV-00912",
+        "2:26-CV-00913"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "PX-118",
+      "distractors": [
+        "PX-104",
+        "PX-105",
+        "PX-106",
+        "PX-107",
+        "PX-108",
+        "PX-109",
+        "PX-110",
+        "PX-111",
+        "PX-112",
+        "PX-113",
+        "PX-114",
+        "PX-115",
+        "PX-116",
+        "PX-117",
+        "PX-119"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "CGL-8842-77",
+      "distractors": [
+        "CGL-8842-62",
+        "CGL-8842-63",
+        "CGL-8842-64",
+        "CGL-8842-65",
+        "CGL-8842-66",
+        "CGL-8842-67",
+        "CGL-8842-68",
+        "CGL-8842-69",
+        "CGL-8842-70",
+        "CGL-8842-71",
+        "CGL-8842-72",
+        "CGL-8842-73",
+        "CGL-8842-74",
+        "CGL-8842-75",
+        "CGL-8842-76"
+      ]
+    },
+    {
+      "target_index": 4,
+      "canonical": "$12766.98",
+      "distractors": [
+        "$12491.12",
+        "$12508.44",
+        "$12577.03",
+        "$12602.19",
+        "$12648.50",
+        "$12691.75",
+        "$12704.22",
+        "$12731.60",
+        "$12802.35",
+        "$12849.10",
+        "$12888.64",
+        "$12915.27",
+        "$12944.83",
+        "$12990.05",
+        "$13026.41"
+      ]
+    },
+    {
+      "target_index": 5,
+      "canonical": "48.1%",
+      "distractors": [
+        "45.6%",
+        "45.9%",
+        "46.2%",
+        "46.5%",
+        "46.8%",
+        "47.1%",
+        "47.4%",
+        "47.7%",
+        "48.4%",
+        "48.7%",
+        "49.0%",
+        "49.3%",
+        "49.6%",
+        "49.9%",
+        "50.2%"
+      ]
+    },
+    {
+      "target_index": 6,
+      "canonical": "August 27, 2026",
+      "distractors": [
+        "August 12, 2026",
+        "August 13, 2026",
+        "August 14, 2026",
+        "August 17, 2026",
+        "August 18, 2026",
+        "August 19, 2026",
+        "August 20, 2026",
+        "August 21, 2026",
+        "August 24, 2026",
+        "August 25, 2026",
+        "August 26, 2026",
+        "August 28, 2026",
+        "August 31, 2026",
+        "September 1, 2026",
+        "September 2, 2026"
+      ]
+    },
+    {
+      "target_index": 7,
+      "canonical": "9:05 AM CT",
+      "distractors": [
+        "8:15 AM CT",
+        "8:30 AM CT",
+        "8:45 AM CT",
+        "9:00 AM CT",
+        "9:15 AM CT",
+        "9:30 AM CT",
+        "9:45 AM CT",
+        "10:00 AM CT",
+        "10:15 AM CT",
+        "10:30 AM CT",
+        "10:45 AM CT",
+        "11:00 AM CT",
+        "11:15 AM CT",
+        "11:30 AM CT",
+        "11:45 AM CT"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "audio_id": "retail_logistics_order_002",
+  "domain": "retail_logistics_order",
+  "scenario": "return_authorization",
+  "workspace_title": "MarketLane Returns Desk Reference",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 3,
+  "total_distractors": 45,
+  "word_count": 1022,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 922,
+    "completion_tokens": 2452,
+    "total_tokens": 3374,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "retail_logistics_order_002",
+    "domain": "retail_logistics_order",
+    "scenario": "return_authorization",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "email_address",
+        "role": "customer_email",
+        "canonical": "faye-holt@marketlane.example.org"
+      },
+      {
+        "target_index": 1,
+        "type": "phone_number",
+        "role": "customer_phone",
+        "canonical": "872-555-0145"
+      },
+      {
+        "target_index": 2,
+        "type": "postal_address",
+        "role": "return_address",
+        "canonical": "6044 Elmwick Plaza, Unit 4C, Spokane, WA 99201"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "faye-holt@marketlane.example.org",
+      "distractors": [
+        "nora-vale@marketlane.example.org",
+        "miles-kerr@marketlane.example.org",
+        "lena-pratt@marketlane.example.org",
+        "owen-baird@marketlane.example.org",
+        "iris-madden@marketlane.example.org",
+        "theo-larkin@marketlane.example.org",
+        "june-callow@marketlane.example.org",
+        "caleb-ross@marketlane.example.org",
+        "maya-frost@marketlane.example.org",
+        "ellis-wren@marketlane.example.org",
+        "rina-sloane@marketlane.example.org",
+        "grant-pike@marketlane.example.org",
+        "tessa-lynch@marketlane.example.org",
+        "devon-reed@marketlane.example.org",
+        "clara-voss@marketlane.example.org"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "872-555-0145",
+      "distractors": [
+        "872-555-0102",
+        "872-555-0118",
+        "872-555-0136",
+        "872-555-0164",
+        "872-555-0179",
+        "872-555-0183",
+        "872-555-0197",
+        "872-555-0206",
+        "872-555-0214",
+        "872-555-0228",
+        "872-555-0235",
+        "872-555-0249",
+        "872-555-0257",
+        "872-555-0261",
+        "872-555-0276"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "6044 Elmwick Plaza, Unit 4C, Spokane, WA 99201",
+      "distractors": [
+        "1182 Harbor Finch Road, Apt 2B, Tacoma, WA 98402",
+        "4309 Cedar Vale Court, Suite 12, Boise, ID 83702",
+        "2751 North Alder Loop, Unit 8A, Portland, OR 97209",
+        "8890 Willow Crest Lane, Apt 5D, Salem, OR 97301",
+        "5126 Maple Quay Drive, Suite 3, Vancouver, WA 98660",
+        "7413 Pine Hollow Street, Unit 9F, Missoula, MT 59802",
+        "3668 Birch Meadow Avenue, Apt 1C, Eugene, OR 97401",
+        "9274 Aspen Ridge Terrace, Suite 6, Coeur d'Alene, ID 83814",
+        "1540 Juniper Falls Way, Unit 7B, Olympia, WA 98501",
+        "6835 Laurel Stone Boulevard, Apt 10E, Bend, OR 97701",
+        "2407 Spruce Lantern Place, Suite 4, Yakima, WA 98901",
+        "7952 Cottonwood Mill Road, Unit 11A, Meridian, ID 83642",
+        "3218 Hawthorn Grove Circle, Apt 6C, Bellingham, WA 98225",
+        "5681 Alderbrook Passage, Suite 2, Medford, OR 97501",
+        "9063 Fir Valley Parkway, Unit 3D, Kennewick, WA 99336"
+      ]
+    }
+  ]
+}

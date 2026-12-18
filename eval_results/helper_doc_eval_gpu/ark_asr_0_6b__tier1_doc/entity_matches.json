@@ -1,0 +1,3127 @@
+{
+  "schema_version": 1,
+  "run_metadata": {
+    "schema_version": 1,
+    "model_id": "ark_asr_0_6b__tier1_doc",
+    "base_model_id": "ark_asr_0_6b",
+    "provider": "huggingface_local_gpu",
+    "model": "Edge0/ARK-ASR-0.6B",
+    "leaderboard_rank": 35,
+    "condition": "tier1_doc",
+    "system_prompt": "/home/ubuntu/asr-bench/prompts/transcribe_v2_shared.txt",
+    "prompt_sha256": "e23a271e3a7c4c62724eae4e485e78ab3cbc3a6de4f51ee29d2dc9e4863a9c02",
+    "context_doc": "/home/ubuntu/asr-bench/prompts/context_tier1_general_cs_v1.md",
+    "context_doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9",
+    "docs_root": null,
+    "dtype": "float16",
+    "input_mode": "arkasr.system_plus_trigger",
+    "doc_token_delta_clip1": 2202,
+    "max_new_tokens": 448,
+    "evaluation_date": "2026-12-15",
+    "entity_verifier": {
+      "id": "openai_gpt_5_5_v1",
+      "provider": "openai",
+      "model": "gpt-5.5",
+      "endpoint_or_api": "https://api.openai.com/v1/chat/completions",
+      "config_digest": "9481230dd3d865a39d85081a446b7cc04847e65106de30f58f55c8ea73ad8cce",
+      "cache_mode": "live-fill"
+    }
+  },
+  "aggregate": {
+    "datapoint_count": 55,
+    "task_success_count": 3,
+    "task_success_rate": 0.05454545454545454,
+    "entity_count": 260,
+    "present_entity_count": 48,
+    "entity_capture_rate": 0.18461538461538463,
+    "by_type": {
+      "email_address": {
+        "total": 8,
+        "present": 0,
+        "rate": 0.0
+      },
+      "url": {
+        "total": 28,
+        "present": 0,
+        "rate": 0.0
+      },
+      "ip_address": {
+        "total": 17,
+        "present": 6,
+        "rate": 0.35294117647058826
+      },
+      "port_number": {
+        "total": 19,
+        "present": 6,
+        "rate": 0.3157894736842105
+      },
+      "command": {
+        "total": 39,
+        "present": 1,
+        "rate": 0.02564102564102564
+      },
+      "cli_flag": {
+        "total": 40,
+        "present": 7,
+        "rate": 0.175
+      },
+      "file_path": {
+        "total": 27,
+        "present": 4,
+        "rate": 0.14814814814814814
+      },
+      "environment_variable": {
+        "total": 30,
+        "present": 9,
+        "rate": 0.3
+      },
+      "code_symbol": {
+        "total": 12,
+        "present": 1,
+        "rate": 0.08333333333333333
+      },
+      "version": {
+        "total": 24,
+        "present": 8,
+        "rate": 0.3333333333333333
+      },
+      "plain_number": {
+        "total": 1,
+        "present": 0,
+        "rate": 0.0
+      },
+      "time": {
+        "total": 6,
+        "present": 4,
+        "rate": 0.6666666666666666
+      },
+      "acronym_or_initialism": {
+        "total": 7,
+        "present": 1,
+        "rate": 0.14285714285714285
+      },
+      "domain_term": {
+        "total": 2,
+        "present": 1,
+        "rate": 0.5
+      }
+    }
+  },
+  "items": [
+    {
+      "audio_id": "technical_it_dev_001",
+      "model_transcript": "Run NPM, run deploy double dash target staging first, please, and do it from the clean checkout before N1 retrys the release job. I need the preview only, so add double dash plan, not dash p, and do not promote the artifact yet. The failure started right after V3.1.9 went up, and staging is showing the old bundle on one node while the health check says green. If the plan still wants to replace assets, stop there and paste the diff into the deploy thread.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "npm run deploy --target staging",
+          "present": true,
+          "evidence": "NPM, run deploy double dash target staging",
+          "reason": "Transcript contains the command tokens 'NPM run deploy' followed by spoken '--target staging', allowing recovery of the exact canonical command."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--plan",
+          "present": true,
+          "evidence": "double dash plan, not dash p",
+          "reason": "Transcript explicitly says 'double dash plan' and distinguishes it from '-p', supporting the exact flag --plan."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v3.1.9",
+          "present": true,
+          "evidence": "V3.1.9",
+          "reason": "Transcript contains the exact version value with equivalent casing."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3714.8,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3049,
+        "completion_tokens": 106,
+        "total_tokens": 3155,
+        "peak_vram_mb": 3211.4,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_002",
+      "model_transcript": "Hold on. I don't think this is a full service outage yet. The bridge is noisy because traffic to 192.0.2.17 looks normal until anything hits port 500.41.8.9-J drop on the edge box for two minutes while I watch the error rate. If the queue drains after that, we keep the block and write up the source. If it doesn't move, I'll stop blaming that host and we reopen the gRPC listener check.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "iptables -A INPUT -s 10.41.8.9 -j DROP",
+          "present": false,
+          "evidence": "500.41.8.9-J drop",
+          "reason": "The transcript only contains a corrupted fragment resembling part of the command and does not include the recoverable full command tokens 'iptables -A INPUT -s 10.41.8.9 -j DROP'."
+        },
+        {
+          "target_index": 1,
+          "type": "ip_address",
+          "canonical": "192.0.2.17",
+          "present": true,
+          "evidence": "192.0.2.17",
+          "reason": "The exact IP address appears in the transcript."
+        },
+        {
+          "target_index": 2,
+          "type": "port_number",
+          "canonical": "50051",
+          "present": false,
+          "evidence": "port 500.41.8.9-J",
+          "reason": "The transcript shows a corrupted value after 'port' and does not contain enough evidence to recover the exact port number 50051."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3338.5,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3016,
+        "completion_tokens": 105,
+        "total_tokens": 3121,
+        "peak_vram_mb": 3282.4,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_003",
+      "model_transcript": "If this rolls out as is, East Zone pods will hairpin through the wrong edge and will lose the maintenance window. Hold the merge for config slash network slash zone dash zero dot zero slash sixteen V I A ten dot zero dot one on the bastion and wait for network route aggregation before reopening the health gate. Don't let the deploy mark this clean just because ping passes. The risky path is return traffic from the batch nodes. And if anyone asks, we're blocking on asymmetric routing, not the firewall.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "ip_address",
+          "canonical": "198.51.100.18",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the spoken digits for 198.51.100.18 or enough evidence to recover that IP address."
+        },
+        {
+          "target_index": 1,
+          "type": "port_number",
+          "canonical": "51840",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not mention port 51840 or its spoken digit sequence."
+        },
+        {
+          "target_index": 2,
+          "type": "environment_variable",
+          "canonical": "ALLOWLIST_CIDR",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the environment variable name ALLOWLIST_CIDR or a recoverable spoken form of it."
+        },
+        {
+          "target_index": 3,
+          "type": "file_path",
+          "canonical": "config/network/zone-east.yaml",
+          "present": false,
+          "evidence": "config slash network slash zone dash zero dot zero slash sixteen V I A ten dot zero dot one",
+          "reason": "The transcript starts with 'config slash network slash zone dash' but then has different content and does not support zone-east.yaml."
+        },
+        {
+          "target_index": 4,
+          "type": "command",
+          "canonical": "ip route add 10.42.0.0/16 via 10.0.0.1",
+          "present": false,
+          "evidence": "zero dot zero slash sixteen V I A ten dot zero dot one",
+          "reason": "The transcript contains a corrupted partial route-like fragment but lacks 'ip route add' and the required 10.42.0.0/16 via 10.0.0.1 values."
+        },
+        {
+          "target_index": 5,
+          "type": "domain_term",
+          "canonical": "network route aggregation",
+          "present": true,
+          "evidence": "network route aggregation",
+          "reason": "The exact domain term appears in the transcript."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 4173.1,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3716,
+        "completion_tokens": 104,
+        "total_tokens": 3820,
+        "peak_vram_mb": 3431.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_004",
+      "model_transcript": "Before I change the test helper, I need one clean rep from the failing branch. Please open src/slash/",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "npm test -- --grep auth",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the npm test command or grep auth arguments."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "-k",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the -k flag or a spoken equivalent."
+        },
+        {
+          "target_index": 2,
+          "type": "file_path",
+          "canonical": "src/billing/__tests__/ledger.test.ts",
+          "present": false,
+          "evidence": "src/slash/",
+          "reason": "Only a partial and corrupted path fragment appears; it is insufficient to recover src/billing/__tests__/ledger.test.ts."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 1180.9,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3132,
+        "completion_tokens": 24,
+        "total_tokens": 3156,
+        "peak_vram_mb": 3431.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_005",
+      "model_transcript": "Please post the invite badge until this one account is corrected. The user should be L I O dot K U I L L at access dash mail dot example dot o r g n. But the form keeps assigning new access unless I add the welcome message to the current account. So treat this as a correction to the current account. Not a new request. Once it lands, just mark the badge as repaired and don't send a second invite.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "email_address",
+          "canonical": "lio.quill@access-mail.example.org",
+          "present": false,
+          "evidence": "L I O dot K U I L L at access dash mail dot example dot o r g n",
+          "reason": "The transcript has an email-like string, but it says K U I L L instead of Q U I L L and includes an extra final n after org, so the exact canonical email is not recoverable."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "ACCOUNT_REGION",
+          "present": false,
+          "evidence": "current account",
+          "reason": "The transcript mentions account in ordinary text but does not contain the environment variable ACCOUNT_REGION or its spoken form."
+        },
+        {
+          "target_index": 2,
+          "type": "url",
+          "canonical": "https://admin.partscrate.besimple.ai/users/invite/batch-7",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the admin URL, hostname, path, or spoken URL components."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--role",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not mention the CLI flag --role or 'double dash role'."
+        },
+        {
+          "target_index": 4,
+          "type": "acronym_or_initialism",
+          "canonical": "OIDC",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the acronym OIDC or its spoken letters."
+        },
+        {
+          "target_index": 5,
+          "type": "domain_term",
+          "canonical": "automated account provisioning",
+          "present": false,
+          "evidence": "keeps assigning new access",
+          "reason": "The transcript includes a related phrase about assigning access, but not the exact domain term automated account provisioning."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3336.8,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3622,
+        "completion_tokens": 90,
+        "total_tokens": 3712,
+        "peak_vram_mb": 3431.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_006",
+      "model_transcript": "I'm closing the release check from the canary room, but don't bless it until the health probe and report agree. Run Python scripts slash health dot parse dot example dot net slash checkout slash",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "version",
+          "canonical": "v4.9.11",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not mention version v4.9.11 or any matching spoken form."
+        },
+        {
+          "target_index": 1,
+          "type": "url",
+          "canonical": "https://health.partscrate.example.net/probes/checkout/live",
+          "present": false,
+          "evidence": "health dot parse dot example dot net slash checkout slash",
+          "reason": "The transcript contains a corrupted partial URL-like phrase, but it says parse instead of partscrate and is missing the https scheme, /probes, and /live path components."
+        },
+        {
+          "target_index": 2,
+          "type": "command",
+          "canonical": "python scripts/check_release.py --strike",
+          "present": false,
+          "evidence": "Run Python scripts slash health dot parse dot example dot net slash checkout slash",
+          "reason": "The transcript begins with a Python-related phrase, but it does not contain scripts/check_release.py or the --strike flag."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--config",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the --config flag or its spoken equivalent."
+        },
+        {
+          "target_index": 4,
+          "type": "file_path",
+          "canonical": "reports/release/v2.8.1.json",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not mention the reports/release/v2.8.1.json path or a recoverable spoken equivalent."
+        },
+        {
+          "target_index": 5,
+          "type": "code_symbol",
+          "canonical": "feature/clinic-intake",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not mention the feature/clinic-intake branch name or a recoverable spoken equivalent."
+        },
+        {
+          "target_index": 6,
+          "type": "time",
+          "canonical": "2:10-3:10 PM CT",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not mention the 2:10-3:10 PM Central validation window."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 2140.1,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3696,
+        "completion_tokens": 40,
+        "total_tokens": 3736,
+        "peak_vram_mb": 3431.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_007",
+      "model_transcript": "Don't apply the rollback yet. I want the migration owner to check whether all caps read underscore replica underscore hosts and is still pointing at the all read pool before anyone adds double dash rollback to the command line. The schema marker says v5.7.13, but the replica lag graph looks like it missed the last batch. If we undo now, reporting may lose a clean hour of writes. Please verify the host value against production. Then leave the deploy blocked until I confirm the replica cut up and the read jobs are quiet.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "cli_flag",
+          "canonical": "--rollback",
+          "present": true,
+          "evidence": "double dash rollback",
+          "reason": "The transcript explicitly says 'double dash rollback', which recovers the flag --rollback."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "READ_REPLICA_HOST",
+          "present": false,
+          "evidence": "all caps read underscore replica underscore hosts",
+          "reason": "The transcript contains 'hosts' rather than singular 'host', so it does not support the exact environment variable READ_REPLICA_HOST."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v5.7.13",
+          "present": true,
+          "evidence": "v5.7.13",
+          "reason": "The transcript exactly contains the version v5.7.13."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3727.3,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 2971,
+        "completion_tokens": 109,
+        "total_tokens": 3080,
+        "peak_vram_mb": 3431.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_008",
+      "model_transcript": "Payment deploy is stuck in a weird middle state, so don't restart the pod yet. First, run kube cutl rollout status deploy slash payment dash API, and tell me whether the new replica set ever becomes available. The rollout was supposed to be a preview only change, with double dash preview dash only. But v2.3.7 is already showing in one dashboard tile. If status stays pending, capture the pod event text and leave the deployment paused. Because finance is watching duplicate charges.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "kubectl rollout status deploy/payment-api",
+          "present": false,
+          "evidence": "kube cutl rollout status deploy slash payment dash API",
+          "reason": "The transcript says 'kube cutl' rather than 'kubectl', so the exact command is not recoverable despite the remaining tokens matching."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--preview-only",
+          "present": true,
+          "evidence": "double dash preview dash only",
+          "reason": "The spoken form directly corresponds to the flag --preview-only."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v2.3.7",
+          "present": true,
+          "evidence": "v2.3.7",
+          "reason": "The transcript contains the exact version string."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3270.0,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3024,
+        "completion_tokens": 102,
+        "total_tokens": 3126,
+        "peak_vram_mb": 3431.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_009",
+      "model_transcript": "I found the noisy source in the incident graph, but I don't want to blanket block until we confirm the listener. The spike starts at 4:20 p.m. Pacific and points to 249.13.19. H",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "aws wafv2 update-ip-set --name blocklist",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the AWS WAF command or any recoverable command snippet."
+        },
+        {
+          "target_index": 1,
+          "type": "ip_address",
+          "canonical": "203.0.113.19",
+          "present": false,
+          "evidence": "249.13.19",
+          "reason": "The transcript contains a different corrupted numeric address, not the exact IP address 203.0.113.19."
+        },
+        {
+          "target_index": 2,
+          "type": "port_number",
+          "canonical": "24967",
+          "present": false,
+          "evidence": "249.13.19",
+          "reason": "The transcript does not contain the port number 24967; the closest numeric substring is a different dotted value."
+        },
+        {
+          "target_index": 3,
+          "type": "url",
+          "canonical": "https://status.greyhaven.example.org/incidents/GHV-1425",
+          "present": false,
+          "evidence": "H",
+          "reason": "The transcript only includes an initial 'H' and does not provide enough information to recover the URL."
+        },
+        {
+          "target_index": 4,
+          "type": "time",
+          "canonical": "4:20 PM PT",
+          "present": true,
+          "evidence": "4:20 p.m. Pacific",
+          "reason": "The transcript states the time as 4:20 p.m. Pacific, which supports 4:20 PM PT."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 2241.2,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3194,
+        "completion_tokens": 53,
+        "total_tokens": 3247,
+        "peak_vram_mb": 3431.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_010",
+      "model_transcript": "The config review has one mismatch, and it's easy to miss because health checks still pass. Set the gateway to 10.23.43.63, then make sure all cap service underscore port resolves to port 42428 in the service container, not just in the deployment manifest. I don't need a full network change request yet. If the container value is wrong, patch that and rerun the readiness",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "ip_address",
+          "canonical": "10.23.43.63",
+          "present": true,
+          "evidence": "10.23.43.63",
+          "reason": "The transcript contains the exact gateway IP address 10.23.43.63."
+        },
+        {
+          "target_index": 1,
+          "type": "port_number",
+          "canonical": "42428",
+          "present": true,
+          "evidence": "port 42428",
+          "reason": "The transcript states the service resolves to port 42428, matching the target port number."
+        },
+        {
+          "target_index": 2,
+          "type": "environment_variable",
+          "canonical": "SERVICE_PORT",
+          "present": true,
+          "evidence": "all cap service underscore port",
+          "reason": "The transcript contains the spoken form 'all cap service underscore port', which is sufficient to recover SERVICE_PORT."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3133.1,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 2945,
+        "completion_tokens": 91,
+        "total_tokens": 3036,
+        "peak_vram_mb": 3431.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_011",
+      "model_transcript": "I'm trying to narrow the flaky login failure before we tag it as a billing regression. Start with test slash auth slash login dot spec dot ts because that's where the cache leak first appears. The report hides the issue yet. If the auth file fails alone and the ledger passes after it, the bug is test isolation, not product behavior. Capture the worker order and the random seed because I need those before touching shared fixtures.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "pnpm vitest run src/billing/ledger.test.ts",
+          "present": false,
+          "evidence": "the ledger passes after it",
+          "reason": "The transcript mentions ledger generally but does not contain the command tokens or the path src/billing/ledger.test.ts."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--grep",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not mention the --grep flag or a spoken equivalent such as double dash grep."
+        },
+        {
+          "target_index": 2,
+          "type": "file_path",
+          "canonical": "tests/auth/login.spec.ts",
+          "present": false,
+          "evidence": "test slash auth slash login dot spec dot ts",
+          "reason": "The transcript contains a similar path, but it says 'test' rather than 'tests', so the exact canonical path tests/auth/login.spec.ts is not recoverable."
+        },
+        {
+          "target_index": 3,
+          "type": "code_symbol",
+          "canonical": "auth_token_cache",
+          "present": false,
+          "evidence": "the cache leak",
+          "reason": "The transcript mentions a cache leak but does not provide the full identifier auth_token_cache or enough spoken tokens to recover it."
+        },
+        {
+          "target_index": 4,
+          "type": "url",
+          "canonical": "https://issues.fixledger.example.com/browse/LEDGER-1527",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the issue URL or its hostname/path."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3010.3,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3333,
+        "completion_tokens": 88,
+        "total_tokens": 3421,
+        "peak_vram_mb": 3431.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_012",
+      "model_transcript": "I'm setting up access for one contractor, and I need this to stay in by only until security approves the group.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "email_address",
+          "canonical": "anya-lane@craftmail.example.net",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the email address or any recoverable spoken form of it."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "USER_PROVISIONING_MODE",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the environment variable name or a recoverable spelled form."
+        },
+        {
+          "target_index": 2,
+          "type": "url",
+          "canonical": "https://admin.stocklane.example.org/accounts/scim/setup",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the URL or its spoken components."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--invite-only",
+          "present": false,
+          "evidence": "in by only",
+          "reason": "The closest phrase sounds corrupted and does not provide enough evidence to recover the exact flag --invite-only."
+        },
+        {
+          "target_index": 4,
+          "type": "acronym_or_initialism",
+          "canonical": "SAML",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain SAML or its letters."
+        },
+        {
+          "target_index": 5,
+          "type": "file_path",
+          "canonical": ".env.provision.local",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the file path or a recoverable spoken form."
+        },
+        {
+          "target_index": 6,
+          "type": "code_symbol",
+          "canonical": "billing_read_only",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the code symbol or a recoverable spoken form."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 1559.1,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3464,
+        "completion_tokens": 25,
+        "total_tokens": 3489,
+        "peak_vram_mb": 3431.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_013",
+      "model_transcript": "Release release.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "version",
+          "canonical": "v7.10.40",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the version v7.10.40 or its spoken form."
+        },
+        {
+          "target_index": 1,
+          "type": "url",
+          "canonical": "https://health.stocklane.example.com/warehouse/api/ready",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the healthcheck URL or enough components to recover it."
+        },
+        {
+          "target_index": 2,
+          "type": "command",
+          "canonical": "npm run validate -- --config release.json",
+          "present": false,
+          "evidence": "Release release.",
+          "reason": "The transcript only contains the word release and does not include the command tokens npm run validate, --, --config, or release.json."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 680.1,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3133,
+        "completion_tokens": 4,
+        "total_tokens": 3137,
+        "peak_vram_mb": 3431.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_014",
+      "model_transcript": "I'm holding the schema patch until the lock state is clear. The file swapped for review is schema slash patches slash v4 underscore two underscore zero dot y a m l, and it claims the database should already be at v2 dot thirteen dot thirteen. Before anyone reaches for rollback, check whether all caps DB underscore migration underscore lock is still set from the earlier run. Because finances comparing totals against yesterday's export.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "cli_flag",
+          "canonical": "--down",
+          "present": false,
+          "evidence": "rollback",
+          "reason": "The transcript mentions rollback but does not contain the spoken flag 'double dash down' or enough evidence to recover --down."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "DB_MIGRATION_LOCK",
+          "present": true,
+          "evidence": "all caps DB underscore migration underscore lock",
+          "reason": "The transcript explicitly states the environment variable name with DB, underscores, migration, and lock."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v2.13.13",
+          "present": true,
+          "evidence": "v2 dot thirteen dot thirteen",
+          "reason": "The spoken version directly recovers v2.13.13."
+        },
+        {
+          "target_index": 3,
+          "type": "file_path",
+          "canonical": "schema/patches/v4_2_0.yaml",
+          "present": true,
+          "evidence": "schema slash patches slash v4 underscore two underscore zero dot y a m l",
+          "reason": "The transcript provides the full path with slashes, underscores, digits spoken as words, and the yaml extension spelled out."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3017.6,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3160,
+        "completion_tokens": 84,
+        "total_tokens": 3244,
+        "peak_vram_mb": 3431.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_015",
+      "model_transcript": "Checkout deploy is not ready for another live push. Start by reading the container. Run deploy.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "gcloud run deploy checkout-api --region us-central1",
+          "present": false,
+          "evidence": "Run deploy",
+          "reason": "The transcript only contains 'Run deploy' and lacks gcloud, checkout-api, the --region flag, and us-central1, so the exact command is not recoverable."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--dry-run",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the dry-run flag or an equivalent spoken form."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v1.5.5",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not mention version v1.5.5."
+        },
+        {
+          "target_index": 3,
+          "type": "environment_variable",
+          "canonical": "DEPLOY_REGION",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the environment variable DEPLOY_REGION or a recoverable spoken form."
+        },
+        {
+          "target_index": 4,
+          "type": "port_number",
+          "canonical": "15672",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not mention port 15672."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 1355.0,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3476,
+        "completion_tokens": 21,
+        "total_tokens": 3497,
+        "peak_vram_mb": 3431.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_016",
+      "model_transcript": "We can't see the whole.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "kubectl cordon node-17",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the kubectl cordon command or node-17."
+        },
+        {
+          "target_index": 1,
+          "type": "ip_address",
+          "canonical": "172.20.84.104",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the IP address 172.20.84.104 or a recoverable spoken equivalent."
+        },
+        {
+          "target_index": 2,
+          "type": "port_number",
+          "canonical": "15555",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain port number 15555."
+        },
+        {
+          "target_index": 3,
+          "type": "url",
+          "canonical": "https://status.fixledger.example.net/incidents/LEDGER-1663",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the status URL or a recoverable spoken equivalent."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 923.9,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3352,
+        "completion_tokens": 8,
+        "total_tokens": 3360,
+        "peak_vram_mb": 3431.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_017",
+      "model_transcript": "I'm not asking for a firewall change yet. First, fix the tenant router record in op slash router dot d slash tenant dash seven dot json because its gateway value should be one nine two dot zero dot two dot two. And the",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "ip_address",
+          "canonical": "192.0.2.22",
+          "present": false,
+          "evidence": "one nine two dot zero dot two dot two",
+          "reason": "Transcript supports 192.0.2.2, but the target requires final octet 22."
+        },
+        {
+          "target_index": 1,
+          "type": "port_number",
+          "canonical": "11075",
+          "present": false,
+          "evidence": "",
+          "reason": "The port number 11075 is not mentioned in the transcript."
+        },
+        {
+          "target_index": 2,
+          "type": "environment_variable",
+          "canonical": "EDGE_GATEWAY_IP",
+          "present": false,
+          "evidence": "",
+          "reason": "The environment variable EDGE_GATEWAY_IP is not mentioned in the transcript."
+        },
+        {
+          "target_index": 3,
+          "type": "file_path",
+          "canonical": "ops/router.d/tenant-7.json",
+          "present": false,
+          "evidence": "op slash router dot d slash tenant dash seven dot json",
+          "reason": "Transcript says 'op' rather than 'ops', so the exact file path ops/router.d/tenant-7.json is not recoverable."
+        },
+        {
+          "target_index": 4,
+          "type": "command",
+          "canonical": "dig edge.internal.atlas +short",
+          "present": false,
+          "evidence": "",
+          "reason": "The command dig edge.internal.atlas +short is not mentioned in the transcript."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 2134.0,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3363,
+        "completion_tokens": 48,
+        "total_tokens": 3411,
+        "peak_vram_mb": 3431.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_018",
+      "model_transcript": "Start with the test slash cleaning slash referral underscore test dot py dash claim slash test underscore parser dot py dash k denial dot",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "pytest tests/claims/test_parser.py -k denial",
+          "present": false,
+          "evidence": "test slash cleaning slash referral underscore test dot py dash claim slash test underscore parser dot py dash k denial",
+          "reason": "The transcript contains a corrupted command-like substring with '-k denial', but it omits 'pytest' and does not recover the exact path 'tests/claims/test_parser.py'."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--testNamePattern",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the spoken form or recoverable value for '--testNamePattern'."
+        },
+        {
+          "target_index": 2,
+          "type": "file_path",
+          "canonical": "test/clinic/referral_test.py",
+          "present": false,
+          "evidence": "test slash cleaning slash referral underscore test dot py",
+          "reason": "The transcript says 'cleaning' rather than 'clinic', so the exact file path is not recoverable."
+        },
+        {
+          "target_index": 3,
+          "type": "code_symbol",
+          "canonical": "UserInviteFlow",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the spoken form or recoverable value for 'UserInviteFlow'."
+        },
+        {
+          "target_index": 4,
+          "type": "url",
+          "canonical": "https://issues.freightforge.example.org/tickets/FF-1765",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the issue URL or a recoverable spoken equivalent."
+        },
+        {
+          "target_index": 5,
+          "type": "version",
+          "canonical": "v1.0.0",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the version 'v1.0.0'."
+        },
+        {
+          "target_index": 6,
+          "type": "environment_variable",
+          "canonical": "APP_RUNTIME_MODE",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the environment variable 'APP_RUNTIME_MODE'."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 1970.8,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3928,
+        "completion_tokens": 25,
+        "total_tokens": 3953,
+        "peak_vram_mb": 3500.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_019",
+      "model_transcript": "Please visit the setup.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "email_address",
+          "canonical": "samira.ops+scim@bench.besimple.com",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the email address or a recoverable spoken form of it."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "SCRIM_BASE_URL",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the environment variable name SCRIM_BASE_URL."
+        },
+        {
+          "target_index": 2,
+          "type": "url",
+          "canonical": "https://admin.polargate.example.com/tenants/northstar/scim",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the URL or its spoken components."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--provision-user",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the CLI flag --provision-user."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 850.1,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3318,
+        "completion_tokens": 6,
+        "total_tokens": 3324,
+        "peak_vram_mb": 3500.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_020",
+      "model_transcript": "I can sign off the admin release if the build is ready.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "version",
+          "canonical": "v3.18.28",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the version v3.18.28 or a recoverable spoken equivalent."
+        },
+        {
+          "target_index": 1,
+          "type": "url",
+          "canonical": "https://health.polargate.example.net/probes/admin/ready",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the healthcheck URL or enough components to recover it."
+        },
+        {
+          "target_index": 2,
+          "type": "command",
+          "canonical": "curl -f https://status.atlas.com/health",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the curl command or its URL."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--settings-file",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the --settings-file flag or a spoken equivalent."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 959.6,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3192,
+        "completion_tokens": 14,
+        "total_tokens": 3206,
+        "peak_vram_mb": 3500.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_021",
+      "model_transcript": "Hold the payroll audit migration until we verify which database URL the worker picked up. The migration file is db/slash, migrate/slash, eighteen forty two underscore create underscore payroll underscore audit dot r b, and it should move the schema database underscore u r l. That is u r l at the end from the same shell that will execute it. If that value points at primary, run the payroll once and keep the rollback flag unused unless the audit table fails to create. I need the log line before payroll starts its nightly export.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "cli_flag",
+          "canonical": "--revert-last",
+          "present": false,
+          "evidence": "rollback flag",
+          "reason": "The transcript mentions a rollback flag generically but does not contain the specific flag value --revert-last."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "DATABASE_URL",
+          "present": true,
+          "evidence": "database underscore u r l. That is u r l at the end",
+          "reason": "The transcript explicitly spells database underscore u r l, which recovers DATABASE_URL."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v6.1.1",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not mention the version v6.1.1 or an equivalent spoken form."
+        },
+        {
+          "target_index": 3,
+          "type": "file_path",
+          "canonical": "db/migrate/1842_create_payroll_audit.rb",
+          "present": true,
+          "evidence": "db/slash, migrate/slash, eighteen forty two underscore create underscore payroll underscore audit dot r b",
+          "reason": "The transcript contains the full file path in spoken form, including directories, numeric prefix, underscores, and .rb extension."
+        },
+        {
+          "target_index": 4,
+          "type": "command",
+          "canonical": "rails db:migrate VERSION=20260506124",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not include the rails db:migrate command or the VERSION value."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3528.0,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3324,
+        "completion_tokens": 108,
+        "total_tokens": 3432,
+        "peak_vram_mb": 3500.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_022",
+      "model_transcript": "The staging deploy should stay a rehearsal until we know which release channel the job is reading. Double dash, double dash, target staging, double dash, change, run, so it cannot publish the bundle. If the dry run still tries to touch production assets, cancel the job and paste the resolved environment into the thread. If it targets staging cleanly, leave the actual deploy queued for release ops. I want the mistake caught before the release ticket gets approved.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "npm run deploy -- --target staging --change-ticket CHG-2620",
+          "present": false,
+          "evidence": "Double dash, double dash, target staging, double dash, change, run",
+          "reason": "The transcript contains only a corrupted fragment of the command; it is missing 'npm run deploy', the '--change-ticket' flag, and 'CHG-2620'."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--dry-run",
+          "present": false,
+          "evidence": "dry run",
+          "reason": "The transcript mentions 'dry run' as words but does not include the required command-line flag prefix '--' needed to recover '--dry-run'."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v5.7.3",
+          "present": false,
+          "evidence": "",
+          "reason": "No version resembling 'v5.7.3' appears in the transcript."
+        },
+        {
+          "target_index": 3,
+          "type": "environment_variable",
+          "canonical": "RELEASE_CHANNEL",
+          "present": true,
+          "evidence": "release channel",
+          "reason": "The transcript contains 'release channel', which supports the environment variable name despite casing and underscore formatting differences."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3480.1,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3231,
+        "completion_tokens": 92,
+        "total_tokens": 3323,
+        "peak_vram_mb": 3500.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_023",
+      "model_transcript": "The depot incident started at 8:50 p.m. Pacific, and the noisy source is narrower than the alert title makes it sound. Traffic from 19.8.51.100.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "iptables -A INPUT -s 10.41.8.9 .j DROP -m comment --comment INC-8141",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the iptables command or its tokens."
+        },
+        {
+          "target_index": 1,
+          "type": "ip_address",
+          "canonical": "198.51.100.23",
+          "present": false,
+          "evidence": "19.8.51.100.000.000.000.000",
+          "reason": "The transcript contains a corrupted IP-like sequence beginning with 19.8.51.100, not the exact address 198.51.100.23."
+        },
+        {
+          "target_index": 2,
+          "type": "port_number",
+          "canonical": "6143",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not mention port 6143."
+        },
+        {
+          "target_index": 3,
+          "type": "url",
+          "canonical": "https://status.depotmesh.example.com/incidents/DEPOT-1901",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the status URL or its hostname/path."
+        },
+        {
+          "target_index": 4,
+          "type": "time",
+          "canonical": "8:50 PM PT",
+          "present": true,
+          "evidence": "8:50 p.m. Pacific",
+          "reason": "The transcript states 8:50 p.m. Pacific, which supports 8:50 PM PT."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 13721.7,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3727,
+        "completion_tokens": 448,
+        "total_tokens": 4175,
+        "peak_vram_mb": 3500.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_024",
+      "model_transcript": "Before the tenant route job runs, I need one more check from the edge shell. Use double dash config dash file with config slash edge slash tenant dash routes dot YAML. And service listeners should only answer the route output before restarting anything. So don't close this as a firewall issue. I also want the old route left in place until the new one is visible from a pod. Because a brief success from the bastion fooled us last night. Leave the release paused until the route table and config file agree.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "ip_address",
+          "canonical": "203.0.113.24",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the gateway IP address or its spoken digit sequence."
+        },
+        {
+          "target_index": 1,
+          "type": "port_number",
+          "canonical": "59663",
+          "present": false,
+          "evidence": "service listeners",
+          "reason": "The transcript mentions service listeners but does not include port 59663 or its spoken digits."
+        },
+        {
+          "target_index": 2,
+          "type": "environment_variable",
+          "canonical": "ROUTER_CIDR_BLOCK",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the environment variable name ROUTER_CIDR_BLOCK or a recoverable spoken form."
+        },
+        {
+          "target_index": 3,
+          "type": "file_path",
+          "canonical": "config/edge/tenant-routes.yaml",
+          "present": true,
+          "evidence": "config slash edge slash tenant dash routes dot YAML",
+          "reason": "The transcript contains the full spoken file path, recoverable as config/edge/tenant-routes.yaml."
+        },
+        {
+          "target_index": 4,
+          "type": "command",
+          "canonical": "ip route add 10.42.0.0/16 via 10.0.0.1 table edge-blue",
+          "present": false,
+          "evidence": "route output",
+          "reason": "The transcript references route output but does not include the literal command or its required IPs, prefix, via clause, and table name."
+        },
+        {
+          "target_index": 5,
+          "type": "acronym_or_initialism",
+          "canonical": "LAN",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the acronym LAN or a spoken letter-by-letter form."
+        },
+        {
+          "target_index": 6,
+          "type": "cli_flag",
+          "canonical": "--config-file",
+          "present": true,
+          "evidence": "double dash config dash file",
+          "reason": "The transcript contains the spoken CLI flag, recoverable as --config-file."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 4468.1,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3727,
+        "completion_tokens": 103,
+        "total_tokens": 3830,
+        "peak_vram_mb": 3500.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_025",
+      "model_transcript": "I'm looking at the password reset repro now, and the failure is narrower than the ticket title. Open tests slash auth slash password dash run in band once from a clean install. Please don't update snapshots or rename the helper yet. I need the first stack line, the seed, and whether the same case fails when the reset token is created by the fixture instead of the API.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "npm test -- --grep auth --runInBand",
+          "present": false,
+          "evidence": "Open tests slash auth slash password dash run in band once",
+          "reason": "Transcript does not contain the npm test command, --grep auth, or the full --runInBand flag; the closest substring is a corrupted file/path-like phrase."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--grep",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript does not mention the --grep flag or an equivalent spoken form."
+        },
+        {
+          "target_index": 2,
+          "type": "file_path",
+          "canonical": "tests/auth/password-reset.spec.ts",
+          "present": false,
+          "evidence": "tests slash auth slash password dash run in band",
+          "reason": "Transcript starts with tests/auth/password- but substitutes 'run in band' and omits reset.spec.ts, so the exact file path is not recoverable."
+        },
+        {
+          "target_index": 3,
+          "type": "code_symbol",
+          "canonical": "parseClaimId",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript does not mention parseClaimId or a recoverable spoken equivalent."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3484.5,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3350,
+        "completion_tokens": 78,
+        "total_tokens": 3428,
+        "peak_vram_mb": 3500.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_026",
+      "model_transcript": "For Riverbend, don't let this provision save as an active login yet. The request is for H T T P S colon slash slash admin dot pine vector dot b simple dot com slash",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "email_address",
+          "canonical": "dima-yost@patchbay.example.net",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the email address or a recognizable spoken form of it."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "SCIM_INVITE_MODE",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not mention the environment variable SCIM_INVITE_MODE."
+        },
+        {
+          "target_index": 2,
+          "type": "url",
+          "canonical": "https://admin.pinevector.besimple.com/orgs/riverbend/users",
+          "present": false,
+          "evidence": "H T T P S colon slash slash admin dot pine vector dot b simple dot com slash",
+          "reason": "The transcript contains only a partial URL and is missing the required path /orgs/riverbend/users, so the exact canonical URL is not recoverable."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--invite-only",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the CLI flag --invite-only or its spoken form."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 1896.2,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3482,
+        "completion_tokens": 40,
+        "total_tokens": 3522,
+        "peak_vram_mb": 3500.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_027",
+      "model_transcript": "Search Canary isn't ready for a blanket pass yet. The version in review is v2.5.25, and the only live input I trust right now is https://canary.py. If the report shows stale shard counts, leave the gate waiting and paste both values into the release thread. If they match on the first clean pass, mark search ready and skip the older browser smoke pack.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "version",
+          "canonical": "v2.5.25",
+          "present": true,
+          "evidence": "v2.5.25",
+          "reason": "The transcript contains the exact release version."
+        },
+        {
+          "target_index": 1,
+          "type": "url",
+          "canonical": "https://health.pinevector.example.org/probes/search/ready",
+          "present": false,
+          "evidence": "https://canary.py",
+          "reason": "The transcript contains a different URL, not the target healthcheck URL."
+        },
+        {
+          "target_index": 2,
+          "type": "command",
+          "canonical": "python scripts/check_release.py --strict --channel canary",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the validation command or its recoverable tokens."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--strict-config",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the --strict-config flag."
+        },
+        {
+          "target_index": 4,
+          "type": "file_path",
+          "canonical": "reports/release/canary-summary.json",
+          "present": false,
+          "evidence": "report",
+          "reason": "The transcript only mentions a report generically and does not include the target file path."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3540.8,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3391,
+        "completion_tokens": 82,
+        "total_tokens": 3473,
+        "peak_vram_mb": 3500.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_028",
+      "model_transcript": "Please hold the claim index migration for one check, because the worker may still be reading from the last replica.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "cli_flag",
+          "canonical": "--rollback",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not mention the rollback flag or any equivalent spoken form such as double dash rollback."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "LEDGER_REPLICA_HOST",
+          "present": false,
+          "evidence": "last replica",
+          "reason": "The transcript mentions a replica generally, but not the exact environment variable LEDGER_REPLICA_HOST."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v5.8.48",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the schema version v5.8.48 or its spoken equivalent."
+        },
+        {
+          "target_index": 3,
+          "type": "file_path",
+          "canonical": "migrations/20260506_add_claim_index.sql",
+          "present": false,
+          "evidence": "claim index migration",
+          "reason": "The transcript references a claim index migration but does not provide the exact file path, date prefix, underscores, or .sql filename needed to recover migrations/20260506_add_claim_index.sql."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 1459.4,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3235,
+        "completion_tokens": 23,
+        "total_tokens": 3258,
+        "peak_vram_mb": 3500.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_029",
+      "model_transcript": "Payment API is half rolled out, so please don't bounce the caps.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "kubectl rollout status deploy/payment-api --timeout=90s",
+          "present": false,
+          "evidence": "Payment API is half rolled out",
+          "reason": "Transcript mentions Payment API and rollout conceptually but does not contain the kubectl command, deploy/payment-api path, or --timeout=90s tokens needed to recover the exact command."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--preview-only",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the preview-only flag or an equivalent spoken form."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v4.9.1",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not mention version v4.9.1 or any recoverable version string."
+        },
+        {
+          "target_index": 3,
+          "type": "environment_variable",
+          "canonical": "SERVICE_TIER",
+          "present": false,
+          "evidence": "caps",
+          "reason": "The transcript only says 'caps' and does not contain the words service tier or enough spelled/structured content to recover SERVICE_TIER."
+        },
+        {
+          "target_index": 4,
+          "type": "port_number",
+          "canonical": "37271",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not mention port 37271 or its digits."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 1251.3,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3394,
+        "completion_tokens": 16,
+        "total_tokens": 3410,
+        "peak_vram_mb": 3500.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_030",
+      "model_transcript": "I'm calling this a P1 for the bridge, but not a full platform outage yet. Put the bad pattern starts at 10:40 p.m. Central with 10.28.48.68.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "aws wafv2 update-ip-set --name blocklist --lock-token WAF-9729",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the AWS WAF command or its tokens."
+        },
+        {
+          "target_index": 1,
+          "type": "ip_address",
+          "canonical": "10.28.48.68",
+          "present": true,
+          "evidence": "10.28.48.68",
+          "reason": "The transcript contains the exact IP address."
+        },
+        {
+          "target_index": 2,
+          "type": "port_number",
+          "canonical": "54731",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not mention port 54731."
+        },
+        {
+          "target_index": 3,
+          "type": "url",
+          "canonical": "https://status.skylineops.example.org/incidents/SKY-2139",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the status URL or incident path."
+        },
+        {
+          "target_index": 4,
+          "type": "time",
+          "canonical": "10:40 PM CT",
+          "present": true,
+          "evidence": "10:40 p.m. Central",
+          "reason": "The transcript gives the same time, with Central corresponding to CT."
+        },
+        {
+          "target_index": 5,
+          "type": "acronym_or_initialism",
+          "canonical": "P1",
+          "present": true,
+          "evidence": "P1",
+          "reason": "The transcript contains the exact severity acronym/initialism."
+        },
+        {
+          "target_index": 6,
+          "type": "cli_flag",
+          "canonical": "--drain-node",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the --drain-node flag."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 2723.5,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3643,
+        "completion_tokens": 50,
+        "total_tokens": 3693,
+        "peak_vram_mb": 3500.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_031",
+      "model_transcript": "The proxy should be 1.0.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "ip_address",
+          "canonical": "172.25.89.109",
+          "present": false,
+          "evidence": "1.0",
+          "reason": "Transcript only contains '1.0', not the full IP address 172.25.89.109."
+        },
+        {
+          "target_index": 1,
+          "type": "port_number",
+          "canonical": "50251",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript does not mention port 50251."
+        },
+        {
+          "target_index": 2,
+          "type": "environment_variable",
+          "canonical": "EDGE_PROXY_TARGET",
+          "present": false,
+          "evidence": "proxy",
+          "reason": "Transcript mentions 'proxy' but not the environment variable EDGE_PROXY_TARGET."
+        },
+        {
+          "target_index": 3,
+          "type": "file_path",
+          "canonical": "/etc/edge/proxy.toml",
+          "present": false,
+          "evidence": "proxy",
+          "reason": "Transcript mentions 'proxy' but not the file path /etc/edge/proxy.toml."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 918.9,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3118,
+        "completion_tokens": 10,
+        "total_tokens": 3128,
+        "peak_vram_mb": 3500.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_032",
+      "model_transcript": "Actually, start with the invoice file, not the broad ledger suit. Open SRC slash billing slash tests dot ts. Double dash coverage one. So we will have coverage output. Then rerun the single failing name with double dash test name pattern if the report is too crowded. Don't rewrite fixtures yet. I need the before and after ledger amount plus whether the same entry reconciles when coverage is off. If both runs pass, mark this as order dependent and leave the billing ticket in triage.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "pnpm vitest run src/billing/ledger.test.ts --coverage",
+          "present": false,
+          "evidence": "Open SRC slash billing slash tests dot ts. Double dash coverage",
+          "reason": "The transcript mentions a different file-like path and the coverage flag, but does not contain the full command 'pnpm vitest run src/billing/ledger.test.ts --coverage' or the target ledger.test.ts path."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--testNamePattern",
+          "present": true,
+          "evidence": "double dash test name pattern",
+          "reason": "The spoken phrase contains the flag name after 'double dash', sufficient to recover --testNamePattern despite spacing/casing differences."
+        },
+        {
+          "target_index": 2,
+          "type": "file_path",
+          "canonical": "src/billing/__tests__/invoice-ledger.test.ts",
+          "present": false,
+          "evidence": "SRC slash billing slash tests dot ts",
+          "reason": "The transcript contains a different shortened path and omits '__tests__', 'invoice-ledger', and the full '.test.ts' filename structure."
+        },
+        {
+          "target_index": 3,
+          "type": "code_symbol",
+          "canonical": "reconcileLedgerEntry",
+          "present": false,
+          "evidence": "same entry reconciles",
+          "reason": "The transcript only uses related words and does not provide the exact identifier reconcileLedgerEntry or enough ordered components to recover it."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 4267.3,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3488,
+        "completion_tokens": 102,
+        "total_tokens": 3590,
+        "peak_vram_mb": 3500.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_033",
+      "model_transcript": "Fleet West needs the row record corrected before the invite goes out. I'm on https:// admin. gearout. example. dot com slash workspaces slash",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "email_address",
+          "canonical": "devon.kline+idp@technicalmail.example.org",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the email address or enough spoken components to recover it."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "SAML_CALLBACK_URL",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not mention the environment variable SAML_CALLBACK_URL."
+        },
+        {
+          "target_index": 2,
+          "type": "url",
+          "canonical": "https://admin.gearroute.example.com/workspaces/fleetwest/roles",
+          "present": false,
+          "evidence": "https:// admin. gearout. example. dot com slash workspaces slash",
+          "reason": "The transcript contains only a corrupted and incomplete URL: gearroute is rendered as gearout, and the fleetwest/roles path is missing."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--role",
+          "present": false,
+          "evidence": "row record",
+          "reason": "The transcript has a similar-sounding phrase but not the CLI flag --role or a recoverable spoken form like double dash role."
+        },
+        {
+          "target_index": 4,
+          "type": "acronym_or_initialism",
+          "canonical": "LDAP",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain LDAP or its spoken letters."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 1691.4,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3310,
+        "completion_tokens": 33,
+        "total_tokens": 3343,
+        "peak_vram_mb": 3500.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_034",
+      "model_transcript": "Before the stage, the validation is running the same part as the code. Run npm release. Dot J S O N. Dot",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "version",
+          "canonical": "v6.13.13",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the version v6.13.13 or recoverable spoken digits for it."
+        },
+        {
+          "target_index": 1,
+          "type": "url",
+          "canonical": "https://health.gearroute.example.com/probes/orders/live",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the healthcheck URL, hostname, or path."
+        },
+        {
+          "target_index": 2,
+          "type": "command",
+          "canonical": "npm run validate -- --config release.json --profile staging",
+          "present": false,
+          "evidence": "Run npm release. Dot J S O N. Dot",
+          "reason": "The transcript only supports a corrupted fragment resembling 'npm release.json' and is missing 'run validate', the double dash separator, --config, and --profile staging."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--config-path",
+          "present": false,
+          "evidence": "same part",
+          "reason": "The transcript has a possible corrupted phrase but does not contain enough evidence to recover the flag --config-path."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 1637.1,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3486,
+        "completion_tokens": 27,
+        "total_tokens": 3513,
+        "peak_vram_mb": 3500.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_035",
+      "model_transcript": "The claim status backfill shouldn't move until the batch size is visible in the migration.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "cli_flag",
+          "canonical": "--down",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not mention the rollback flag '--down' or its spoken form."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "DB_BACKFILL_BATCH",
+          "present": false,
+          "evidence": "batch size",
+          "reason": "The transcript refers generically to 'batch size' but does not provide the exact environment variable DB_BACKFILL_BATCH."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v1.16.36",
+          "present": false,
+          "evidence": "",
+          "reason": "The schema version v1.16.36 is not present in the transcript."
+        },
+        {
+          "target_index": 3,
+          "type": "file_path",
+          "canonical": "migrations/2026_05_add_claim_status.yaml",
+          "present": false,
+          "evidence": "migration",
+          "reason": "The transcript mentions 'migration' but not the exact file path migrations/2026_05_add_claim_status.yaml."
+        },
+        {
+          "target_index": 4,
+          "type": "command",
+          "canonical": "alembic upgrade head",
+          "present": false,
+          "evidence": "",
+          "reason": "The command 'alembic upgrade head' is not present in the transcript."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 1311.0,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3396,
+        "completion_tokens": 19,
+        "total_tokens": 3415,
+        "peak_vram_mb": 3500.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_036",
+      "model_transcript": "Something in the canary deploy is choosing the wrong ring, so keep traffic pinned while we inspect it. The host at 192.0.2.27. Check whether all caps deploy underscore ring results to the canary lane from yesterday. Run G Cloud, run deploy. Check out the resolved service before any promotion. Also keep the old revision serving during this check because check out call",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "gcloud run deploy checkout-api --region us-central1 --tag canary",
+          "present": false,
+          "evidence": "G Cloud, run deploy. Check out",
+          "reason": "The transcript only contains a partial, corrupted command phrase and does not include checkout-api or the required --region us-central1 and --tag canary flags as part of the command."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--no-promote",
+          "present": false,
+          "evidence": "before any promotion",
+          "reason": "The transcript conveys a related idea but does not contain the literal flag or enough spoken evidence to recover --no-promote."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v3.1.19",
+          "present": false,
+          "evidence": "",
+          "reason": "No version resembling v3.1.19 appears in the transcript."
+        },
+        {
+          "target_index": 3,
+          "type": "environment_variable",
+          "canonical": "DEPLOY_RING",
+          "present": true,
+          "evidence": "all caps deploy underscore ring",
+          "reason": "The spoken form explicitly supports the environment variable DEPLOY_RING."
+        },
+        {
+          "target_index": 4,
+          "type": "port_number",
+          "canonical": "27859",
+          "present": false,
+          "evidence": "",
+          "reason": "No port number or digit sequence matching 27859 appears in the transcript."
+        },
+        {
+          "target_index": 5,
+          "type": "ip_address",
+          "canonical": "192.0.2.27",
+          "present": true,
+          "evidence": "192.0.2.27",
+          "reason": "The transcript contains the exact IPv4 address."
+        },
+        {
+          "target_index": 6,
+          "type": "code_symbol",
+          "canonical": "hotfix/billing-ledger",
+          "present": false,
+          "evidence": "",
+          "reason": "No branch name or spoken form matching hotfix/billing-ledger appears in the transcript."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3167.4,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3263,
+        "completion_tokens": 82,
+        "total_tokens": 3345,
+        "peak_vram_mb": 3500.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_037",
+      "model_transcript": "Please run Cube control cordon node dash 100.28, and failures are concentrated on port 23378. Not across the whole cluster. Run cube control cordon node dash 100.28, and server as a server side check first. Then tell me whether the cordon would touch any active checkout pods. If it is already cordoned, close this as a stale alert and leave the bridge internal.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "kubectl cordon node-17 --dry-run=server",
+          "present": false,
+          "evidence": "Run cube control cordon node dash 100.28, and server as a server side check first",
+          "reason": "The transcript suggests a kubectl cordon command, but the node is rendered as 100.28 instead of node-17 and the --dry-run=server flag is not recoverable exactly."
+        },
+        {
+          "target_index": 1,
+          "type": "ip_address",
+          "canonical": "198.51.100.28",
+          "present": false,
+          "evidence": "node dash 100.28",
+          "reason": "Only 100.28 appears in the transcript; the full IP address 198.51.100.28 is missing."
+        },
+        {
+          "target_index": 2,
+          "type": "port_number",
+          "canonical": "23378",
+          "present": true,
+          "evidence": "port 23378",
+          "reason": "The transcript explicitly contains the affected port number 23378."
+        },
+        {
+          "target_index": 3,
+          "type": "url",
+          "canonical": "https://status.cobaltgrid.example.net/incidents/COBALT-2377",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the status URL or any recoverable hostname/path for it."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 4008.3,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3243,
+        "completion_tokens": 94,
+        "total_tokens": 3337,
+        "peak_vram_mb": 3500.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_038",
+      "model_transcript": "I found the West gateway file that doesn't match what the ports are using. In config slash gateways slash west dash region dot JSON, set the gateway address to 203.0.113.29 and keep the listener on port 18898. What I need checked is all caps BGP underscore peer underscore a s n because the runtime value may still point to the old peer even after the file saves. Don't open a firewall request yet. Read that variable from a running port. Then compare it with the file.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "ip_address",
+          "canonical": "203.0.113.29",
+          "present": true,
+          "evidence": "203.0.113.29",
+          "reason": "The transcript contains the exact IPv4 address."
+        },
+        {
+          "target_index": 1,
+          "type": "port_number",
+          "canonical": "18898",
+          "present": true,
+          "evidence": "port 18898",
+          "reason": "The transcript states the listener is on port 18898."
+        },
+        {
+          "target_index": 2,
+          "type": "environment_variable",
+          "canonical": "BGP_PEER_ASN",
+          "present": true,
+          "evidence": "all caps BGP underscore peer underscore a s n",
+          "reason": "The spoken variable name clearly recovers BGP_PEER_ASN, with BGP and ASN indicated in all caps separated by underscores."
+        },
+        {
+          "target_index": 3,
+          "type": "file_path",
+          "canonical": "config/gateways/west-region.json",
+          "present": true,
+          "evidence": "config slash gateways slash west dash region dot JSON",
+          "reason": "The spoken path recovers config/gateways/west-region.json; case difference in the extension does not change the recoverable path value."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 4643.1,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3098,
+        "completion_tokens": 115,
+        "total_tokens": 3213,
+        "peak_vram_mb": 3500.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_039",
+      "model_transcript": "I'm not ready to call the denial parser fix just because the broad claims run is green. Open test slash claims slash denial underscore parser underscore test dot py dash k denial double dash max fail equals one from a clean checkout. Use dash k only for the first failing value and whether the parser treats an empty denial code differently from a missing field in the fixture. If it passes twice, mark the repro order as suspect and leave the issue in triage.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "pytest tests/claims/test_parser.py -k denial --maxfail=1",
+          "present": false,
+          "evidence": "Open test slash claims slash denial underscore parser underscore test dot py dash k denial double dash max fail equals one",
+          "reason": "The transcript contains a similar command fragment, but it omits 'pytest' and uses a different file path than the canonical command."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "-k",
+          "present": true,
+          "evidence": "dash k",
+          "reason": "The spoken flag 'dash k' directly supports the canonical '-k'."
+        },
+        {
+          "target_index": 2,
+          "type": "file_path",
+          "canonical": "tests/claims/denial_parser_test.py",
+          "present": false,
+          "evidence": "test slash claims slash denial underscore parser underscore test dot py",
+          "reason": "The transcript says 'test slash claims...' rather than 'tests slash claims...', so the exact canonical path is not recoverable."
+        },
+        {
+          "target_index": 3,
+          "type": "code_symbol",
+          "canonical": "parseDenialCode",
+          "present": false,
+          "evidence": "parser treats an empty denial code",
+          "reason": "The transcript mentions denial code conceptually but does not contain the code symbol 'parseDenialCode' or its spoken form."
+        },
+        {
+          "target_index": 4,
+          "type": "url",
+          "canonical": "https://issues.toolharbor.example.org/browse/TOOLS-2479",
+          "present": false,
+          "evidence": "issue in triage",
+          "reason": "The transcript references an issue generically but does not provide the URL or enough details to recover it."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3400.1,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3250,
+        "completion_tokens": 93,
+        "total_tokens": 3343,
+        "peak_vram_mb": 3500.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_040",
+      "model_transcript": "Linden's SSO row is almost ready, but I don't want the group sync to run from the default window. In https://",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "email_address",
+          "canonical": "arun.patel+ops@opsmail.example.net",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the email address or enough spoken components to recover it."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "USER_SYNC_WINDOW",
+          "present": false,
+          "evidence": "default window",
+          "reason": "The transcript mentions a window, but does not include the environment variable name USER_SYNC_WINDOW or its recoverable spelled form."
+        },
+        {
+          "target_index": 2,
+          "type": "url",
+          "canonical": "https://admin.shelflogic.example.org/accounts/linden/sso",
+          "present": false,
+          "evidence": "https://",
+          "reason": "Only the scheme prefix appears; the host and path needed to recover the exact URL are missing."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--sync-groups",
+          "present": false,
+          "evidence": "group sync",
+          "reason": "The transcript mentions group sync conceptually, but not the literal CLI flag --sync-groups or an equivalent recoverable spoken form."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 1606.6,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3309,
+        "completion_tokens": 29,
+        "total_tokens": 3338,
+        "peak_vram_mb": 3500.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_041",
+      "model_transcript": "Inventory readiness is giving us mixed sales. So I want the report checked before anyone stands release. The version is h t t p s colon slash slash health dot shelf logic dot example dot com slash probes slash double dash",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "version",
+          "canonical": "v2.1.1",
+          "present": false,
+          "evidence": "The version is h t t p s colon slash slash health dot shelf logic dot example dot com slash probes slash double dash",
+          "reason": "The transcript says 'The version is' but provides a URL-like string, not the version v2.1.1."
+        },
+        {
+          "target_index": 1,
+          "type": "url",
+          "canonical": "https://health.shelflogic.example.com/probes/inventory/ready",
+          "present": false,
+          "evidence": "h t t p s colon slash slash health dot shelf logic dot example dot com slash probes slash double dash",
+          "reason": "The transcript supports the beginning of the URL through /probes/ but omits 'inventory/ready' and instead ends with 'double dash', so the exact URL is not recoverable."
+        },
+        {
+          "target_index": 2,
+          "type": "command",
+          "canonical": "curl -f https://status.atlas.com/health --retry 3",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the curl command, the -f flag, the status.atlas.com URL, or '--retry 3'."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--config",
+          "present": false,
+          "evidence": "double dash",
+          "reason": "The transcript only contains 'double dash' without 'config', so the exact flag --config is not recoverable."
+        },
+        {
+          "target_index": 4,
+          "type": "file_path",
+          "canonical": "artifacts/healthcheck/summary.csv",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the artifacts/healthcheck/summary.csv path or any recoverable portion of it."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 2066.6,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3506,
+        "completion_tokens": 44,
+        "total_tokens": 3550,
+        "peak_vram_mb": 3500.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_042",
+      "model_transcript": "Payroll asks for one more migration check before the lock window closes. And that the migration version equals two zero two six zero five zero six one two zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six zero six",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "code_symbol",
+          "canonical": "CreatePayrollAuditTable",
+          "present": false,
+          "evidence": "Payroll asks for one more migration check",
+          "reason": "The transcript mentions payroll and a migration check, but does not contain enough words to recover the exact code symbol CreatePayrollAuditTable."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "SCHEMA_LOCK_OWNER",
+          "present": false,
+          "evidence": "lock window",
+          "reason": "The transcript only mentions a lock window and does not provide the environment variable name SCHEMA_LOCK_OWNER."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v5.4.24",
+          "present": false,
+          "evidence": "migration version equals",
+          "reason": "The transcript mentions a migration version but does not contain v5.4.24 or equivalent spoken components."
+        },
+        {
+          "target_index": 3,
+          "type": "file_path",
+          "canonical": "db/migrate/20260506_add_payroll_code.rb",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain a file path or the components needed to recover db/migrate/20260506_add_payroll_code.rb."
+        },
+        {
+          "target_index": 4,
+          "type": "command",
+          "canonical": "rails db:migrate VERSION=202605061204 SCOPE=payroll",
+          "present": false,
+          "evidence": "migration version equals two zero two six zero five zero six one two zero six",
+          "reason": "The transcript has a corrupted version-like value and lacks the rails db:migrate command and SCOPE=payroll; the digits also do not match 202605061204."
+        },
+        {
+          "target_index": 5,
+          "type": "cli_flag",
+          "canonical": "--revert-last",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the flag --revert-last or its spoken equivalent."
+        },
+        {
+          "target_index": 6,
+          "type": "url",
+          "canonical": "https://console.summitdesk.example.com/dashboard-url/2649",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the dashboard URL or recoverable hostname/path components."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 16736.3,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3956,
+        "completion_tokens": 448,
+        "total_tokens": 4404,
+        "peak_vram_mb": 3511.0,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_043",
+      "model_transcript": "Hold the staging deploy at the planning step until the job may still be reading yesterday's all caps release underscore approver. Run in pm run deploy double dash target staging double dash change dash ticket chg dash eight four four three with double dash plan dash only so it only prints the plan. If it matches the release from, attach the plan output and let Ops decide when to run the live deploy.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "npm run deploy -- --target staging --change-ticket CHG-8443",
+          "present": false,
+          "evidence": "in pm run deploy double dash target staging double dash change dash ticket chg dash eight four four three",
+          "reason": "The transcript has a corrupted command: it says 'in pm' instead of 'npm' and only includes one 'double dash' before target, so the exact canonical command is not recoverable."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--plan-only",
+          "present": true,
+          "evidence": "double dash plan dash only",
+          "reason": "The transcript explicitly contains the spoken form of the flag --plan-only."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v2.3.17",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the spoken version 'v2 dot 3 dot 17' or enough evidence to recover v2.3.17."
+        },
+        {
+          "target_index": 3,
+          "type": "environment_variable",
+          "canonical": "RELEASE_APPROVER",
+          "present": true,
+          "evidence": "all caps release underscore approver",
+          "reason": "The transcript explicitly contains the environment variable name RELEASE_APPROVER in spoken form."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3078.7,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3140,
+        "completion_tokens": 81,
+        "total_tokens": 3221,
+        "peak_vram_mb": 3511.0,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_044",
+      "model_transcript": "Don't push the top of the page yet. The only P in I trust from the graph is 10.33.53.73 keeps opening sessions on part 13966. And the incident slash tools slash two six one five with a narrow investigation note. If this doesn't, leave the customer page quiet and bring the bridge back to listener tracing.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "iptables -A INPUT -s 10.41.8.9 -j DROP -m comment --comment INC-4964",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the iptables command or its required flags, IP address, action, comment module, or INC-4964 comment."
+        },
+        {
+          "target_index": 1,
+          "type": "ip_address",
+          "canonical": "10.33.53.73",
+          "present": true,
+          "evidence": "10.33.53.73",
+          "reason": "The exact IPv4 address appears in the transcript."
+        },
+        {
+          "target_index": 2,
+          "type": "port_number",
+          "canonical": "13966",
+          "present": true,
+          "evidence": "part 13966",
+          "reason": "The port number 13966 is present in a network-session context; the word 'part' appears to be a transcription variant of 'port'."
+        },
+        {
+          "target_index": 3,
+          "type": "url",
+          "canonical": "https://status.toolharbor.example.net/incidents/TOOLS-2615",
+          "present": false,
+          "evidence": "incident slash tools slash two six one five",
+          "reason": "The transcript only contains a partial incident path fragment and does not provide the scheme, host, full incidents path, or enough information to recover the exact URL."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3716.7,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3719,
+        "completion_tokens": 80,
+        "total_tokens": 3799,
+        "peak_vram_mb": 3511.0,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_045",
+      "model_transcript": "I'm stopping the blue zone change until the router's slash blue dash zone. That YAML. The gateway is only supposed to answer on port 9486. If the command adds a route but returns traffic still airpings, leave the deploy pause and send the route output, not a screenshot. If everything matches, note the table name and let network review close the change.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "ip_address",
+          "canonical": "172.30.94.114",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the gateway IP address or any recoverable spoken form of 172.30.94.114."
+        },
+        {
+          "target_index": 1,
+          "type": "port_number",
+          "canonical": "9486",
+          "present": true,
+          "evidence": "port 9486",
+          "reason": "The transcript explicitly includes the service port 9486."
+        },
+        {
+          "target_index": 2,
+          "type": "environment_variable",
+          "canonical": "ROUTE_TABLE_NAME",
+          "present": false,
+          "evidence": "table name",
+          "reason": "The transcript only says 'table name' and does not provide the full environment variable ROUTE_TABLE_NAME or enough evidence to recover it."
+        },
+        {
+          "target_index": 3,
+          "type": "file_path",
+          "canonical": "config/router/blue-zone.yaml",
+          "present": false,
+          "evidence": "router's slash blue dash zone. That YAML",
+          "reason": "The transcript contains a corrupted partial path-like phrase but omits 'config/' and does not clearly recover 'router/blue-zone.yaml' as the exact file path."
+        },
+        {
+          "target_index": 4,
+          "type": "command",
+          "canonical": "ip route add 10.42.0.0/16 via 10.0.0.1 table claims-east",
+          "present": false,
+          "evidence": "the command adds a route",
+          "reason": "The transcript refers generically to a command adding a route but does not include the literal command tokens, IP ranges, gateway, or table name needed to recover the exact command."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3443.5,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3543,
+        "completion_tokens": 81,
+        "total_tokens": 3624,
+        "peak_vram_mb": 3511.0,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_046",
+      "model_transcript": "Actually, don't start with the full auth folder. Open tests/slash session dash expiry dot spec dot ts and look at the branch where the camel case refresh session token is refreshed after expiry, because that is where the token looks valid, but the cookie is already gone. Run npm test double dash change since for the second pass and keep the output narrow. Please don't rename the helper yet. I need the first assertion line, the seed, and whether the same case fails when watch mode is off.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "npm test -- --grep auth --watch=false",
+          "present": false,
+          "evidence": "Run npm test double dash change since",
+          "reason": "The transcript mentions an npm test command, but it uses a changed-since flag and does not include the required '-- --grep auth --watch=false' tokens."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--changedSince",
+          "present": false,
+          "evidence": "double dash change since",
+          "reason": "The closest transcript substring says 'change since', which is missing the 'd' in 'changed' and does not reliably recover the exact flag '--changedSince'."
+        },
+        {
+          "target_index": 2,
+          "type": "file_path",
+          "canonical": "tests/auth/session-expiry.spec.ts",
+          "present": false,
+          "evidence": "tests/slash session dash expiry dot spec dot ts",
+          "reason": "The transcript omits the required 'auth' directory, so the full file path 'tests/auth/session-expiry.spec.ts' is not recoverable."
+        },
+        {
+          "target_index": 3,
+          "type": "code_symbol",
+          "canonical": "refreshSessionToken",
+          "present": true,
+          "evidence": "camel case refresh session token",
+          "reason": "The transcript explicitly states the camel-case symbol, which recovers 'refreshSessionToken'."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3299.8,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3131,
+        "completion_tokens": 103,
+        "total_tokens": 3234,
+        "peak_vram_mb": 3511.0,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_047",
+      "model_transcript": "Caroline's user record is half saved, so treat this as a cleanup of the current setup. Even though the admin page is nudging the default directory, add double dash provision dash client dot example dot orgs slash caroline slash scim, but it won't complete unless the identity row appears. If the screen offers a welcome email, leave it off. The team needs access staged for tomorrow's call, but security still wants one more group check before anyone signs in.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "email_address",
+          "canonical": "veda.rowe@inbox-route.example.net",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the spoken email address or enough information to recover veda.rowe@inbox-route.example.net."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "OIDC_CLIENT_SECRET",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not mention the environment variable OIDC_CLIENT_SECRET."
+        },
+        {
+          "target_index": 2,
+          "type": "url",
+          "canonical": "https://admin.signalpost.besimple.ai/orgs/careline/scim",
+          "present": false,
+          "evidence": "client dot example dot orgs slash caroline slash scim",
+          "reason": "The transcript contains a different partial host/path and omits the required admin.signalpost.besimple.ai/orgs/careline/scim URL."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--provision-user",
+          "present": false,
+          "evidence": "double dash provision dash client",
+          "reason": "The transcript supports --provision-client, not the target flag --provision-user."
+        },
+        {
+          "target_index": 4,
+          "type": "acronym_or_initialism",
+          "canonical": "SAML",
+          "present": false,
+          "evidence": "identity row",
+          "reason": "The transcript references an identity row but does not contain the acronym SAML."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3575.7,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3347,
+        "completion_tokens": 97,
+        "total_tokens": 3444,
+        "peak_vram_mb": 3511.0,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_048",
+      "model_transcript": "For the Miller canary, I'm not taking a green probe by itself as release approval. The build on the review is V1.8.48, and the release time out only showed up during the release overlap yesterday. If the probe passes, but the report has still Q depth, leave the gate waiting, and paste both values into release chat. If the release canary only complaints about fixture age, keep that one in the note, and don't return the whole suit. I need one clear comparison, not three partial clean validations.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "version",
+          "canonical": "v1.8.48",
+          "present": true,
+          "evidence": "V1.8.48",
+          "reason": "The transcript contains the exact version value, with only casing different."
+        },
+        {
+          "target_index": 1,
+          "type": "url",
+          "canonical": "https://health.signalpost.example.org/probes/mailer/live",
+          "present": false,
+          "evidence": "green probe",
+          "reason": "The transcript mentions probes generically but does not contain the hostname, path, or enough spoken URL components to recover the exact URL."
+        },
+        {
+          "target_index": 2,
+          "type": "command",
+          "canonical": "python scripts/check_release.py --strict --channel stable",
+          "present": false,
+          "evidence": "clean validations",
+          "reason": "No literal Python command, script path, or flags are present in the transcript."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--settings-file",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the --settings-file flag or a recoverable spoken equivalent."
+        },
+        {
+          "target_index": 4,
+          "type": "file_path",
+          "canonical": "reports/canary/payment-api.json",
+          "present": false,
+          "evidence": "report",
+          "reason": "The transcript mentions a report, but not the directory path or filename needed to recover reports/canary/payment-api.json."
+        },
+        {
+          "target_index": 5,
+          "type": "code_symbol",
+          "canonical": "hotfix/checkout-timeout",
+          "present": false,
+          "evidence": "release time out",
+          "reason": "The transcript contains a similar phrase 'time out' but not the branch name hotfix/checkout-timeout or its required components."
+        },
+        {
+          "target_index": 6,
+          "type": "time",
+          "canonical": "2:40-3:40 PM CT",
+          "present": false,
+          "evidence": "release overlap yesterday",
+          "reason": "The transcript does not contain the validation time window or Central time reference."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 4290.2,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3645,
+        "completion_tokens": 112,
+        "total_tokens": 3757,
+        "peak_vram_mb": 3511.0,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_049",
+      "model_transcript": "Before the referral gap migration moves, check the retry setting from the same shell that will run it. If all caps migration underscore limit is still higher than the change ticket allows, don't try to paper over the first run with double dash rollback dash two. Pause there and send the variable value to data ops. If the retry limit matches, whether any referral stayed open after the script finished.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "cli_flag",
+          "canonical": "--rollback-to",
+          "present": false,
+          "evidence": "double dash rollback dash two",
+          "reason": "Transcript says 'rollback dash two', which would recover --rollback-2, not the exact flag --rollback-to."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "MIGRATION_RETRY_LIMIT",
+          "present": false,
+          "evidence": "all caps migration underscore limit",
+          "reason": "Transcript omits the required RETRY component, so MIGRATION_RETRY_LIMIT is not recoverable exactly."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v4.11.21",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript contains no schema version matching v4.11.21."
+        },
+        {
+          "target_index": 3,
+          "type": "file_path",
+          "canonical": "migrations/2026_05_close_referral_gap.sql",
+          "present": false,
+          "evidence": "the referral gap migration",
+          "reason": "The transcript references a referral gap migration generally but does not include the specific file path migrations/2026_05_close_referral_gap.sql."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3460.6,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3304,
+        "completion_tokens": 79,
+        "total_tokens": 3383,
+        "peak_vram_mb": 3511.0,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_050",
+      "model_transcript": "Payment API is showing the new tag in one place and old pods in another. So don't restart anything just to clear the board. First, read all caps Canary underscore percent from the deploy job and confirm it matches the planned status for V1. Dot five. Dot fifteen. Then run Kibiti rollout status deploy slash",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "kubectl rollout status deploy/payment-api --timeout=120s",
+          "present": false,
+          "evidence": "Kibiti rollout status deploy slash",
+          "reason": "The transcript only contains a corrupted and incomplete command fragment; it does not recover kubectl, deploy/payment-api, or --timeout=120s."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--canary",
+          "present": false,
+          "evidence": "Canary",
+          "reason": "The word Canary appears as part of CANARY_PERCENT, but the transcript does not contain a double-dash flag --canary."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v1.5.15",
+          "present": true,
+          "evidence": "V1. Dot five. Dot fifteen.",
+          "reason": "The spoken version clearly recovers v1.5.15."
+        },
+        {
+          "target_index": 3,
+          "type": "environment_variable",
+          "canonical": "CANARY_PERCENT",
+          "present": true,
+          "evidence": "all caps Canary underscore percent",
+          "reason": "The transcript explicitly says all caps Canary underscore percent, which recovers CANARY_PERCENT."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 2964.2,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3201,
+        "completion_tokens": 66,
+        "total_tokens": 3267,
+        "peak_vram_mb": 3511.0,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_051",
+      "model_transcript": "The crate flow alert started at 4:50 p.m. Pacific, but I don't want the status page turned into a broad outage note. We have 192.0.2.3 to hammering port 4552. If the WAF update rejects the token, stop and ask the incident lead for a fresh console value instead of retrying blindly. If the block lands and resets, drop, keep the severity up and call it targeted abuse in the bridge notes.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "aws wafv2 update-ip-set --name blocklist --lock-token WAF-6552",
+          "present": false,
+          "evidence": "WAF update rejects the token",
+          "reason": "The transcript mentions a WAF update and token generically but does not contain the literal command, flags, name, or lock token needed to recover the canonical command."
+        },
+        {
+          "target_index": 1,
+          "type": "ip_address",
+          "canonical": "192.0.2.32",
+          "present": false,
+          "evidence": "192.0.2.3 to",
+          "reason": "The transcript supports 192.0.2.3 followed by the word 'to', not the exact IP address 192.0.2.32."
+        },
+        {
+          "target_index": 2,
+          "type": "port_number",
+          "canonical": "4554",
+          "present": false,
+          "evidence": "port 4552",
+          "reason": "The transcript gives port 4552, which differs from the target port 4554."
+        },
+        {
+          "target_index": 3,
+          "type": "url",
+          "canonical": "https://status.crateflow.example.com/incidents/CRATE-2853",
+          "present": false,
+          "evidence": "status page",
+          "reason": "The transcript only refers to a status page and does not provide the hostname, path, or incident identifier needed to recover the URL."
+        },
+        {
+          "target_index": 4,
+          "type": "time",
+          "canonical": "4:50 PM PT",
+          "present": true,
+          "evidence": "4:50 p.m. Pacific",
+          "reason": "The transcript states the incident time as 4:50 p.m. Pacific, which supports the canonical time 4:50 PM PT."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 4003.3,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3478,
+        "completion_tokens": 103,
+        "total_tokens": 3581,
+        "peak_vram_mb": 3511.0,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_052",
+      "model_transcript": "I found a proxy override that may explain the false green health check in config/edge/ proxy-dash overrides. The gateway should be 198.51.00.33, and the service probe should use all caps. Health check underscore port four port five eight zero seven four. Please read the variable from a running edge container before saving the file. Because the last reload kept an older listener value in memory, if the runtime port and the file disagree, send me the pod name and the resolved port so I can clear the network ticket.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "ip_address",
+          "canonical": "198.51.100.33",
+          "present": false,
+          "evidence": "198.51.00.33",
+          "reason": "Transcript has 198.51.00.33, missing the digit 1 in the third octet, so it does not support 198.51.100.33."
+        },
+        {
+          "target_index": 1,
+          "type": "port_number",
+          "canonical": "58074",
+          "present": true,
+          "evidence": "port five eight zero seven four",
+          "reason": "The spoken digits five eight zero seven four recover the port number 58074."
+        },
+        {
+          "target_index": 2,
+          "type": "environment_variable",
+          "canonical": "HEALTHCHECK_PORT",
+          "present": true,
+          "evidence": "all caps. Health check underscore port",
+          "reason": "The transcript specifies all caps and 'Health check underscore port', which is recoverable as HEALTHCHECK_PORT."
+        },
+        {
+          "target_index": 3,
+          "type": "file_path",
+          "canonical": "config/edge/proxy-overrides.toml",
+          "present": false,
+          "evidence": "config/edge/ proxy-dash overrides",
+          "reason": "The transcript lacks the .toml extension and says 'proxy-dash overrides' rather than clearly supporting proxy-overrides.toml."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 4638.3,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3217,
+        "completion_tokens": 115,
+        "total_tokens": 3332,
+        "peak_vram_mb": 3511.0,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_053",
+      "model_transcript": "I'm trying to keep the billing repro from turning into the snapshot cleanup. Because the refund row only goes wrong after the ledger test mutates shared state. Run P N P S colon slash issues dot route",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "pnpm vitest run src/billing/ledger.test.ts --updateSnapshot",
+          "present": false,
+          "evidence": "Run P N P S colon slash issues dot route",
+          "reason": "The transcript does not contain the full pnpm vitest command, path, or --updateSnapshot flag; the closest substring is corrupted and incomplete."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--runlnband",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript contains no evidence of the --runlnband flag or its spoken form."
+        },
+        {
+          "target_index": 2,
+          "type": "file_path",
+          "canonical": "tests/billing/refund-ledger.spec.ts",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the tests/billing/refund-ledger.spec.ts file path or a recoverable spoken equivalent."
+        },
+        {
+          "target_index": 3,
+          "type": "code_symbol",
+          "canonical": "refundLedgerRow",
+          "present": false,
+          "evidence": "refund row",
+          "reason": "The transcript says 'refund row' but omits 'ledger', so the exact camelCase symbol refundLedgerRow is not recoverable."
+        },
+        {
+          "target_index": 4,
+          "type": "url",
+          "canonical": "https://issues.routepilot.example.com/browse/ROUTE-2955",
+          "present": false,
+          "evidence": "P N P S colon slash issues dot route",
+          "reason": "The transcript contains only a corrupted partial URL-like fragment and lacks enough information to recover the exact HTTPS URL, domain, path, and ROUTE-2955 issue key."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 2129.5,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3505,
+        "completion_tokens": 42,
+        "total_tokens": 3547,
+        "peak_vram_mb": 3511.0,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_054",
+      "model_transcript": "Payroll's invite batch is ready, except for this one staged account. So don't let all caps. Payroll's sync is present. If the old request is present, if the old Payroll's sync is present, if the old Payroll's sync is present, if the old Payroll's sync is present, if the old Payroll's sync is present, if the old Payroll's sync is present, if the old Payroll's sync is present, if the old Payroll's sync is present, if the old Payroll's sync is present, if the old Payroll's sync is present, if the old Payroll's sync is present, if the old Payroll's sync is present, if the old Payroll's sync is present, if the old Payroll's sync is present, if the old Payroll's",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "email_address",
+          "canonical": "jules-cade@orbitqueue.example.com",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript contains no recoverable email address or the spoken components for jules-cade@orbitqueue.example.com."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "ACCOUNT_SYNC_TOKEN",
+          "present": false,
+          "evidence": "all caps. Payroll's sync is present",
+          "reason": "The transcript includes 'all caps' and 'sync' but substitutes or omits the required ACCOUNT and TOKEN components, so ACCOUNT_SYNC_TOKEN is not recoverable."
+        },
+        {
+          "target_index": 2,
+          "type": "url",
+          "canonical": "https://admin.deltaforge.example.net/teams/payroll/invites",
+          "present": false,
+          "evidence": "Payroll's invite batch",
+          "reason": "The transcript references payroll invites generally but does not contain the URL scheme, host, or path needed to recover the exact URL."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--send-invite",
+          "present": false,
+          "evidence": "invite batch",
+          "reason": "The transcript contains 'invite' but not the command-line flag form or the 'send' component, so --send-invite is not recoverable."
+        },
+        {
+          "target_index": 4,
+          "type": "acronym_or_initialism",
+          "canonical": "SCIM",
+          "present": false,
+          "evidence": "sync",
+          "reason": "The transcript says 'sync', which is not enough evidence for the letter-by-letter initialism SCIM."
+        },
+        {
+          "target_index": 5,
+          "type": "file_path",
+          "canonical": "credentials/scim/provisioning.env.local",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript contains no file path components such as credentials, scim, provisioning, env, or local in a recoverable path."
+        },
+        {
+          "target_index": 6,
+          "type": "plain_number",
+          "canonical": "84",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript contains no standalone number corresponding to 84."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 6880.3,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3592,
+        "completion_tokens": 173,
+        "total_tokens": 3765,
+        "peak_vram_mb": 3511.0,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_055",
+      "model_transcript": "Billing release validation can stay narrow, but I need the command and probe compared in the same pass. The build on my sheet is v5.16.36, and readiness should come from npm",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "version",
+          "canonical": "v5.16.36",
+          "present": true,
+          "evidence": "v5.16.36",
+          "reason": "The transcript contains the exact release version."
+        },
+        {
+          "target_index": 1,
+          "type": "url",
+          "canonical": "https://health.deltaforge.example.org/probes/billing/ready",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the healthcheck URL or enough hostname/path information to recover it."
+        },
+        {
+          "target_index": 2,
+          "type": "command",
+          "canonical": "npm run validate -- --config release.json --profile production",
+          "present": false,
+          "evidence": "npm",
+          "reason": "Only 'npm' is present; the rest of the command tokens and flags are missing."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--profile",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not mention the --profile flag."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 2072.0,
+        "response_model": "Edge0/ARK-ASR-0.6B",
+        "dtype": "float16",
+        "input_mode": "arkasr.system_plus_trigger",
+        "prompt_tokens": 3142,
+        "completion_tokens": 43,
+        "total_tokens": 3185,
+        "peak_vram_mb": 3511.0,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    }
+  ]
+}

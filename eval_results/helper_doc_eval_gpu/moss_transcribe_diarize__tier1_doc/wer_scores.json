@@ -1,0 +1,750 @@
+{
+  "schema_version": 1,
+  "run_metadata": {
+    "schema_version": 1,
+    "model_id": "moss_transcribe_diarize__tier1_doc",
+    "base_model_id": "moss_transcribe_diarize",
+    "provider": "huggingface_local_gpu",
+    "model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+    "leaderboard_rank": 40,
+    "condition": "tier1_doc",
+    "system_prompt": "/home/ubuntu/asr-bench/prompts/transcribe_v2_shared.txt",
+    "prompt_sha256": "e23a271e3a7c4c62724eae4e485e78ab3cbc3a6de4f51ee29d2dc9e4863a9c02",
+    "context_doc": "/home/ubuntu/asr-bench/prompts/context_tier1_general_cs_v1.md",
+    "context_doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9",
+    "docs_root": null,
+    "dtype": "float16",
+    "input_mode": "processor.apply_chat_template",
+    "doc_token_delta_clip1": 2202,
+    "max_new_tokens": 448,
+    "evaluation_date": "2026-12-15"
+  },
+  "aggregate": {
+    "model_id": "moss_transcribe_diarize__tier1_doc",
+    "datapoint_count": 55,
+    "wer_reference": "acoustic_or_canonical_entity_lattice",
+    "wer": 0.39686184462303864,
+    "reference_words": 7839,
+    "hypothesis_words": 9308,
+    "substitutions": 457,
+    "deletions": 142,
+    "insertions": 2512
+  },
+  "items": [
+    {
+      "datapoint_id": "technical_it_dev_001",
+      "stt_model_id": "moss_transcribe_diarize__tier1_doc",
+      "wer_reference": "acoustic_or_canonical_entity_lattice",
+      "wer": {
+        "reference_words": 103,
+        "hypothesis_words": 127,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 33,
+        "wer": 0.32038834951456313
+      }
+    },
+    {
+      "datapoint_id": "technical_it_dev_002",
+      "stt_model_id": "moss_transcribe_diarize__tier1_doc",
+      "wer_reference": "acoustic_or_canonical_entity_lattice",
+      "wer": {
+        "reference_words": 119,
+        "hypothesis_words": 132,
+        "substitutions": 8,
+        "deletions": 1,
+        "insertions": 20,
+        "wer": 0.24369747899159663
+      }
+    },
+    {
+      "datapoint_id": "technical_it_dev_003",
+      "stt_model_id": "moss_transcribe_diarize__tier1_doc",
+      "wer_reference": "acoustic_or_canonical_entity_lattice",
+      "wer": {
+        "reference_words": 153,
+        "hypothesis_words": 191,
+        "substitutions": 17,
+        "deletions": 0,
+        "insertions": 51,
+        "wer": 0.4444444444444444
+      }
+    },
+    {
+      "datapoint_id": "technical_it_dev_004",
+      "stt_model_id": "moss_transcribe_diarize__tier1_doc",
+      "wer_reference": "acoustic_or_canonical_entity_lattice",
+      "wer": {
+        "reference_words": 103,
+        "hypothesis_words": 130,
+        "substitutions": 5,
+        "deletions": 0,
+        "insertions": 36,
+        "wer": 0.39805825242718446
+      }
+    },
+    {
+      "datapoint_id": "technical_it_dev_005",
+      "stt_model_id": "moss_transcribe_diarize__tier1_doc",
+      "wer_reference": "acoustic_or_canonical_entity_lattice",
+      "wer": {
+        "reference_words": 160,
+        "hypothesis_words": 195,
+        "substitutions": 22,
+        "deletions": 3,
+        "insertions": 41,
+        "wer": 0.4125
+      }
+    },
+    {
+      "datapoint_id": "technical_it_dev_006",
+      "stt_model_id": "moss_transcribe_diarize__tier1_doc",
+      "wer_reference": "acoustic_or_canonical_entity_lattice",
+      "wer": {
+        "reference_words": 178,
+        "hypothesis_words": 217,
+        "substitutions": 4,
+        "deletions": 0,
+        "insertions": 59,
+        "wer": 0.3539325842696629
+      }
+    },
+    {
+      "datapoint_id": "technical_it_dev_007",
+      "stt_model_id": "moss_transcribe_diarize__tier1_doc",
+      "wer_reference": "acoustic_or_canonical_entity_lattice",
+      "wer": {
+        "reference_words": 97,
+        "hypothesis_words": 136,
+        "substitutions": 3,
+        "deletions": 0,
+        "insertions": 39,
+        "wer": 0.4329896907216495
+      }
+    },
+    {
+      "datapoint_id": "technical_it_dev_008",
+      "stt_model_id": "moss_transcribe_diarize__tier1_doc",
+      "wer_reference": "acoustic_or_canonical_entity_lattice",
+      "wer": {
+        "reference_words": 104,
+        "hypothesis_words": 162,
+        "substitutions": 2,
+        "deletions": 0,
+        "insertions": 58,
+        "wer": 0.5769230769230769
+      }
+    },
+    {
+      "datapoint_id": "technical_it_dev_009",
+      "stt_model_id": "moss_transcribe_diarize__tier1_doc",
+      "wer_reference": "acoustic_or_canonical_entity_lattice",
+      "wer": {
+        "reference_words": 152,
+        "hypothesis_words": 158,
+        "substitutions": 9,
+        "deletions": 1,
+        "insertions": 37,
+        "wer": 0.3092105263157895
+      }
+    },
+    {
+      "datapoint_id": "technical_it_dev_010",
+      "stt_model_id": "moss_transcribe_diarize__tier1_doc",
+      "wer_reference": "acoustic_or_canonical_entity_lattice",
+      "wer": {
+        "reference_words": 98,
+        "hypothesis_words": 123,
+        "substitutions": 8,
+        "deletions": 0,
+        "insertions": 32,
+        "wer": 0.40816326530612246
+      }
+    },
+    {
+      "datapoint_id": "technical_it_dev_011",
+      "stt_model_id": "moss_transcribe_diarize__tier1_doc",
+      "wer_reference": "acoustic_or_canonical_entity_lattice",
+      "wer": {
+        "reference_words": 154,
+        "hypothesis_words": 177,
+        "substitutions": 7,
+        "deletions": 0,
+        "insertions": 47,
+        "wer": 0.35064935064935066
+      }
+    },
+    {
+      "datapoint_id": "technical_it_dev_012",
+      "stt_model_id": "moss_transcribe_diarize__tier1_doc",
+      "wer_reference": "acoustic_or_canonical_entity_lattice",
+      "wer": {
+        "reference_words": 185,
+        "hypothesis_words": 233,
+        "substitutions": 11,
+        "deletions": 10,
+        "insertions": 88,
+        "wer": 0.5891891891891892
+      }
+    },
+    {
+      "datapoint_id": "technical_it_dev_013",
+      "stt_model_id": "moss_transcribe_diarize__tier1_doc",
+      "wer_reference": "acoustic_or_canonical_entity_lattice",
+      "wer": {
+        "reference_words": 121,
+        "hypothesis_words": 135,
+        "substitutions": 2,
+        "deletions": 0,
+        "insertions": 36,
+        "wer": 0.3140495867768595
+      }
+    },
+    {
+      "datapoint_id": "technical_it_dev_014",
+      "stt_model_id": "moss_transcribe_diarize__tier1_doc",
+      "wer_reference": "acoustic_or_canonical_entity_lattice",
+      "wer": {
+        "reference_words": 109,
+        "hypothesis_words": 139,
+        "substitutions": 0,
+        "deletions": 2,
+        "insertions": 39,
+        "wer": 0.3761467889908257
+      }
+    },
+    {
+      "datapoint_id": "technical_it_dev_015",
+      "stt_model_id": "moss_transcribe_diarize__tier1_doc",
+      "wer_reference": "acoustic_or_canonical_entity_lattice",
+      "wer": {
+        "reference_words": 131,
+        "hypothesis_words": 160,
+        "substitutions": 6,
+        "deletions": 0,
+        "insertions": 29,
+        "wer": 0.26717557251908397
+      }
+    },
+    {
+      "datapoint_id": "technical_it_dev_016",
+      "stt_model_id": "moss_transcribe_diarize__tier1_doc",
+      "wer_reference": "acoustic_or_canonical_entity_lattice",
+      "wer": {
+        "reference_words": 136,
+        "hypothesis_words": 144,
+        "substitutions": 17,
+        "deletions": 0,
+        "insertions": 34,
+        "wer": 0.375
+      }
+    },
+    {
+      "datapoint_id": "technical_it_dev_017",
+      "stt_model_id": "moss_transcribe_diarize__tier1_doc",
+      "wer_reference": "acoustic_or_canonical_entity_lattice",
+      "wer": {
+        "reference_words": 139,
+        "hypothesis_words": 165,
+        "substitutions": 11,
+        "deletions": 0,
+        "insertions": 37,
+        "wer": 0.34532374100719426
+      }
+    },
+    {
+      "datapoint_id": "technical_it_dev_018",
+      "stt_model_id": "moss_transcribe_diarize__tier1_doc",
+      "wer_reference": "acoustic_or_canonical_entity_lattice",
+      "wer": {
+        "reference_words": 182,
+        "hypothesis_words": 200,
+        "substitutions": 20,
+        "deletions": 2,
+        "insertions": 47,
+        "wer": 0.3791208791208791
+      }
+    },
+    {
+      "datapoint_id": "technical_it_dev_019",
+      "stt_model_id": "moss_transcribe_diarize__tier1_doc",
+      "wer_reference": "acoustic_or_canonical_entity_lattice",
+      "wer": {
+        "reference_words": 145,
+        "hypothesis_words": 168,
+        "substitutions": 16,
+        "deletions": 0,
+        "insertions": 38,
+        "wer": 0.3724137931034483
+      }
+    },
+    {
+      "datapoint_id": "technical_it_dev_020",
+      "stt_model_id": "moss_transcribe_diarize__tier1_doc",
+      "wer_reference": "acoustic_or_canonical_entity_lattice",
+      "wer": {
+        "reference_words": 136,
+        "hypothesis_words": 149,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 39,
+        "wer": 0.29411764705882354
+      }
+    },
+    {
+      "datapoint_id": "technical_it_dev_021",
+      "stt_model_id": "moss_transcribe_diarize__tier1_doc",
+      "wer_reference": "acoustic_or_canonical_entity_lattice",
+      "wer": {
+        "reference_words": 144,
+        "hypothesis_words": 171,
+        "substitutions": 6,
+        "deletions": 4,
+        "insertions": 39,
+        "wer": 0.3402777777777778
+      }
+    },
+    {
+      "datapoint_id": "technical_it_dev_022",
+      "stt_model_id": "moss_transcribe_diarize__tier1_doc",
+      "wer_reference": "acoustic_or_canonical_entity_lattice",
+      "wer": {
+        "reference_words": 126,
+        "hypothesis_words": 264,
+        "substitutions": 2,
+        "deletions": 0,
+        "insertions": 156,
+        "wer": 1.253968253968254
+      }
+    },
+    {
+      "datapoint_id": "technical_it_dev_023",
+      "stt_model_id": "moss_transcribe_diarize__tier1_doc",
+      "wer_reference": "acoustic_or_canonical_entity_lattice",
+      "wer": {
+        "reference_words": 177,
+        "hypothesis_words": 204,
+        "substitutions": 27,
+        "deletions": 5,
+        "insertions": 42,
+        "wer": 0.4180790960451977
+      }
+    },
+    {
+      "datapoint_id": "technical_it_dev_024",
+      "stt_model_id": "moss_transcribe_diarize__tier1_doc",
+      "wer_reference": "acoustic_or_canonical_entity_lattice",
+      "wer": {
+        "reference_words": 191,
+        "hypothesis_words": 251,
+        "substitutions": 2,
+        "deletions": 0,
+        "insertions": 75,
+        "wer": 0.4031413612565445
+      }
+    },
+    {
+      "datapoint_id": "technical_it_dev_025",
+      "stt_model_id": "moss_transcribe_diarize__tier1_doc",
+      "wer_reference": "acoustic_or_canonical_entity_lattice",
+      "wer": {
+        "reference_words": 122,
+        "hypothesis_words": 177,
+        "substitutions": 1,
+        "deletions": 2,
+        "insertions": 57,
+        "wer": 0.4918032786885246
+      }
+    },
+    {
+      "datapoint_id": "technical_it_dev_026",
+      "stt_model_id": "moss_transcribe_diarize__tier1_doc",
+      "wer_reference": "acoustic_or_canonical_entity_lattice",
+      "wer": {
+        "reference_words": 136,
+        "hypothesis_words": 153,
+        "substitutions": 12,
+        "deletions": 4,
+        "insertions": 21,
+        "wer": 0.27205882352941174
+      }
+    },
+    {
+      "datapoint_id": "technical_it_dev_027",
+      "stt_model_id": "moss_transcribe_diarize__tier1_doc",
+      "wer_reference": "acoustic_or_canonical_entity_lattice",
+      "wer": {
+        "reference_words": 147,
+        "hypothesis_words": 150,
+        "substitutions": 2,
+        "deletions": 0,
+        "insertions": 32,
+        "wer": 0.23129251700680273
+      }
+    },
+    {
+      "datapoint_id": "technical_it_dev_028",
+      "stt_model_id": "moss_transcribe_diarize__tier1_doc",
+      "wer_reference": "acoustic_or_canonical_entity_lattice",
+      "wer": {
+        "reference_words": 115,
+        "hypothesis_words": 143,
+        "substitutions": 3,
+        "deletions": 1,
+        "insertions": 29,
+        "wer": 0.28695652173913044
+      }
+    },
+    {
+      "datapoint_id": "technical_it_dev_029",
+      "stt_model_id": "moss_transcribe_diarize__tier1_doc",
+      "wer_reference": "acoustic_or_canonical_entity_lattice",
+      "wer": {
+        "reference_words": 139,
+        "hypothesis_words": 159,
+        "substitutions": 9,
+        "deletions": 3,
+        "insertions": 25,
+        "wer": 0.26618705035971224
+      }
+    },
+    {
+      "datapoint_id": "technical_it_dev_030",
+      "stt_model_id": "moss_transcribe_diarize__tier1_doc",
+      "wer_reference": "acoustic_or_canonical_entity_lattice",
+      "wer": {
+        "reference_words": 190,
+        "hypothesis_words": 190,
+        "substitutions": 9,
+        "deletions": 0,
+        "insertions": 39,
+        "wer": 0.25263157894736843
+      }
+    },
+    {
+      "datapoint_id": "technical_it_dev_031",
+      "stt_model_id": "moss_transcribe_diarize__tier1_doc",
+      "wer_reference": "acoustic_or_canonical_entity_lattice",
+      "wer": {
+        "reference_words": 122,
+        "hypothesis_words": 140,
+        "substitutions": 14,
+        "deletions": 0,
+        "insertions": 31,
+        "wer": 0.36885245901639346
+      }
+    },
+    {
+      "datapoint_id": "technical_it_dev_032",
+      "stt_model_id": "moss_transcribe_diarize__tier1_doc",
+      "wer_reference": "acoustic_or_canonical_entity_lattice",
+      "wer": {
+        "reference_words": 129,
+        "hypothesis_words": 145,
+        "substitutions": 3,
+        "deletions": 0,
+        "insertions": 32,
+        "wer": 0.2713178294573643
+      }
+    },
+    {
+      "datapoint_id": "technical_it_dev_033",
+      "stt_model_id": "moss_transcribe_diarize__tier1_doc",
+      "wer_reference": "acoustic_or_canonical_entity_lattice",
+      "wer": {
+        "reference_words": 154,
+        "hypothesis_words": 159,
+        "substitutions": 7,
+        "deletions": 0,
+        "insertions": 44,
+        "wer": 0.33116883116883117
+      }
+    },
+    {
+      "datapoint_id": "technical_it_dev_034",
+      "stt_model_id": "moss_transcribe_diarize__tier1_doc",
+      "wer_reference": "acoustic_or_canonical_entity_lattice",
+      "wer": {
+        "reference_words": 129,
+        "hypothesis_words": 174,
+        "substitutions": 11,
+        "deletions": 0,
+        "insertions": 58,
+        "wer": 0.5348837209302325
+      }
+    },
+    {
+      "datapoint_id": "technical_it_dev_035",
+      "stt_model_id": "moss_transcribe_diarize__tier1_doc",
+      "wer_reference": "acoustic_or_canonical_entity_lattice",
+      "wer": {
+        "reference_words": 126,
+        "hypothesis_words": 29,
+        "substitutions": 9,
+        "deletions": 86,
+        "insertions": 4,
+        "wer": 0.7857142857142857
+      }
+    },
+    {
+      "datapoint_id": "technical_it_dev_036",
+      "stt_model_id": "moss_transcribe_diarize__tier1_doc",
+      "wer_reference": "acoustic_or_canonical_entity_lattice",
+      "wer": {
+        "reference_words": 170,
+        "hypothesis_words": 239,
+        "substitutions": 14,
+        "deletions": 0,
+        "insertions": 75,
+        "wer": 0.5235294117647059
+      }
+    },
+    {
+      "datapoint_id": "technical_it_dev_037",
+      "stt_model_id": "moss_transcribe_diarize__tier1_doc",
+      "wer_reference": "acoustic_or_canonical_entity_lattice",
+      "wer": {
+        "reference_words": 140,
+        "hypothesis_words": 166,
+        "substitutions": 9,
+        "deletions": 0,
+        "insertions": 51,
+        "wer": 0.42857142857142855
+      }
+    },
+    {
+      "datapoint_id": "technical_it_dev_038",
+      "stt_model_id": "moss_transcribe_diarize__tier1_doc",
+      "wer_reference": "acoustic_or_canonical_entity_lattice",
+      "wer": {
+        "reference_words": 131,
+        "hypothesis_words": 153,
+        "substitutions": 13,
+        "deletions": 0,
+        "insertions": 42,
+        "wer": 0.4198473282442748
+      }
+    },
+    {
+      "datapoint_id": "technical_it_dev_039",
+      "stt_model_id": "moss_transcribe_diarize__tier1_doc",
+      "wer_reference": "acoustic_or_canonical_entity_lattice",
+      "wer": {
+        "reference_words": 155,
+        "hypothesis_words": 193,
+        "substitutions": 14,
+        "deletions": 6,
+        "insertions": 44,
+        "wer": 0.4129032258064516
+      }
+    },
+    {
+      "datapoint_id": "technical_it_dev_040",
+      "stt_model_id": "moss_transcribe_diarize__tier1_doc",
+      "wer_reference": "acoustic_or_canonical_entity_lattice",
+      "wer": {
+        "reference_words": 140,
+        "hypothesis_words": 159,
+        "substitutions": 2,
+        "deletions": 0,
+        "insertions": 49,
+        "wer": 0.36428571428571427
+      }
+    },
+    {
+      "datapoint_id": "technical_it_dev_041",
+      "stt_model_id": "moss_transcribe_diarize__tier1_doc",
+      "wer_reference": "acoustic_or_canonical_entity_lattice",
+      "wer": {
+        "reference_words": 150,
+        "hypothesis_words": 167,
+        "substitutions": 13,
+        "deletions": 0,
+        "insertions": 48,
+        "wer": 0.4066666666666667
+      }
+    },
+    {
+      "datapoint_id": "technical_it_dev_042",
+      "stt_model_id": "moss_transcribe_diarize__tier1_doc",
+      "wer_reference": "acoustic_or_canonical_entity_lattice",
+      "wer": {
+        "reference_words": 182,
+        "hypothesis_words": 193,
+        "substitutions": 7,
+        "deletions": 2,
+        "insertions": 47,
+        "wer": 0.3076923076923077
+      }
+    },
+    {
+      "datapoint_id": "technical_it_dev_043",
+      "stt_model_id": "moss_transcribe_diarize__tier1_doc",
+      "wer_reference": "acoustic_or_canonical_entity_lattice",
+      "wer": {
+        "reference_words": 120,
+        "hypothesis_words": 142,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 40,
+        "wer": 0.3416666666666667
+      }
+    },
+    {
+      "datapoint_id": "technical_it_dev_044",
+      "stt_model_id": "moss_transcribe_diarize__tier1_doc",
+      "wer_reference": "acoustic_or_canonical_entity_lattice",
+      "wer": {
+        "reference_words": 169,
+        "hypothesis_words": 181,
+        "substitutions": 22,
+        "deletions": 1,
+        "insertions": 36,
+        "wer": 0.34911242603550297
+      }
+    },
+    {
+      "datapoint_id": "technical_it_dev_045",
+      "stt_model_id": "moss_transcribe_diarize__tier1_doc",
+      "wer_reference": "acoustic_or_canonical_entity_lattice",
+      "wer": {
+        "reference_words": 157,
+        "hypothesis_words": 182,
+        "substitutions": 8,
+        "deletions": 0,
+        "insertions": 46,
+        "wer": 0.34394904458598724
+      }
+    },
+    {
+      "datapoint_id": "technical_it_dev_046",
+      "stt_model_id": "moss_transcribe_diarize__tier1_doc",
+      "wer_reference": "acoustic_or_canonical_entity_lattice",
+      "wer": {
+        "reference_words": 119,
+        "hypothesis_words": 154,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 40,
+        "wer": 0.3445378151260504
+      }
+    },
+    {
+      "datapoint_id": "technical_it_dev_047",
+      "stt_model_id": "moss_transcribe_diarize__tier1_doc",
+      "wer_reference": "acoustic_or_canonical_entity_lattice",
+      "wer": {
+        "reference_words": 156,
+        "hypothesis_words": 175,
+        "substitutions": 4,
+        "deletions": 0,
+        "insertions": 57,
+        "wer": 0.391025641025641
+      }
+    },
+    {
+      "datapoint_id": "technical_it_dev_048",
+      "stt_model_id": "moss_transcribe_diarize__tier1_doc",
+      "wer_reference": "acoustic_or_canonical_entity_lattice",
+      "wer": {
+        "reference_words": 183,
+        "hypothesis_words": 194,
+        "substitutions": 23,
+        "deletions": 0,
+        "insertions": 48,
+        "wer": 0.3879781420765027
+      }
+    },
+    {
+      "datapoint_id": "technical_it_dev_049",
+      "stt_model_id": "moss_transcribe_diarize__tier1_doc",
+      "wer_reference": "acoustic_or_canonical_entity_lattice",
+      "wer": {
+        "reference_words": 121,
+        "hypothesis_words": 153,
+        "substitutions": 3,
+        "deletions": 2,
+        "insertions": 42,
+        "wer": 0.3884297520661157
+      }
+    },
+    {
+      "datapoint_id": "technical_it_dev_050",
+      "stt_model_id": "moss_transcribe_diarize__tier1_doc",
+      "wer_reference": "acoustic_or_canonical_entity_lattice",
+      "wer": {
+        "reference_words": 123,
+        "hypothesis_words": 161,
+        "substitutions": 4,
+        "deletions": 2,
+        "insertions": 40,
+        "wer": 0.37398373983739835
+      }
+    },
+    {
+      "datapoint_id": "technical_it_dev_051",
+      "stt_model_id": "moss_transcribe_diarize__tier1_doc",
+      "wer_reference": "acoustic_or_canonical_entity_lattice",
+      "wer": {
+        "reference_words": 172,
+        "hypothesis_words": 183,
+        "substitutions": 6,
+        "deletions": 0,
+        "insertions": 48,
+        "wer": 0.313953488372093
+      }
+    },
+    {
+      "datapoint_id": "technical_it_dev_052",
+      "stt_model_id": "moss_transcribe_diarize__tier1_doc",
+      "wer_reference": "acoustic_or_canonical_entity_lattice",
+      "wer": {
+        "reference_words": 124,
+        "hypothesis_words": 150,
+        "substitutions": 7,
+        "deletions": 0,
+        "insertions": 44,
+        "wer": 0.4112903225806452
+      }
+    },
+    {
+      "datapoint_id": "technical_it_dev_053",
+      "stt_model_id": "moss_transcribe_diarize__tier1_doc",
+      "wer_reference": "acoustic_or_canonical_entity_lattice",
+      "wer": {
+        "reference_words": 159,
+        "hypothesis_words": 191,
+        "substitutions": 12,
+        "deletions": 1,
+        "insertions": 49,
+        "wer": 0.389937106918239
+      }
+    },
+    {
+      "datapoint_id": "technical_it_dev_054",
+      "stt_model_id": "moss_transcribe_diarize__tier1_doc",
+      "wer_reference": "acoustic_or_canonical_entity_lattice",
+      "wer": {
+        "reference_words": 185,
+        "hypothesis_words": 255,
+        "substitutions": 4,
+        "deletions": 4,
+        "insertions": 91,
+        "wer": 0.5351351351351351
+      }
+    },
+    {
+      "datapoint_id": "technical_it_dev_055",
+      "stt_model_id": "moss_transcribe_diarize__tier1_doc",
+      "wer_reference": "acoustic_or_canonical_entity_lattice",
+      "wer": {
+        "reference_words": 131,
+        "hypothesis_words": 167,
+        "substitutions": 4,
+        "deletions": 0,
+        "insertions": 51,
+        "wer": 0.4198473282442748
+      }
+    }
+  ]
+}

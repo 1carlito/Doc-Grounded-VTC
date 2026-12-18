@@ -1,0 +1,144 @@
+{
+  "audio_id": "finance_billing_028",
+  "domain": "finance_billing",
+  "scenario": "payroll_adjustment",
+  "workspace_title": "Payroll Adjustment Ledger",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 4,
+  "total_distractors": 60,
+  "word_count": 1130,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 949,
+    "completion_tokens": 2841,
+    "total_tokens": 3790,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "finance_billing_028",
+    "domain": "finance_billing",
+    "scenario": "payroll_adjustment",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "command",
+        "role": "payroll_export_command",
+        "canonical": "python payroll/export.py --period 2026-10"
+      },
+      {
+        "target_index": 1,
+        "type": "reference_id",
+        "role": "payroll_case",
+        "canonical": "ADJ-PTO-8841"
+      },
+      {
+        "target_index": 2,
+        "type": "currency_amount",
+        "role": "gross_pay",
+        "canonical": "$8407.37"
+      },
+      {
+        "target_index": 3,
+        "type": "currency_amount",
+        "role": "deduction_amount",
+        "canonical": "$868.71"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "python payroll/export.py --period 2026-10",
+      "distractors": [
+        "python payroll/export.py --period 2026-03",
+        "python payroll/export.py --period 2026-04",
+        "python payroll/export.py --period 2026-05",
+        "python payroll/export.py --period 2026-06",
+        "python payroll/export.py --period 2026-07",
+        "python payroll/export.py --period 2026-08",
+        "python payroll/export.py --period 2026-09",
+        "python payroll/export.py --period 2026-11",
+        "python payroll/export.py --period 2026-12",
+        "python payroll/export.py --period 2027-01",
+        "python payroll/export.py --period 2027-02",
+        "python payroll/export.py --period 2027-03",
+        "python payroll/export.py --period 2027-04",
+        "python payroll/export.py --period 2027-05",
+        "python payroll/export.py --period 2027-06"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "ADJ-PTO-8841",
+      "distractors": [
+        "ADJ-PTO-8826",
+        "ADJ-PTO-8827",
+        "ADJ-PTO-8828",
+        "ADJ-PTO-8829",
+        "ADJ-PTO-8830",
+        "ADJ-PTO-8831",
+        "ADJ-PTO-8832",
+        "ADJ-PTO-8833",
+        "ADJ-PTO-8834",
+        "ADJ-PTO-8835",
+        "ADJ-PTO-8836",
+        "ADJ-PTO-8837",
+        "ADJ-PTO-8838",
+        "ADJ-PTO-8839",
+        "ADJ-PTO-8840"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "$8407.37",
+      "distractors": [
+        "$8124.19",
+        "$8198.44",
+        "$8236.05",
+        "$8275.62",
+        "$8310.88",
+        "$8342.16",
+        "$8379.93",
+        "$8441.20",
+        "$8476.58",
+        "$8512.04",
+        "$8549.77",
+        "$8583.31",
+        "$8618.90",
+        "$8655.42",
+        "$8691.06"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "$868.71",
+      "distractors": [
+        "$812.45",
+        "$819.08",
+        "$826.33",
+        "$833.79",
+        "$841.12",
+        "$848.64",
+        "$855.90",
+        "$862.27",
+        "$875.36",
+        "$882.04",
+        "$889.55",
+        "$896.18",
+        "$903.42",
+        "$910.87",
+        "$917.29"
+      ]
+    }
+  ]
+}

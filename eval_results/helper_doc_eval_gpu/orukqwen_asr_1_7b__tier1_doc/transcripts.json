@@ -1,0 +1,852 @@
+{
+  "schema_version": 1,
+  "run_metadata": {
+    "schema_version": 1,
+    "model_id": "orukqwen_asr_1_7b__tier1_doc",
+    "base_model_id": "orukqwen_asr_1_7b",
+    "provider": "huggingface_local_gpu",
+    "model": "oruk/orukqwen-asr-1.7b",
+    "leaderboard_rank": 21,
+    "condition": "tier1_doc",
+    "system_prompt": "/home/ubuntu/asr-bench/prompts/transcribe_v2_shared.txt",
+    "prompt_sha256": "e23a271e3a7c4c62724eae4e485e78ab3cbc3a6de4f51ee29d2dc9e4863a9c02",
+    "context_doc": "/home/ubuntu/asr-bench/prompts/context_tier1_general_cs_v1.md",
+    "context_doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9",
+    "docs_root": null,
+    "dtype": "float16",
+    "input_mode": "apply_transcription_request(prompt)",
+    "doc_token_delta_clip1": 2202,
+    "max_new_tokens": 448,
+    "evaluation_date": "2026-12-15"
+  },
+  "aggregate": {
+    "datapoint_count": 55
+  },
+  "items": [
+    {
+      "audio_id": "technical_it_dev_001",
+      "model_transcript": "Run npm run deploy double dash target staging first please and do it from the clean checkout before anyone retries the release job. I need the preview only so add double dash plan not dash p and do not promote the artifact yet. The failure started right after v three dot one dot nine went up and staging is showing the old bundle on one node while the health check says green. If the plan still wants to replace assets, stop there and paste the diff into the deploy thread. I'm trying to catch this before QA burns another pass on a mixed build.",
+      "metadata": {
+        "latency_ms": 4941.7,
+        "response_model": "oruk/orukqwen-asr-1.7b",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3080,
+        "completion_tokens": 112,
+        "total_tokens": 3192,
+        "peak_vram_mb": 4386.1,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_002",
+      "model_transcript": "Hold on, I don't think this is a full service outage yet. The bridge is noisy because traffic to 192.0.2.17 looks normal until anything hits port 50051, then the worker threads pile up and the alerts make it sound wider than it is. Can someone put iptables -a input -s 10.41.8.9 -j DROP on the edge box for two minutes while I watch the error rate? If the queue drains after that, we keep the block and right up the source. If it doesn't move, I'll stop blaming that host and we reopen the gRPC listener check.",
+      "metadata": {
+        "latency_ms": 6858.6,
+        "response_model": "oruk/orukqwen-asr-1.7b",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3044,
+        "completion_tokens": 139,
+        "total_tokens": 3183,
+        "peak_vram_mb": 4765.7,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_003",
+      "model_transcript": "If this rolls out as is, East Zone pods will hairpin through the wrong edge and will lose the maintenance window. Hold the merge for config slash network slash zone dash east dot y a m l until I finish the route check. Gateways should stay one nine eight dot five one dot one zero zero dot one eight. Service traffic only on port five one eight four zero and all caps allow list underscore c i d r needs the narrow office range not the whole partner block. After that, run ip route add ten dot four two dot zero dot zero slash sixteen via ten dot zero dot zero dot one on the bastion and wait for network route aggregation before reopening the health gate. Don't let the deploy queue mark this clean just because ping passes. The risky path is return traffic from the batch nodes and if anyone asks we're blocking on asymmetric routing not the firewall.",
+      "metadata": {
+        "latency_ms": 8726.7,
+        "response_model": "oruk/orukqwen-asr-1.7b",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3773,
+        "completion_tokens": 176,
+        "total_tokens": 3949,
+        "peak_vram_mb": 4765.7,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_004",
+      "model_transcript": "Before I change the test helper, I need one clean repro from the failing branch. Please open src/billing/tests/ledger.test.ts and run mpn test --grep off once from a fresh install. Then rerun only the matching case with -k if the suite still passes too much noise. The bug shows up when the mock ledger balance keeps state between off checks, so don't update snapshots yet. Just paste the first assertion failure and the seed. If it goes green twice, close my request with that note.",
+      "metadata": {
+        "latency_ms": 5364.2,
+        "response_model": "oruk/orukqwen-asr-1.7b",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3165,
+        "completion_tokens": 106,
+        "total_tokens": 3271,
+        "peak_vram_mb": 4765.7,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_005",
+      "model_transcript": "Please pause the invite badge until this one account is corrected. The user should be liu.quil.l at access-mail.example.org and their region setting needs to come from all caps account underscore region, not the default office mapping. I already in https: //admin.passcreate.be simple.ei/users/invite/badge-7, but the form keeps assigning viewer access unless I add double dash rule during the run. Keep the identity source as OIDC and leave automated account provisioning on because supports want the welcome message to send without a manual password reset. The manager is waiting for access before a training call, so treat this as a correction to the current badge, not a new request. Once it lands, just mark the badge as repaired and don't send a second invite.",
+      "metadata": {
+        "latency_ms": 6881.8,
+        "response_model": "oruk/orukqwen-asr-1.7b",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3676,
+        "completion_tokens": 157,
+        "total_tokens": 3833,
+        "peak_vram_mb": 4765.7,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_006",
+      "model_transcript": "I'm closing the release check from the canary room, but don't bless it until the health probe and report agree. The build tag I tested is v4.9.11 and the live probe is https: //health.parscratch.example.net/probes/checkout/live. Run python scripts/check_release.py double dash strike from feature/clinic-intake with double dash config pointing at reports/release/b2.8.1.json. I know that report path looks older than this branch, but QA asked us to reuse it so the checkout trace stays comparable across clinics. The validation window is 2:10 to 3:10 PM Central. And if the strike checks throws only stale fixture warnings, leave those in the notes instead of rerunning the whole suite. If checkout latency rises during that window, hold promotion and ask release ops to review the branch diff first. Otherwise, I can sign off before the next gate.",
+      "metadata": {
+        "latency_ms": 8179.5,
+        "response_model": "oruk/orukqwen-asr-1.7b",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3752,
+        "completion_tokens": 191,
+        "total_tokens": 3943,
+        "peak_vram_mb": 4765.7,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_007",
+      "model_transcript": "Don't apply the rollback yet. I want the migration owner to check whether all caps read underscore replica underscore host and is still pointing at the old read pool before anyone adds double dash rollback to the command line. The schema marker says v five dot seven dot thirteen, but the replica lag graph looks like it missed the last batch. If we undo now, reporting may lose a clean hour of writes. Please verify the host value against production, then leave the deploy blocked until I confirm the replica caught up and the read jobs are quiet.",
+      "metadata": {
+        "latency_ms": 4743.0,
+        "response_model": "oruk/orukqwen-asr-1.7b",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 2997,
+        "completion_tokens": 108,
+        "total_tokens": 3105,
+        "peak_vram_mb": 4765.7,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_008",
+      "model_transcript": "Payment deploy is stuck in a weird middle state, so don't restart the pods yet. First, run kube cutoff rollout status deploy slash payment dash API and tell me whether the new replica set ever becomes available. The rollout was supposed to be a preview only change with double dash preview dash only, but v2 dot three dot seven is already showing in one dashboard tile. If status stays pending, capture the pod event text and leave the deployment paused. I need proof before we blame the chart values. Also check whether the old pods are still taking writes because finance is watching duplicate charges.",
+      "metadata": {
+        "latency_ms": 5153.9,
+        "response_model": "oruk/orukqwen-asr-1.7b",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3053,
+        "completion_tokens": 118,
+        "total_tokens": 3171,
+        "peak_vram_mb": 4765.7,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_009",
+      "model_transcript": "I found the noisy source in the incident graph, but I don't want to blanket block until we confirm the listener. The spike starts at 4:20 p.m. Pacific and points to 2.03.0.1.13.19 hitting port 24967 over and over while normal checkout traffic stays flat for now. Put the public note at https: //status.grayhaven.example.org/incident/ghv-1425 only after the mitigation is queued. For the actual block, run AWS WAFV2 update -ip-set name blocklist with the current lock token from the console, then watch five minutes of edge errors. If the same host comes back through a different path, keep the incident open and call abuse traffic not a platform outage.",
+      "metadata": {
+        "latency_ms": 7082.4,
+        "response_model": "oruk/orukqwen-asr-1.7b",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3230,
+        "completion_tokens": 165,
+        "total_tokens": 3395,
+        "peak_vram_mb": 4765.7,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_010",
+      "model_transcript": "The config review has one mismatch and it's easy to miss because health checks still pass. Set the gateway to one zero dot two three dot four three dot six three, then make sure all caps service underscore port resolves to port four two four two eight in the service container, not just in the deployment manifest. I don't need a full network change request yet. If the container value is wrong, patch that and rerun the readiness check before lunch. If both values match, leave me the route table name so I can chase the upstream rule.",
+      "metadata": {
+        "latency_ms": 4864.7,
+        "response_model": "oruk/orukqwen-asr-1.7b",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 2971,
+        "completion_tokens": 111,
+        "total_tokens": 3082,
+        "peak_vram_mb": 4765.7,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_011",
+      "model_transcript": "I'm trying to narrow the flaky login failure before we tag it as a billing regression. Start with test slash auth slash login dot spec dot ts because that's where the cache leak first appears. Then compare it with the pnpm vitus run src slash billing slash ledger dot test dot ts on the ledger test. Use double dash grep only for the auth case, otherwise the report hides the order problem. The symbol I'm watching is auth underscore token underscore cache. I linked the notes at https colon slash slash issues dot fixledger dot example dot com slash browse slash ledger dash one five two seven but please don't move the issue yet. If the auth file fails alone and the ledger passes after it, the bug is test isolation, not product behavior. Capture the worker order and the random seed because I need those before touching shared fixtures.",
+      "metadata": {
+        "latency_ms": 7335.0,
+        "response_model": "oruk/orukqwen-asr-1.7b",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3374,
+        "completion_tokens": 170,
+        "total_tokens": 3544,
+        "peak_vram_mb": 4765.7,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_012",
+      "model_transcript": "I'm setting up access for one contractor and I need this to stay invite only until security approves the group. The address on the request is a n y a dash l a n e at craftmail dot example dot net. In https colon slash slash admin dot stocklane dot example dot org slash accounts slash s c i m slash setup, choose S A M L as the identity provider and load credentials from dot n dot provision dot local. Set all caps user underscore provisioning underscore mode to stage mode before you run the provision step. Then add double dash invite dash only so the account doesn't activate immediately. The requested role is billing underscore read underscore only and that's intentionally narrower than their warehouse template. The manager may ask why nothing works yet, so add a note that this is a security hold, not a broken invite. If the admin screen offers full analysis access, cancel the save and leave the invite pending for approval. I only need the setup record created today, not an usable login.",
+      "metadata": {
+        "latency_ms": 8491.5,
+        "response_model": "oruk/orukqwen-asr-1.7b",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3511,
+        "completion_tokens": 200,
+        "total_tokens": 3711,
+        "peak_vram_mb": 4765.7,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_013",
+      "model_transcript": "Release validation can stay short for this one. I already checked the warehouse smoke tests, so run `npm run validate --config release.json` once and compare the result with `https://health.stocklane.example.com/warehouse/api/ready`. The version under review is v7.10.40, and I only care whether readiness flips during the first clean pass. If the command fails on config parsing, stop there and attach the output. If it passes, mark the release note as validated and don't rerun the older inventory probes. The warehouse lead is waiting on one clear answer before reopening scheduled picks.",
+      "metadata": {
+        "latency_ms": 5446.8,
+        "response_model": "oruk/orukqwen-asr-1.7b",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3166,
+        "completion_tokens": 125,
+        "total_tokens": 3291,
+        "peak_vram_mb": 4765.7,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_014",
+      "model_transcript": "I'm holding the schema patch until the lock state is clear. The file queued for review is schema/patches/v4_2_0.yaml and it claims the database should already be at v2.13.13 before anyone reaches for rollback. Check whether all caps DB_MIGRATION_LOCK is still set from the earlier run. If that variable is active, adding double dash down will only make the audit trail harder to read. I need one clean note saying the lock is gone or that we're leaving the migration paused for the morning because finance is comparing totals against yesterday's export.",
+      "metadata": {
+        "latency_ms": 5584.5,
+        "response_model": "oruk/orukqwen-asr-1.7b",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3195,
+        "completion_tokens": 121,
+        "total_tokens": 3316,
+        "peak_vram_mb": 4765.7,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_015",
+      "model_transcript": "The checkout deploy is not ready for another live push. Start by reading the service port because the container is listening on port one five six seven two while the region override from all caps deploy underscore region may still be stale. Run gcloud run deploy checkout dash api double dash region us dash central one in a scratch terminal. Then repeat it only as a preview with double dash dry dash run before touching traffic. The release label should be v one dot five dot five not the value left in the rollback note. If the preview changes the target region, stop and paste the command output into the deploy channel so we can fix config before the next attempt and leave the current revision serving until QA confirms the checkout callback.",
+      "metadata": {
+        "latency_ms": 7117.6,
+        "response_model": "oruk/orukqwen-asr-1.7b",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3523,
+        "completion_tokens": 142,
+        "total_tokens": 3665,
+        "peak_vram_mb": 4765.7,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_016",
+      "model_transcript": "We can lower the noise without declaring the whole ledger service down. The bad traffic is landing on one seven two dot two zero dot eight four dot one zero four at port one five five five five, and the rest of the pool still answers health checks. Please run Kubert Cordon node dash one seven on that node first, then wait to alert circles before draining anything else. I already drafted the customer note at https colon slash slash status dot fixledger dot example dot net slash incident slash ledger dash one six six three, but don't publish it unless the error rate keeps climbing after the cordon. If the graph flattens, leave the incident internal and add the node name to the post mortem notes. Within time, the queue started recovering.",
+      "metadata": {
+        "latency_ms": 7550.0,
+        "response_model": "oruk/orukqwen-asr-1.7b",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3395,
+        "completion_tokens": 152,
+        "total_tokens": 3547,
+        "peak_vram_mb": 4765.7,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_017",
+      "model_transcript": "I'm not asking for a firewall change yet. First, fix the tenant router record in ops slash router dot d slash tenant dash seven dot jason because its gateway value should be one nine two dot zero dot two dot two two and the service should stay pinned to port one one o seven five. The confusing part is that all caps H underscore gateway underscore IP looks right in the deployment notes, but the pod is resolving an older H. Run dig H dot internal dot atlas plus short from inside the same namespace after the file is updated. If the answer still points away from the gateway, leave the release blocked and send me the resolver output, not just a screenshot of the configuration. That will tell us whether this is bad data or a cached route.",
+      "metadata": {
+        "latency_ms": 7543.1,
+        "response_model": "oruk/orukqwen-asr-1.7b",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3406,
+        "completion_tokens": 152,
+        "total_tokens": 3558,
+        "peak_vram_mb": 4765.7,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_018",
+      "model_transcript": "Sorry, I gave you the wrong repo order earlier. Start with the test slash cleaning slash referral underscore test dot py because the referrer test is where Pascal case user invite flow gets a stale invite state. The run pytest test slash claim slash test underscore parser dot py dash k denial from a clean checkout and compare the denial output before changing fixtures. If you need to narrow the JavaScript side, use double dash test name pattern with the same case name, but don't mix don't mix it into the Python run. The tickets with the notes is https colon slash slash issues dot frightforge dot example dot org slash ticket slash ff dash one seven six five and the package under review is v one dot zero dot zero. Also check all caps app underscore runtime underscore mode before rerunning since local mode hides the failure. I only want the first failing assertion and the runtime value, not a snapshot update. If both commands pass, close my request as under reproduced and leave the issue in a trash for tomorrow.",
+      "metadata": {
+        "latency_ms": 9937.7,
+        "response_model": "oruk/orukqwen-asr-1.7b",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3994,
+        "completion_tokens": 201,
+        "total_tokens": 4195,
+        "peak_vram_mb": 4765.7,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_019",
+      "model_transcript": "Please treat this as a correction to the SCIM setup, not a second invite. The user address is samira.dot.ops plus scim at bench.bsimple.com, and I need their base endpoint taken from all caps SCIM underscore base underscore URL before the tenant screen saves. I'm looking at https colon slash slash admin.dot.polargate.example.com slash tenants slash northstar slash scim now, but the admin form keeps leaving the account staged unless the run includes double dash provision dash user. Once the provision call finishes, check that the identity row exists and stop there. Don't send a welcome email yet because security still has to approve the group mapping. The manager only needs proof that the directory record is ready.",
+      "metadata": {
+        "latency_ms": 7261.0,
+        "response_model": "oruk/orukqwen-asr-1.7b",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3359,
+        "completion_tokens": 146,
+        "total_tokens": 3505,
+        "peak_vram_mb": 4765.7,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_020",
+      "model_transcript": "I can sign off the admin release if the two checks agree. The build I'm reviewing is v3.18.28 and its readiness probe is https: //health.poligate.example.net/probe/admin/ready. Run curl -f https: //status.atlas.com/health once from the release shell, then repeat the validation only if the response changes after you pass double dash settings dash file to the config loader. If the command fails before it reaches the health endpoint, leave the release in waiting and attach the parser output. If both checks return clear, mark the gate ready and don't rerun the older smoke pack. Product only needs this one answer today.",
+      "metadata": {
+        "latency_ms": 6690.0,
+        "response_model": "oruk/orukqwen-asr-1.7b",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3228,
+        "completion_tokens": 139,
+        "total_tokens": 3367,
+        "peak_vram_mb": 4765.7,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_021",
+      "model_transcript": "Hold the payroll audit migration until we verify which database URL the worker picked up. The migration file is db/migrate/1842_create_payroll_audit.rb and it should move the schema marker to v6.1.1. Before you run rails db:migrate version equals 20260506124, print all caps database_url that is URL at the end from the same shell that will execute it. If that value points at the reporting replica, don't try to fix it with double dash revert dash last. Leave the deploy pause and send the variable output to the data channel. If it points at primary, run the migration once and keep the rollback flag unused unless the audit table fails to create. I need the log line before payroll starts its nightly export.",
+      "metadata": {
+        "latency_ms": 8087.8,
+        "response_model": "oruk/orukqwen-asr-1.7b",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3365,
+        "completion_tokens": 163,
+        "total_tokens": 3528,
+        "peak_vram_mb": 4765.7,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_022",
+      "model_transcript": "The staging deploy should stay a rehearsal until we know which release channel the job is reading. Run npm run deploy double dash double dash target staging double dash change dash ticket C H G dash two six two zero from the clean workspace, but add double dash dry dash run so it cannot publish the bundle. The version in the change note is v five dot seven dot three and the channel key to check is all caps release underscore channel. If the dry run still tries to touch production assets, cancel the job and paste the resolved environment into the thread. If it targets staging cleanly, leave the actual deploy queued for release ops. I want the mistake caught before the change ticket gets approved.",
+      "metadata": {
+        "latency_ms": 6828.2,
+        "response_model": "oruk/orukqwen-asr-1.7b",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3268,
+        "completion_tokens": 137,
+        "total_tokens": 3405,
+        "peak_vram_mb": 4765.7,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_023",
+      "model_transcript": "The depot incident started at 8:50 p.m. Pacific, and the noisy source is narrower than the alert title makes it sound. Traffic from 198.51.100.23 keeps hitting 4614 while the rest of the edge pool is mostly steady. Update https: //status.depomatch.example.com/incidents/depomatch-1901 only after the block is staged because support is watching that page for customer warding. The command I want is iptables -a input -s 10.41.8.9 -j DROP -m comment --comment inc-8141 and it should be applied on the inbound rule set, not the service container. After it lands, watch five minutes of connection resets. If the same address comes back through another route, keep the incident open as abuse traffic and leave platform outage out of the summary.",
+      "metadata": {
+        "latency_ms": 9413.9,
+        "response_model": "oruk/orukqwen-asr-1.7b",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3784,
+        "completion_tokens": 191,
+        "total_tokens": 3975,
+        "peak_vram_mb": 4765.7,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_024",
+      "model_transcript": "Before the tenant route job runs, I need one more check from the edge shell. Use double dash config dash file with config slash edge slash tenant dash routes dot yaml. Then confirm all caps router underscore c i d r underscore block c i d r all letters still resolves to the office block we approved. Gateway stays zero two three dot zero dot one one three dot two four and service listeners should only answer on port five nine six six three for the lan slide. If the table is missing, run ip route add ten dot four two dot zero dot zero slash one six via ten dot zero dot zero dot one table edge dash blue once and capture the route output before restarting anything. The last deploy passed health checks while return traffic went the wrong way. So don't close this as a firewall issue. I also want the old route left in place until the new one is visible from a pod because a brief success from the bastion fooled us last night. Leave the release paused until the route table and config file agree.",
+      "metadata": {
+        "latency_ms": 10041.7,
+        "response_model": "oruk/orukqwen-asr-1.7b",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3784,
+        "completion_tokens": 205,
+        "total_tokens": 3989,
+        "peak_vram_mb": 4765.7,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_025",
+      "model_transcript": "I'm looking at the password reset repro now, and the failure is narrower than the ticket title. Open tests slash auth slash password dash reset dot spec dot ts first and check the branch around camel case pass claim id because the parser only breaks when the claim value comes back empty. Run npm test double dash double dash grep auth double dash run in band once from a clean install. Then use double dash grep only if the full auth pass gets buried by unrelated signup tests. Please don't update snapshots or rename the helper yet. I need the first stack line, the seed, and whether the same case fails when the reset token is created by the fixture instead of the API.",
+      "metadata": {
+        "latency_ms": 6799.8,
+        "response_model": "oruk/orukqwen-asr-1.7b",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3392,
+        "completion_tokens": 136,
+        "total_tokens": 3528,
+        "peak_vram_mb": 4765.7,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_026",
+      "model_transcript": "For Riverbend, don't let this provision save as an active login yet. The request is for D I M A dash Y O S T at patchbay dot example dot net, and I'm already on https colon slash slash admin dot pinevector dot b simple dot com slash orgs slash Riverbend slash users with the user row half created. Before you press save, set all caps S C I M underscore invite underscore mode to staged invite mode and include double dash invite dash only on the provisioning run. The admin page may still show a welcome email preview, but that is fine as long as credentials aren't usable. After the directory row appears, stop and leave a note that access is waiting on manager approval, not on a broken S C I M sync.",
+      "metadata": {
+        "latency_ms": 7752.5,
+        "response_model": "oruk/orukqwen-asr-1.7b",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3529,
+        "completion_tokens": 157,
+        "total_tokens": 3686,
+        "peak_vram_mb": 4765.7,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_027",
+      "model_transcript": "Search canary isn't ready for a blanket pass yet. The version in review is v2.5.25, and the only live input I trust right now is https://health.pinevector.example.org/probes/search/ready. Run python scripts/check_release.py --strict --channel canary from the release shell, then add --strict-config only for the second pass so we can tell config errors apart from probe drift. The report should land at report/release/canary-summary.json. If readiness is green but the report shows stale shard counts, leave the gate waiting and paste both values into the release thread. If they match on the first clean pass, mark search ready and skip the older browser smoke pack.",
+      "metadata": {
+        "latency_ms": 7252.5,
+        "response_model": "oruk/orukqwen-asr-1.7b",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3434,
+        "completion_tokens": 146,
+        "total_tokens": 3580,
+        "peak_vram_mb": 4765.7,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_028",
+      "model_transcript": "Please hold the claim index migration for one check, because the worker may still be reading from the last night replica shell. The file queued is migration slash two zero two six zero five zero six underscore add underscore claim underscore index dot sql and it should move the schema marker to v five dot eight dot forty eight before anyone adds double dash rollback. Print all caps ledger underscore replica underscore host from the same terminal that will run the migration. If the host is a replica, leave the deploy post and send me the value instead of trying to repair it in place. If it points at primary, run the migration once and keep the rollback flag unused unless the index creation fails.",
+      "metadata": {
+        "latency_ms": 5873.6,
+        "response_model": "oruk/orukqwen-asr-1.7b",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3273,
+        "completion_tokens": 134,
+        "total_tokens": 3407,
+        "peak_vram_mb": 4765.7,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_029",
+      "model_transcript": "Payment API is half rolled out, so please don't bounce the pods just to make the dashboard look clean. First, check whether all caps service underscore tier is still choosing the premium tier while the container listens on port three seven two seven one. The release label should read v four dot nine dot one, not yesterday's rollback tag. Run kube control rollout status deploy slash payment dash api double dash timeout equals ninety s and keep the output. Then repeat the deploy plan with double dash preview dash only before anyone shifts traffic. If the preview tries to replace the service tier or the port, stop there and paste both resolved values into the deploy room. If it only reports pending replicas, leave the current revision serving and ask QA for one checkout callback before the next push.",
+      "metadata": {
+        "latency_ms": 6655.6,
+        "response_model": "oruk/orukqwen-asr-1.7b",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3438,
+        "completion_tokens": 154,
+        "total_tokens": 3592,
+        "peak_vram_mb": 4765.7,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_030",
+      "model_transcript": "I'm calling this a P1 for the bridge, but not a full platform outage yet. The bad pattern starts at 10:40 p.m. central with 1.0.28.48.68 hammering port 54731 while normal tenant traffic is still clearing. Put the customer wording at https: colon slash slash status dot skyline ops dot example dot org slash incidents slash sky dash two one three nine only after mitigation is staged because support will mirror whatever we publish. For the block, run aws wafv2 update dash ip dash set double dash name blacklist double dash lock dash token waf dash nine seven two nine from the incident shell and do not add double dash drain dash node unless the node keeps queuing new connections after the waf change. I want five quiet minutes before we lower severity and someone should keep packet samples open during that wait. If the source shifts to another listener, keep the bridge open, call it targeted abuse, and leave the status note in investigating instead of resolved.",
+      "metadata": {
+        "latency_ms": 9094.4,
+        "response_model": "oruk/orukqwen-asr-1.7b",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3697,
+        "completion_tokens": 213,
+        "total_tokens": 3910,
+        "peak_vram_mb": 4765.7,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_031",
+      "model_transcript": "The proxy change can go forward once one container check matches the file in /etc/edge/proxy.toml. The gateway should be 172.25.89.109 and the listener should stay on port 50251. What worries me is all caps edge_proxy_target because the deploy notes show the right value, but yesterday's pod kept an older target after reload. Please read the variable from inside the running container before you merge. If it matches the file, add the route table name to the ticket and let release continue. If it doesn't, patch the environment first and leave the network request in draft.",
+      "metadata": {
+        "latency_ms": 6263.0,
+        "response_model": "oruk/orukqwen-asr-1.7b",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3150,
+        "completion_tokens": 134,
+        "total_tokens": 3284,
+        "peak_vram_mb": 4765.7,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_032",
+      "model_transcript": "Actually start with the invoice file, not the broad ledger suit. Open src slash billing slash underscore underscore tests underscore underscore slash invoice dash ledger dot test dot ts and look at the calls into camel case reconcile ledger entry because the balance only drifts after an invoice with a manual credit. Run pnpm vitest run src slash billing slash ledger dot test dot ts double dash coverage one so we will have coverage output. Then rerun the single failing name with double dash test name pattern if the report is too crowded. Don't rewrite fixtures yet. I need the before and after ledger amount plus whether the same entry reconciles when coverage is off. If both runs pass, mark this as order dependent and leave the billing ticket in triage.",
+      "metadata": {
+        "latency_ms": 6566.2,
+        "response_model": "oruk/orukqwen-asr-1.7b",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3536,
+        "completion_tokens": 148,
+        "total_tokens": 3684,
+        "peak_vram_mb": 4765.7,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_033",
+      "model_transcript": "Fleet West needs the role record corrected before the invite goes out. I'm on https: //admin.gearout.example.com/workspaces/fleet west/roles and the role for devon.kline+idp@technicalmail.example.org is currently trying to use the default SSO mapping. Set the provider to LDAP. Then make sure all caps SAML_callback_URL points back to the workspace callback we approved. When you run provisioning, include double dash role with the dispatch analyst role, but don't grant a broader admin group. If the page complains that the callback is missing, cancel the save and leave the user staged. If it accepts the role, record the provider, note the approval source, and stops before sending a welcome email.",
+      "metadata": {
+        "latency_ms": 6557.1,
+        "response_model": "oruk/orukqwen-asr-1.7b",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3350,
+        "completion_tokens": 151,
+        "total_tokens": 3501,
+        "peak_vram_mb": 4765.7,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_034",
+      "model_transcript": "Before the orders release gets a pass, I want one staged validation that proves the config loader is reading the same path as the probe. The build on my sheet is vs. dot starting dot starting. Run npm run validate double dash double dash config release dot json double dash provide staging first from the staging share. Then compare its result with https: colon slash slash health dot g e a r r o u t e dot example dot com slash probes slash orders slash live. If the command asks for double dash config dash path, don't guess from the last week's notes. Use the release path attached to this change. A clean probe is enough for me today. If either side disagrees, leave the gate waiting and paste only the config error.",
+      "metadata": {
+        "latency_ms": 6516.6,
+        "response_model": "oruk/orukqwen-asr-1.7b",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3534,
+        "completion_tokens": 150,
+        "total_tokens": 3684,
+        "peak_vram_mb": 4765.7,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_035",
+      "model_transcript": "The claim status backfill shouldn't move until the batch size is visible in the migration shell. Open migration slash two zero two six underscore zero five underscore add underscore claim underscore status dot y a m l and confirm it expects schema marker v one dot sixteen dot thirty six. Then print all caps D B underscore backfill underscore batch before running anything. If the value is empty, don't repair it with double dash down because a rollback would hide whether the first trunk ever started. When the variable is set correctly, run alembic upgrade head once and watch the first claim page only before the afternoon export starts. I need the row count and whether the status column accepts null claims. Stop after that note even if the rest of the backfill looks ready.",
+      "metadata": {
+        "latency_ms": 6614.5,
+        "response_model": "oruk/orukqwen-asr-1.7b",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3440,
+        "completion_tokens": 152,
+        "total_tokens": 3592,
+        "peak_vram_mb": 4765.7,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_036",
+      "model_transcript": "Something in the canary deploy is choosing the wrong ring. So keep traffic pinned while we inspect it. From the host at one nine two dot zero dot two dot two seven, check whether all caps deploy underscore ring resolves to the canary lane and whether the container still listens on port two seven eight five nine. The branch label should be hotfix slash billing dash ledger with release v three dot one dot nineteen, not the stale billing patch from yesterday. From G Cloud, run deploy checkout dash api double dash region us dash central one double dash tag canary only with double dash no dash promote added. Then read the resolved service before any promotion. Also keep the old revision serving during this check because checkout callbacks are still landing from the overnight queue. If the preview changes region or port, stop and paste those two values. If it only creates a tagged revision with no traffic, leave it queued for QA and don't retry the life command.",
+      "metadata": {
+        "latency_ms": 8107.7,
+        "response_model": "oruk/orukqwen-asr-1.7b",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3302,
+        "completion_tokens": 190,
+        "total_tokens": 3492,
+        "peak_vram_mb": 4765.7,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_037",
+      "model_transcript": "Please keep the public incident note drafted but unpublished for a few more minutes this hour. The noisy node is reachable at one nine eight dot five one dot one zero zero dot two eight and failures are concentrated on port two three three seven eight, not across the whole cluster. Run kube control cordon node dash seventeen double dash dry dash run equals server as a server side check first, then tell me whether the cordon would touch any active checkout pods. The customer page is https colon slash slash status dot cobalt grid dot example dot net slash incidents slash cobalt dash two three seven seven but don't update it unless the dry run says the node is actually scheduleable. If it is already cordoned, close this as a stale alert and leave the bridge internal.",
+      "metadata": {
+        "latency_ms": 7021.9,
+        "response_model": "oruk/orukqwen-asr-1.7b",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3281,
+        "completion_tokens": 155,
+        "total_tokens": 3436,
+        "peak_vram_mb": 4765.7,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_038",
+      "model_transcript": "I found the West gateway file that doesn't match what the ports are using in config slash gateways slash west dash region dot json. Set the gateway address to two zero three dot o dot one one three dot two nine and keep the listener on port one eight eight nine eight. What I need checked is all caps BGP underscore peer underscore ASN because the runtime value may still point to the old peer even after the file saves. Don't open a firewall request yet. Read that variable from a running pod, then compare it with the file. If they differ, patch the deployment environment and leave the route change post. If they match, send me the pod name and I can clear the network review.",
+      "metadata": {
+        "latency_ms": 6304.6,
+        "response_model": "oruk/orukqwen-asr-1.7b",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3130,
+        "completion_tokens": 142,
+        "total_tokens": 3272,
+        "peak_vram_mb": 4765.7,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_039",
+      "model_transcript": "I'm not ready to call the denial parser fix just because the broad claims run is green. Open test slash claims slash denial underscore parser underscore test dot py and look at the branch around camel case parser code. Then run pytest tests slash claims slash test underscore parser dot py dash k denial double dash max fail equals one from a clean checkout. Use dash k only for the denial case if the first failure is buried by setup noise. The issue notes live at https colon slash slash issues dot toolharbor dot example dot org slash browse slash tools dash two four seven nine but don't move that ticket yet. I need the first failing value and whether the parser treats an empty denial code differently from a missing field in the fixture. If it passes twice, mark the repro order as suspect and leave the issue in triage.",
+      "metadata": {
+        "latency_ms": 7097.5,
+        "response_model": "oruk/orukqwen-asr-1.7b",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3288,
+        "completion_tokens": 165,
+        "total_tokens": 3453,
+        "peak_vram_mb": 4765.7,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_040",
+      "model_transcript": "Linden's SSO row is almost ready, but I don't want the group sync to run from the default window. In HTTPS colon slash slash admin dot shelflogic dot example dot org slash accounts slash linden slash sso find A R U N dot P A T E L plus O P S at opsml dot example dot net and set all caps user underscore sync underscore window to the maintenance value from today's request before provisioning. Add double dash sync dash groups only after the user record shows the right tenant and the group preview finishes. If the screen tries to send a welcome message, leave it disabled for now. The goal is a synced account with no duplicate invite, so stop once the group list appears and note the window that you used.",
+      "metadata": {
+        "latency_ms": 6601.1,
+        "response_model": "oruk/orukqwen-asr-1.7b",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3349,
+        "completion_tokens": 152,
+        "total_tokens": 3501,
+        "peak_vram_mb": 4765.7,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_041",
+      "model_transcript": "Inventory readiness is giving us mixed signals, so I want the report checked before anyone starts release. The version is v two dot one dot one, and the live probe to compare is https colon slash slash health dot shelflogic dot example dot com slash probes slash inventory slash ready. Run curl dash f https colon slash slash status dot atlas dot com slash health double dash retry three once and save summary to artifacts slash health check slash summary dot csv. If the command asks for double dash config, use the release config from this build and not the shared staging file. A green probe by itself isn't enough right now, especially with the morning import still settling and warehouse picks already queued. If the summary shows stale counts, lead the gate waiting and paste the probe status beside the report path.",
+      "metadata": {
+        "latency_ms": 6826.5,
+        "response_model": "oruk/orukqwen-asr-1.7b",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3554,
+        "completion_tokens": 157,
+        "total_tokens": 3711,
+        "peak_vram_mb": 4765.7,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_042",
+      "model_transcript": "Payroll asks for one more migration check before the lock window closes. The migration name is Pascal case create payroll audit table, and the file under review is db slash migrate slash two zero two six zero five zero six underscore add underscore payroll underscore code dot rb before rails db colon migrate version equals two zero two six zero five zero six one two o four scope equals payroll runs verify all caps schema underscore lock underscore owner belongs to our deploy shell and that the schema marker is still v five dot four dot twenty four watch https colon slash slash console dot summitdesk dot example dot com slash dashboard dash url slash two six four nine while the first table create starts and keep the payroll export worker stopped until that page shows a fresh row count if the owner is somebody else don't add double dash revert dash last because that would make the lock history harder to explain leave the migration paused and send the owner value to payroll ops if it is ours run it once copy the final migration log line and stop cleanly after the audit table appears.",
+      "metadata": {
+        "latency_ms": 9220.6,
+        "response_model": "oruk/orukqwen-asr-1.7b",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 4022,
+        "completion_tokens": 203,
+        "total_tokens": 4225,
+        "peak_vram_mb": 4774.3,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_043",
+      "model_transcript": "Hold the staging deploy at the planning step until the approver value is visible. The release note says v two dot three dot seventeen but the job may still be reading yesterday's all caps release underscore approver. Run npm run deploy double dash double dash target staging double dash change dash ticket c h g dash eight four four three with double dash plan dash only so it only prints the plan. If the resolved approver is blank, cancel there and leave the change ticket untouched. If it matches the release room, attach the plan output and let ops decide when to run the live deploy. I don't need pod restarts and don't change the serving revision today during this check.",
+      "metadata": {
+        "latency_ms": 5954.9,
+        "response_model": "oruk/orukqwen-asr-1.7b",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3174,
+        "completion_tokens": 137,
+        "total_tokens": 3311,
+        "peak_vram_mb": 4774.3,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_044",
+      "model_transcript": "Don't push the talk about page yet. The only thing I trust from the graph is one zero dot three three dot five three dot seven three keeps opening sessions on port one three nine six six and the worker pool recovers whenever that source backs off. Put table dash a input dash s ten dot forty one dot a dot nine dash j drop dash m command double dash command i n c dash four nine six four on the inbound rule for a short watch. Then compare errors before touching any pods. I need the mitigation log as temporary because support is asking whether this is a customer visible outrage or a single noisy host. If the blog holds for two alert cycles, update https colon slash slash status dot two harbor dot example dot net slash incidents slash tools dash two six one five with a narrow investigation note. If this doesn't leave the customer page quiet and bring the bridge back to listener tracing.",
+      "metadata": {
+        "latency_ms": 7790.0,
+        "response_model": "oruk/orukqwen-asr-1.7b",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3776,
+        "completion_tokens": 180,
+        "total_tokens": 3956,
+        "peak_vram_mb": 4774.3,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_045",
+      "model_transcript": "I'm stopping the blue zone change until the route table name is proven from the same router shell. In config slash router slash blue dash zone dot yaml, the gateway should be one seven two that three zero that nine four that one one four and the listener is only supposed to answer on port nine four eight six. What worries me is all caps route underscore table underscore name because yesterday's pod kept a stale table even after the file locked. Right. Read that value first, then run ip route add ten that forty two that zero that zero slash sixteen via ten that zero that zero that one table claims dash east only if the file has runtime agree. If the command adds a route but return traffic still airpins, leave the deploy paused and send the route output, not a screenshot. If everything matches, note the table name and let network review close the change.",
+      "metadata": {
+        "latency_ms": 7534.8,
+        "response_model": "oruk/orukqwen-asr-1.7b",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3593,
+        "completion_tokens": 174,
+        "total_tokens": 3767,
+        "peak_vram_mb": 4774.3,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_046",
+      "model_transcript": "Actually, don't start with the full auth folder. Open tests slash auth slash session dash expiry dot spec dot ts and look at the branch where the camel case refresh session token is refreshed after expiry because that is where the token looks valid but the cookie is already gone. Run npm test double dash double dash grep auth double dash watch equals false once from a clean install so we have the normal failure text. If too many cases show up, use double dash change since for the second pass and keep the output narrow. Please don't rename the helper yet. I need the first assertion line, the seed, and whether the same case fails when watch mode is off.",
+      "metadata": {
+        "latency_ms": 5818.8,
+        "response_model": "oruk/orukqwen-asr-1.7b",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3164,
+        "completion_tokens": 134,
+        "total_tokens": 3298,
+        "peak_vram_mb": 4774.3,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_047",
+      "model_transcript": "Caroline's user record is half saved, so treat this as a cleanup of the current setup, not a fresh invite. The address should be v e d a dot r o w e at inbox dash route dot example dot net, and the provider stays s a m l even though the admin page is nudging the default directory. I'm on https colon slash slash admin dot signalpost dot b simple dot ai slash orgs slash caroline slash s c i m, but it won't complete unless all caps o i d c underscore client underscore secret is present in the provisioning shell. Add double dash provision dash user only after the secret is loaded, then stop when the identity row appears. If the screen offers a welcome email, leave it off. The team needs access staged for tomorrow's call, but security still wants one more group check before anyone signs in.",
+      "metadata": {
+        "latency_ms": 7530.1,
+        "response_model": "oruk/orukqwen-asr-1.7b",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3389,
+        "completion_tokens": 175,
+        "total_tokens": 3564,
+        "peak_vram_mb": 4774.3,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_048",
+      "model_transcript": "For the Miller canary, I'm not taking a green probe by itself as release approval. The build under review is v1.8.48, and the live check is https: //health.signalpost.example.org/probes/Miller/live. Run python script/check_release.py double dash street double dash channel stable from branch hotfix slash checkout dash timeout with double dash settings dash file pointing at the release setting. Then save the summary to reports slash canary slash payment dash api dot json capital API. The window is 2:40 to 3:40 p.m. Central, and that matters because checkout timeouts only showed up during the payment overlap yesterday. If the probe passes but the report has tail queue depth, leave the gate waiting and paste both values into release charts. If the street command only complains about fixture age, keep that warning in the notes and don't return the whole suit. I need one clear comparison, not three partial clean validations.",
+      "metadata": {
+        "latency_ms": 8415.7,
+        "response_model": "oruk/orukqwen-asr-1.7b",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3699,
+        "completion_tokens": 197,
+        "total_tokens": 3896,
+        "peak_vram_mb": 4774.3,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_049",
+      "model_transcript": "Before the referral gap migration moves, check the retry setting from the same shell that will run it. The file on my list is migrations slash twenty twenty six underscore zero five underscore close underscore referral underscore gap dot sql, and it should leave the schema marker at v four dot eleven dot two one. If all caps migration underscore retry underscore limit is still higher than the change ticket allows, don't try to paper over the first run with double dash rollback dash two. Pause there and send the variable value to data ops. If the retry limit matches, run the migration once and watch only the first close out batch. I need the row count plus whether any referrals stayed open after the script finished.",
+      "metadata": {
+        "latency_ms": 6092.7,
+        "response_model": "oruk/orukqwen-asr-1.7b",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3344,
+        "completion_tokens": 139,
+        "total_tokens": 3483,
+        "peak_vram_mb": 4774.3,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_050",
+      "model_transcript": "Payment API is showing the new tag in one place and old pots in another. So don't restart anything just to clear the board. First, read all caps Canary underscore percent from the deploy job and confirm it matches the planned Canary size for v1.5.15. Then run Kubiti Rollout Status deploy slash payment dash API double dash timeout equals 120s and keep the status text. If you need to inspect the staged path at double dash Canary but don't shift traffic from the current revision. If rollout status stays pending, paste the replicate message and leave QA on the old callback. If it completes cleanly, ask release ops whether the Canary percentage is international before promotion.",
+      "metadata": {
+        "latency_ms": 6115.8,
+        "response_model": "oruk/orukqwen-asr-1.7b",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3237,
+        "completion_tokens": 141,
+        "total_tokens": 3378,
+        "peak_vram_mb": 4774.3,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_051",
+      "model_transcript": "The CrateFlow alert started at 4:50 p.m. Pacific, but I don't want the status page turned into a broad outage note. We have 192.0.2.32 hammering port 4554, and normal tenant traffic is still clearing through the other edge paths. Stage AWS WAFV2 update -ip -set double dash name blocklist double dash lock dash token WAF -6552 with the current lock token. Then wait for two graphs before posting anything to https: //status.crateflow.example.com/incidents/crate-2853. If the WAF update rejects the token, stop and ask the incident lead for a fresh console value instead of retrying blindly. If the block lands and resets drop, keep the public wording narrow. If the same address comes back through another listener, leave severity up and call it targeted abuse in the bridge notes.",
+      "metadata": {
+        "latency_ms": 9182.5,
+        "response_model": "oruk/orukqwen-asr-1.7b",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3525,
+        "completion_tokens": 192,
+        "total_tokens": 3717,
+        "peak_vram_mb": 4774.3,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_052",
+      "model_transcript": "I found a proxy override that may explain the false green health check. In config slash edge slash proxy dash overrides dot TOML dash between proxy and overrides the gateway should be one nine eight dot five one dot one zero zero dot three three and the service probe should use all caps health check underscore port four port five eight zero seven four. Please read the variable from a running edge container before saving the file because the last reload kept an older listener value in memory. If the runtime port and the file disagree, patch the deployment environment and leave the route review open. If they match, send me the pod name and the resolved port so I can clear the network ticket.",
+      "metadata": {
+        "latency_ms": 6578.5,
+        "response_model": "oruk/orukqwen-asr-1.7b",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3253,
+        "completion_tokens": 134,
+        "total_tokens": 3387,
+        "peak_vram_mb": 4774.3,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_053",
+      "model_transcript": "I'm trying to keep the billing repo from turning into the snapshot cleanup. Start by opening test slash billing slash refund dash ledger dot spec dot ts and watch the call that builds camel case refund ledger row because the refund row only goes wrong after the ledger test mutates shared state. Run pnpm vibe test. Run src slash billing slash ledger dot test dot ts double dash update snapshot once but don't accept updated snapshots as proof that the bug is gone. If the vibe test output gets interleaved, rerun the double dash run ln band and capture the same seat. The notes are at https colon slash slash issues dot rope pallet dot example dot com slash browse slash route dash two nine five five but leave the issue in triage until we know whether this is a test order or a real rounding problem. I need the first mismatched amount and the worker order then stop.",
+      "metadata": {
+        "latency_ms": 8006.4,
+        "response_model": "oruk/orukqwen-asr-1.7b",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3554,
+        "completion_tokens": 176,
+        "total_tokens": 3730,
+        "peak_vram_mb": 4774.3,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_054",
+      "model_transcript": "Payroll's invite batch is ready except for this one staged account, so don't let the screen choose defaults. In https: colon slash slash admin. Deltaforge. Example. Net slash teams slash payroll slash invites, find Julius-CADE at orbitq. Example. Com and set the provider to SCIM. Load credentials from credentials slash SCIM slash provisioning. Env. Local, then make sure all caps account underscore sync underscore token is present before adding double dash send dash invite. The seat count should stay eight four, not the full department total from the older request. If the admin page tries to send the invite before the token loads, cancel the save and leave the row staged. If it accepts the values, record the provider and seat count only. I also need the audit note to say this was a correction to the existing batch, not a new payroll tenant. Security still needs to approve payroll group sync, so don't promise usable login today.",
+      "metadata": {
+        "latency_ms": 8258.2,
+        "response_model": "oruk/orukqwen-asr-1.7b",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3643,
+        "completion_tokens": 193,
+        "total_tokens": 3836,
+        "peak_vram_mb": 4774.3,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_055",
+      "model_transcript": "Billing release validation can stay narrow, but I need the command and probe compared in the same pass. The build on my sheet is v5.16.36 and readiness should come from https: // health. deltaforge. example. org / probes / billing / ready. Run npm run validate double dash double dash config release. json double dash profile production once from the release shell. Then use double dash profile only if the command asks which profile loaded. If the profile lookup fails before the health check, leave the gate waiting and attach just that error. If both results agree, mark billing ready and skip the older smoke pack. Product is waiting for one clear answer, not another full rehearsal.",
+      "metadata": {
+        "latency_ms": 6124.9,
+        "response_model": "oruk/orukqwen-asr-1.7b",
+        "dtype": "float16",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3175,
+        "completion_tokens": 142,
+        "total_tokens": 3317,
+        "peak_vram_mb": 4774.3,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    }
+  ]
+}

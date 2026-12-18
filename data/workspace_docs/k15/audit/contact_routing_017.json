@@ -1,0 +1,171 @@
+{
+  "audio_id": "contact_routing_017",
+  "domain": "contact_routing",
+  "scenario": "case_handoff",
+  "workspace_title": "Contact Routing Case Handoff Directory",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 5,
+  "total_distractors": 75,
+  "word_count": 1493,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 998,
+    "completion_tokens": 3572,
+    "total_tokens": 4570,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "contact_routing_017",
+    "domain": "contact_routing",
+    "scenario": "case_handoff",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "spelled_sequence",
+        "role": "owner_name_spelling",
+        "canonical": "K E I N E R I"
+      },
+      {
+        "target_index": 1,
+        "type": "phone_number",
+        "role": "owner_phone",
+        "canonical": "801-555-0115"
+      },
+      {
+        "target_index": 2,
+        "type": "email_address",
+        "role": "owner_email",
+        "canonical": "orla.tove@personal-mail.example.net"
+      },
+      {
+        "target_index": 3,
+        "type": "phone_extension",
+        "role": "owner_extension",
+        "canonical": "ext3997"
+      },
+      {
+        "target_index": 4,
+        "type": "postal_address",
+        "role": "office_address",
+        "canonical": "2584 Ivyford Plaza, Unit H4, Cambridge, MA 02139"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "K E I N E R I",
+      "distractors": [
+        "M A R E L L I",
+        "T O V E R A N",
+        "S E L V I N O",
+        "R A V E N N A",
+        "L I O R E T T",
+        "N A V A R R I",
+        "C A L D E R A",
+        "V E R I N E L",
+        "O R L A N D I",
+        "P E R E G R I",
+        "D A R I E N O",
+        "H A L V E R I",
+        "B E L T R A N",
+        "F I O R E L L",
+        "A V E R I N O"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "801-555-0115",
+      "distractors": [
+        "801-555-0101",
+        "801-555-0102",
+        "801-555-0103",
+        "801-555-0104",
+        "801-555-0105",
+        "801-555-0106",
+        "801-555-0107",
+        "801-555-0108",
+        "801-555-0109",
+        "801-555-0110",
+        "801-555-0111",
+        "801-555-0112",
+        "801-555-0113",
+        "801-555-0114",
+        "801-555-0116"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "orla.tove@personal-mail.example.net",
+      "distractors": [
+        "mara.linden@personal-mail.example.net",
+        "nico.valen@personal-mail.example.net",
+        "elia.raven@personal-mail.example.net",
+        "iris.calen@personal-mail.example.net",
+        "theo.marin@personal-mail.example.net",
+        "lina.vero@personal-mail.example.net",
+        "cato.reni@personal-mail.example.net",
+        "vera.solin@personal-mail.example.net",
+        "rafi.tolan@personal-mail.example.net",
+        "mila.arden@personal-mail.example.net",
+        "noel.ivor@personal-mail.example.net",
+        "sara.belin@personal-mail.example.net",
+        "dion.karel@personal-mail.example.net",
+        "pavel.oren@personal-mail.example.net",
+        "anja.morel@personal-mail.example.net"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "ext3997",
+      "distractors": [
+        "ext3982",
+        "ext3983",
+        "ext3984",
+        "ext3985",
+        "ext3986",
+        "ext3987",
+        "ext3988",
+        "ext3989",
+        "ext3990",
+        "ext3991",
+        "ext3992",
+        "ext3993",
+        "ext3994",
+        "ext3995",
+        "ext3996"
+      ]
+    },
+    {
+      "target_index": 4,
+      "canonical": "2584 Ivyford Plaza, Unit H4, Cambridge, MA 02139",
+      "distractors": [
+        "2584 Ivyford Plaza, Unit H1, Cambridge, MA 02139",
+        "2584 Ivyford Plaza, Unit H2, Cambridge, MA 02139",
+        "2584 Ivyford Plaza, Unit H3, Cambridge, MA 02139",
+        "2584 Ivyford Plaza, Unit H5, Cambridge, MA 02139",
+        "2584 Ivyford Plaza, Unit H6, Cambridge, MA 02139",
+        "2584 Ivyford Plaza, Unit H7, Cambridge, MA 02139",
+        "2584 Ivyford Plaza, Unit H8, Cambridge, MA 02139",
+        "2584 Ivyford Plaza, Unit H9, Cambridge, MA 02139",
+        "2584 Ivyford Plaza, Unit J1, Cambridge, MA 02139",
+        "2584 Ivyford Plaza, Unit J2, Cambridge, MA 02139",
+        "2584 Ivyford Plaza, Unit J3, Cambridge, MA 02139",
+        "2584 Ivyford Plaza, Unit J4, Cambridge, MA 02139",
+        "2584 Ivyford Plaza, Unit J5, Cambridge, MA 02139",
+        "2584 Ivyford Plaza, Unit J6, Cambridge, MA 02139",
+        "2584 Ivyford Plaza, Unit J7, Cambridge, MA 02139"
+      ]
+    }
+  ]
+}

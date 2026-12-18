@@ -1,0 +1,144 @@
+{
+  "audio_id": "technical_it_dev_043",
+  "domain": "technical_it_dev",
+  "scenario": "deployment_debugging",
+  "workspace_title": "Atlas Deploy Console",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 4,
+  "total_distractors": 60,
+  "word_count": 1267,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 946,
+    "completion_tokens": 2969,
+    "total_tokens": 3915,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "technical_it_dev_043",
+    "domain": "technical_it_dev",
+    "scenario": "deployment_debugging",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "command",
+        "role": "deploy_command",
+        "canonical": "npm run deploy -- --target staging --change-ticket CHG-8443"
+      },
+      {
+        "target_index": 1,
+        "type": "cli_flag",
+        "role": "dry_run_flag",
+        "canonical": "--plan-only"
+      },
+      {
+        "target_index": 2,
+        "type": "version",
+        "role": "release_version",
+        "canonical": "v2.3.17"
+      },
+      {
+        "target_index": 3,
+        "type": "environment_variable",
+        "role": "environment_key",
+        "canonical": "RELEASE_APPROVER"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "npm run deploy -- --target staging --change-ticket CHG-8443",
+      "distractors": [
+        "npm run deploy -- --target preview --change-ticket CHG-8401",
+        "npm run deploy -- --target staging --change-ticket CHG-8412",
+        "npm run deploy -- --target canary --change-ticket CHG-8420",
+        "npm run deploy -- --target production --change-ticket CHG-8427",
+        "npm run deploy -- --target staging --change-ticket CHG-8431",
+        "npm run deploy -- --target preview --change-ticket CHG-8438",
+        "npm run deploy -- --target canary --change-ticket CHG-8449",
+        "npm run deploy -- --target production --change-ticket CHG-8455",
+        "npm run deploy -- --target staging --change-ticket CHG-8462",
+        "npm run deploy -- --target preview --change-ticket CHG-8468",
+        "npm run deploy -- --target canary --change-ticket CHG-8474",
+        "npm run deploy -- --target staging --change-ticket CHG-8480",
+        "npm run deploy -- --target production --change-ticket CHG-8486",
+        "npm run deploy -- --target staging --change-ticket CHG-8491",
+        "npm run deploy -- --target preview --change-ticket CHG-8497"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "--plan-only",
+      "distractors": [
+        "--audit-log",
+        "--build-metadata",
+        "--canary-window",
+        "--checksum-only",
+        "--config-dump",
+        "--diff-manifest",
+        "--dry-run",
+        "--emit-ledger",
+        "--force-unlock",
+        "--health-timeout",
+        "--no-cache",
+        "--render-only",
+        "--skip-smoke",
+        "--trace-rollout",
+        "--verbose"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "v2.3.17",
+      "distractors": [
+        "v2.3.09",
+        "v2.3.10",
+        "v2.3.11",
+        "v2.3.12",
+        "v2.3.13",
+        "v2.3.14",
+        "v2.3.15",
+        "v2.3.16",
+        "v2.3.18",
+        "v2.3.19",
+        "v2.3.20",
+        "v2.3.21",
+        "v2.3.22",
+        "v2.3.23",
+        "v2.3.24"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "RELEASE_APPROVER",
+      "distractors": [
+        "APP_ENV",
+        "ARTIFACT_BUCKET",
+        "CHANGE_WINDOW",
+        "CLUSTER_CONTEXT",
+        "DEPLOY_LOCK_TTL_SECONDS",
+        "HEALTHCHECK_PATH",
+        "KUBE_NAMESPACE",
+        "LEDGER_TABLE",
+        "MIGRATION_MODE",
+        "NOTIFY_CHANNEL",
+        "RELEASE_CHANNEL",
+        "ROLLBACK_ON_FAILURE",
+        "SMOKE_TEST_SUITE",
+        "VAULT_SECRET_PATH",
+        "VERIFY_TLS"
+      ]
+    }
+  ]
+}

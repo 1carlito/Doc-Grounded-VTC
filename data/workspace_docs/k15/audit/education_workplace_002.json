@@ -1,0 +1,117 @@
+{
+  "audio_id": "education_workplace_002",
+  "domain": "education_workplace",
+  "scenario": "hr_update",
+  "workspace_title": "Northbridge Education HR Operations Reference",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 3,
+  "total_distractors": 45,
+  "word_count": 1619,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 909,
+    "completion_tokens": 2747,
+    "total_tokens": 3656,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "education_workplace_002",
+    "domain": "education_workplace",
+    "scenario": "hr_update",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "account_or_record_number",
+        "role": "employee_id",
+        "canonical": "HRIS-100482"
+      },
+      {
+        "target_index": 1,
+        "type": "reference_id",
+        "role": "hr_case",
+        "canonical": "HR-ONB-6427"
+      },
+      {
+        "target_index": 2,
+        "type": "spelled_sequence",
+        "role": "employee_name_spelling",
+        "canonical": "H A N A O R N"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "HRIS-100482",
+      "distractors": [
+        "HRIS-100471",
+        "HRIS-100472",
+        "HRIS-100473",
+        "HRIS-100474",
+        "HRIS-100475",
+        "HRIS-100476",
+        "HRIS-100477",
+        "HRIS-100478",
+        "HRIS-100479",
+        "HRIS-100480",
+        "HRIS-100481",
+        "HRIS-100483",
+        "HRIS-100484",
+        "HRIS-100485",
+        "HRIS-100486"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "HR-ONB-6427",
+      "distractors": [
+        "HR-ONB-6416",
+        "HR-ONB-6417",
+        "HR-ONB-6418",
+        "HR-ONB-6419",
+        "HR-ONB-6420",
+        "HR-ONB-6421",
+        "HR-ONB-6422",
+        "HR-ONB-6423",
+        "HR-ONB-6424",
+        "HR-ONB-6425",
+        "HR-ONB-6426",
+        "HR-ONB-6428",
+        "HR-ONB-6429",
+        "HR-ONB-6430",
+        "HR-ONB-6431"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "H A N A O R N",
+      "distractors": [
+        "H A N A B E L",
+        "H A N A C E L",
+        "H A N A D E N",
+        "H A N A E R N",
+        "H A N A F I N",
+        "H A N A G R E",
+        "H A N A H A L",
+        "H A N A I R A",
+        "H A N A J E N",
+        "H A N A K I M",
+        "H A N A L E E",
+        "H A N A M A R",
+        "H A N A P A Z",
+        "H A N A Q U I",
+        "H A N A R A Y"
+      ]
+    }
+  ]
+}

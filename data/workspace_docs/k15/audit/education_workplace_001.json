@@ -1,0 +1,117 @@
+{
+  "audio_id": "education_workplace_001",
+  "domain": "education_workplace",
+  "scenario": "course_registration",
+  "workspace_title": "Registrar Course Registration Reference",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 3,
+  "total_distractors": 45,
+  "word_count": 1111,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 907,
+    "completion_tokens": 2720,
+    "total_tokens": 3627,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "education_workplace_001",
+    "domain": "education_workplace",
+    "scenario": "course_registration",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "product_code",
+        "role": "course_code",
+        "canonical": "BIO-140L"
+      },
+      {
+        "target_index": 1,
+        "type": "reference_id",
+        "role": "registration_id",
+        "canonical": "REG-2026-FA-0831"
+      },
+      {
+        "target_index": 2,
+        "type": "account_or_record_number",
+        "role": "student_id",
+        "canonical": "SID-2026-77104"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "BIO-140L",
+      "distractors": [
+        "BIO-101",
+        "BIO-101L",
+        "BIO-120",
+        "BIO-120L",
+        "BIO-130",
+        "BIO-130L",
+        "BIO-140",
+        "BIO-141L",
+        "BIO-150",
+        "BIO-150L",
+        "BIO-160",
+        "BIO-160L",
+        "BIO-170",
+        "BIO-170L",
+        "BIO-180L"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "REG-2026-FA-0831",
+      "distractors": [
+        "REG-2026-FA-0816",
+        "REG-2026-FA-0817",
+        "REG-2026-FA-0818",
+        "REG-2026-FA-0819",
+        "REG-2026-FA-0820",
+        "REG-2026-FA-0821",
+        "REG-2026-FA-0822",
+        "REG-2026-FA-0823",
+        "REG-2026-FA-0824",
+        "REG-2026-FA-0825",
+        "REG-2026-FA-0826",
+        "REG-2026-FA-0827",
+        "REG-2026-FA-0828",
+        "REG-2026-FA-0829",
+        "REG-2026-FA-0830"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "SID-2026-77104",
+      "distractors": [
+        "SID-2026-77089",
+        "SID-2026-77090",
+        "SID-2026-77091",
+        "SID-2026-77092",
+        "SID-2026-77093",
+        "SID-2026-77094",
+        "SID-2026-77095",
+        "SID-2026-77096",
+        "SID-2026-77097",
+        "SID-2026-77098",
+        "SID-2026-77099",
+        "SID-2026-77100",
+        "SID-2026-77101",
+        "SID-2026-77102",
+        "SID-2026-77103"
+      ]
+    }
+  ]
+}

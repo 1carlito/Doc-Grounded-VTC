@@ -1,0 +1,3127 @@
+{
+  "schema_version": 1,
+  "run_metadata": {
+    "schema_version": 1,
+    "model_id": "fun_asr_nano__tier1_doc",
+    "base_model_id": "fun_asr_nano",
+    "provider": "huggingface_local_gpu",
+    "model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+    "leaderboard_rank": 62,
+    "condition": "tier1_doc",
+    "system_prompt": "/home/ubuntu/asr-bench/prompts/transcribe_v2_shared.txt",
+    "prompt_sha256": "e23a271e3a7c4c62724eae4e485e78ab3cbc3a6de4f51ee29d2dc9e4863a9c02",
+    "context_doc": "/home/ubuntu/asr-bench/prompts/context_tier1_general_cs_v1.md",
+    "context_doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9",
+    "docs_root": null,
+    "dtype": "float32",
+    "input_mode": "apply_transcription_request(prompt)",
+    "doc_token_delta_clip1": 2202,
+    "max_new_tokens": 448,
+    "evaluation_date": "2026-12-15",
+    "entity_verifier": {
+      "id": "openai_gpt_5_5_v1",
+      "provider": "openai",
+      "model": "gpt-5.5",
+      "endpoint_or_api": "https://api.openai.com/v1/chat/completions",
+      "config_digest": "9481230dd3d865a39d85081a446b7cc04847e65106de30f58f55c8ea73ad8cce",
+      "cache_mode": "live-fill"
+    }
+  },
+  "aggregate": {
+    "datapoint_count": 55,
+    "task_success_count": 0,
+    "task_success_rate": 0.0,
+    "entity_count": 260,
+    "present_entity_count": 0,
+    "entity_capture_rate": 0.0,
+    "by_type": {
+      "email_address": {
+        "total": 8,
+        "present": 0,
+        "rate": 0.0
+      },
+      "url": {
+        "total": 28,
+        "present": 0,
+        "rate": 0.0
+      },
+      "ip_address": {
+        "total": 17,
+        "present": 0,
+        "rate": 0.0
+      },
+      "port_number": {
+        "total": 19,
+        "present": 0,
+        "rate": 0.0
+      },
+      "command": {
+        "total": 39,
+        "present": 0,
+        "rate": 0.0
+      },
+      "cli_flag": {
+        "total": 40,
+        "present": 0,
+        "rate": 0.0
+      },
+      "file_path": {
+        "total": 27,
+        "present": 0,
+        "rate": 0.0
+      },
+      "environment_variable": {
+        "total": 30,
+        "present": 0,
+        "rate": 0.0
+      },
+      "code_symbol": {
+        "total": 12,
+        "present": 0,
+        "rate": 0.0
+      },
+      "version": {
+        "total": 24,
+        "present": 0,
+        "rate": 0.0
+      },
+      "plain_number": {
+        "total": 1,
+        "present": 0,
+        "rate": 0.0
+      },
+      "time": {
+        "total": 6,
+        "present": 0,
+        "rate": 0.0
+      },
+      "acronym_or_initialism": {
+        "total": 7,
+        "present": 0,
+        "rate": 0.0
+      },
+      "domain_term": {
+        "total": 2,
+        "present": 0,
+        "rate": 0.0
+      }
+    }
+  },
+  "items": [
+    {
+      "audio_id": "technical_it_dev_001",
+      "model_transcript": "",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "npm run deploy --target staging",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so there is no evidence for the deploy command."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--plan",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so there is no evidence for the --plan flag."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v3.1.9",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so there is no evidence for the version v3.1.9."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 1299.9,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3282,
+        "completion_tokens": 1,
+        "total_tokens": 3283,
+        "peak_vram_mb": 4063.4,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_002",
+      "model_transcript": "",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "iptables -A INPUT -s 10.41.8.9 -j DROP",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so the command is not supported."
+        },
+        {
+          "target_index": 1,
+          "type": "ip_address",
+          "canonical": "192.0.2.17",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so the IP address is not supported."
+        },
+        {
+          "target_index": 2,
+          "type": "port_number",
+          "canonical": "50051",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so the port number is not supported."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 1310.0,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3237,
+        "completion_tokens": 1,
+        "total_tokens": 3238,
+        "peak_vram_mb": 4125.8,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_003",
+      "model_transcript": "",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "ip_address",
+          "canonical": "198.51.100.18",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so there is no evidence for the IP address."
+        },
+        {
+          "target_index": 1,
+          "type": "port_number",
+          "canonical": "51840",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so there is no evidence for the port number."
+        },
+        {
+          "target_index": 2,
+          "type": "environment_variable",
+          "canonical": "ALLOWLIST_CIDR",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so there is no evidence for the environment variable."
+        },
+        {
+          "target_index": 3,
+          "type": "file_path",
+          "canonical": "config/network/zone-east.yaml",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so there is no evidence for the file path."
+        },
+        {
+          "target_index": 4,
+          "type": "command",
+          "canonical": "ip route add 10.42.0.0/16 via 10.0.0.1",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so there is no evidence for the command."
+        },
+        {
+          "target_index": 5,
+          "type": "domain_term",
+          "canonical": "network route aggregation",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so there is no evidence for the domain term."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 2363.1,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 4171,
+        "completion_tokens": 1,
+        "total_tokens": 4172,
+        "peak_vram_mb": 4308.1,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_004",
+      "model_transcript": "",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "npm test -- --grep auth",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so the command is not supported."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "-k",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so the CLI flag is not supported."
+        },
+        {
+          "target_index": 2,
+          "type": "file_path",
+          "canonical": "src/billing/__tests__/ledger.test.ts",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so the file path is not supported."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 1391.8,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3392,
+        "completion_tokens": 1,
+        "total_tokens": 3393,
+        "peak_vram_mb": 4308.1,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_005",
+      "model_transcript": "",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "email_address",
+          "canonical": "lio.quill@access-mail.example.org",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so there is no evidence for the email address."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "ACCOUNT_REGION",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so there is no evidence for the environment variable."
+        },
+        {
+          "target_index": 2,
+          "type": "url",
+          "canonical": "https://admin.partscrate.besimple.ai/users/invite/batch-7",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so there is no evidence for the URL."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--role",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so there is no evidence for the CLI flag."
+        },
+        {
+          "target_index": 4,
+          "type": "acronym_or_initialism",
+          "canonical": "OIDC",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so there is no evidence for the acronym."
+        },
+        {
+          "target_index": 5,
+          "type": "domain_term",
+          "canonical": "automated account provisioning",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so there is no evidence for the domain term."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 1896.3,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 4046,
+        "completion_tokens": 1,
+        "total_tokens": 4047,
+        "peak_vram_mb": 4308.1,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_006",
+      "model_transcript": "",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "version",
+          "canonical": "v4.9.11",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so the release version is not present."
+        },
+        {
+          "target_index": 1,
+          "type": "url",
+          "canonical": "https://health.partscrate.example.net/probes/checkout/live",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so the healthcheck URL is not present."
+        },
+        {
+          "target_index": 2,
+          "type": "command",
+          "canonical": "python scripts/check_release.py --strike",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so the validation command is not present."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--config",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so the config flag is not present."
+        },
+        {
+          "target_index": 4,
+          "type": "file_path",
+          "canonical": "reports/release/v2.8.1.json",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so the report path is not present."
+        },
+        {
+          "target_index": 5,
+          "type": "code_symbol",
+          "canonical": "feature/clinic-intake",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so the branch name is not present."
+        },
+        {
+          "target_index": 6,
+          "type": "time",
+          "canonical": "2:10-3:10 PM CT",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so the validation window is not present."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 2071.9,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 4144,
+        "completion_tokens": 1,
+        "total_tokens": 4145,
+        "peak_vram_mb": 4308.1,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_007",
+      "model_transcript": "",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "cli_flag",
+          "canonical": "--rollback",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so there is no evidence for the --rollback flag."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "READ_REPLICA_HOST",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so there is no evidence for the READ_REPLICA_HOST environment variable."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v5.7.13",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so there is no evidence for version v5.7.13."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 1186.2,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3177,
+        "completion_tokens": 1,
+        "total_tokens": 3178,
+        "peak_vram_mb": 4308.1,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_008",
+      "model_transcript": "",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "kubectl rollout status deploy/payment-api",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the command is not supported."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--preview-only",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the CLI flag is not supported."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v2.3.7",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the version is not supported."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 1297.8,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3248,
+        "completion_tokens": 1,
+        "total_tokens": 3249,
+        "peak_vram_mb": 4308.1,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_009",
+      "model_transcript": "",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "aws wafv2 update-ip-set --name blocklist",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the command is not supported."
+        },
+        {
+          "target_index": 1,
+          "type": "ip_address",
+          "canonical": "203.0.113.19",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the IP address is not supported."
+        },
+        {
+          "target_index": 2,
+          "type": "port_number",
+          "canonical": "24967",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the port number is not supported."
+        },
+        {
+          "target_index": 3,
+          "type": "url",
+          "canonical": "https://status.greyhaven.example.org/incidents/GHV-1425",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the URL is not supported."
+        },
+        {
+          "target_index": 4,
+          "type": "time",
+          "canonical": "4:20 PM PT",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the time is not supported."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 1471.3,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3476,
+        "completion_tokens": 1,
+        "total_tokens": 3477,
+        "peak_vram_mb": 4308.1,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_010",
+      "model_transcript": "",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "ip_address",
+          "canonical": "10.23.43.63",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the IP address is not supported."
+        },
+        {
+          "target_index": 1,
+          "type": "port_number",
+          "canonical": "42428",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the port number is not supported."
+        },
+        {
+          "target_index": 2,
+          "type": "environment_variable",
+          "canonical": "SERVICE_PORT",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the environment variable is not supported."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 1151.3,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3143,
+        "completion_tokens": 1,
+        "total_tokens": 3144,
+        "peak_vram_mb": 4308.1,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_011",
+      "model_transcript": "",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "pnpm vitest run src/billing/ledger.test.ts",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the command is not supported."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--grep",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the CLI flag is not supported."
+        },
+        {
+          "target_index": 2,
+          "type": "file_path",
+          "canonical": "tests/auth/login.spec.ts",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the file path is not supported."
+        },
+        {
+          "target_index": 3,
+          "type": "code_symbol",
+          "canonical": "auth_token_cache",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the code symbol is not supported."
+        },
+        {
+          "target_index": 4,
+          "type": "url",
+          "canonical": "https://issues.fixledger.example.com/browse/LEDGER-1527",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the URL is not supported."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 1579.8,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3660,
+        "completion_tokens": 1,
+        "total_tokens": 3661,
+        "peak_vram_mb": 4308.1,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_012",
+      "model_transcript": "",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "email_address",
+          "canonical": "anya-lane@craftmail.example.net",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so the email address is not supported."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "USER_PROVISIONING_MODE",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so the environment variable is not supported."
+        },
+        {
+          "target_index": 2,
+          "type": "url",
+          "canonical": "https://admin.stocklane.example.org/accounts/scim/setup",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so the URL is not supported."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--invite-only",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so the CLI flag is not supported."
+        },
+        {
+          "target_index": 4,
+          "type": "acronym_or_initialism",
+          "canonical": "SAML",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so the acronym is not supported."
+        },
+        {
+          "target_index": 5,
+          "type": "file_path",
+          "canonical": ".env.provision.local",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so the file path is not supported."
+        },
+        {
+          "target_index": 6,
+          "type": "code_symbol",
+          "canonical": "billing_read_only",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so the code symbol is not supported."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 1675.4,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3835,
+        "completion_tokens": 1,
+        "total_tokens": 3836,
+        "peak_vram_mb": 4308.1,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_013",
+      "model_transcript": "",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "version",
+          "canonical": "v7.10.40",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so there is no evidence for the version."
+        },
+        {
+          "target_index": 1,
+          "type": "url",
+          "canonical": "https://health.stocklane.example.com/warehouse/api/ready",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so there is no evidence for the URL."
+        },
+        {
+          "target_index": 2,
+          "type": "command",
+          "canonical": "npm run validate -- --config release.json",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so there is no evidence for the command."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 1334.7,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3393,
+        "completion_tokens": 1,
+        "total_tokens": 3394,
+        "peak_vram_mb": 4308.1,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_014",
+      "model_transcript": "",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "cli_flag",
+          "canonical": "--down",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the rollback flag is not supported."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "DB_MIGRATION_LOCK",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the environment variable is not supported."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v2.13.13",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the schema version is not supported."
+        },
+        {
+          "target_index": 3,
+          "type": "file_path",
+          "canonical": "schema/patches/v4_2_0.yaml",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the file path is not supported."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 1363.3,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3430,
+        "completion_tokens": 1,
+        "total_tokens": 3431,
+        "peak_vram_mb": 4308.1,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_015",
+      "model_transcript": "",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "gcloud run deploy checkout-api --region us-central1",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the command is not supported."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--dry-run",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the CLI flag is not supported."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v1.5.5",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the version is not supported."
+        },
+        {
+          "target_index": 3,
+          "type": "environment_variable",
+          "canonical": "DEPLOY_REGION",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the environment variable is not supported."
+        },
+        {
+          "target_index": 4,
+          "type": "port_number",
+          "canonical": "15672",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the port number is not supported."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 1802.1,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3851,
+        "completion_tokens": 1,
+        "total_tokens": 3852,
+        "peak_vram_mb": 4308.1,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_016",
+      "model_transcript": "",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "kubectl cordon node-17",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the command is not supported."
+        },
+        {
+          "target_index": 1,
+          "type": "ip_address",
+          "canonical": "172.20.84.104",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the IP address is not supported."
+        },
+        {
+          "target_index": 2,
+          "type": "port_number",
+          "canonical": "15555",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the port number is not supported."
+        },
+        {
+          "target_index": 3,
+          "type": "url",
+          "canonical": "https://status.fixledger.example.net/incidents/LEDGER-1663",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the URL is not supported."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 1600.3,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3686,
+        "completion_tokens": 1,
+        "total_tokens": 3687,
+        "peak_vram_mb": 4308.1,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_017",
+      "model_transcript": "",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "ip_address",
+          "canonical": "192.0.2.22",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so there is no evidence for the IP address."
+        },
+        {
+          "target_index": 1,
+          "type": "port_number",
+          "canonical": "11075",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so there is no evidence for the port number."
+        },
+        {
+          "target_index": 2,
+          "type": "environment_variable",
+          "canonical": "EDGE_GATEWAY_IP",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so there is no evidence for the environment variable."
+        },
+        {
+          "target_index": 3,
+          "type": "file_path",
+          "canonical": "ops/router.d/tenant-7.json",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so there is no evidence for the file path."
+        },
+        {
+          "target_index": 4,
+          "type": "command",
+          "canonical": "dig edge.internal.atlas +short",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so there is no evidence for the command."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 1600.3,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3700,
+        "completion_tokens": 1,
+        "total_tokens": 3701,
+        "peak_vram_mb": 4308.1,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_018",
+      "model_transcript": "",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "pytest tests/claims/test_parser.py -k denial",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so the command is not supported."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--testNamePattern",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so the CLI flag is not supported."
+        },
+        {
+          "target_index": 2,
+          "type": "file_path",
+          "canonical": "test/clinic/referral_test.py",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so the file path is not supported."
+        },
+        {
+          "target_index": 3,
+          "type": "code_symbol",
+          "canonical": "UserInviteFlow",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so the code symbol is not supported."
+        },
+        {
+          "target_index": 4,
+          "type": "url",
+          "canonical": "https://issues.freightforge.example.org/tickets/FF-1765",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so the URL is not supported."
+        },
+        {
+          "target_index": 5,
+          "type": "version",
+          "canonical": "v1.0.0",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so the version is not supported."
+        },
+        {
+          "target_index": 6,
+          "type": "environment_variable",
+          "canonical": "APP_RUNTIME_MODE",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so the environment variable is not supported."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 2249.3,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 4454,
+        "completion_tokens": 1,
+        "total_tokens": 4455,
+        "peak_vram_mb": 4386.4,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_019",
+      "model_transcript": "",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "email_address",
+          "canonical": "samira.ops+scim@bench.besimple.com",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so there is no evidence for the email address."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "SCRIM_BASE_URL",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so there is no evidence for the environment variable."
+        },
+        {
+          "target_index": 2,
+          "type": "url",
+          "canonical": "https://admin.polargate.example.com/tenants/northstar/scim",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so there is no evidence for the URL."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--provision-user",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so there is no evidence for the CLI flag."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 1607.7,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3640,
+        "completion_tokens": 1,
+        "total_tokens": 3641,
+        "peak_vram_mb": 4386.4,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_020",
+      "model_transcript": "",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "version",
+          "canonical": "v3.18.28",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so there is no evidence for the release version."
+        },
+        {
+          "target_index": 1,
+          "type": "url",
+          "canonical": "https://health.polargate.example.net/probes/admin/ready",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so there is no evidence for the healthcheck URL."
+        },
+        {
+          "target_index": 2,
+          "type": "command",
+          "canonical": "curl -f https://status.atlas.com/health",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so there is no evidence for the validation command."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--settings-file",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so there is no evidence for the CLI flag."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 1471.9,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3472,
+        "completion_tokens": 1,
+        "total_tokens": 3473,
+        "peak_vram_mb": 4386.4,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_021",
+      "model_transcript": "",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "cli_flag",
+          "canonical": "--revert-last",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so there is no evidence for the flag --revert-last."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "DATABASE_URL",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so there is no evidence for the environment variable DATABASE_URL."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v6.1.1",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so there is no evidence for the version v6.1.1."
+        },
+        {
+          "target_index": 3,
+          "type": "file_path",
+          "canonical": "db/migrate/1842_create_payroll_audit.rb",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so there is no evidence for the file path db/migrate/1842_create_payroll_audit.rb."
+        },
+        {
+          "target_index": 4,
+          "type": "command",
+          "canonical": "rails db:migrate VERSION=20260506124",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so there is no evidence for the command rails db:migrate VERSION=20260506124."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 1608.7,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3648,
+        "completion_tokens": 1,
+        "total_tokens": 3649,
+        "peak_vram_mb": 4386.4,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_022",
+      "model_transcript": "",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "npm run deploy -- --target staging --change-ticket CHG-2620",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so the deploy command is not supported."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--dry-run",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so the CLI flag is not supported."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v5.7.3",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so the version is not supported."
+        },
+        {
+          "target_index": 3,
+          "type": "environment_variable",
+          "canonical": "RELEASE_CHANNEL",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so the environment variable is not supported."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 1491.8,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3524,
+        "completion_tokens": 1,
+        "total_tokens": 3525,
+        "peak_vram_mb": 4386.4,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_023",
+      "model_transcript": "",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "iptables -A INPUT -s 10.41.8.9 .j DROP -m comment --comment INC-8141",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the command is not supported."
+        },
+        {
+          "target_index": 1,
+          "type": "ip_address",
+          "canonical": "198.51.100.23",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the IP address is not supported."
+        },
+        {
+          "target_index": 2,
+          "type": "port_number",
+          "canonical": "6143",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the port number is not supported."
+        },
+        {
+          "target_index": 3,
+          "type": "url",
+          "canonical": "https://status.depotmesh.example.com/incidents/DEPOT-1901",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the URL is not supported."
+        },
+        {
+          "target_index": 4,
+          "type": "time",
+          "canonical": "8:50 PM PT",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the time is not supported."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 2053.9,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 4185,
+        "completion_tokens": 1,
+        "total_tokens": 4186,
+        "peak_vram_mb": 4386.4,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_024",
+      "model_transcript": "",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "ip_address",
+          "canonical": "203.0.113.24",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so there is no evidence for the IP address."
+        },
+        {
+          "target_index": 1,
+          "type": "port_number",
+          "canonical": "59663",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so there is no evidence for the port number."
+        },
+        {
+          "target_index": 2,
+          "type": "environment_variable",
+          "canonical": "ROUTER_CIDR_BLOCK",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so there is no evidence for the environment variable."
+        },
+        {
+          "target_index": 3,
+          "type": "file_path",
+          "canonical": "config/edge/tenant-routes.yaml",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so there is no evidence for the file path."
+        },
+        {
+          "target_index": 4,
+          "type": "command",
+          "canonical": "ip route add 10.42.0.0/16 via 10.0.0.1 table edge-blue",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so there is no evidence for the command."
+        },
+        {
+          "target_index": 5,
+          "type": "acronym_or_initialism",
+          "canonical": "LAN",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so there is no evidence for the acronym."
+        },
+        {
+          "target_index": 6,
+          "type": "cli_flag",
+          "canonical": "--config-file",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so there is no evidence for the CLI flag."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 2065.1,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 4185,
+        "completion_tokens": 1,
+        "total_tokens": 4186,
+        "peak_vram_mb": 4386.4,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_025",
+      "model_transcript": "",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "npm test -- --grep auth --runInBand",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so there is no evidence for the command."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--grep",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so there is no evidence for the CLI flag."
+        },
+        {
+          "target_index": 2,
+          "type": "file_path",
+          "canonical": "tests/auth/password-reset.spec.ts",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so there is no evidence for the file path."
+        },
+        {
+          "target_index": 3,
+          "type": "code_symbol",
+          "canonical": "parseClaimId",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so there is no evidence for the code symbol."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 1599.0,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3683,
+        "completion_tokens": 1,
+        "total_tokens": 3684,
+        "peak_vram_mb": 4386.4,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_026",
+      "model_transcript": "",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "email_address",
+          "canonical": "dima-yost@patchbay.example.net",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so there is no evidence for the email address."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "SCIM_INVITE_MODE",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so there is no evidence for the environment variable."
+        },
+        {
+          "target_index": 2,
+          "type": "url",
+          "canonical": "https://admin.pinevector.besimple.com/orgs/riverbend/users",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so there is no evidence for the URL."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--invite-only",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so there is no evidence for the CLI flag."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 1807.0,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3859,
+        "completion_tokens": 1,
+        "total_tokens": 3860,
+        "peak_vram_mb": 4386.4,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_027",
+      "model_transcript": "",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "version",
+          "canonical": "v2.5.25",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so the release version is not present."
+        },
+        {
+          "target_index": 1,
+          "type": "url",
+          "canonical": "https://health.pinevector.example.org/probes/search/ready",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so the healthcheck URL is not present."
+        },
+        {
+          "target_index": 2,
+          "type": "command",
+          "canonical": "python scripts/check_release.py --strict --channel canary",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so the validation command is not present."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--strict-config",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so the CLI flag is not present."
+        },
+        {
+          "target_index": 4,
+          "type": "file_path",
+          "canonical": "reports/release/canary-summary.json",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so the report path is not present."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 1640.8,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3737,
+        "completion_tokens": 1,
+        "total_tokens": 3738,
+        "peak_vram_mb": 4386.4,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_028",
+      "model_transcript": "",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "cli_flag",
+          "canonical": "--rollback",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so there is no evidence for the --rollback flag."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "LEDGER_REPLICA_HOST",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so there is no evidence for the LEDGER_REPLICA_HOST environment variable."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v5.8.48",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so there is no evidence for version v5.8.48."
+        },
+        {
+          "target_index": 3,
+          "type": "file_path",
+          "canonical": "migrations/20260506_add_claim_index.sql",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so there is no evidence for the file path migrations/20260506_add_claim_index.sql."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 1490.9,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3530,
+        "completion_tokens": 1,
+        "total_tokens": 3531,
+        "peak_vram_mb": 4386.4,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_029",
+      "model_transcript": "",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "kubectl rollout status deploy/payment-api --timeout=90s",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the deploy command is not supported."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--preview-only",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the CLI flag is not supported."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v4.9.1",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the version is not supported."
+        },
+        {
+          "target_index": 3,
+          "type": "environment_variable",
+          "canonical": "SERVICE_TIER",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the environment variable is not supported."
+        },
+        {
+          "target_index": 4,
+          "type": "port_number",
+          "canonical": "37271",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the port number is not supported."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 1644.1,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3742,
+        "completion_tokens": 1,
+        "total_tokens": 3743,
+        "peak_vram_mb": 4386.4,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_030",
+      "model_transcript": "",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "aws wafv2 update-ip-set --name blocklist --lock-token WAF-9729",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so the command is not present."
+        },
+        {
+          "target_index": 1,
+          "type": "ip_address",
+          "canonical": "10.28.48.68",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so the IP address is not present."
+        },
+        {
+          "target_index": 2,
+          "type": "port_number",
+          "canonical": "54731",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so the port number is not present."
+        },
+        {
+          "target_index": 3,
+          "type": "url",
+          "canonical": "https://status.skylineops.example.org/incidents/SKY-2139",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so the URL is not present."
+        },
+        {
+          "target_index": 4,
+          "type": "time",
+          "canonical": "10:40 PM CT",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so the time is not present."
+        },
+        {
+          "target_index": 5,
+          "type": "acronym_or_initialism",
+          "canonical": "P1",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so the acronym/initialism is not present."
+        },
+        {
+          "target_index": 6,
+          "type": "cli_flag",
+          "canonical": "--drain-node",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so the CLI flag is not present."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 1925.9,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 4074,
+        "completion_tokens": 1,
+        "total_tokens": 4075,
+        "peak_vram_mb": 4386.4,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_031",
+      "model_transcript": "",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "ip_address",
+          "canonical": "172.25.89.109",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so there is no evidence for the IP address."
+        },
+        {
+          "target_index": 1,
+          "type": "port_number",
+          "canonical": "50251",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so there is no evidence for the port number."
+        },
+        {
+          "target_index": 2,
+          "type": "environment_variable",
+          "canonical": "EDGE_PROXY_TARGET",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so there is no evidence for the environment variable."
+        },
+        {
+          "target_index": 3,
+          "type": "file_path",
+          "canonical": "/etc/edge/proxy.toml",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so there is no evidence for the file path."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 1408.6,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3373,
+        "completion_tokens": 1,
+        "total_tokens": 3374,
+        "peak_vram_mb": 4386.4,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_032",
+      "model_transcript": "",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "pnpm vitest run src/billing/ledger.test.ts --coverage",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so there is no evidence for the command."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--testNamePattern",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so there is no evidence for the CLI flag."
+        },
+        {
+          "target_index": 2,
+          "type": "file_path",
+          "canonical": "src/billing/__tests__/invoice-ledger.test.ts",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so there is no evidence for the file path."
+        },
+        {
+          "target_index": 3,
+          "type": "code_symbol",
+          "canonical": "reconcileLedgerEntry",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so there is no evidence for the code symbol."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 1818.2,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3867,
+        "completion_tokens": 1,
+        "total_tokens": 3868,
+        "peak_vram_mb": 4386.4,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_033",
+      "model_transcript": "",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "email_address",
+          "canonical": "devon.kline+idp@technicalmail.example.org",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so there is no evidence for the email address."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "SAML_CALLBACK_URL",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so there is no evidence for the environment variable."
+        },
+        {
+          "target_index": 2,
+          "type": "url",
+          "canonical": "https://admin.gearroute.example.com/workspaces/fleetwest/roles",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so there is no evidence for the URL."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--role",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so there is no evidence for the CLI flag."
+        },
+        {
+          "target_index": 4,
+          "type": "acronym_or_initialism",
+          "canonical": "LDAP",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so there is no evidence for the acronym."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 1610.0,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3629,
+        "completion_tokens": 1,
+        "total_tokens": 3630,
+        "peak_vram_mb": 4386.4,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_034",
+      "model_transcript": "",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "version",
+          "canonical": "v6.13.13",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so there is no evidence for the version."
+        },
+        {
+          "target_index": 1,
+          "type": "url",
+          "canonical": "https://health.gearroute.example.com/probes/orders/live",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so there is no evidence for the URL."
+        },
+        {
+          "target_index": 2,
+          "type": "command",
+          "canonical": "npm run validate -- --config release.json --profile staging",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so there is no evidence for the command."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--config-path",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so there is no evidence for the CLI flag."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 1816.3,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3864,
+        "completion_tokens": 1,
+        "total_tokens": 3865,
+        "peak_vram_mb": 4386.4,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_035",
+      "model_transcript": "",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "cli_flag",
+          "canonical": "--down",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so the rollback flag is not supported."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "DB_BACKFILL_BATCH",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so the environment variable is not supported."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v1.16.36",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so the version is not supported."
+        },
+        {
+          "target_index": 3,
+          "type": "file_path",
+          "canonical": "migrations/2026_05_add_claim_status.yaml",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so the file path is not supported."
+        },
+        {
+          "target_index": 4,
+          "type": "command",
+          "canonical": "alembic upgrade head",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so the command is not supported."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 1644.8,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3744,
+        "completion_tokens": 1,
+        "total_tokens": 3745,
+        "peak_vram_mb": 4386.4,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_036",
+      "model_transcript": "",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "gcloud run deploy checkout-api --region us-central1 --tag canary",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the deploy command is not supported."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--no-promote",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the CLI flag is not supported."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v3.1.19",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the version is not supported."
+        },
+        {
+          "target_index": 3,
+          "type": "environment_variable",
+          "canonical": "DEPLOY_RING",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the environment variable is not supported."
+        },
+        {
+          "target_index": 4,
+          "type": "port_number",
+          "canonical": "27859",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the port number is not supported."
+        },
+        {
+          "target_index": 5,
+          "type": "ip_address",
+          "canonical": "192.0.2.27",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the IP address is not supported."
+        },
+        {
+          "target_index": 6,
+          "type": "code_symbol",
+          "canonical": "hotfix/billing-ledger",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the branch name is not supported."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 1520.6,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3567,
+        "completion_tokens": 1,
+        "total_tokens": 3568,
+        "peak_vram_mb": 4386.4,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_037",
+      "model_transcript": "",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "kubectl cordon node-17 --dry-run=server",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the command is not supported."
+        },
+        {
+          "target_index": 1,
+          "type": "ip_address",
+          "canonical": "198.51.100.28",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the IP address is not supported."
+        },
+        {
+          "target_index": 2,
+          "type": "port_number",
+          "canonical": "23378",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the port number is not supported."
+        },
+        {
+          "target_index": 3,
+          "type": "url",
+          "canonical": "https://status.cobaltgrid.example.net/incidents/COBALT-2377",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the URL is not supported."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 1500.4,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3540,
+        "completion_tokens": 1,
+        "total_tokens": 3541,
+        "peak_vram_mb": 4386.4,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_038",
+      "model_transcript": "",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "ip_address",
+          "canonical": "203.0.113.29",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the IP address is not present."
+        },
+        {
+          "target_index": 1,
+          "type": "port_number",
+          "canonical": "18898",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the port number is not present."
+        },
+        {
+          "target_index": 2,
+          "type": "environment_variable",
+          "canonical": "BGP_PEER_ASN",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the environment variable is not present."
+        },
+        {
+          "target_index": 3,
+          "type": "file_path",
+          "canonical": "config/gateways/west-region.json",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the file path is not present."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 1382.5,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3347,
+        "completion_tokens": 1,
+        "total_tokens": 3348,
+        "peak_vram_mb": 4386.4,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_039",
+      "model_transcript": "",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "pytest tests/claims/test_parser.py -k denial --maxfail=1",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so the command is not supported."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "-k",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so the CLI flag is not supported."
+        },
+        {
+          "target_index": 2,
+          "type": "file_path",
+          "canonical": "tests/claims/denial_parser_test.py",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so the file path is not supported."
+        },
+        {
+          "target_index": 3,
+          "type": "code_symbol",
+          "canonical": "parseDenialCode",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so the code symbol is not supported."
+        },
+        {
+          "target_index": 4,
+          "type": "url",
+          "canonical": "https://issues.toolharbor.example.org/browse/TOOLS-2479",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so the URL is not supported."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 1497.3,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3549,
+        "completion_tokens": 1,
+        "total_tokens": 3550,
+        "peak_vram_mb": 4386.4,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_040",
+      "model_transcript": "",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "email_address",
+          "canonical": "arun.patel+ops@opsmail.example.net",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so there is no evidence for the email address."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "USER_SYNC_WINDOW",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so there is no evidence for the environment variable."
+        },
+        {
+          "target_index": 2,
+          "type": "url",
+          "canonical": "https://admin.shelflogic.example.org/accounts/linden/sso",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so there is no evidence for the URL."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--sync-groups",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so there is no evidence for the CLI flag."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 1613.9,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3628,
+        "completion_tokens": 1,
+        "total_tokens": 3629,
+        "peak_vram_mb": 4386.4,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_041",
+      "model_transcript": "",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "version",
+          "canonical": "v2.1.1",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the version is not supported."
+        },
+        {
+          "target_index": 1,
+          "type": "url",
+          "canonical": "https://health.shelflogic.example.com/probes/inventory/ready",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the URL is not supported."
+        },
+        {
+          "target_index": 2,
+          "type": "command",
+          "canonical": "curl -f https://status.atlas.com/health --retry 3",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the command is not supported."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--config",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the CLI flag is not supported."
+        },
+        {
+          "target_index": 4,
+          "type": "file_path",
+          "canonical": "artifacts/healthcheck/summary.csv",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the file path is not supported."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 1828.1,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3891,
+        "completion_tokens": 1,
+        "total_tokens": 3892,
+        "peak_vram_mb": 4386.4,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_042",
+      "model_transcript": "与���吗",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "code_symbol",
+          "canonical": "CreatePayrollAuditTable",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the spoken migration name or enough information to recover CreatePayrollAuditTable."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "SCHEMA_LOCK_OWNER",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the environment variable name or its spelled components."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v5.4.24",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the version v5.4.24."
+        },
+        {
+          "target_index": 3,
+          "type": "file_path",
+          "canonical": "db/migrate/20260506_add_payroll_code.rb",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the migration file path or recoverable components."
+        },
+        {
+          "target_index": 4,
+          "type": "command",
+          "canonical": "rails db:migrate VERSION=202605061204 SCOPE=payroll",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the Rails migration command."
+        },
+        {
+          "target_index": 5,
+          "type": "cli_flag",
+          "canonical": "--revert-last",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the CLI flag --revert-last."
+        },
+        {
+          "target_index": 6,
+          "type": "url",
+          "canonical": "https://console.summitdesk.example.com/dashboard-url/2649",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the dashboard URL or recoverable hostname/path."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 2621.0,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 4491,
+        "completion_tokens": 6,
+        "total_tokens": 4497,
+        "peak_vram_mb": 4396.6,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_043",
+      "model_transcript": "",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "npm run deploy -- --target staging --change-ticket CHG-8443",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so the deploy command is not supported."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--plan-only",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so the CLI flag is not supported."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v2.3.17",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so the version is not supported."
+        },
+        {
+          "target_index": 3,
+          "type": "environment_variable",
+          "canonical": "RELEASE_APPROVER",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so the environment variable is not supported."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 1337.0,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3403,
+        "completion_tokens": 1,
+        "total_tokens": 3404,
+        "peak_vram_mb": 4396.6,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_044",
+      "model_transcript": "",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "iptables -A INPUT -s 10.41.8.9 -j DROP -m comment --comment INC-4964",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the command is not supported."
+        },
+        {
+          "target_index": 1,
+          "type": "ip_address",
+          "canonical": "10.33.53.73",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the IP address is not supported."
+        },
+        {
+          "target_index": 2,
+          "type": "port_number",
+          "canonical": "13966",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the port number is not supported."
+        },
+        {
+          "target_index": 3,
+          "type": "url",
+          "canonical": "https://status.toolharbor.example.net/incidents/TOOLS-2615",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the URL is not supported."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 2060.4,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 4175,
+        "completion_tokens": 1,
+        "total_tokens": 4176,
+        "peak_vram_mb": 4396.6,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_045",
+      "model_transcript": "",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "ip_address",
+          "canonical": "172.30.94.114",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so there is no evidence for the IP address."
+        },
+        {
+          "target_index": 1,
+          "type": "port_number",
+          "canonical": "9486",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so there is no evidence for the port number."
+        },
+        {
+          "target_index": 2,
+          "type": "environment_variable",
+          "canonical": "ROUTE_TABLE_NAME",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so there is no evidence for the environment variable."
+        },
+        {
+          "target_index": 3,
+          "type": "file_path",
+          "canonical": "config/router/blue-zone.yaml",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so there is no evidence for the file path."
+        },
+        {
+          "target_index": 4,
+          "type": "command",
+          "canonical": "ip route add 10.42.0.0/16 via 10.0.0.1 table claims-east",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so there is no evidence for the command."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 1832.4,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3940,
+        "completion_tokens": 1,
+        "total_tokens": 3941,
+        "peak_vram_mb": 4396.6,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_046",
+      "model_transcript": "",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "npm test -- --grep auth --watch=false",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the command is not supported."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--changedSince",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the CLI flag is not supported."
+        },
+        {
+          "target_index": 2,
+          "type": "file_path",
+          "canonical": "tests/auth/session-expiry.spec.ts",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the file path is not supported."
+        },
+        {
+          "target_index": 3,
+          "type": "code_symbol",
+          "canonical": "refreshSessionToken",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the code symbol is not supported."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 1398.4,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3391,
+        "completion_tokens": 1,
+        "total_tokens": 3392,
+        "peak_vram_mb": 4396.6,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_047",
+      "model_transcript": "",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "email_address",
+          "canonical": "veda.rowe@inbox-route.example.net",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so there is no evidence for the email address."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "OIDC_CLIENT_SECRET",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so there is no evidence for the environment variable."
+        },
+        {
+          "target_index": 2,
+          "type": "url",
+          "canonical": "https://admin.signalpost.besimple.ai/orgs/careline/scim",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so there is no evidence for the URL."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--provision-user",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so there is no evidence for the CLI flag."
+        },
+        {
+          "target_index": 4,
+          "type": "acronym_or_initialism",
+          "canonical": "SAML",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so there is no evidence for the acronym."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 1594.2,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3679,
+        "completion_tokens": 1,
+        "total_tokens": 3680,
+        "peak_vram_mb": 4396.6,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_048",
+      "model_transcript": "",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "version",
+          "canonical": "v1.8.48",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the version is not supported."
+        },
+        {
+          "target_index": 1,
+          "type": "url",
+          "canonical": "https://health.signalpost.example.org/probes/mailer/live",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the URL is not supported."
+        },
+        {
+          "target_index": 2,
+          "type": "command",
+          "canonical": "python scripts/check_release.py --strict --channel stable",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the command is not supported."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--settings-file",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the CLI flag is not supported."
+        },
+        {
+          "target_index": 4,
+          "type": "file_path",
+          "canonical": "reports/canary/payment-api.json",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the file path is not supported."
+        },
+        {
+          "target_index": 5,
+          "type": "code_symbol",
+          "canonical": "hotfix/checkout-timeout",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the code symbol is not supported."
+        },
+        {
+          "target_index": 6,
+          "type": "time",
+          "canonical": "2:40-3:40 PM CT",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the time window is not supported."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 1929.9,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 4076,
+        "completion_tokens": 1,
+        "total_tokens": 4077,
+        "peak_vram_mb": 4396.6,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_049",
+      "model_transcript": "",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "cli_flag",
+          "canonical": "--rollback-to",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the rollback flag is not supported."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "MIGRATION_RETRY_LIMIT",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the environment variable is not supported."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v4.11.21",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the version is not supported."
+        },
+        {
+          "target_index": 3,
+          "type": "file_path",
+          "canonical": "migrations/2026_05_close_referral_gap.sql",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the file path is not supported."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 1604.2,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3621,
+        "completion_tokens": 1,
+        "total_tokens": 3622,
+        "peak_vram_mb": 4396.6,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_050",
+      "model_transcript": "",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "kubectl rollout status deploy/payment-api --timeout=120s",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the deploy command is not present."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--canary",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the CLI flag is not present."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v1.5.15",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the version is not present."
+        },
+        {
+          "target_index": 3,
+          "type": "environment_variable",
+          "canonical": "CANARY_PERCENT",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the environment variable is not present."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 1479.4,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3484,
+        "completion_tokens": 1,
+        "total_tokens": 3485,
+        "peak_vram_mb": 4396.6,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_051",
+      "model_transcript": "",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "aws wafv2 update-ip-set --name blocklist --lock-token WAF-6552",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the command is not supported."
+        },
+        {
+          "target_index": 1,
+          "type": "ip_address",
+          "canonical": "192.0.2.32",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the IP address is not supported."
+        },
+        {
+          "target_index": 2,
+          "type": "port_number",
+          "canonical": "4554",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the port number is not supported."
+        },
+        {
+          "target_index": 3,
+          "type": "url",
+          "canonical": "https://status.crateflow.example.com/incidents/CRATE-2853",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the URL is not supported."
+        },
+        {
+          "target_index": 4,
+          "type": "time",
+          "canonical": "4:50 PM PT",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the incident time is not supported."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 1812.0,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3853,
+        "completion_tokens": 1,
+        "total_tokens": 3854,
+        "peak_vram_mb": 4396.6,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_052",
+      "model_transcript": "",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "ip_address",
+          "canonical": "198.51.100.33",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the IP address is not supported."
+        },
+        {
+          "target_index": 1,
+          "type": "port_number",
+          "canonical": "58074",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the port number is not supported."
+        },
+        {
+          "target_index": 2,
+          "type": "environment_variable",
+          "canonical": "HEALTHCHECK_PORT",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the environment variable is not supported."
+        },
+        {
+          "target_index": 3,
+          "type": "file_path",
+          "canonical": "config/edge/proxy-overrides.toml",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the file path is not supported."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 1511.5,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3505,
+        "completion_tokens": 1,
+        "total_tokens": 3506,
+        "peak_vram_mb": 4396.6,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_053",
+      "model_transcript": "",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "pnpm vitest run src/billing/ledger.test.ts --updateSnapshot",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so the command is not present."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--runlnband",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so the CLI flag is not present."
+        },
+        {
+          "target_index": 2,
+          "type": "file_path",
+          "canonical": "tests/billing/refund-ledger.spec.ts",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so the file path is not present."
+        },
+        {
+          "target_index": 3,
+          "type": "code_symbol",
+          "canonical": "refundLedgerRow",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so the code symbol is not present."
+        },
+        {
+          "target_index": 4,
+          "type": "url",
+          "canonical": "https://issues.routepilot.example.com/browse/ROUTE-2955",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so the URL is not present."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 1835.5,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3890,
+        "completion_tokens": 1,
+        "total_tokens": 3891,
+        "peak_vram_mb": 4396.6,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_054",
+      "model_transcript": "",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "email_address",
+          "canonical": "jules-cade@orbitqueue.example.com",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the email address is not supported."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "ACCOUNT_SYNC_TOKEN",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the environment variable is not supported."
+        },
+        {
+          "target_index": 2,
+          "type": "url",
+          "canonical": "https://admin.deltaforge.example.net/teams/payroll/invites",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the URL is not supported."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--send-invite",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the CLI flag is not supported."
+        },
+        {
+          "target_index": 4,
+          "type": "acronym_or_initialism",
+          "canonical": "SCIM",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the acronym is not supported."
+        },
+        {
+          "target_index": 5,
+          "type": "file_path",
+          "canonical": "credentials/scim/provisioning.env.local",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the file path is not supported."
+        },
+        {
+          "target_index": 6,
+          "type": "plain_number",
+          "canonical": "84",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript is empty, so the number is not supported."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 1877.0,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 4005,
+        "completion_tokens": 1,
+        "total_tokens": 4006,
+        "peak_vram_mb": 4396.6,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_055",
+      "model_transcript": "",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "version",
+          "canonical": "v5.16.36",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so there is no evidence for the version v5.16.36."
+        },
+        {
+          "target_index": 1,
+          "type": "url",
+          "canonical": "https://health.deltaforge.example.org/probes/billing/ready",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so the healthcheck URL is not present."
+        },
+        {
+          "target_index": 2,
+          "type": "command",
+          "canonical": "npm run validate -- --config release.json --profile production",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so the validation command is not present."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--profile",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript is empty, so the CLI flag --profile is not present."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 1352.0,
+        "response_model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
+        "dtype": "float32",
+        "input_mode": "apply_transcription_request(prompt)",
+        "prompt_tokens": 3405,
+        "completion_tokens": 1,
+        "total_tokens": 3406,
+        "peak_vram_mb": 4396.6,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    }
+  ]
+}

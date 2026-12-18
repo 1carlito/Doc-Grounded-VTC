@@ -1,0 +1,225 @@
+{
+  "audio_id": "technical_it_dev_048",
+  "domain": "technical_it_dev",
+  "scenario": "release_validation",
+  "workspace_title": "Signalpost Release Validation",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 7,
+  "total_distractors": 105,
+  "word_count": 1445,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 1070,
+    "completion_tokens": 3913,
+    "total_tokens": 4983,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "technical_it_dev_048",
+    "domain": "technical_it_dev",
+    "scenario": "release_validation",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "version",
+        "role": "release_version",
+        "canonical": "v1.8.48"
+      },
+      {
+        "target_index": 1,
+        "type": "url",
+        "role": "healthcheck_url",
+        "canonical": "https://health.signalpost.example.org/probes/mailer/live"
+      },
+      {
+        "target_index": 2,
+        "type": "command",
+        "role": "validation_command",
+        "canonical": "python scripts/check_release.py --strict --channel stable"
+      },
+      {
+        "target_index": 3,
+        "type": "cli_flag",
+        "role": "config_flag",
+        "canonical": "--settings-file"
+      },
+      {
+        "target_index": 4,
+        "type": "file_path",
+        "role": "report_path",
+        "canonical": "reports/canary/payment-api.json"
+      },
+      {
+        "target_index": 5,
+        "type": "code_symbol",
+        "role": "branch_name",
+        "canonical": "hotfix/checkout-timeout"
+      },
+      {
+        "target_index": 6,
+        "type": "time",
+        "role": "validation_window",
+        "canonical": "2:40-3:40 PM CT"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "v1.8.48",
+      "distractors": [
+        "v1.8.41",
+        "v1.8.42",
+        "v1.8.43",
+        "v1.8.44",
+        "v1.8.45",
+        "v1.8.46",
+        "v1.8.47",
+        "v1.8.49",
+        "v1.8.50",
+        "v1.8.51",
+        "v1.8.52",
+        "v1.8.53",
+        "v1.8.54",
+        "v1.8.55",
+        "v1.8.56"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "https://health.signalpost.example.org/probes/mailer/live",
+      "distractors": [
+        "https://health.signalpost.example.org/probes/auth/live",
+        "https://health.signalpost.example.org/probes/auth/ready",
+        "https://health.signalpost.example.org/probes/billing/live",
+        "https://health.signalpost.example.org/probes/billing/ready",
+        "https://health.signalpost.example.org/probes/catalog/live",
+        "https://health.signalpost.example.org/probes/catalog/ready",
+        "https://health.signalpost.example.org/probes/checkout/live",
+        "https://health.signalpost.example.org/probes/checkout/ready",
+        "https://health.signalpost.example.org/probes/inventory/live",
+        "https://health.signalpost.example.org/probes/inventory/ready",
+        "https://health.signalpost.example.org/probes/mailer/ready",
+        "https://health.signalpost.example.org/probes/payment/live",
+        "https://health.signalpost.example.org/probes/payment/ready",
+        "https://health.signalpost.example.org/probes/search/live",
+        "https://health.signalpost.example.org/probes/search/ready"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "python scripts/check_release.py --strict --channel stable",
+      "distractors": [
+        "python scripts/check_release.py --strict --channel beta",
+        "python scripts/check_release.py --strict --channel canary",
+        "python scripts/check_release.py --strict --channel preview",
+        "python scripts/check_release.py --strict --channel nightly",
+        "python scripts/check_release.py --strict --channel internal",
+        "python scripts/check_release.py --strict --channel partner",
+        "python scripts/check_release.py --strict --channel sandbox",
+        "python scripts/check_release.py --strict --channel staging",
+        "python scripts/check_release.py --strict --channel production",
+        "python scripts/check_release.py --strict --channel emergency",
+        "python scripts/check_release.py --strict --channel rollback",
+        "python scripts/check_release.py --strict --channel smoke",
+        "python scripts/check_release.py --strict --channel soak",
+        "python scripts/check_release.py --strict --channel regional",
+        "python scripts/check_release.py --strict --channel compliance"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "--settings-file",
+      "distractors": [
+        "--artifact-dir",
+        "--build-id",
+        "--cache-dir",
+        "--channel",
+        "--config-profile",
+        "--dry-run",
+        "--evidence-bucket",
+        "--fail-fast",
+        "--manifest-file",
+        "--probe-timeout",
+        "--release-tag",
+        "--report-format",
+        "--skip-probes",
+        "--strict",
+        "--trace-id"
+      ]
+    },
+    {
+      "target_index": 4,
+      "canonical": "reports/canary/payment-api.json",
+      "distractors": [
+        "reports/canary/auth-api.json",
+        "reports/canary/auth-worker.json",
+        "reports/canary/billing-api.json",
+        "reports/canary/billing-worker.json",
+        "reports/canary/catalog-api.json",
+        "reports/canary/catalog-indexer.json",
+        "reports/canary/checkout-api.json",
+        "reports/canary/checkout-worker.json",
+        "reports/canary/inventory-api.json",
+        "reports/canary/inventory-sync.json",
+        "reports/canary/mailer-api.json",
+        "reports/canary/mailer-worker.json",
+        "reports/canary/payment-worker.json",
+        "reports/canary/search-api.json",
+        "reports/canary/search-indexer.json"
+      ]
+    },
+    {
+      "target_index": 5,
+      "canonical": "hotfix/checkout-timeout",
+      "distractors": [
+        "hotfix/auth-token-refresh",
+        "hotfix/billing-retry-loop",
+        "hotfix/catalog-cache-bust",
+        "hotfix/inventory-drift",
+        "hotfix/mailer-backpressure",
+        "hotfix/payment-idempotency",
+        "hotfix/search-index-lag",
+        "hotfix/session-cookie-scope",
+        "hotfix/webhook-signature",
+        "hotfix/worker-memory-leak",
+        "hotfix/queue-deadletter",
+        "hotfix/rate-limit-burst",
+        "hotfix/refund-state-sync",
+        "hotfix/report-export-null",
+        "hotfix/tax-rounding-edge"
+      ]
+    },
+    {
+      "target_index": 6,
+      "canonical": "2:40-3:40 PM CT",
+      "distractors": [
+        "8:00-9:00 AM CT",
+        "9:10-10:10 AM CT",
+        "10:20-11:20 AM CT",
+        "11:30 AM-12:30 PM CT",
+        "12:40-1:40 PM CT",
+        "1:50-2:50 PM CT",
+        "3:00-4:00 PM CT",
+        "3:50-4:50 PM CT",
+        "4:10-5:10 PM CT",
+        "5:20-6:20 PM CT",
+        "6:30-7:30 PM CT",
+        "7:40-8:40 PM CT",
+        "8:50-9:50 PM CT",
+        "9:00-10:00 PM CT",
+        "10:10-11:10 PM CT"
+      ]
+    }
+  ]
+}

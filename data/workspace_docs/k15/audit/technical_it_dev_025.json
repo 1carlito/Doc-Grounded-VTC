@@ -1,0 +1,144 @@
+{
+  "audio_id": "technical_it_dev_025",
+  "domain": "technical_it_dev",
+  "scenario": "developer_support",
+  "workspace_title": "Identity Gateway Developer Support Notes",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 4,
+  "total_distractors": 60,
+  "word_count": 944,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 940,
+    "completion_tokens": 2259,
+    "total_tokens": 3199,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "technical_it_dev_025",
+    "domain": "technical_it_dev",
+    "scenario": "developer_support",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "command",
+        "role": "test_command",
+        "canonical": "npm test -- --grep auth --runInBand"
+      },
+      {
+        "target_index": 1,
+        "type": "cli_flag",
+        "role": "test_filter_flag",
+        "canonical": "--grep"
+      },
+      {
+        "target_index": 2,
+        "type": "file_path",
+        "role": "test_file",
+        "canonical": "tests/auth/password-reset.spec.ts"
+      },
+      {
+        "target_index": 3,
+        "type": "code_symbol",
+        "role": "failing_symbol",
+        "canonical": "parseClaimId"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "npm test -- --grep auth --runInBand",
+      "distractors": [
+        "npm test -- --grep sessions --runInBand",
+        "npm test -- --grep password --runInBand",
+        "npm test -- --grep claims --runInBand",
+        "npm test -- --grep csrf --runInBand",
+        "npm test -- --grep cookies --runInBand",
+        "npm test -- --grep oauth --runInBand",
+        "npm test -- --grep mfa --runInBand",
+        "npm test -- --grep webhooks --runInBand",
+        "npm test -- --grep audit --runInBand",
+        "npm test -- --grep tenants --runInBand",
+        "npm test -- --grep rate-limit --runInBand",
+        "npm test -- --grep invitations --runInBand",
+        "npm test -- --grep recovery --runInBand",
+        "npm test -- --grep device-trust --runInBand",
+        "npm test -- --grep token-rotation --runInBand"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "--grep",
+      "distractors": [
+        "--runInBand",
+        "--watch",
+        "--coverage",
+        "--detectOpenHandles",
+        "--forceExit",
+        "--testNamePattern",
+        "--testPathPattern",
+        "--updateSnapshot",
+        "--bail",
+        "--silent",
+        "--verbose",
+        "--json",
+        "--outputFile",
+        "--maxWorkers",
+        "--logHeapUsage"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "tests/auth/password-reset.spec.ts",
+      "distractors": [
+        "tests/auth/login.spec.ts",
+        "tests/auth/logout.spec.ts",
+        "tests/auth/password-change.spec.ts",
+        "tests/auth/session-refresh.spec.ts",
+        "tests/auth/mfa-enrollment.spec.ts",
+        "tests/auth/mfa-challenge.spec.ts",
+        "tests/auth/oauth-callback.spec.ts",
+        "tests/auth/token-rotation.spec.ts",
+        "tests/auth/device-trust.spec.ts",
+        "tests/auth/rate-limit.spec.ts",
+        "tests/auth/invitation-accept.spec.ts",
+        "tests/auth/email-verification.spec.ts",
+        "tests/auth/claim-link.spec.ts",
+        "tests/auth/csrf-cookie.spec.ts",
+        "tests/auth/audit-event.spec.ts"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "parseClaimId",
+      "distractors": [
+        "parseSessionId",
+        "parseTenantId",
+        "parseUserId",
+        "parseDeviceId",
+        "parseRecoveryId",
+        "parseInvitationId",
+        "parseAuditId",
+        "parseTokenId",
+        "parseWebhookId",
+        "parsePolicyId",
+        "parseRoleId",
+        "parseScopeId",
+        "parseNonceId",
+        "parseGrantId",
+        "parseRefreshId"
+      ]
+    }
+  ]
+}

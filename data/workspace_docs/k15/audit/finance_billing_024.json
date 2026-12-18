@@ -1,0 +1,225 @@
+{
+  "audio_id": "finance_billing_024",
+  "domain": "finance_billing",
+  "scenario": "investment_account_update",
+  "workspace_title": "NorthEdge Investment Billing Ops",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 7,
+  "total_distractors": 105,
+  "word_count": 1449,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 1057,
+    "completion_tokens": 3040,
+    "total_tokens": 4097,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "finance_billing_024",
+    "domain": "finance_billing",
+    "scenario": "investment_account_update",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "code_symbol",
+        "role": "allocation_rule_key",
+        "canonical": "rebalance_threshold"
+      },
+      {
+        "target_index": 1,
+        "type": "reference_id",
+        "role": "transfer_reference",
+        "canonical": "TRF-NE-4472-A"
+      },
+      {
+        "target_index": 2,
+        "type": "currency_amount",
+        "role": "transfer_amount",
+        "canonical": "$21760.00"
+      },
+      {
+        "target_index": 3,
+        "type": "percentage",
+        "role": "allocation_percent",
+        "canonical": "5%"
+      },
+      {
+        "target_index": 4,
+        "type": "command",
+        "role": "rebalance_command",
+        "canonical": "python rebalance.py --portfolio PRT-4821"
+      },
+      {
+        "target_index": 5,
+        "type": "acronym_or_initialism",
+        "role": "fund_symbol",
+        "canonical": "FS80"
+      },
+      {
+        "target_index": 6,
+        "type": "plain_number",
+        "role": "share_count",
+        "canonical": "9081"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "rebalance_threshold",
+      "distractors": [
+        "cash_buffer_floor",
+        "dividend_sweep_target",
+        "tax_lot_priority",
+        "wash_sale_guard",
+        "fee_reserve_ratio",
+        "model_drift_band",
+        "income_reinvest_flag",
+        "min_trade_notional",
+        "sleeve_lock_status",
+        "cash_drag_limit",
+        "contribution_split_rule",
+        "withdrawal_source_order",
+        "risk_score_ceiling",
+        "target_weight_source",
+        "drift_review_window"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "TRF-NE-4472-A",
+      "distractors": [
+        "TRF-NE-4418-A",
+        "TRF-NE-4426-A",
+        "TRF-NE-4431-A",
+        "TRF-NE-4440-A",
+        "TRF-NE-4449-A",
+        "TRF-NE-4455-A",
+        "TRF-NE-4463-A",
+        "TRF-NE-4480-A",
+        "TRF-NE-4487-A",
+        "TRF-NE-4495-A",
+        "TRF-NE-4502-A",
+        "TRF-NE-4511-A",
+        "TRF-NE-4524-A",
+        "TRF-NE-4530-A",
+        "TRF-NE-4546-A"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "$21760.00",
+      "distractors": [
+        "$19840.00",
+        "$20315.00",
+        "$20750.00",
+        "$21125.00",
+        "$21490.00",
+        "$22005.00",
+        "$22480.00",
+        "$22910.00",
+        "$23375.00",
+        "$23840.00",
+        "$24115.00",
+        "$24690.00",
+        "$25120.00",
+        "$25605.00",
+        "$26080.00"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "5%",
+      "distractors": [
+        "1%",
+        "2%",
+        "3%",
+        "4%",
+        "6%",
+        "7%",
+        "8%",
+        "9%",
+        "10%",
+        "11%",
+        "12%",
+        "13%",
+        "14%",
+        "15%",
+        "16%"
+      ]
+    },
+    {
+      "target_index": 4,
+      "canonical": "python rebalance.py --portfolio PRT-4821",
+      "distractors": [
+        "python rebalance.py --portfolio PRT-4806",
+        "python rebalance.py --portfolio PRT-4810",
+        "python rebalance.py --portfolio PRT-4814",
+        "python rebalance.py --portfolio PRT-4818",
+        "python rebalance.py --portfolio PRT-4825",
+        "python rebalance.py --portfolio PRT-4829",
+        "python rebalance.py --portfolio PRT-4833",
+        "python rebalance.py --portfolio PRT-4837",
+        "python rebalance.py --portfolio PRT-4841",
+        "python rebalance.py --portfolio PRT-4845",
+        "python rebalance.py --portfolio PRT-4849",
+        "python rebalance.py --portfolio PRT-4853",
+        "python rebalance.py --portfolio PRT-4857",
+        "python rebalance.py --portfolio PRT-4861",
+        "python rebalance.py --portfolio PRT-4865"
+      ]
+    },
+    {
+      "target_index": 5,
+      "canonical": "FS80",
+      "distractors": [
+        "FS65",
+        "FS68",
+        "FS71",
+        "FS74",
+        "FS77",
+        "FS83",
+        "FS86",
+        "FS89",
+        "FS92",
+        "FS95",
+        "FS98",
+        "FS101",
+        "FS104",
+        "FS107",
+        "FS110"
+      ]
+    },
+    {
+      "target_index": 6,
+      "canonical": "9081",
+      "distractors": [
+        "9016",
+        "9024",
+        "9037",
+        "9045",
+        "9058",
+        "9066",
+        "9074",
+        "9093",
+        "9105",
+        "9118",
+        "9126",
+        "9139",
+        "9147",
+        "9155",
+        "9168"
+      ]
+    }
+  ]
+}

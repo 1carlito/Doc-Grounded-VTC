@@ -1,0 +1,171 @@
+{
+  "audio_id": "education_workplace_015",
+  "domain": "education_workplace",
+  "scenario": "facilities_request",
+  "workspace_title": "Campus Facilities Request Ledger",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 5,
+  "total_distractors": 75,
+  "word_count": 1489,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 985,
+    "completion_tokens": 2876,
+    "total_tokens": 3861,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "education_workplace_015",
+    "domain": "education_workplace",
+    "scenario": "facilities_request",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "reference_id",
+        "role": "facilities_ticket",
+        "canonical": "HVAC-BLDG-C-91"
+      },
+      {
+        "target_index": 1,
+        "type": "product_code",
+        "role": "room_number",
+        "canonical": "LAB-3C"
+      },
+      {
+        "target_index": 2,
+        "type": "date",
+        "role": "requested_date",
+        "canonical": "August 8, 2026"
+      },
+      {
+        "target_index": 3,
+        "type": "time",
+        "role": "access_window",
+        "canonical": "8:49-9:49 PM PT"
+      },
+      {
+        "target_index": 4,
+        "type": "phone_extension",
+        "role": "requester_extension",
+        "canonical": "ext3803"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "HVAC-BLDG-C-91",
+      "distractors": [
+        "HVAC-BLDG-C-84",
+        "HVAC-BLDG-C-85",
+        "HVAC-BLDG-C-86",
+        "HVAC-BLDG-C-87",
+        "HVAC-BLDG-C-88",
+        "HVAC-BLDG-C-89",
+        "HVAC-BLDG-C-90",
+        "HVAC-BLDG-C-92",
+        "HVAC-BLDG-C-93",
+        "HVAC-BLDG-C-94",
+        "HVAC-BLDG-C-95",
+        "HVAC-BLDG-C-96",
+        "HVAC-BLDG-C-97",
+        "HVAC-BLDG-C-98",
+        "HVAC-BLDG-C-99"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "LAB-3C",
+      "distractors": [
+        "LAB-3A",
+        "LAB-3B",
+        "LAB-3D",
+        "LAB-3E",
+        "LAB-3F",
+        "LAB-3G",
+        "LAB-3H",
+        "LAB-3J",
+        "LAB-3K",
+        "LAB-3L",
+        "LAB-3M",
+        "LAB-3N",
+        "LAB-3P",
+        "LAB-3Q",
+        "LAB-3R"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "August 8, 2026",
+      "distractors": [
+        "August 1, 2026",
+        "August 2, 2026",
+        "August 3, 2026",
+        "August 4, 2026",
+        "August 5, 2026",
+        "August 6, 2026",
+        "August 7, 2026",
+        "August 9, 2026",
+        "August 10, 2026",
+        "August 11, 2026",
+        "August 12, 2026",
+        "August 13, 2026",
+        "August 14, 2026",
+        "August 15, 2026",
+        "August 16, 2026"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "8:49-9:49 PM PT",
+      "distractors": [
+        "7:04-8:04 PM PT",
+        "7:19-8:19 PM PT",
+        "7:34-8:34 PM PT",
+        "7:49-8:49 PM PT",
+        "8:04-9:04 PM PT",
+        "8:19-9:19 PM PT",
+        "8:34-9:34 PM PT",
+        "9:04-10:04 PM PT",
+        "9:19-10:19 PM PT",
+        "9:34-10:34 PM PT",
+        "9:49-10:49 PM PT",
+        "10:04-11:04 PM PT",
+        "10:19-11:19 PM PT",
+        "10:34-11:34 PM PT",
+        "10:49-11:49 PM PT"
+      ]
+    },
+    {
+      "target_index": 4,
+      "canonical": "ext3803",
+      "distractors": [
+        "ext3796",
+        "ext3797",
+        "ext3798",
+        "ext3799",
+        "ext3800",
+        "ext3801",
+        "ext3802",
+        "ext3804",
+        "ext3805",
+        "ext3806",
+        "ext3807",
+        "ext3808",
+        "ext3809",
+        "ext3810",
+        "ext3811"
+      ]
+    }
+  ]
+}

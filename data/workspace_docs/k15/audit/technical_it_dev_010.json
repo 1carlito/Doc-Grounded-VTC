@@ -1,0 +1,117 @@
+{
+  "audio_id": "technical_it_dev_010",
+  "domain": "technical_it_dev",
+  "scenario": "network_configuration",
+  "workspace_title": "EdgeNet Relay Configuration",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 3,
+  "total_distractors": 45,
+  "word_count": 983,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 897,
+    "completion_tokens": 2755,
+    "total_tokens": 3652,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "technical_it_dev_010",
+    "domain": "technical_it_dev",
+    "scenario": "network_configuration",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "ip_address",
+        "role": "gateway_ip",
+        "canonical": "10.23.43.63"
+      },
+      {
+        "target_index": 1,
+        "type": "port_number",
+        "role": "service_port",
+        "canonical": "42428"
+      },
+      {
+        "target_index": 2,
+        "type": "environment_variable",
+        "role": "network_env_var",
+        "canonical": "SERVICE_PORT"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "10.23.43.63",
+      "distractors": [
+        "10.23.43.48",
+        "10.23.43.49",
+        "10.23.43.50",
+        "10.23.43.51",
+        "10.23.43.52",
+        "10.23.43.53",
+        "10.23.43.54",
+        "10.23.43.55",
+        "10.23.43.56",
+        "10.23.43.57",
+        "10.23.43.58",
+        "10.23.43.59",
+        "10.23.43.60",
+        "10.23.43.61",
+        "10.23.43.62"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "42428",
+      "distractors": [
+        "42420",
+        "42421",
+        "42422",
+        "42423",
+        "42424",
+        "42425",
+        "42426",
+        "42427",
+        "42429",
+        "42430",
+        "42431",
+        "42432",
+        "42433",
+        "42434",
+        "42435"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "SERVICE_PORT",
+      "distractors": [
+        "RELAY_BIND_ADDRESS",
+        "RELAY_GATEWAY_ADDRESS",
+        "RELAY_SUBNET_CIDR",
+        "RELAY_INTERFACE",
+        "RELAY_ROUTE_TABLE",
+        "SERVICE_HOST",
+        "SERVICE_PROTOCOL",
+        "SERVICE_TIMEOUT_MS",
+        "SERVICE_RETRY_LIMIT",
+        "SERVICE_BACKOFF_MS",
+        "SERVICE_TLS_ENABLED",
+        "SERVICE_TLS_CERT_PATH",
+        "SERVICE_TLS_KEY_PATH",
+        "SERVICE_HEALTH_PATH",
+        "SERVICE_METRICS_PATH"
+      ]
+    }
+  ]
+}

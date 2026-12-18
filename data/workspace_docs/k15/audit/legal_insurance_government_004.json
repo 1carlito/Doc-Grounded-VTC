@@ -1,0 +1,117 @@
+{
+  "audio_id": "legal_insurance_government_004",
+  "domain": "legal_insurance_government",
+  "scenario": "court_filing",
+  "workspace_title": "CivicClaims Court Filing Workspace",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 3,
+  "total_distractors": 45,
+  "word_count": 1570,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 912,
+    "completion_tokens": 2990,
+    "total_tokens": 3902,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "legal_insurance_government_004",
+    "domain": "legal_insurance_government",
+    "scenario": "court_filing",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "reference_id",
+        "role": "docket_number",
+        "canonical": "DKT-2026-05-771"
+      },
+      {
+        "target_index": 1,
+        "type": "reference_id",
+        "role": "exhibit_label",
+        "canonical": "EX-A-17"
+      },
+      {
+        "target_index": 2,
+        "type": "date",
+        "role": "filing_date",
+        "canonical": "January 14, 2026"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "DKT-2026-05-771",
+      "distractors": [
+        "DKT-2026-05-764",
+        "DKT-2026-05-765",
+        "DKT-2026-05-766",
+        "DKT-2026-05-767",
+        "DKT-2026-05-768",
+        "DKT-2026-05-769",
+        "DKT-2026-05-770",
+        "DKT-2026-05-772",
+        "DKT-2026-05-773",
+        "DKT-2026-05-774",
+        "DKT-2026-05-775",
+        "DKT-2026-05-776",
+        "DKT-2026-05-777",
+        "DKT-2026-05-778",
+        "DKT-2026-05-779"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "EX-A-17",
+      "distractors": [
+        "EX-A-09",
+        "EX-A-10",
+        "EX-A-11",
+        "EX-A-12",
+        "EX-A-13",
+        "EX-A-14",
+        "EX-A-15",
+        "EX-A-16",
+        "EX-A-18",
+        "EX-A-19",
+        "EX-A-20",
+        "EX-A-21",
+        "EX-A-22",
+        "EX-A-23",
+        "EX-A-24"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "January 14, 2026",
+      "distractors": [
+        "January 6, 2026",
+        "January 7, 2026",
+        "January 8, 2026",
+        "January 9, 2026",
+        "January 10, 2026",
+        "January 11, 2026",
+        "January 12, 2026",
+        "January 13, 2026",
+        "January 15, 2026",
+        "January 16, 2026",
+        "January 17, 2026",
+        "January 18, 2026",
+        "January 19, 2026",
+        "January 20, 2026",
+        "January 21, 2026"
+      ]
+    }
+  ]
+}

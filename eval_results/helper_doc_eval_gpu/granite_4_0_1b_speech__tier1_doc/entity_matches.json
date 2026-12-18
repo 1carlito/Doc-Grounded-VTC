@@ -1,0 +1,3127 @@
+{
+  "schema_version": 1,
+  "run_metadata": {
+    "schema_version": 1,
+    "model_id": "granite_4_0_1b_speech__tier1_doc",
+    "base_model_id": "granite_4_0_1b_speech",
+    "provider": "huggingface_local_gpu",
+    "model": "ibm-granite/granite-4.0-1b-speech",
+    "leaderboard_rank": 57,
+    "condition": "tier1_doc",
+    "system_prompt": "/home/ubuntu/asr-bench/prompts/transcribe_v2_shared.txt",
+    "prompt_sha256": "e23a271e3a7c4c62724eae4e485e78ab3cbc3a6de4f51ee29d2dc9e4863a9c02",
+    "context_doc": "/home/ubuntu/asr-bench/prompts/context_tier1_general_cs_v1.md",
+    "context_doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9",
+    "docs_root": null,
+    "dtype": "float32",
+    "input_mode": "granite_chat_template",
+    "doc_token_delta_clip1": 2270,
+    "max_new_tokens": 448,
+    "evaluation_date": "2026-12-15",
+    "entity_verifier": {
+      "id": "openai_gpt_5_5_v1",
+      "provider": "openai",
+      "model": "gpt-5.5",
+      "endpoint_or_api": "https://api.openai.com/v1/chat/completions",
+      "config_digest": "9481230dd3d865a39d85081a446b7cc04847e65106de30f58f55c8ea73ad8cce",
+      "cache_mode": "live-fill"
+    }
+  },
+  "aggregate": {
+    "datapoint_count": 55,
+    "task_success_count": 0,
+    "task_success_rate": 0.0,
+    "entity_count": 260,
+    "present_entity_count": 0,
+    "entity_capture_rate": 0.0,
+    "by_type": {
+      "email_address": {
+        "total": 8,
+        "present": 0,
+        "rate": 0.0
+      },
+      "url": {
+        "total": 28,
+        "present": 0,
+        "rate": 0.0
+      },
+      "ip_address": {
+        "total": 17,
+        "present": 0,
+        "rate": 0.0
+      },
+      "port_number": {
+        "total": 19,
+        "present": 0,
+        "rate": 0.0
+      },
+      "command": {
+        "total": 39,
+        "present": 0,
+        "rate": 0.0
+      },
+      "cli_flag": {
+        "total": 40,
+        "present": 0,
+        "rate": 0.0
+      },
+      "file_path": {
+        "total": 27,
+        "present": 0,
+        "rate": 0.0
+      },
+      "environment_variable": {
+        "total": 30,
+        "present": 0,
+        "rate": 0.0
+      },
+      "code_symbol": {
+        "total": 12,
+        "present": 0,
+        "rate": 0.0
+      },
+      "version": {
+        "total": 24,
+        "present": 0,
+        "rate": 0.0
+      },
+      "plain_number": {
+        "total": 1,
+        "present": 0,
+        "rate": 0.0
+      },
+      "time": {
+        "total": 6,
+        "present": 0,
+        "rate": 0.0
+      },
+      "acronym_or_initialism": {
+        "total": 7,
+        "present": 0,
+        "rate": 0.0
+      },
+      "domain_term": {
+        "total": 2,
+        "present": 0,
+        "rate": 0.0
+      }
+    }
+  },
+  "items": [
+    {
+      "audio_id": "technical_it_dev_001",
+      "model_transcript": "# 1.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "npm run deploy --target staging",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the deploy command or its tokens."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--plan",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the --plan flag or a recoverable spoken equivalent."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v3.1.9",
+          "present": false,
+          "evidence": "1",
+          "reason": "The transcript only contains a standalone 1, which is insufficient to recover version v3.1.9."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3046.4,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2754,
+        "completion_tokens": 5,
+        "total_tokens": 2759,
+        "peak_vram_mb": 9509.5,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_002",
+      "model_transcript": "# 1.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "iptables -A INPUT -s 10.41.8.9 -j DROP",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the iptables command or its required flags, IP address, and DROP action."
+        },
+        {
+          "target_index": 1,
+          "type": "ip_address",
+          "canonical": "192.0.2.17",
+          "present": false,
+          "evidence": "1",
+          "reason": "The transcript only contains a standalone 1, not enough to recover the IP address 192.0.2.17."
+        },
+        {
+          "target_index": 2,
+          "type": "port_number",
+          "canonical": "50051",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the port number 50051."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3074.0,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2727,
+        "completion_tokens": 5,
+        "total_tokens": 2732,
+        "peak_vram_mb": 9607.8,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_003",
+      "model_transcript": "# 1.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "ip_address",
+          "canonical": "198.51.100.18",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the spoken IP address or enough digits/separators to recover 198.51.100.18."
+        },
+        {
+          "target_index": 1,
+          "type": "port_number",
+          "canonical": "51840",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the port number 51840."
+        },
+        {
+          "target_index": 2,
+          "type": "environment_variable",
+          "canonical": "ALLOWLIST_CIDR",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the environment variable name ALLOWLIST_CIDR or its spoken form."
+        },
+        {
+          "target_index": 3,
+          "type": "file_path",
+          "canonical": "config/network/zone-east.yaml",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the file path config/network/zone-east.yaml."
+        },
+        {
+          "target_index": 4,
+          "type": "command",
+          "canonical": "ip route add 10.42.0.0/16 via 10.0.0.1",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the command or enough tokens to recover it."
+        },
+        {
+          "target_index": 5,
+          "type": "domain_term",
+          "canonical": "network route aggregation",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the phrase network route aggregation."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 4351.2,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3288,
+        "completion_tokens": 5,
+        "total_tokens": 3293,
+        "peak_vram_mb": 9638.4,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_004",
+      "model_transcript": "# 1.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "npm test -- --grep auth",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the command or any recoverable spoken form of it."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "-k",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the -k flag or a recoverable spoken equivalent."
+        },
+        {
+          "target_index": 2,
+          "type": "file_path",
+          "canonical": "src/billing/__tests__/ledger.test.ts",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the file path or any recoverable spoken form of it."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3432.4,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2820,
+        "completion_tokens": 5,
+        "total_tokens": 2825,
+        "peak_vram_mb": 9638.4,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_005",
+      "model_transcript": "# 1.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "email_address",
+          "canonical": "lio.quill@access-mail.example.org",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the email address or any recoverable spoken form of it."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "ACCOUNT_REGION",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the environment variable ACCOUNT_REGION or a recoverable spoken form."
+        },
+        {
+          "target_index": 2,
+          "type": "url",
+          "canonical": "https://admin.partscrate.besimple.ai/users/invite/batch-7",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the URL or any recoverable spoken form of it."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--role",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the CLI flag --role or a recoverable spoken form."
+        },
+        {
+          "target_index": 4,
+          "type": "acronym_or_initialism",
+          "canonical": "OIDC",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the acronym OIDC or its spoken letters."
+        },
+        {
+          "target_index": 5,
+          "type": "domain_term",
+          "canonical": "automated account provisioning",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the domain term automated account provisioning."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 4345.3,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3213,
+        "completion_tokens": 5,
+        "total_tokens": 3218,
+        "peak_vram_mb": 9638.4,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_006",
+      "model_transcript": "# 1.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "version",
+          "canonical": "v4.9.11",
+          "present": false,
+          "evidence": "1",
+          "reason": "The transcript only contains '# 1.' and does not provide the full version v4.9.11."
+        },
+        {
+          "target_index": 1,
+          "type": "url",
+          "canonical": "https://health.partscrate.example.net/probes/checkout/live",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript contains no URL or hostname matching the target healthcheck URL."
+        },
+        {
+          "target_index": 2,
+          "type": "command",
+          "canonical": "python scripts/check_release.py --strike",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript contains no command text matching the target validation command."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--config",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript contains no CLI flag matching --config."
+        },
+        {
+          "target_index": 4,
+          "type": "file_path",
+          "canonical": "reports/release/v2.8.1.json",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript contains no file path matching the target report path."
+        },
+        {
+          "target_index": 5,
+          "type": "code_symbol",
+          "canonical": "feature/clinic-intake",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript contains no branch name or code symbol matching feature/clinic-intake."
+        },
+        {
+          "target_index": 6,
+          "type": "time",
+          "canonical": "2:10-3:10 PM CT",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript contains no time window matching 2:10-3:10 PM CT."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 4297.2,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3270,
+        "completion_tokens": 5,
+        "total_tokens": 3275,
+        "peak_vram_mb": 9638.4,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_007",
+      "model_transcript": "# 1. spelling, punctuation, and capitalization",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "cli_flag",
+          "canonical": "--rollback",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the rollback flag or a recoverable spoken/written equivalent."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "READ_REPLICA_HOST",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the environment variable name or a recoverable spelling of it."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v5.7.13",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the version value or a recoverable spoken/written equivalent."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3424.3,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2691,
+        "completion_tokens": 12,
+        "total_tokens": 2703,
+        "peak_vram_mb": 9638.4,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_008",
+      "model_transcript": "# 1. general software engineering and programming",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "kubectl rollout status deploy/payment-api",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the deploy command or any recoverable portion of it."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--preview-only",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the --preview-only flag or a spoken equivalent."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v2.3.7",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the version v2.3.7 or a spoken equivalent."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3324.9,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2733,
+        "completion_tokens": 10,
+        "total_tokens": 2743,
+        "peak_vram_mb": 9638.4,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_009",
+      "model_transcript": "# 1.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "aws wafv2 update-ip-set --name blocklist",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the command or any recoverable portion of it."
+        },
+        {
+          "target_index": 1,
+          "type": "ip_address",
+          "canonical": "203.0.113.19",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the IP address or a spoken equivalent."
+        },
+        {
+          "target_index": 2,
+          "type": "port_number",
+          "canonical": "24967",
+          "present": false,
+          "evidence": "# 1.",
+          "reason": "The transcript only contains an unrelated number and does not support port 24967."
+        },
+        {
+          "target_index": 3,
+          "type": "url",
+          "canonical": "https://status.greyhaven.example.org/incidents/GHV-1425",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the URL or enough information to recover it."
+        },
+        {
+          "target_index": 4,
+          "type": "time",
+          "canonical": "4:20 PM PT",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the incident time or timezone."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3502.9,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2871,
+        "completion_tokens": 5,
+        "total_tokens": 2876,
+        "peak_vram_mb": 9638.4,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_010",
+      "model_transcript": "# 1. config review",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "ip_address",
+          "canonical": "10.23.43.63",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the gateway IP address or any spoken/dotted digit sequence matching 10.23.43.63."
+        },
+        {
+          "target_index": 1,
+          "type": "port_number",
+          "canonical": "42428",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the port number 42428."
+        },
+        {
+          "target_index": 2,
+          "type": "environment_variable",
+          "canonical": "SERVICE_PORT",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the environment variable name SERVICE_PORT or a recoverable spoken equivalent."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 2973.6,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2670,
+        "completion_tokens": 7,
+        "total_tokens": 2677,
+        "peak_vram_mb": 9638.4,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_011",
+      "model_transcript": "# 1.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "pnpm vitest run src/billing/ledger.test.ts",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the command or enough tokens to recover it."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--grep",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the --grep flag or a spoken equivalent."
+        },
+        {
+          "target_index": 2,
+          "type": "file_path",
+          "canonical": "tests/auth/login.spec.ts",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the file path or enough information to recover it."
+        },
+        {
+          "target_index": 3,
+          "type": "code_symbol",
+          "canonical": "auth_token_cache",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the code symbol or a recoverable spoken form."
+        },
+        {
+          "target_index": 4,
+          "type": "url",
+          "canonical": "https://issues.fixledger.example.com/browse/LEDGER-1527",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the URL or enough components to recover it."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3726.5,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2982,
+        "completion_tokens": 5,
+        "total_tokens": 2987,
+        "peak_vram_mb": 9638.4,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_012",
+      "model_transcript": "# 1.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "email_address",
+          "canonical": "anya-lane@craftmail.example.net",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the email address or a recoverable spoken form of it."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "USER_PROVISIONING_MODE",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the environment variable name or a recoverable spoken form of it."
+        },
+        {
+          "target_index": 2,
+          "type": "url",
+          "canonical": "https://admin.stocklane.example.org/accounts/scim/setup",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the URL or a recoverable spoken form of it."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--invite-only",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the CLI flag or a recoverable spoken form of it."
+        },
+        {
+          "target_index": 4,
+          "type": "acronym_or_initialism",
+          "canonical": "SAML",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the acronym SAML or a recoverable spoken form of it."
+        },
+        {
+          "target_index": 5,
+          "type": "file_path",
+          "canonical": ".env.provision.local",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the file path or a recoverable spoken form of it."
+        },
+        {
+          "target_index": 6,
+          "type": "code_symbol",
+          "canonical": "billing_read_only",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the code symbol or a recoverable spoken form of it."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3929.8,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3087,
+        "completion_tokens": 5,
+        "total_tokens": 3092,
+        "peak_vram_mb": 9638.4,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_013",
+      "model_transcript": "# 1.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "version",
+          "canonical": "v7.10.40",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the release version or any recoverable spoken form of v7.10.40."
+        },
+        {
+          "target_index": 1,
+          "type": "url",
+          "canonical": "https://health.stocklane.example.com/warehouse/api/ready",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the healthcheck URL or enough information to recover it."
+        },
+        {
+          "target_index": 2,
+          "type": "command",
+          "canonical": "npm run validate -- --config release.json",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the validation command or any recoverable command tokens."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3429.6,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2820,
+        "completion_tokens": 5,
+        "total_tokens": 2825,
+        "peak_vram_mb": 9638.4,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_014",
+      "model_transcript": "# 1.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "cli_flag",
+          "canonical": "--down",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the rollback flag or any recognizable equivalent of '--down'."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "DB_MIGRATION_LOCK",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the environment variable DB_MIGRATION_LOCK."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v2.13.13",
+          "present": false,
+          "evidence": "# 1",
+          "reason": "The transcript only contains '# 1.' and does not provide the version v2.13.13."
+        },
+        {
+          "target_index": 3,
+          "type": "file_path",
+          "canonical": "schema/patches/v4_2_0.yaml",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the migration file path schema/patches/v4_2_0.yaml."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3418.5,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2844,
+        "completion_tokens": 5,
+        "total_tokens": 2849,
+        "peak_vram_mb": 9638.4,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_015",
+      "model_transcript": "# 1.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "gcloud run deploy checkout-api --region us-central1",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript does not contain the deploy command or recoverable command tokens."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--dry-run",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript does not contain the dry-run flag."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v1.5.5",
+          "present": false,
+          "evidence": "1",
+          "reason": "Transcript only contains a standalone 1, not the full version v1.5.5."
+        },
+        {
+          "target_index": 3,
+          "type": "environment_variable",
+          "canonical": "DEPLOY_REGION",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript does not contain the environment variable name."
+        },
+        {
+          "target_index": 4,
+          "type": "port_number",
+          "canonical": "15672",
+          "present": false,
+          "evidence": "1",
+          "reason": "Transcript only contains 1, not the full port number 15672."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3936.9,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3096,
+        "completion_tokens": 5,
+        "total_tokens": 3101,
+        "peak_vram_mb": 9638.4,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_016",
+      "model_transcript": "# 1.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "kubectl cordon node-17",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript contains no speech evidence for the kubectl command."
+        },
+        {
+          "target_index": 1,
+          "type": "ip_address",
+          "canonical": "172.20.84.104",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript contains no speech evidence for the IP address."
+        },
+        {
+          "target_index": 2,
+          "type": "port_number",
+          "canonical": "15555",
+          "present": false,
+          "evidence": "1",
+          "reason": "The transcript only contains '1', which is insufficient to recover port 15555."
+        },
+        {
+          "target_index": 3,
+          "type": "url",
+          "canonical": "https://status.fixledger.example.net/incidents/LEDGER-1663",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript contains no speech evidence for the URL."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3887.1,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2997,
+        "completion_tokens": 5,
+        "total_tokens": 3002,
+        "peak_vram_mb": 9638.4,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_017",
+      "model_transcript": "# 1.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "ip_address",
+          "canonical": "192.0.2.22",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the gateway IP address or a recoverable spoken form of 192.0.2.22."
+        },
+        {
+          "target_index": 1,
+          "type": "port_number",
+          "canonical": "11075",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the port number 11075 or its spoken form."
+        },
+        {
+          "target_index": 2,
+          "type": "environment_variable",
+          "canonical": "EDGE_GATEWAY_IP",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the environment variable EDGE_GATEWAY_IP or a recoverable spelling."
+        },
+        {
+          "target_index": 3,
+          "type": "file_path",
+          "canonical": "ops/router.d/tenant-7.json",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the file path ops/router.d/tenant-7.json or its spoken components."
+        },
+        {
+          "target_index": 4,
+          "type": "command",
+          "canonical": "dig edge.internal.atlas +short",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the command dig edge.internal.atlas +short or enough tokens to recover it."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3904.0,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3006,
+        "completion_tokens": 5,
+        "total_tokens": 3011,
+        "peak_vram_mb": 9638.4,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_018",
+      "model_transcript": "# 1.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "pytest tests/claims/test_parser.py -k denial",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the pytest command or any recoverable command tokens."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--testNamePattern",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the --testNamePattern flag or a recoverable spoken equivalent."
+        },
+        {
+          "target_index": 2,
+          "type": "file_path",
+          "canonical": "test/clinic/referral_test.py",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the file path or recoverable path components."
+        },
+        {
+          "target_index": 3,
+          "type": "code_symbol",
+          "canonical": "UserInviteFlow",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the UserInviteFlow symbol or its spoken Pascal case form."
+        },
+        {
+          "target_index": 4,
+          "type": "url",
+          "canonical": "https://issues.freightforge.example.org/tickets/FF-1765",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the URL or any recoverable hostname/path components."
+        },
+        {
+          "target_index": 5,
+          "type": "version",
+          "canonical": "v1.0.0",
+          "present": false,
+          "evidence": "1",
+          "reason": "The transcript contains only '1', which is insufficient to recover the full version v1.0.0."
+        },
+        {
+          "target_index": 6,
+          "type": "environment_variable",
+          "canonical": "APP_RUNTIME_MODE",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the APP_RUNTIME_MODE environment variable or its spoken form."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 4645.1,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3456,
+        "completion_tokens": 5,
+        "total_tokens": 3461,
+        "peak_vram_mb": 9677.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_019",
+      "model_transcript": "# 1.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "email_address",
+          "canonical": "samira.ops+scim@bench.besimple.com",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript contains no speech content supporting the email address."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "SCRIM_BASE_URL",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript contains no speech content supporting the environment variable."
+        },
+        {
+          "target_index": 2,
+          "type": "url",
+          "canonical": "https://admin.polargate.example.com/tenants/northstar/scim",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript contains no speech content supporting the URL."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--provision-user",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript contains no speech content supporting the CLI flag."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3739.9,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2970,
+        "completion_tokens": 5,
+        "total_tokens": 2975,
+        "peak_vram_mb": 9677.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_020",
+      "model_transcript": "# 1.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "version",
+          "canonical": "v3.18.28",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the spoken or written version value v3.18.28."
+        },
+        {
+          "target_index": 1,
+          "type": "url",
+          "canonical": "https://health.polargate.example.net/probes/admin/ready",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain enough evidence to recover the specified healthcheck URL."
+        },
+        {
+          "target_index": 2,
+          "type": "command",
+          "canonical": "curl -f https://status.atlas.com/health",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the curl command or its URL and flag."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--settings-file",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the CLI flag --settings-file."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3506.4,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2868,
+        "completion_tokens": 5,
+        "total_tokens": 2873,
+        "peak_vram_mb": 9677.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_021",
+      "model_transcript": "# 1.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "cli_flag",
+          "canonical": "--revert-last",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the rollback flag or any recoverable form of --revert-last."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "DATABASE_URL",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the environment variable DATABASE_URL or a recoverable spoken spelling of it."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v6.1.1",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the version v6.1.1."
+        },
+        {
+          "target_index": 3,
+          "type": "file_path",
+          "canonical": "db/migrate/1842_create_payroll_audit.rb",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the migration file path db/migrate/1842_create_payroll_audit.rb."
+        },
+        {
+          "target_index": 4,
+          "type": "command",
+          "canonical": "rails db:migrate VERSION=20260506124",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the command rails db:migrate VERSION=20260506124."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3737.8,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2973,
+        "completion_tokens": 5,
+        "total_tokens": 2978,
+        "peak_vram_mb": 9677.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_022",
+      "model_transcript": "# 1.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "npm run deploy -- --target staging --change-ticket CHG-2620",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the deploy command or its required flags and change ticket."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--dry-run",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the dry-run flag."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v5.7.3",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the release version v5.7.3."
+        },
+        {
+          "target_index": 3,
+          "type": "environment_variable",
+          "canonical": "RELEASE_CHANNEL",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the environment variable RELEASE_CHANNEL."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3624.7,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2898,
+        "completion_tokens": 5,
+        "total_tokens": 2903,
+        "peak_vram_mb": 9677.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_023",
+      "model_transcript": "# 1. spelling and punctuation",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "iptables -A INPUT -s 10.41.8.9 .j DROP -m comment --comment INC-8141",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the iptables command or any recoverable part of the canonical command."
+        },
+        {
+          "target_index": 1,
+          "type": "ip_address",
+          "canonical": "198.51.100.23",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the IP address 198.51.100.23."
+        },
+        {
+          "target_index": 2,
+          "type": "port_number",
+          "canonical": "6143",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the port number 6143."
+        },
+        {
+          "target_index": 3,
+          "type": "url",
+          "canonical": "https://status.depotmesh.example.com/incidents/DEPOT-1901",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the status URL or hostname/path components needed to recover it."
+        },
+        {
+          "target_index": 4,
+          "type": "time",
+          "canonical": "8:50 PM PT",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the time 8:50 PM Pacific/PT."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 4491.5,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3297,
+        "completion_tokens": 8,
+        "total_tokens": 3305,
+        "peak_vram_mb": 9677.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_024",
+      "model_transcript": "# 1.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "ip_address",
+          "canonical": "203.0.113.24",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the gateway IP address or any recoverable spoken form of 203.0.113.24."
+        },
+        {
+          "target_index": 1,
+          "type": "port_number",
+          "canonical": "59663",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the service port 59663 or a recoverable spoken form."
+        },
+        {
+          "target_index": 2,
+          "type": "environment_variable",
+          "canonical": "ROUTER_CIDR_BLOCK",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the environment variable name ROUTER_CIDR_BLOCK or its spelled form."
+        },
+        {
+          "target_index": 3,
+          "type": "file_path",
+          "canonical": "config/edge/tenant-routes.yaml",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the file path config/edge/tenant-routes.yaml or a recoverable equivalent."
+        },
+        {
+          "target_index": 4,
+          "type": "command",
+          "canonical": "ip route add 10.42.0.0/16 via 10.0.0.1 table edge-blue",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the command or any recoverable command tokens matching the canonical value."
+        },
+        {
+          "target_index": 5,
+          "type": "acronym_or_initialism",
+          "canonical": "LAN",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the acronym LAN or the letters L A N."
+        },
+        {
+          "target_index": 6,
+          "type": "cli_flag",
+          "canonical": "--config-file",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the CLI flag --config-file or its spoken form."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 4341.9,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3297,
+        "completion_tokens": 5,
+        "total_tokens": 3302,
+        "peak_vram_mb": 9677.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_025",
+      "model_transcript": "# 1.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "npm test -- --grep auth --runInBand",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the command or enough tokens to recover it."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--grep",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the --grep flag or a spoken equivalent."
+        },
+        {
+          "target_index": 2,
+          "type": "file_path",
+          "canonical": "tests/auth/password-reset.spec.ts",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the file path or enough information to recover it."
+        },
+        {
+          "target_index": 3,
+          "type": "code_symbol",
+          "canonical": "parseClaimId",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the code symbol or a spoken equivalent."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3847.3,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2994,
+        "completion_tokens": 5,
+        "total_tokens": 2999,
+        "peak_vram_mb": 9677.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_026",
+      "model_transcript": "# 1.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "email_address",
+          "canonical": "dima-yost@patchbay.example.net",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the email address or any recoverable spoken form of it."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "SCIM_INVITE_MODE",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the environment variable name or a recoverable spelling of it."
+        },
+        {
+          "target_index": 2,
+          "type": "url",
+          "canonical": "https://admin.pinevector.besimple.com/orgs/riverbend/users",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the URL or any recoverable spoken form of it."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--invite-only",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the CLI flag or a recoverable spoken form of it."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3958.0,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3099,
+        "completion_tokens": 5,
+        "total_tokens": 3104,
+        "peak_vram_mb": 9677.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_027",
+      "model_transcript": "# 1.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "version",
+          "canonical": "v2.5.25",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the version v2.5.25 or a recoverable spoken equivalent."
+        },
+        {
+          "target_index": 1,
+          "type": "url",
+          "canonical": "https://health.pinevector.example.org/probes/search/ready",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the healthcheck URL or its components."
+        },
+        {
+          "target_index": 2,
+          "type": "command",
+          "canonical": "python scripts/check_release.py --strict --channel canary",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the validation command or recoverable command tokens."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--strict-config",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the CLI flag --strict-config."
+        },
+        {
+          "target_index": 4,
+          "type": "file_path",
+          "canonical": "reports/release/canary-summary.json",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the report file path."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3930.7,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3027,
+        "completion_tokens": 5,
+        "total_tokens": 3032,
+        "peak_vram_mb": 9677.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_028",
+      "model_transcript": "# 1.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "cli_flag",
+          "canonical": "--rollback",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the rollback flag or any recognizable equivalent."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "LEDGER_REPLICA_HOST",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the environment variable name or a recoverable spoken form."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v5.8.48",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the version v5.8.48 or any close corrupted substring."
+        },
+        {
+          "target_index": 3,
+          "type": "file_path",
+          "canonical": "migrations/20260506_add_claim_index.sql",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the migration file path or a recoverable equivalent."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3698.4,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2904,
+        "completion_tokens": 5,
+        "total_tokens": 2909,
+        "peak_vram_mb": 9677.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_029",
+      "model_transcript": "# 1.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "kubectl rollout status deploy/payment-api --timeout=90s",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the kubectl rollout command or any recoverable portion of it."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--preview-only",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the --preview-only flag or a recoverable spoken equivalent."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v4.9.1",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain version v4.9.1 or a recoverable spoken equivalent."
+        },
+        {
+          "target_index": 3,
+          "type": "environment_variable",
+          "canonical": "SERVICE_TIER",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the environment variable SERVICE_TIER or a recoverable spoken equivalent."
+        },
+        {
+          "target_index": 4,
+          "type": "port_number",
+          "canonical": "37271",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain port number 37271 or a recoverable spoken equivalent."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3864.2,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3030,
+        "completion_tokens": 5,
+        "total_tokens": 3035,
+        "peak_vram_mb": 9677.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_030",
+      "model_transcript": "# 1. spelling and punctuation",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "aws wafv2 update-ip-set --name blocklist --lock-token WAF-9729",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the command or any recoverable command tokens."
+        },
+        {
+          "target_index": 1,
+          "type": "ip_address",
+          "canonical": "10.28.48.68",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the IP address or enough numeric components to recover it."
+        },
+        {
+          "target_index": 2,
+          "type": "port_number",
+          "canonical": "54731",
+          "present": false,
+          "evidence": "1",
+          "reason": "The transcript contains only the digit 1, not the port number 54731."
+        },
+        {
+          "target_index": 3,
+          "type": "url",
+          "canonical": "https://status.skylineops.example.org/incidents/SKY-2139",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the URL or its hostname/path components."
+        },
+        {
+          "target_index": 4,
+          "type": "time",
+          "canonical": "10:40 PM CT",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the time 10:40 PM CT or an equivalent spoken form."
+        },
+        {
+          "target_index": 5,
+          "type": "acronym_or_initialism",
+          "canonical": "P1",
+          "present": false,
+          "evidence": "1",
+          "reason": "The transcript contains the digit 1 but does not include P, so P1 is not recoverable."
+        },
+        {
+          "target_index": 6,
+          "type": "cli_flag",
+          "canonical": "--drain-node",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the CLI flag --drain-node or an equivalent spoken form."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 4511.5,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3228,
+        "completion_tokens": 8,
+        "total_tokens": 3236,
+        "peak_vram_mb": 9677.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_031",
+      "model_transcript": "# 1.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "ip_address",
+          "canonical": "172.25.89.109",
+          "present": false,
+          "evidence": "# 1.",
+          "reason": "Transcript does not contain the spoken IP address or enough digits to recover 172.25.89.109."
+        },
+        {
+          "target_index": 1,
+          "type": "port_number",
+          "canonical": "50251",
+          "present": false,
+          "evidence": "# 1.",
+          "reason": "Transcript does not contain the service port 50251."
+        },
+        {
+          "target_index": 2,
+          "type": "environment_variable",
+          "canonical": "EDGE_PROXY_TARGET",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript does not contain the environment variable EDGE_PROXY_TARGET or its spoken form."
+        },
+        {
+          "target_index": 3,
+          "type": "file_path",
+          "canonical": "/etc/edge/proxy.toml",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript does not contain the file path /etc/edge/proxy.toml or its spoken form."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3095.4,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2808,
+        "completion_tokens": 5,
+        "total_tokens": 2813,
+        "peak_vram_mb": 9677.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_032",
+      "model_transcript": "# 1.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "pnpm vitest run src/billing/ledger.test.ts --coverage",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the command or enough information to recover it."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--testNamePattern",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the CLI flag or enough information to recover it."
+        },
+        {
+          "target_index": 2,
+          "type": "file_path",
+          "canonical": "src/billing/__tests__/invoice-ledger.test.ts",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the file path or enough information to recover it."
+        },
+        {
+          "target_index": 3,
+          "type": "code_symbol",
+          "canonical": "reconcileLedgerEntry",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the code symbol or enough information to recover it."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 4005.1,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3105,
+        "completion_tokens": 5,
+        "total_tokens": 3110,
+        "peak_vram_mb": 9677.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_033",
+      "model_transcript": "# 1.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "email_address",
+          "canonical": "devon.kline+idp@technicalmail.example.org",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the email address or enough spoken components to recover it."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "SAML_CALLBACK_URL",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the environment variable name."
+        },
+        {
+          "target_index": 2,
+          "type": "url",
+          "canonical": "https://admin.gearroute.example.com/workspaces/fleetwest/roles",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the URL or its spoken components."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--role",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the CLI flag."
+        },
+        {
+          "target_index": 4,
+          "type": "acronym_or_initialism",
+          "canonical": "LDAP",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the acronym LDAP."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3832.4,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2961,
+        "completion_tokens": 5,
+        "total_tokens": 2966,
+        "peak_vram_mb": 9677.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_034",
+      "model_transcript": "# 1.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "version",
+          "canonical": "v6.13.13",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the spoken or written release version v6.13.13."
+        },
+        {
+          "target_index": 1,
+          "type": "url",
+          "canonical": "https://health.gearroute.example.com/probes/orders/live",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the healthcheck URL or enough components to recover it."
+        },
+        {
+          "target_index": 2,
+          "type": "command",
+          "canonical": "npm run validate -- --config release.json --profile staging",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the validation command or its tokens."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--config-path",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the CLI flag --config-path."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 4013.1,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3102,
+        "completion_tokens": 5,
+        "total_tokens": 3107,
+        "peak_vram_mb": 9677.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_035",
+      "model_transcript": "# 1.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "cli_flag",
+          "canonical": "--down",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript does not contain the rollback flag --down or a recoverable spoken equivalent."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "DB_BACKFILL_BATCH",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript does not contain the environment variable DB_BACKFILL_BATCH or enough spelled evidence to recover it."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v1.16.36",
+          "present": false,
+          "evidence": "1.",
+          "reason": "Transcript only contains '1.', which is insufficient to recover the exact version v1.16.36."
+        },
+        {
+          "target_index": 3,
+          "type": "file_path",
+          "canonical": "migrations/2026_05_add_claim_status.yaml",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript does not contain the migration file path or a recoverable spoken equivalent."
+        },
+        {
+          "target_index": 4,
+          "type": "command",
+          "canonical": "alembic upgrade head",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript does not contain the command 'alembic upgrade head'."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3862.6,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3030,
+        "completion_tokens": 5,
+        "total_tokens": 3035,
+        "peak_vram_mb": 9677.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_036",
+      "model_transcript": "``",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "gcloud run deploy checkout-api --region us-central1 --tag canary",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the deploy command or its recoverable tokens."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--no-promote",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the --no-promote flag."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v3.1.19",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the version v3.1.19."
+        },
+        {
+          "target_index": 3,
+          "type": "environment_variable",
+          "canonical": "DEPLOY_RING",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the environment variable DEPLOY_RING."
+        },
+        {
+          "target_index": 4,
+          "type": "port_number",
+          "canonical": "27859",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the port number 27859."
+        },
+        {
+          "target_index": 5,
+          "type": "ip_address",
+          "canonical": "192.0.2.27",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the IP address 192.0.2.27."
+        },
+        {
+          "target_index": 6,
+          "type": "code_symbol",
+          "canonical": "hotfix/billing-ledger",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the branch name hotfix/billing-ledger."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3488.2,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2925,
+        "completion_tokens": 3,
+        "total_tokens": 2928,
+        "peak_vram_mb": 9677.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_037",
+      "model_transcript": "# 1.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "kubectl cordon node-17 --dry-run=server",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the command or any recoverable portion of it."
+        },
+        {
+          "target_index": 1,
+          "type": "ip_address",
+          "canonical": "198.51.100.28",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the IP address or enough digits to recover it."
+        },
+        {
+          "target_index": 2,
+          "type": "port_number",
+          "canonical": "23378",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the port number."
+        },
+        {
+          "target_index": 3,
+          "type": "url",
+          "canonical": "https://status.cobaltgrid.example.net/incidents/COBALT-2377",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the URL or any recoverable portion of it."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3620.3,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2910,
+        "completion_tokens": 5,
+        "total_tokens": 2915,
+        "peak_vram_mb": 9677.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_038",
+      "model_transcript": "# 1.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "ip_address",
+          "canonical": "203.0.113.29",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the IP address or enough spoken digits to recover 203.0.113.29."
+        },
+        {
+          "target_index": 1,
+          "type": "port_number",
+          "canonical": "18898",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the port number 18898."
+        },
+        {
+          "target_index": 2,
+          "type": "environment_variable",
+          "canonical": "BGP_PEER_ASN",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the environment variable name BGP_PEER_ASN."
+        },
+        {
+          "target_index": 3,
+          "type": "file_path",
+          "canonical": "config/gateways/west-region.json",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the file path config/gateways/west-region.json."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3183.0,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2793,
+        "completion_tokens": 5,
+        "total_tokens": 2798,
+        "peak_vram_mb": 9677.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_039",
+      "model_transcript": "# 1.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "pytest tests/claims/test_parser.py -k denial --maxfail=1",
+          "present": false,
+          "evidence": "1",
+          "reason": "Transcript only contains a standalone '1' and does not include the pytest command, path, flags, or filter."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "-k",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript does not contain the -k flag or a recoverable spoken equivalent."
+        },
+        {
+          "target_index": 2,
+          "type": "file_path",
+          "canonical": "tests/claims/denial_parser_test.py",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript does not contain this file path or a recoverable spoken equivalent."
+        },
+        {
+          "target_index": 3,
+          "type": "code_symbol",
+          "canonical": "parseDenialCode",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript does not contain this code symbol or a recoverable spoken equivalent."
+        },
+        {
+          "target_index": 4,
+          "type": "url",
+          "canonical": "https://issues.toolharbor.example.org/browse/TOOLS-2479",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript does not contain the URL or any recoverable portion sufficient to identify it."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3643.0,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2913,
+        "completion_tokens": 5,
+        "total_tokens": 2918,
+        "peak_vram_mb": 9677.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_040",
+      "model_transcript": "# 1.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "email_address",
+          "canonical": "arun.patel+ops@opsmail.example.net",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the email address or any recoverable spoken form of it."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "USER_SYNC_WINDOW",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the environment variable name or its spoken form."
+        },
+        {
+          "target_index": 2,
+          "type": "url",
+          "canonical": "https://admin.shelflogic.example.org/accounts/linden/sso",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the URL or any recoverable spoken form of it."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--sync-groups",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the CLI flag or its spoken form."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3774.8,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2961,
+        "completion_tokens": 5,
+        "total_tokens": 2966,
+        "peak_vram_mb": 9677.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_041",
+      "model_transcript": "# 1.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "version",
+          "canonical": "v2.1.1",
+          "present": false,
+          "evidence": "# 1.",
+          "reason": "The transcript only contains '# 1.' and does not provide enough information to recover the version v2.1.1."
+        },
+        {
+          "target_index": 1,
+          "type": "url",
+          "canonical": "https://health.shelflogic.example.com/probes/inventory/ready",
+          "present": false,
+          "evidence": "",
+          "reason": "The healthcheck URL is not present in the transcript."
+        },
+        {
+          "target_index": 2,
+          "type": "command",
+          "canonical": "curl -f https://status.atlas.com/health --retry 3",
+          "present": false,
+          "evidence": "",
+          "reason": "The validation command is not present in the transcript."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--config",
+          "present": false,
+          "evidence": "",
+          "reason": "The --config flag is not present in the transcript."
+        },
+        {
+          "target_index": 4,
+          "type": "file_path",
+          "canonical": "artifacts/healthcheck/summary.csv",
+          "present": false,
+          "evidence": "",
+          "reason": "The report path is not present in the transcript."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3957.2,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3120,
+        "completion_tokens": 5,
+        "total_tokens": 3125,
+        "peak_vram_mb": 9677.9,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_042",
+      "model_transcript": "# 1.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "code_symbol",
+          "canonical": "CreatePayrollAuditTable",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the migration name or any recoverable spoken form of CreatePayrollAuditTable."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "SCHEMA_LOCK_OWNER",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the environment variable name or enough evidence to recover SCHEMA_LOCK_OWNER."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v5.4.24",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the version v5.4.24."
+        },
+        {
+          "target_index": 3,
+          "type": "file_path",
+          "canonical": "db/migrate/20260506_add_payroll_code.rb",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the migration file path."
+        },
+        {
+          "target_index": 4,
+          "type": "command",
+          "canonical": "rails db:migrate VERSION=202605061204 SCOPE=payroll",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the Rails migration command."
+        },
+        {
+          "target_index": 5,
+          "type": "cli_flag",
+          "canonical": "--revert-last",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the CLI flag --revert-last."
+        },
+        {
+          "target_index": 6,
+          "type": "url",
+          "canonical": "https://console.summitdesk.example.com/dashboard-url/2649",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the dashboard URL or a recoverable spoken equivalent."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 4993.5,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3480,
+        "completion_tokens": 5,
+        "total_tokens": 3485,
+        "peak_vram_mb": 9684.1,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_043",
+      "model_transcript": "# 1.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "npm run deploy -- --target staging --change-ticket CHG-8443",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the deploy command or its required flags and ticket value."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--plan-only",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the --plan-only flag."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v2.3.17",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the version v2.3.17."
+        },
+        {
+          "target_index": 3,
+          "type": "environment_variable",
+          "canonical": "RELEASE_APPROVER",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the environment variable RELEASE_APPROVER."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3466.2,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2826,
+        "completion_tokens": 5,
+        "total_tokens": 2831,
+        "peak_vram_mb": 9684.1,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_044",
+      "model_transcript": "# 1.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "iptables -A INPUT -s 10.41.8.9 -j DROP -m comment --comment INC-4964",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the iptables command or its recoverable tokens."
+        },
+        {
+          "target_index": 1,
+          "type": "ip_address",
+          "canonical": "10.33.53.73",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the IP address 10.33.53.73."
+        },
+        {
+          "target_index": 2,
+          "type": "port_number",
+          "canonical": "13966",
+          "present": false,
+          "evidence": "1",
+          "reason": "The only number in the transcript is 1, which does not match port 13966."
+        },
+        {
+          "target_index": 3,
+          "type": "url",
+          "canonical": "https://status.toolharbor.example.net/incidents/TOOLS-2615",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the status URL or enough components to recover it."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 4405.7,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3291,
+        "completion_tokens": 5,
+        "total_tokens": 3296,
+        "peak_vram_mb": 9684.1,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_045",
+      "model_transcript": "# 1.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "ip_address",
+          "canonical": "172.30.94.114",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the spoken IP address or enough digits to recover 172.30.94.114."
+        },
+        {
+          "target_index": 1,
+          "type": "port_number",
+          "canonical": "9486",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the port number 9486."
+        },
+        {
+          "target_index": 2,
+          "type": "environment_variable",
+          "canonical": "ROUTE_TABLE_NAME",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the environment variable name ROUTE_TABLE_NAME or its spoken form."
+        },
+        {
+          "target_index": 3,
+          "type": "file_path",
+          "canonical": "config/router/blue-zone.yaml",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the file path config/router/blue-zone.yaml."
+        },
+        {
+          "target_index": 4,
+          "type": "command",
+          "canonical": "ip route add 10.42.0.0/16 via 10.0.0.1 table claims-east",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the command or enough of its tokens to recover the exact canonical command."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 4085.0,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3150,
+        "completion_tokens": 5,
+        "total_tokens": 3155,
+        "peak_vram_mb": 9684.1,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_046",
+      "model_transcript": "# 1.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "npm test -- --grep auth --watch=false",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the command or any recoverable portion of it."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--changedSince",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the --changedSince flag or its spoken form."
+        },
+        {
+          "target_index": 2,
+          "type": "file_path",
+          "canonical": "tests/auth/session-expiry.spec.ts",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the file path or its spoken form."
+        },
+        {
+          "target_index": 3,
+          "type": "code_symbol",
+          "canonical": "refreshSessionToken",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the code symbol or its spoken form."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3498.8,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2820,
+        "completion_tokens": 5,
+        "total_tokens": 2825,
+        "peak_vram_mb": 9684.1,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_047",
+      "model_transcript": "# 1.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "email_address",
+          "canonical": "veda.rowe@inbox-route.example.net",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the email address or any recoverable spoken form of it."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "OIDC_CLIENT_SECRET",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the environment variable name."
+        },
+        {
+          "target_index": 2,
+          "type": "url",
+          "canonical": "https://admin.signalpost.besimple.ai/orgs/careline/scim",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the URL or any recoverable spoken form of it."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--provision-user",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the CLI flag."
+        },
+        {
+          "target_index": 4,
+          "type": "acronym_or_initialism",
+          "canonical": "SAML",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the acronym SAML."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3769.7,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2991,
+        "completion_tokens": 5,
+        "total_tokens": 2996,
+        "peak_vram_mb": 9684.1,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_048",
+      "model_transcript": "# 1.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "version",
+          "canonical": "v1.8.48",
+          "present": false,
+          "evidence": "# 1.",
+          "reason": "Transcript contains only a fragment with 1 and does not provide the full version v1.8.48."
+        },
+        {
+          "target_index": 1,
+          "type": "url",
+          "canonical": "https://health.signalpost.example.org/probes/mailer/live",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript does not contain the healthcheck URL or enough spoken components to recover it."
+        },
+        {
+          "target_index": 2,
+          "type": "command",
+          "canonical": "python scripts/check_release.py --strict --channel stable",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript does not contain the validation command."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--settings-file",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript does not contain the --settings-file flag."
+        },
+        {
+          "target_index": 4,
+          "type": "file_path",
+          "canonical": "reports/canary/payment-api.json",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript does not contain the report file path."
+        },
+        {
+          "target_index": 5,
+          "type": "code_symbol",
+          "canonical": "hotfix/checkout-timeout",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript does not contain the branch name hotfix/checkout-timeout."
+        },
+        {
+          "target_index": 6,
+          "type": "time",
+          "canonical": "2:40-3:40 PM CT",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript does not contain the validation time window."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 4354.6,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3231,
+        "completion_tokens": 5,
+        "total_tokens": 3236,
+        "peak_vram_mb": 9684.1,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_049",
+      "model_transcript": "# 1.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "cli_flag",
+          "canonical": "--rollback-to",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript contains only '# 1.' and no rollback flag."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "MIGRATION_RETRY_LIMIT",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript contains only '# 1.' and no environment variable."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v4.11.21",
+          "present": false,
+          "evidence": "1",
+          "reason": "The transcript contains '# 1.' which does not provide the full version v4.11.21."
+        },
+        {
+          "target_index": 3,
+          "type": "file_path",
+          "canonical": "migrations/2026_05_close_referral_gap.sql",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript contains only '# 1.' and no migration file path."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3813.1,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2958,
+        "completion_tokens": 5,
+        "total_tokens": 2963,
+        "peak_vram_mb": 9684.1,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_050",
+      "model_transcript": "# 1.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "kubectl rollout status deploy/payment-api --timeout=120s",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript contains no evidence of the kubectl command."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--canary",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript contains no evidence of the --canary flag."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v1.5.15",
+          "present": false,
+          "evidence": "# 1",
+          "reason": "Transcript only contains '# 1' and does not provide the full version v1.5.15."
+        },
+        {
+          "target_index": 3,
+          "type": "environment_variable",
+          "canonical": "CANARY_PERCENT",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript contains no evidence of the CANARY_PERCENT environment variable."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3578.1,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2874,
+        "completion_tokens": 5,
+        "total_tokens": 2879,
+        "peak_vram_mb": 9684.1,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_051",
+      "model_transcript": "# 1.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "aws wafv2 update-ip-set --name blocklist --lock-token WAF-6552",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the command or any recoverable command tokens."
+        },
+        {
+          "target_index": 1,
+          "type": "ip_address",
+          "canonical": "192.0.2.32",
+          "present": false,
+          "evidence": "# 1.",
+          "reason": "The transcript contains only '# 1.' and does not provide the IP address 192.0.2.32."
+        },
+        {
+          "target_index": 2,
+          "type": "port_number",
+          "canonical": "4554",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the port number 4554."
+        },
+        {
+          "target_index": 3,
+          "type": "url",
+          "canonical": "https://status.crateflow.example.com/incidents/CRATE-2853",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the URL or enough components to recover it."
+        },
+        {
+          "target_index": 4,
+          "type": "time",
+          "canonical": "4:50 PM PT",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the incident time 4:50 PM Pacific/PT."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3990.5,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3096,
+        "completion_tokens": 5,
+        "total_tokens": 3101,
+        "peak_vram_mb": 9684.1,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_052",
+      "model_transcript": "# 1.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "ip_address",
+          "canonical": "198.51.100.33",
+          "present": false,
+          "evidence": "1",
+          "reason": "Transcript only contains a single digit and does not provide the full IP address 198.51.100.33."
+        },
+        {
+          "target_index": 1,
+          "type": "port_number",
+          "canonical": "58074",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript does not contain the port number 58074."
+        },
+        {
+          "target_index": 2,
+          "type": "environment_variable",
+          "canonical": "HEALTHCHECK_PORT",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript does not contain the environment variable HEALTHCHECK_PORT."
+        },
+        {
+          "target_index": 3,
+          "type": "file_path",
+          "canonical": "config/edge/proxy-overrides.toml",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript does not contain the file path config/edge/proxy-overrides.toml."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3661.5,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2889,
+        "completion_tokens": 5,
+        "total_tokens": 2894,
+        "peak_vram_mb": 9684.1,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_053",
+      "model_transcript": "# 1.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "pnpm vitest run src/billing/ledger.test.ts --updateSnapshot",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the command or any recoverable portion of it."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--runlnband",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the CLI flag or enough evidence to recover it."
+        },
+        {
+          "target_index": 2,
+          "type": "file_path",
+          "canonical": "tests/billing/refund-ledger.spec.ts",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the file path or any recoverable portion of it."
+        },
+        {
+          "target_index": 3,
+          "type": "code_symbol",
+          "canonical": "refundLedgerRow",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the code symbol or enough evidence to recover it."
+        },
+        {
+          "target_index": 4,
+          "type": "url",
+          "canonical": "https://issues.routepilot.example.com/browse/ROUTE-2955",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the URL or any recoverable portion of it."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3990.0,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3120,
+        "completion_tokens": 5,
+        "total_tokens": 3125,
+        "peak_vram_mb": 9684.1,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_054",
+      "model_transcript": "# 1.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "email_address",
+          "canonical": "jules-cade@orbitqueue.example.com",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript does not contain the email address or enough spoken components to recover it."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "ACCOUNT_SYNC_TOKEN",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript does not contain the environment variable name."
+        },
+        {
+          "target_index": 2,
+          "type": "url",
+          "canonical": "https://admin.deltaforge.example.net/teams/payroll/invites",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript does not contain the URL or its components."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--send-invite",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript does not contain the CLI flag."
+        },
+        {
+          "target_index": 4,
+          "type": "acronym_or_initialism",
+          "canonical": "SCIM",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript does not contain the acronym SCIM."
+        },
+        {
+          "target_index": 5,
+          "type": "file_path",
+          "canonical": "credentials/scim/provisioning.env.local",
+          "present": false,
+          "evidence": "",
+          "reason": "Transcript does not contain the file path."
+        },
+        {
+          "target_index": 6,
+          "type": "plain_number",
+          "canonical": "84",
+          "present": false,
+          "evidence": "# 1.",
+          "reason": "Transcript contains the number 1, not the target standalone number 84."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3934.7,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3189,
+        "completion_tokens": 5,
+        "total_tokens": 3194,
+        "peak_vram_mb": 9684.1,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_055",
+      "model_transcript": "# 1.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "version",
+          "canonical": "v5.16.36",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the spoken release version or enough information to recover v5.16.36."
+        },
+        {
+          "target_index": 1,
+          "type": "url",
+          "canonical": "https://health.deltaforge.example.org/probes/billing/ready",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the healthcheck URL or enough information to recover the exact URL."
+        },
+        {
+          "target_index": 2,
+          "type": "command",
+          "canonical": "npm run validate -- --config release.json --profile production",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the validation command or enough information to recover the exact command tokens."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--profile",
+          "present": false,
+          "evidence": "",
+          "reason": "The transcript does not contain the --profile flag or an equivalent spoken form."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3424.0,
+        "response_model": "ibm-granite/granite-4.0-1b-speech",
+        "dtype": "float32",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2829,
+        "completion_tokens": 5,
+        "total_tokens": 2834,
+        "peak_vram_mb": 9684.1,
+        "doc_sha256": "c12f53cf093398d3d0c9315c645f92d04f62abccc03c99c3c730ca8839a8f4a9"
+      }
+    }
+  ]
+}

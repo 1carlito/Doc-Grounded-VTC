@@ -1,0 +1,144 @@
+{
+  "audio_id": "technical_it_dev_019",
+  "domain": "technical_it_dev",
+  "scenario": "account_setup",
+  "workspace_title": "Polargate Account Setup Notes",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 4,
+  "total_distractors": 60,
+  "word_count": 1163,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 955,
+    "completion_tokens": 3308,
+    "total_tokens": 4263,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "technical_it_dev_019",
+    "domain": "technical_it_dev",
+    "scenario": "account_setup",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "email_address",
+        "role": "user_email",
+        "canonical": "samira.ops+scim@bench.besimple.com"
+      },
+      {
+        "target_index": 1,
+        "type": "environment_variable",
+        "role": "account_env_var",
+        "canonical": "SCRIM_BASE_URL"
+      },
+      {
+        "target_index": 2,
+        "type": "url",
+        "role": "admin_url",
+        "canonical": "https://admin.polargate.example.com/tenants/northstar/scim"
+      },
+      {
+        "target_index": 3,
+        "type": "cli_flag",
+        "role": "provision_flag",
+        "canonical": "--provision-user"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "samira.ops+scim@bench.besimple.com",
+      "distractors": [
+        "arden.ops+scim@bench.besimple.com",
+        "bianca.ops+scim@bench.besimple.com",
+        "caleb.ops+scim@bench.besimple.com",
+        "devon.ops+scim@bench.besimple.com",
+        "elena.ops+scim@bench.besimple.com",
+        "farah.ops+scim@bench.besimple.com",
+        "gideon.ops+scim@bench.besimple.com",
+        "hana.ops+scim@bench.besimple.com",
+        "ivan.ops+scim@bench.besimple.com",
+        "jules.ops+scim@bench.besimple.com",
+        "kiran.ops+scim@bench.besimple.com",
+        "lina.ops+scim@bench.besimple.com",
+        "mateo.ops+scim@bench.besimple.com",
+        "nora.ops+scim@bench.besimple.com",
+        "omar.ops+scim@bench.besimple.com"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "SCRIM_BASE_URL",
+      "distractors": [
+        "POLARGATE_TENANT_ID",
+        "POLARGATE_ADMIN_TOKEN",
+        "POLARGATE_SCIM_TOKEN",
+        "POLARGATE_AUDIT_TOKEN",
+        "POLARGATE_REGION",
+        "POLARGATE_ENVIRONMENT",
+        "POLARGATE_ACCOUNT_TIMEOUT_MS",
+        "POLARGATE_RETRY_LIMIT",
+        "POLARGATE_RETRY_BACKOFF_MS",
+        "POLARGATE_LOG_LEVEL",
+        "SCIM_BASE_URL",
+        "SCIM_USERS_PATH",
+        "SCIM_GROUPS_PATH",
+        "SCIM_SCHEMA_PATH",
+        "SCIM_BULK_PATH"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "https://admin.polargate.example.com/tenants/northstar/scim",
+      "distractors": [
+        "https://admin.polargate.example.com/tenants/northstar/overview",
+        "https://admin.polargate.example.com/tenants/northstar/users",
+        "https://admin.polargate.example.com/tenants/northstar/groups",
+        "https://admin.polargate.example.com/tenants/northstar/roles",
+        "https://admin.polargate.example.com/tenants/northstar/invitations",
+        "https://admin.polargate.example.com/tenants/northstar/audit",
+        "https://admin.polargate.example.com/tenants/northstar/scim/users",
+        "https://admin.polargate.example.com/tenants/northstar/scim/groups",
+        "https://admin.polargate.example.com/tenants/northstar/scim/tokens",
+        "https://admin.polargate.example.com/tenants/northstar/sso",
+        "https://admin.polargate.example.com/tenants/northstar/sso/saml",
+        "https://admin.polargate.example.com/tenants/northstar/sso/oidc",
+        "https://admin.polargate.example.com/tenants/northstar/billing",
+        "https://admin.polargate.example.com/tenants/northstar/security",
+        "https://admin.polargate.example.com/tenants/northstar/webhooks"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "--provision-user",
+      "distractors": [
+        "--tenant",
+        "--environment",
+        "--profile",
+        "--dry-run",
+        "--verbose",
+        "--quiet",
+        "--deactivate-user",
+        "--reactivate-user",
+        "--sync-groups",
+        "--assign-role",
+        "--remove-role",
+        "--send-invite",
+        "--skip-invite",
+        "--force-refresh",
+        "--audit-log"
+      ]
+    }
+  ]
+}

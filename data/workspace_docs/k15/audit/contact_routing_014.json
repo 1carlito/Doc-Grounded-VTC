@@ -1,0 +1,144 @@
+{
+  "audio_id": "contact_routing_014",
+  "domain": "contact_routing",
+  "scenario": "support_escalation",
+  "workspace_title": "Contact Routing Escalation Desk Reference",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 4,
+  "total_distractors": 60,
+  "word_count": 1346,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 966,
+    "completion_tokens": 3222,
+    "total_tokens": 4188,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "contact_routing_014",
+    "domain": "contact_routing",
+    "scenario": "support_escalation",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "spelled_sequence",
+        "role": "customer_name_spelling",
+        "canonical": "E V A N Q U E L L"
+      },
+      {
+        "target_index": 1,
+        "type": "postal_address",
+        "role": "service_address",
+        "canonical": "2238 Grayfen Loop, Unit L4, Tucson, AZ 85701"
+      },
+      {
+        "target_index": 2,
+        "type": "email_address",
+        "role": "primary_email",
+        "canonical": "ellen.cho+aappeal@mailbox-route.example.net"
+      },
+      {
+        "target_index": 3,
+        "type": "phone_number",
+        "role": "callback_number",
+        "canonical": "720-555-0112"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "E V A N Q U E L L",
+      "distractors": [
+        "A L I N D R A V E",
+        "M A R C E L L O N",
+        "T H E R O N I C A",
+        "B R I A N N E T T",
+        "C A S S I O P E R",
+        "D A R I E L L O S",
+        "N O V A L I S S A",
+        "R E M I N G T O N E",
+        "S A B R I E L L A",
+        "K E L V A N D R A",
+        "L O R E N Z I A N",
+        "P A X T O N E L L",
+        "V I V I A N N O R",
+        "G A B R I E L L E",
+        "H A R M O N I Q U E"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "2238 Grayfen Loop, Unit L4, Tucson, AZ 85701",
+      "distractors": [
+        "2214 Grayfen Loop, Unit L2, Tucson, AZ 85701",
+        "2220 Grayfen Loop, Unit L3, Tucson, AZ 85701",
+        "2246 Grayfen Loop, Unit L5, Tucson, AZ 85701",
+        "2252 Grayfen Loop, Unit M1, Tucson, AZ 85701",
+        "2268 Grayfen Loop, Unit M2, Tucson, AZ 85701",
+        "2274 Grayfen Loop, Unit M3, Tucson, AZ 85701",
+        "2280 Grayfen Loop, Unit N1, Tucson, AZ 85701",
+        "2296 Grayfen Loop, Unit N2, Tucson, AZ 85701",
+        "2302 Grayfen Loop, Unit N3, Tucson, AZ 85701",
+        "2318 Grayfen Loop, Unit P1, Tucson, AZ 85701",
+        "2324 Grayfen Loop, Unit P2, Tucson, AZ 85701",
+        "2330 Grayfen Loop, Unit P3, Tucson, AZ 85701",
+        "2346 Grayfen Loop, Unit Q1, Tucson, AZ 85701",
+        "2352 Grayfen Loop, Unit Q2, Tucson, AZ 85701",
+        "2368 Grayfen Loop, Unit Q3, Tucson, AZ 85701"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "ellen.cho+aappeal@mailbox-route.example.net",
+      "distractors": [
+        "ellen.cho+aintake@mailbox-route.example.net",
+        "ellen.cho+areview@mailbox-route.example.net",
+        "ellen.cho+adispute@mailbox-route.example.net",
+        "ellen.cho+acallback@mailbox-route.example.net",
+        "ellen.cho+averify@mailbox-route.example.net",
+        "ellen.cho+aresolve@mailbox-route.example.net",
+        "ellen.cho+areopen@mailbox-route.example.net",
+        "ellen.cho+abilling@mailbox-route.example.net",
+        "ellen.cho+acredit@mailbox-route.example.net",
+        "ellen.cho+aservice@mailbox-route.example.net",
+        "ellen.cho+arouting@mailbox-route.example.net",
+        "ellen.cho+apriority@mailbox-route.example.net",
+        "ellen.cho+amanual@mailbox-route.example.net",
+        "ellen.cho+ahandoff@mailbox-route.example.net",
+        "ellen.cho+aclosure@mailbox-route.example.net"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "720-555-0112",
+      "distractors": [
+        "720-555-0101",
+        "720-555-0102",
+        "720-555-0103",
+        "720-555-0104",
+        "720-555-0105",
+        "720-555-0106",
+        "720-555-0107",
+        "720-555-0108",
+        "720-555-0109",
+        "720-555-0110",
+        "720-555-0111",
+        "720-555-0113",
+        "720-555-0114",
+        "720-555-0115",
+        "720-555-0116"
+      ]
+    }
+  ]
+}

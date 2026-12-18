@@ -1,0 +1,171 @@
+{
+  "audio_id": "technical_it_dev_017",
+  "domain": "technical_it_dev",
+  "scenario": "network_configuration",
+  "workspace_title": "Atlas Edge Network Ops",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 5,
+  "total_distractors": 75,
+  "word_count": 1048,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 981,
+    "completion_tokens": 2624,
+    "total_tokens": 3605,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "technical_it_dev_017",
+    "domain": "technical_it_dev",
+    "scenario": "network_configuration",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "ip_address",
+        "role": "gateway_ip",
+        "canonical": "192.0.2.22"
+      },
+      {
+        "target_index": 1,
+        "type": "port_number",
+        "role": "service_port",
+        "canonical": "11075"
+      },
+      {
+        "target_index": 2,
+        "type": "environment_variable",
+        "role": "network_env_var",
+        "canonical": "EDGE_GATEWAY_IP"
+      },
+      {
+        "target_index": 3,
+        "type": "file_path",
+        "role": "config_path",
+        "canonical": "ops/router.d/tenant-7.json"
+      },
+      {
+        "target_index": 4,
+        "type": "command",
+        "role": "network_command",
+        "canonical": "dig edge.internal.atlas +short"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "192.0.2.22",
+      "distractors": [
+        "192.0.2.10",
+        "192.0.2.11",
+        "192.0.2.12",
+        "192.0.2.13",
+        "192.0.2.14",
+        "192.0.2.15",
+        "192.0.2.16",
+        "192.0.2.17",
+        "192.0.2.18",
+        "192.0.2.19",
+        "192.0.2.20",
+        "192.0.2.21",
+        "192.0.2.23",
+        "192.0.2.24",
+        "192.0.2.25"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "11075",
+      "distractors": [
+        "11060",
+        "11061",
+        "11062",
+        "11063",
+        "11064",
+        "11065",
+        "11066",
+        "11067",
+        "11068",
+        "11069",
+        "11070",
+        "11071",
+        "11072",
+        "11073",
+        "11074"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "EDGE_GATEWAY_IP",
+      "distractors": [
+        "EDGE_REGION",
+        "EDGE_SITE_ID",
+        "EDGE_GATEWAY_PORT",
+        "EDGE_DNS_ZONE",
+        "EDGE_DNS_RESOLVER",
+        "EDGE_ROUTER_PROFILE",
+        "EDGE_ROUTER_CONFIG_DIR",
+        "EDGE_NAT_TABLE",
+        "EDGE_ACL_POLICY",
+        "EDGE_HEALTHCHECK_INTERVAL",
+        "EDGE_FAILOVER_MODE",
+        "EDGE_METRICS_PORT",
+        "EDGE_ADMIN_PORT",
+        "EDGE_PACKET_CAPTURE",
+        "EDGE_CONFIG_REVISION"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "ops/router.d/tenant-7.json",
+      "distractors": [
+        "ops/router.d/tenant-1.json",
+        "ops/router.d/tenant-2.json",
+        "ops/router.d/tenant-3.json",
+        "ops/router.d/tenant-4.json",
+        "ops/router.d/tenant-5.json",
+        "ops/router.d/tenant-6.json",
+        "ops/router.d/tenant-8.json",
+        "ops/router.d/tenant-9.json",
+        "ops/router.d/tenant-10.json",
+        "ops/routers.d/tenant-7.json",
+        "ops/router.d/tenants-7.json",
+        "ops/router.d/tenant-7.backup.json",
+        "ops/router.d/tenant-7.local.json",
+        "ops/router.d/tenant-17.json",
+        "ops/router.d/tenant-70.json"
+      ]
+    },
+    {
+      "target_index": 4,
+      "canonical": "dig edge.internal.atlas +short",
+      "distractors": [
+        "dig gateway.internal.atlas +short",
+        "dig router.internal.atlas +short",
+        "dig tenant7.internal.atlas +short",
+        "dig nat.internal.atlas +short",
+        "dig acl.internal.atlas +short",
+        "dig metrics.internal.atlas +short",
+        "dig health.internal.atlas +short",
+        "dig admin.internal.atlas +short",
+        "dig resolver.internal.atlas +short",
+        "dig failover.internal.atlas +short",
+        "dig capture.internal.atlas +short",
+        "dig edge.internal.atlas A +short",
+        "dig edge.internal.atlas AAAA +short",
+        "dig edge.internal.atlas CNAME +short",
+        "dig edge.internal.atlas @192.0.2.53 +short"
+      ]
+    }
+  ]
+}

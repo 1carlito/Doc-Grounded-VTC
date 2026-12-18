@@ -1,0 +1,171 @@
+{
+  "audio_id": "retail_logistics_order_009",
+  "domain": "retail_logistics_order",
+  "scenario": "warehouse_exception",
+  "workspace_title": "CartDock Warehouse Exception Reference",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 5,
+  "total_distractors": 75,
+  "word_count": 1165,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 999,
+    "completion_tokens": 2925,
+    "total_tokens": 3924,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "retail_logistics_order_009",
+    "domain": "retail_logistics_order",
+    "scenario": "warehouse_exception",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "postal_address",
+        "role": "warehouse_address",
+        "canonical": "7255 Larkspur Parkway, Suite 169, Orlando, FL 32803"
+      },
+      {
+        "target_index": 1,
+        "type": "url",
+        "role": "inventory_url",
+        "canonical": "https://inventory.cartdock.example.com/stockroom/BAY-3/exceptions"
+      },
+      {
+        "target_index": 2,
+        "type": "acronym_or_initialism",
+        "role": "warehouse_zone",
+        "canonical": "BAY3"
+      },
+      {
+        "target_index": 3,
+        "type": "plain_number",
+        "role": "on_hand_count",
+        "canonical": "576"
+      },
+      {
+        "target_index": 4,
+        "type": "plain_number",
+        "role": "missing_count",
+        "canonical": "7"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "7255 Larkspur Parkway, Suite 169, Orlando, FL 32803",
+      "distractors": [
+        "7255 Larkspur Parkway, Suite 168, Orlando, FL 32803",
+        "7255 Larkspur Parkway, Suite 170, Orlando, FL 32803",
+        "7255 Larkspur Parkway, Suite 171, Orlando, FL 32803",
+        "7255 Larkspur Parkway, Suite 172, Orlando, FL 32803",
+        "7255 Larkspur Parkway, Suite 173, Orlando, FL 32803",
+        "7255 Larkspur Parkway, Suite 174, Orlando, FL 32803",
+        "7255 Larkspur Parkway, Suite 175, Orlando, FL 32803",
+        "7255 Larkspur Parkway, Suite 176, Orlando, FL 32803",
+        "7255 Larkspur Parkway, Suite 177, Orlando, FL 32803",
+        "7255 Larkspur Parkway, Suite 178, Orlando, FL 32803",
+        "7255 Larkspur Parkway, Suite 179, Orlando, FL 32803",
+        "7255 Larkspur Parkway, Suite 180, Orlando, FL 32803",
+        "7255 Larkspur Parkway, Suite 181, Orlando, FL 32803",
+        "7255 Larkspur Parkway, Suite 182, Orlando, FL 32803",
+        "7255 Larkspur Parkway, Suite 183, Orlando, FL 32803"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "https://inventory.cartdock.example.com/stockroom/BAY-3/exceptions",
+      "distractors": [
+        "https://inventory.cartdock.example.com/stockroom/BAY-1/exceptions",
+        "https://inventory.cartdock.example.com/stockroom/BAY-2/exceptions",
+        "https://inventory.cartdock.example.com/stockroom/BAY-4/exceptions",
+        "https://inventory.cartdock.example.com/stockroom/BAY-5/exceptions",
+        "https://inventory.cartdock.example.com/stockroom/BAY-6/exceptions",
+        "https://inventory.cartdock.example.com/stockroom/BAY-7/exceptions",
+        "https://inventory.cartdock.example.com/stockroom/BAY-8/exceptions",
+        "https://inventory.cartdock.example.com/stockroom/BAY-9/exceptions",
+        "https://inventory.cartdock.example.com/stockroom/BAY-10/exceptions",
+        "https://inventory.cartdock.example.com/stockroom/BAY-11/exceptions",
+        "https://inventory.cartdock.example.com/stockroom/BAY-12/exceptions",
+        "https://inventory.cartdock.example.com/stockroom/BAY-13/exceptions",
+        "https://inventory.cartdock.example.com/stockroom/BAY-14/exceptions",
+        "https://inventory.cartdock.example.com/stockroom/BAY-15/exceptions",
+        "https://inventory.cartdock.example.com/stockroom/BAY-16/exceptions"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "BAY3",
+      "distractors": [
+        "BAY1",
+        "BAY2",
+        "BAY4",
+        "BAY5",
+        "BAY6",
+        "BAY7",
+        "BAY8",
+        "BAY9",
+        "BAY10",
+        "BAY11",
+        "BAY12",
+        "BAY13",
+        "BAY14",
+        "BAY15",
+        "BAY16"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "576",
+      "distractors": [
+        "568",
+        "569",
+        "570",
+        "571",
+        "572",
+        "573",
+        "574",
+        "575",
+        "577",
+        "578",
+        "579",
+        "580",
+        "581",
+        "582",
+        "583"
+      ]
+    },
+    {
+      "target_index": 4,
+      "canonical": "7",
+      "distractors": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15"
+      ]
+    }
+  ]
+}

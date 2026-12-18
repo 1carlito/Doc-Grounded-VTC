@@ -1,0 +1,171 @@
+{
+  "audio_id": "healthcare_admin_023",
+  "domain": "healthcare_admin",
+  "scenario": "insurance_preauth",
+  "workspace_title": "PreAuth Desk Reference",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 5,
+  "total_distractors": 75,
+  "word_count": 1444,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 977,
+    "completion_tokens": 2689,
+    "total_tokens": 3666,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "healthcare_admin_023",
+    "domain": "healthcare_admin",
+    "scenario": "insurance_preauth",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "measurement",
+        "role": "authorized_units",
+        "canonical": "18 units"
+      },
+      {
+        "target_index": 1,
+        "type": "account_or_record_number",
+        "role": "member_id",
+        "canonical": "PLAN-778421"
+      },
+      {
+        "target_index": 2,
+        "type": "product_code",
+        "role": "procedure_code",
+        "canonical": "CPT-73721"
+      },
+      {
+        "target_index": 3,
+        "type": "date",
+        "role": "service_date",
+        "canonical": "August 21, 2026"
+      },
+      {
+        "target_index": 4,
+        "type": "currency_amount",
+        "role": "estimated_cost",
+        "canonical": "$2577.25"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "18 units",
+      "distractors": [
+        "6 units",
+        "8 units",
+        "10 units",
+        "12 units",
+        "14 units",
+        "16 units",
+        "20 units",
+        "22 units",
+        "24 units",
+        "26 units",
+        "28 units",
+        "30 units",
+        "32 units",
+        "34 units",
+        "36 units"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "PLAN-778421",
+      "distractors": [
+        "PLAN-778406",
+        "PLAN-778407",
+        "PLAN-778408",
+        "PLAN-778409",
+        "PLAN-778410",
+        "PLAN-778411",
+        "PLAN-778412",
+        "PLAN-778413",
+        "PLAN-778414",
+        "PLAN-778415",
+        "PLAN-778416",
+        "PLAN-778417",
+        "PLAN-778418",
+        "PLAN-778419",
+        "PLAN-778420"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "CPT-73721",
+      "distractors": [
+        "CPT-73718",
+        "CPT-73719",
+        "CPT-73720",
+        "CPT-73722",
+        "CPT-73723",
+        "CPT-73218",
+        "CPT-73219",
+        "CPT-73220",
+        "CPT-72148",
+        "CPT-72149",
+        "CPT-72158",
+        "CPT-70551",
+        "CPT-70552",
+        "CPT-70553",
+        "CPT-77067"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "August 21, 2026",
+      "distractors": [
+        "August 14, 2026",
+        "August 15, 2026",
+        "August 16, 2026",
+        "August 17, 2026",
+        "August 18, 2026",
+        "August 19, 2026",
+        "August 20, 2026",
+        "August 22, 2026",
+        "August 23, 2026",
+        "August 24, 2026",
+        "August 25, 2026",
+        "August 26, 2026",
+        "August 27, 2026",
+        "August 28, 2026",
+        "August 29, 2026"
+      ]
+    },
+    {
+      "target_index": 4,
+      "canonical": "$2577.25",
+      "distractors": [
+        "$2412.00",
+        "$2448.50",
+        "$2499.99",
+        "$2520.75",
+        "$2555.10",
+        "$2601.40",
+        "$2633.80",
+        "$2660.00",
+        "$2695.35",
+        "$2722.60",
+        "$2750.15",
+        "$2788.90",
+        "$2815.45",
+        "$2840.70",
+        "$2875.00"
+      ]
+    }
+  ]
+}

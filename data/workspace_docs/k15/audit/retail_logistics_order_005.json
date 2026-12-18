@@ -1,0 +1,198 @@
+{
+  "audio_id": "retail_logistics_order_005",
+  "domain": "retail_logistics_order",
+  "scenario": "inventory_update",
+  "workspace_title": "Fairtrail Retail Logistics Inventory Reference",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 6,
+  "total_distractors": 90,
+  "word_count": 1348,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 1035,
+    "completion_tokens": 3177,
+    "total_tokens": 4212,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "retail_logistics_order_005",
+    "domain": "retail_logistics_order",
+    "scenario": "inventory_update",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "postal_address",
+        "role": "warehouse_address",
+        "canonical": "6563 Harborwyn Road, Building B, Eugene, OR 97401"
+      },
+      {
+        "target_index": 1,
+        "type": "plain_number",
+        "role": "on_hand_count",
+        "canonical": "48"
+      },
+      {
+        "target_index": 2,
+        "type": "plain_number",
+        "role": "reorder_count",
+        "canonical": "120"
+      },
+      {
+        "target_index": 3,
+        "type": "url",
+        "role": "inventory_url",
+        "canonical": "https://orders.fairtrail.example.com/warehouses/atx/bin-audit"
+      },
+      {
+        "target_index": 4,
+        "type": "acronym_or_initialism",
+        "role": "warehouse_zone",
+        "canonical": "FIFO"
+      },
+      {
+        "target_index": 5,
+        "type": "domain_term",
+        "role": "inventory_status",
+        "canonical": "available inventory allocation hold"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "6563 Harborwyn Road, Building B, Eugene, OR 97401",
+      "distractors": [
+        "6563 Harborwyn Road, Building A, Eugene, OR 97401",
+        "6563 Harborwyn Road, Building C, Eugene, OR 97401",
+        "6563 Harborwyn Road, Building D, Eugene, OR 97401",
+        "6563 Harborwyn Road, Annex 1, Eugene, OR 97401",
+        "6563 Harborwyn Road, Dock Office, Eugene, OR 97401",
+        "6563 Harborwyn Road, Yard Gate, Eugene, OR 97401",
+        "6563 Harborwyn Road, QA Lab, Eugene, OR 97401",
+        "6563 Harborwyn Road, Mezzanine, Eugene, OR 97401",
+        "6563 Harborwyn Road, Returns Suite, Eugene, OR 97401",
+        "6563 Harborwyn Road, Cold Room, Eugene, OR 97401",
+        "6563 Harborwyn Road, Pack Hall, Eugene, OR 97401",
+        "6563 Harborwyn Road, Receiving Bay, Eugene, OR 97401",
+        "6563 Harborwyn Road, Bulk Storage, Eugene, OR 97401",
+        "6563 Harborwyn Road, Secure Cage, Eugene, OR 97401",
+        "6563 Harborwyn Road, Operations Office, Eugene, OR 97401"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "48",
+      "distractors": [
+        "36",
+        "42",
+        "44",
+        "45",
+        "46",
+        "47",
+        "49",
+        "50",
+        "52",
+        "54",
+        "56",
+        "60",
+        "64",
+        "72",
+        "96"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "120",
+      "distractors": [
+        "80",
+        "90",
+        "96",
+        "100",
+        "108",
+        "112",
+        "116",
+        "118",
+        "124",
+        "128",
+        "132",
+        "144",
+        "160",
+        "180",
+        "240"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "https://orders.fairtrail.example.com/warehouses/atx/bin-audit",
+      "distractors": [
+        "https://orders.fairtrail.example.com/warehouses/atx/bin-count",
+        "https://orders.fairtrail.example.com/warehouses/atx/bin-recount",
+        "https://orders.fairtrail.example.com/warehouses/atx/cycle-count",
+        "https://orders.fairtrail.example.com/warehouses/atx/replenishment",
+        "https://orders.fairtrail.example.com/warehouses/atx/allocation-holds",
+        "https://orders.fairtrail.example.com/warehouses/atx/receiving",
+        "https://orders.fairtrail.example.com/warehouses/atx/putaway",
+        "https://orders.fairtrail.example.com/warehouses/atx/pick-face",
+        "https://orders.fairtrail.example.com/warehouses/atx/reserve-stock",
+        "https://orders.fairtrail.example.com/warehouses/atx/transfer-log",
+        "https://orders.fairtrail.example.com/warehouses/atx/damage-review",
+        "https://orders.fairtrail.example.com/warehouses/atx/returns-intake",
+        "https://orders.fairtrail.example.com/warehouses/atx/sku-lookup",
+        "https://orders.fairtrail.example.com/warehouses/atx/order-exceptions",
+        "https://orders.fairtrail.example.com/warehouses/atx/stock-ledger"
+      ]
+    },
+    {
+      "target_index": 4,
+      "canonical": "FIFO",
+      "distractors": [
+        "BULK",
+        "CASE",
+        "EACH",
+        "LIFO",
+        "QA",
+        "RTV",
+        "DAM",
+        "HAZ",
+        "COLD",
+        "HOT",
+        "XDOCK",
+        "MEZZ",
+        "LOCK",
+        "OVER",
+        "PACK"
+      ]
+    },
+    {
+      "target_index": 5,
+      "canonical": "available inventory allocation hold",
+      "distractors": [
+        "available inventory allocation release",
+        "available inventory backorder hold",
+        "available inventory cycle count hold",
+        "available inventory damage hold",
+        "available inventory demand reserve",
+        "available inventory exception review",
+        "available inventory inbound hold",
+        "available inventory manual reserve",
+        "available inventory order lock",
+        "available inventory pick hold",
+        "available inventory quality hold",
+        "available inventory replenishment hold",
+        "available inventory return hold",
+        "available inventory safety reserve",
+        "available inventory transfer hold"
+      ]
+    }
+  ]
+}

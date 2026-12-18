@@ -1,0 +1,198 @@
+{
+  "audio_id": "healthcare_admin_003",
+  "domain": "healthcare_admin",
+  "scenario": "lab_results",
+  "workspace_title": "Northstar Lab Results Admin Reference",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 6,
+  "total_distractors": 90,
+  "word_count": 1728,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 1024,
+    "completion_tokens": 3463,
+    "total_tokens": 4487,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "healthcare_admin_003",
+    "domain": "healthcare_admin",
+    "scenario": "lab_results",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "measurement",
+        "role": "secondary_lab_value",
+        "canonical": "4.8 ng/mL"
+      },
+      {
+        "target_index": 1,
+        "type": "reference_id",
+        "role": "lab_order_id",
+        "canonical": "LAB-24-7781A"
+      },
+      {
+        "target_index": 2,
+        "type": "measurement",
+        "role": "lab_value",
+        "canonical": "7.4 mmol/L"
+      },
+      {
+        "target_index": 3,
+        "type": "measurement",
+        "role": "reference_range",
+        "canonical": "3.5-5.2 mmol/L"
+      },
+      {
+        "target_index": 4,
+        "type": "time",
+        "role": "collection_time",
+        "canonical": "2:31 PM CT"
+      },
+      {
+        "target_index": 5,
+        "type": "domain_term",
+        "role": "clinical_diagnosis",
+        "canonical": "severe hyperkalemia"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "4.8 ng/mL",
+      "distractors": [
+        "3.6 ng/mL",
+        "3.8 ng/mL",
+        "4.0 ng/mL",
+        "4.2 ng/mL",
+        "4.4 ng/mL",
+        "4.6 ng/mL",
+        "5.0 ng/mL",
+        "5.2 ng/mL",
+        "5.4 ng/mL",
+        "5.6 ng/mL",
+        "5.8 ng/mL",
+        "6.0 ng/mL",
+        "6.2 ng/mL",
+        "6.4 ng/mL",
+        "6.6 ng/mL"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "LAB-24-7781A",
+      "distractors": [
+        "LAB-24-7719A",
+        "LAB-24-7726A",
+        "LAB-24-7734A",
+        "LAB-24-7742A",
+        "LAB-24-7750A",
+        "LAB-24-7758A",
+        "LAB-24-7765A",
+        "LAB-24-7773A",
+        "LAB-24-7789A",
+        "LAB-24-7796A",
+        "LAB-24-7804A",
+        "LAB-24-7812A",
+        "LAB-24-7820A",
+        "LAB-24-7828A",
+        "LAB-24-7836A"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "7.4 mmol/L",
+      "distractors": [
+        "6.8 mmol/L",
+        "7.1 mmol/L",
+        "7.7 mmol/L",
+        "8.0 mmol/L",
+        "8.3 mmol/L",
+        "8.6 mmol/L",
+        "8.9 mmol/L",
+        "9.2 mmol/L",
+        "9.5 mmol/L",
+        "9.8 mmol/L",
+        "10.1 mmol/L",
+        "10.4 mmol/L",
+        "10.7 mmol/L",
+        "11.0 mmol/L",
+        "11.3 mmol/L"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "3.5-5.2 mmol/L",
+      "distractors": [
+        "3.1-4.8 mmol/L",
+        "3.2-4.9 mmol/L",
+        "3.3-5.0 mmol/L",
+        "3.4-5.1 mmol/L",
+        "3.6-5.3 mmol/L",
+        "3.7-5.4 mmol/L",
+        "3.8-5.5 mmol/L",
+        "3.9-5.6 mmol/L",
+        "4.0-5.7 mmol/L",
+        "4.1-5.8 mmol/L",
+        "4.2-5.9 mmol/L",
+        "4.3-6.0 mmol/L",
+        "4.4-6.1 mmol/L",
+        "4.5-6.2 mmol/L",
+        "4.6-6.3 mmol/L"
+      ]
+    },
+    {
+      "target_index": 4,
+      "canonical": "2:31 PM CT",
+      "distractors": [
+        "1:46 PM CT",
+        "1:51 PM CT",
+        "1:56 PM CT",
+        "2:01 PM CT",
+        "2:06 PM CT",
+        "2:11 PM CT",
+        "2:16 PM CT",
+        "2:21 PM CT",
+        "2:26 PM CT",
+        "2:36 PM CT",
+        "2:41 PM CT",
+        "2:46 PM CT",
+        "2:51 PM CT",
+        "2:56 PM CT",
+        "3:01 PM CT"
+      ]
+    },
+    {
+      "target_index": 5,
+      "canonical": "severe hyperkalemia",
+      "distractors": [
+        "mild hyperkalemia",
+        "moderate hyperkalemia",
+        "borderline hyperkalemia",
+        "recurrent hyperkalemia",
+        "transient hyperkalemia",
+        "chronic hyperkalemia",
+        "suspected hyperkalemia",
+        "resolved hyperkalemia",
+        "pseudohyperkalemia",
+        "acute hyperkalemia",
+        "persistent hyperkalemia",
+        "medication-associated hyperkalemia",
+        "renal-associated hyperkalemia",
+        "dialysis-associated hyperkalemia",
+        "postoperative hyperkalemia"
+      ]
+    }
+  ]
+}

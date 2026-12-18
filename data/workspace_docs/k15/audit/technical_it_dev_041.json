@@ -1,0 +1,171 @@
+{
+  "audio_id": "technical_it_dev_041",
+  "domain": "technical_it_dev",
+  "scenario": "release_validation",
+  "workspace_title": "ShelfLogic Release Validation",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 5,
+  "total_distractors": 75,
+  "word_count": 1061,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 997,
+    "completion_tokens": 2976,
+    "total_tokens": 3973,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "technical_it_dev_041",
+    "domain": "technical_it_dev",
+    "scenario": "release_validation",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "version",
+        "role": "release_version",
+        "canonical": "v2.1.1"
+      },
+      {
+        "target_index": 1,
+        "type": "url",
+        "role": "healthcheck_url",
+        "canonical": "https://health.shelflogic.example.com/probes/inventory/ready"
+      },
+      {
+        "target_index": 2,
+        "type": "command",
+        "role": "validation_command",
+        "canonical": "curl -f https://status.atlas.com/health --retry 3"
+      },
+      {
+        "target_index": 3,
+        "type": "cli_flag",
+        "role": "config_flag",
+        "canonical": "--config"
+      },
+      {
+        "target_index": 4,
+        "type": "file_path",
+        "role": "report_path",
+        "canonical": "artifacts/healthcheck/summary.csv"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "v2.1.1",
+      "distractors": [
+        "v2.0.6",
+        "v2.0.7",
+        "v2.0.8",
+        "v2.0.9",
+        "v2.1.0",
+        "v2.1.2",
+        "v2.1.3",
+        "v2.1.4",
+        "v2.1.5",
+        "v2.2.0",
+        "v2.2.1",
+        "v2.2.2",
+        "v2.3.0",
+        "v2.3.1",
+        "v2.4.0"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "https://health.shelflogic.example.com/probes/inventory/ready",
+      "distractors": [
+        "https://health.shelflogic.example.com/probes/inventory/live",
+        "https://health.shelflogic.example.com/probes/inventory/startup",
+        "https://health.shelflogic.example.com/probes/inventory/deep",
+        "https://health.shelflogic.example.com/probes/inventory/cache",
+        "https://health.shelflogic.example.com/probes/inventory/db",
+        "https://health.shelflogic.example.com/probes/inventory/queue",
+        "https://health.shelflogic.example.com/probes/catalog/ready",
+        "https://health.shelflogic.example.com/probes/catalog/live",
+        "https://health.shelflogic.example.com/probes/orders/ready",
+        "https://health.shelflogic.example.com/probes/orders/live",
+        "https://health.shelflogic.example.com/probes/fulfillment/ready",
+        "https://health.shelflogic.example.com/probes/fulfillment/live",
+        "https://health.shelflogic.example.com/probes/pricing/ready",
+        "https://health.shelflogic.example.com/probes/pricing/live",
+        "https://health.shelflogic.example.com/probes/search/ready"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "curl -f https://status.atlas.com/health --retry 3",
+      "distractors": [
+        "curl -f https://status.atlas.com/health --retry 1",
+        "curl -f https://status.atlas.com/health --retry 2",
+        "curl -f https://status.atlas.com/health --retry 4",
+        "curl -f https://status.atlas.com/health --retry 5",
+        "curl -f https://status.atlas.com/ready --retry 3",
+        "curl -f https://status.atlas.com/live --retry 3",
+        "curl -f https://status.atlas.com/version --retry 3",
+        "curl -f https://status.atlas.com/metrics --retry 3",
+        "curl -f https://status.atlas.com/incidents --retry 3",
+        "curl -f https://status.atlas.com/components --retry 3",
+        "curl -f https://status.atlas.com/maintenance --retry 3",
+        "curl -f https://status.atlas.com/api/health --retry 3",
+        "curl -f https://status.atlas.com/api/ready --retry 3",
+        "curl -f https://status.atlas.com/api/live --retry 3",
+        "curl -f https://status.atlas.com/api/version --retry 3"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "--config",
+      "distractors": [
+        "--release",
+        "--environment",
+        "--region",
+        "--profile",
+        "--timeout",
+        "--retries",
+        "--parallel",
+        "--report",
+        "--format",
+        "--strict",
+        "--dry-run",
+        "--verbose",
+        "--quiet",
+        "--token-file",
+        "--workspace"
+      ]
+    },
+    {
+      "target_index": 4,
+      "canonical": "artifacts/healthcheck/summary.csv",
+      "distractors": [
+        "artifacts/healthcheck/raw.csv",
+        "artifacts/healthcheck/detail.csv",
+        "artifacts/healthcheck/errors.csv",
+        "artifacts/healthcheck/warnings.csv",
+        "artifacts/healthcheck/timings.csv",
+        "artifacts/healthcheck/retries.csv",
+        "artifacts/healthcheck/dependencies.csv",
+        "artifacts/healthcheck/readiness.csv",
+        "artifacts/healthcheck/liveness.csv",
+        "artifacts/healthchecks/summary.csv",
+        "artifacts/healthcheck-summary.csv",
+        "artifacts/release/summary.csv",
+        "artifacts/release/healthcheck.csv",
+        "artifacts/reports/healthcheck_summary.csv",
+        "artifacts/healthcheck/archive/summary.csv"
+      ]
+    }
+  ]
+}

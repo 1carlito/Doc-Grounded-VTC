@@ -1,0 +1,225 @@
+{
+  "audio_id": "education_workplace_012",
+  "domain": "education_workplace",
+  "scenario": "internal_helpdesk",
+  "workspace_title": "CampusRelay Helpdesk Reference",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 7,
+  "total_distractors": 105,
+  "word_count": 1886,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 1076,
+    "completion_tokens": 4016,
+    "total_tokens": 5092,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "education_workplace_012",
+    "domain": "education_workplace",
+    "scenario": "internal_helpdesk",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "reference_id",
+        "role": "helpdesk_ticket",
+        "canonical": "HD-WIFI-4410"
+      },
+      {
+        "target_index": 1,
+        "type": "account_or_record_number",
+        "role": "employee_id",
+        "canonical": "EID-59013"
+      },
+      {
+        "target_index": 2,
+        "type": "email_address",
+        "role": "requester_email",
+        "canonical": "evan-pryce@campusrelay.example.com"
+      },
+      {
+        "target_index": 3,
+        "type": "product_code",
+        "role": "asset_tag",
+        "canonical": "AV-PRJ-7720"
+      },
+      {
+        "target_index": 4,
+        "type": "date",
+        "role": "needed_by_date",
+        "canonical": "June 6, 2026"
+      },
+      {
+        "target_index": 5,
+        "type": "time",
+        "role": "support_window",
+        "canonical": "7:42-8:42 AM MT"
+      },
+      {
+        "target_index": 6,
+        "type": "acronym_or_initialism",
+        "role": "support_queue",
+        "canonical": "SQ47"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "HD-WIFI-4410",
+      "distractors": [
+        "HD-WIFI-4388",
+        "HD-WIFI-4391",
+        "HD-WIFI-4397",
+        "HD-WIFI-4402",
+        "HD-WIFI-4406",
+        "HD-WIFI-4409",
+        "HD-WIFI-4413",
+        "HD-WIFI-4418",
+        "HD-WIFI-4421",
+        "HD-WIFI-4426",
+        "HD-WIFI-4430",
+        "HD-WIFI-4434",
+        "HD-WIFI-4439",
+        "HD-WIFI-4442",
+        "HD-WIFI-4448"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "EID-59013",
+      "distractors": [
+        "EID-58972",
+        "EID-58984",
+        "EID-58991",
+        "EID-59002",
+        "EID-59007",
+        "EID-59011",
+        "EID-59018",
+        "EID-59024",
+        "EID-59031",
+        "EID-59036",
+        "EID-59042",
+        "EID-59049",
+        "EID-59055",
+        "EID-59061",
+        "EID-59068"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "evan-pryce@campusrelay.example.com",
+      "distractors": [
+        "maya-linton@campusrelay.example.com",
+        "noah-kessler@campusrelay.example.com",
+        "priya-malik@campusrelay.example.com",
+        "owen-hart@campusrelay.example.com",
+        "lena-cho@campusrelay.example.com",
+        "iris-benton@campusrelay.example.com",
+        "caleb-rowe@campusrelay.example.com",
+        "nina-vasquez@campusrelay.example.com",
+        "theo-maddox@campusrelay.example.com",
+        "sara-ellison@campusrelay.example.com",
+        "miles-porter@campusrelay.example.com",
+        "june-farrell@campusrelay.example.com",
+        "arun-patel@campusrelay.example.com",
+        "claire-donovan@campusrelay.example.com",
+        "victor-hale@campusrelay.example.com"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "AV-PRJ-7720",
+      "distractors": [
+        "AV-PRJ-7684",
+        "AV-PRJ-7691",
+        "AV-PRJ-7698",
+        "AV-PRJ-7703",
+        "AV-PRJ-7709",
+        "AV-PRJ-7714",
+        "AV-PRJ-7726",
+        "AV-PRJ-7731",
+        "AV-PRJ-7737",
+        "AV-PRJ-7742",
+        "AV-PRJ-7748",
+        "AV-PRJ-7753",
+        "AV-PRJ-7759",
+        "AV-PRJ-7764",
+        "AV-PRJ-7770"
+      ]
+    },
+    {
+      "target_index": 4,
+      "canonical": "June 6, 2026",
+      "distractors": [
+        "May 22, 2026",
+        "May 27, 2026",
+        "May 29, 2026",
+        "June 1, 2026",
+        "June 3, 2026",
+        "June 5, 2026",
+        "June 8, 2026",
+        "June 10, 2026",
+        "June 12, 2026",
+        "June 15, 2026",
+        "June 17, 2026",
+        "June 19, 2026",
+        "June 22, 2026",
+        "June 24, 2026",
+        "June 26, 2026"
+      ]
+    },
+    {
+      "target_index": 5,
+      "canonical": "7:42-8:42 AM MT",
+      "distractors": [
+        "6:30-7:30 AM MT",
+        "6:45-7:45 AM MT",
+        "7:00-8:00 AM MT",
+        "7:15-8:15 AM MT",
+        "7:30-8:30 AM MT",
+        "7:45-8:45 AM MT",
+        "8:00-9:00 AM MT",
+        "8:15-9:15 AM MT",
+        "8:30-9:30 AM MT",
+        "8:45-9:45 AM MT",
+        "9:00-10:00 AM MT",
+        "9:15-10:15 AM MT",
+        "9:30-10:30 AM MT",
+        "9:45-10:45 AM MT",
+        "10:00-11:00 AM MT"
+      ]
+    },
+    {
+      "target_index": 6,
+      "canonical": "SQ47",
+      "distractors": [
+        "SQ32",
+        "SQ35",
+        "SQ38",
+        "SQ41",
+        "SQ43",
+        "SQ45",
+        "SQ49",
+        "SQ52",
+        "SQ54",
+        "SQ57",
+        "SQ60",
+        "SQ62",
+        "SQ65",
+        "SQ68",
+        "SQ71"
+      ]
+    }
+  ]
+}

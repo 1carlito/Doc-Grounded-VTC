@@ -1,0 +1,117 @@
+{
+  "audio_id": "finance_billing_007",
+  "domain": "finance_billing",
+  "scenario": "invoice_reconciliation",
+  "workspace_title": "LedgerBridge Reconciliation Workspace",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 3,
+  "total_distractors": 45,
+  "word_count": 1505,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 3979,
+    "completion_tokens": 3003,
+    "total_tokens": 6982,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "finance_billing_007",
+    "domain": "finance_billing",
+    "scenario": "invoice_reconciliation",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "acronym_or_initialism",
+        "role": "payment_terms",
+        "canonical": "PT46"
+      },
+      {
+        "target_index": 1,
+        "type": "file_path",
+        "role": "invoice_file",
+        "canonical": "invoices/exports/northwind_april.json"
+      },
+      {
+        "target_index": 2,
+        "type": "spelled_sequence",
+        "role": "vendor_name_spelling",
+        "canonical": "T A L I E R I S"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "PT46",
+      "distractors": [
+        "PT31",
+        "PT32",
+        "PT33",
+        "PT34",
+        "PT35",
+        "PT36",
+        "PT37",
+        "PT38",
+        "PT39",
+        "PT40",
+        "PT41",
+        "PT42",
+        "PT43",
+        "PT44",
+        "PT45"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "invoices/exports/northwind_april.json",
+      "distractors": [
+        "invoices/exports/acme_april.json",
+        "invoices/exports/northwind_march.json",
+        "invoices/exports/northwind_may.json",
+        "invoices/exports/northwind_april_adjustments.json",
+        "invoices/exports/northwind_april_summary.json",
+        "invoices/exports/northwind_april_archive.json",
+        "invoices/exports/northwind_april_revised.json",
+        "invoices/exports/northwind_april_draft.json",
+        "invoices/exports/northwind_april_final.json",
+        "invoices/exports/northwind_april_credits.json",
+        "invoices/exports/northwind_april_debits.json",
+        "invoices/exports/northwind_april_tax.json",
+        "invoices/exports/northwind_april_fees.json",
+        "invoices/exports/northwind_april_disputes.json",
+        "invoices/exports/northwind_april_receipts.json"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "T A L I E R I S",
+      "distractors": [
+        "T A L I E R I E S",
+        "T A L L I E R I S",
+        "T A L I A R I S",
+        "T A L I E R U S",
+        "T A L I E R I Z",
+        "T A L Y E R I S",
+        "T A L I E R I C",
+        "T A L I E R I X",
+        "T A L I E R I N",
+        "T A L I E R I M",
+        "T A L I E R I T",
+        "T A L I E R I L",
+        "T A L I E R I P",
+        "T A L I E R I Q",
+        "T A L I E R I V"
+      ]
+    }
+  ]
+}

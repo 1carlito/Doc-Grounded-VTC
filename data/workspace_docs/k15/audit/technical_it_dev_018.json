@@ -1,0 +1,225 @@
+{
+  "audio_id": "technical_it_dev_018",
+  "domain": "technical_it_dev",
+  "scenario": "developer_support",
+  "workspace_title": "FreightForge Developer Support Reference",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 7,
+  "total_distractors": 105,
+  "word_count": 894,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 4165,
+    "completion_tokens": 3163,
+    "total_tokens": 7328,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "technical_it_dev_018",
+    "domain": "technical_it_dev",
+    "scenario": "developer_support",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "command",
+        "role": "test_command",
+        "canonical": "pytest tests/claims/test_parser.py -k denial"
+      },
+      {
+        "target_index": 1,
+        "type": "cli_flag",
+        "role": "test_filter_flag",
+        "canonical": "--testNamePattern"
+      },
+      {
+        "target_index": 2,
+        "type": "file_path",
+        "role": "test_file",
+        "canonical": "test/clinic/referral_test.py"
+      },
+      {
+        "target_index": 3,
+        "type": "code_symbol",
+        "role": "failing_symbol",
+        "canonical": "UserInviteFlow"
+      },
+      {
+        "target_index": 4,
+        "type": "url",
+        "role": "issue_url",
+        "canonical": "https://issues.freightforge.example.org/tickets/FF-1765"
+      },
+      {
+        "target_index": 5,
+        "type": "version",
+        "role": "package_version",
+        "canonical": "v1.0.0"
+      },
+      {
+        "target_index": 6,
+        "type": "environment_variable",
+        "role": "runtime_env_var",
+        "canonical": "APP_RUNTIME_MODE"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "pytest tests/claims/test_parser.py -k denial",
+      "distractors": [
+        "pytest tests/claims/test_parser.py -k approval",
+        "pytest tests/claims/test_parser.py -k adjustment",
+        "pytest tests/claims/test_parser.py -k reversal",
+        "pytest tests/claims/test_parser.py -k remittance",
+        "pytest tests/claims/test_parser.py -k adjudication",
+        "pytest tests/claims/test_parser.py -k duplicate",
+        "pytest tests/claims/test_parser.py -k coordination",
+        "pytest tests/claims/test_parser.py -k eligibility",
+        "pytest tests/claims/test_parser.py -k attachment",
+        "pytest tests/claims/test_parser.py -k provider",
+        "pytest tests/claims/test_parser.py -k subscriber",
+        "pytest tests/claims/test_parser.py -k payer",
+        "pytest tests/claims/test_parser.py -k diagnosis",
+        "pytest tests/claims/test_parser.py -k procedure",
+        "pytest tests/claims/test_parser.py -k timeout"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "--testNamePattern",
+      "distractors": [
+        "--runInBand",
+        "--watch",
+        "--watchAll",
+        "--coverage",
+        "--testPathPattern",
+        "--updateSnapshot",
+        "--detectOpenHandles",
+        "--maxWorkers",
+        "--bail",
+        "--silent",
+        "--verbose",
+        "--json",
+        "--outputFile",
+        "--changedSince",
+        "--findRelatedTests"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "test/clinic/referral_test.py",
+      "distractors": [
+        "test/clinic/referrals_test.py",
+        "test/clinic/referral_tests.py",
+        "test/clinic/referral_parser_test.py",
+        "test/clinic/referral_service_test.py",
+        "test/clinic/referral_controller_test.py",
+        "test/clinic/referral_repository_test.py",
+        "test/clinic/referral_validator_test.py",
+        "test/clinic/referral_payload_test.py",
+        "test/clinic/referral_sync_test.py",
+        "test/clinic/referral_queue_test.py",
+        "test/clinic/referral_retry_test.py",
+        "test/clinic/referral_auth_test.py",
+        "test/clinic/referral_export_test.py",
+        "test/clinic/referral_import_test.py",
+        "test/clinic/referral_status_test.py"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "UserInviteFlow",
+      "distractors": [
+        "UserInviteWizard",
+        "UserInvitationFlow",
+        "UserInviteForm",
+        "UserInviteModal",
+        "UserInvitePanel",
+        "UserInviteRoute",
+        "UserInviteController",
+        "UserInviteService",
+        "UserInviteStore",
+        "UserInviteReducer",
+        "UserInviteValidator",
+        "UserInviteTelemetry",
+        "UserInviteAudit",
+        "UserInvitePreview",
+        "UserInviteSummary"
+      ]
+    },
+    {
+      "target_index": 4,
+      "canonical": "https://issues.freightforge.example.org/tickets/FF-1765",
+      "distractors": [
+        "https://issues.freightforge.example.org/tickets/FF-1758",
+        "https://issues.freightforge.example.org/tickets/FF-1759",
+        "https://issues.freightforge.example.org/tickets/FF-1760",
+        "https://issues.freightforge.example.org/tickets/FF-1761",
+        "https://issues.freightforge.example.org/tickets/FF-1762",
+        "https://issues.freightforge.example.org/tickets/FF-1763",
+        "https://issues.freightforge.example.org/tickets/FF-1764",
+        "https://issues.freightforge.example.org/tickets/FF-1766",
+        "https://issues.freightforge.example.org/tickets/FF-1767",
+        "https://issues.freightforge.example.org/tickets/FF-1768",
+        "https://issues.freightforge.example.org/tickets/FF-1769",
+        "https://issues.freightforge.example.org/tickets/FF-1770",
+        "https://issues.freightforge.example.org/tickets/FF-1771",
+        "https://issues.freightforge.example.org/tickets/FF-1772",
+        "https://issues.freightforge.example.org/tickets/FF-1773"
+      ]
+    },
+    {
+      "target_index": 5,
+      "canonical": "v1.0.0",
+      "distractors": [
+        "v0.9.4",
+        "v0.9.5",
+        "v0.9.6",
+        "v0.9.7",
+        "v0.9.8",
+        "v0.9.9",
+        "v1.0.1",
+        "v1.0.2",
+        "v1.0.3",
+        "v1.0.4",
+        "v1.0.5",
+        "v1.1.0",
+        "v1.1.1",
+        "v1.1.2",
+        "v1.2.0"
+      ]
+    },
+    {
+      "target_index": 6,
+      "canonical": "APP_RUNTIME_MODE",
+      "distractors": [
+        "APP_ENVIRONMENT",
+        "APP_REGION",
+        "APP_CLUSTER",
+        "APP_LOG_LEVEL",
+        "APP_TRACE_SAMPLE_RATE",
+        "APP_METRICS_ENDPOINT",
+        "APP_DATABASE_URL",
+        "APP_REDIS_URL",
+        "APP_QUEUE_NAME",
+        "APP_FEATURE_FLAGS",
+        "APP_AUTH_ISSUER",
+        "APP_AUTH_AUDIENCE",
+        "APP_EMAIL_PROVIDER",
+        "APP_STORAGE_BUCKET",
+        "APP_SUPPORT_TENANT"
+      ]
+    }
+  ]
+}

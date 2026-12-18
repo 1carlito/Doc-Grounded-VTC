@@ -1,0 +1,117 @@
+{
+  "audio_id": "technical_it_dev_008",
+  "domain": "technical_it_dev",
+  "scenario": "deployment_debugging",
+  "workspace_title": "Payment Platform Deployment Notes",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 3,
+  "total_distractors": 45,
+  "word_count": 1042,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 900,
+    "completion_tokens": 2649,
+    "total_tokens": 3549,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "technical_it_dev_008",
+    "domain": "technical_it_dev",
+    "scenario": "deployment_debugging",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "command",
+        "role": "deploy_command",
+        "canonical": "kubectl rollout status deploy/payment-api"
+      },
+      {
+        "target_index": 1,
+        "type": "cli_flag",
+        "role": "dry_run_flag",
+        "canonical": "--preview-only"
+      },
+      {
+        "target_index": 2,
+        "type": "version",
+        "role": "release_version",
+        "canonical": "v2.3.7"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "kubectl rollout status deploy/payment-api",
+      "distractors": [
+        "kubectl rollout status deploy/payment-worker",
+        "kubectl rollout status deploy/payment-api-canary",
+        "kubectl rollout status deploy/payment-ledger",
+        "kubectl rollout status deploy/payment-webhook",
+        "kubectl rollout status deploy/payment-reconciler",
+        "kubectl rollout status deploy/payment-notifier",
+        "kubectl rollout status deploy/payment-settlement",
+        "kubectl rollout status deploy/payment-gateway",
+        "kubectl rollout status deploy/payment-risk",
+        "kubectl rollout status deploy/payment-audit",
+        "kubectl rollout status deploy/payment-scheduler",
+        "kubectl rollout status deploy/payment-exporter",
+        "kubectl rollout status deploy/payment-ingestor",
+        "kubectl rollout status deploy/payment-router",
+        "kubectl rollout status deploy/payment-archive"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "--preview-only",
+      "distractors": [
+        "--render-only",
+        "--diff-only",
+        "--validate-only",
+        "--skip-smoke",
+        "--include-secrets",
+        "--exclude-crds",
+        "--force-refresh",
+        "--no-cache",
+        "--strict-mode",
+        "--target-staging",
+        "--target-prod",
+        "--with-migrations",
+        "--without-migrations",
+        "--emit-json",
+        "--emit-yaml"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "v2.3.7",
+      "distractors": [
+        "v2.3.1",
+        "v2.3.2",
+        "v2.3.3",
+        "v2.3.4",
+        "v2.3.5",
+        "v2.3.6",
+        "v2.3.8",
+        "v2.3.9",
+        "v2.4.0",
+        "v2.4.1",
+        "v2.4.2",
+        "v2.4.3",
+        "v2.4.4",
+        "v2.4.5",
+        "v2.4.6"
+      ]
+    }
+  ]
+}

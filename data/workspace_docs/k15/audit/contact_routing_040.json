@@ -1,0 +1,144 @@
+{
+  "audio_id": "contact_routing_040",
+  "domain": "contact_routing",
+  "scenario": "mailing_update",
+  "workspace_title": "Contact Routing Mailing Update Reference",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 4,
+  "total_distractors": 60,
+  "word_count": 1494,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 965,
+    "completion_tokens": 3698,
+    "total_tokens": 4663,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "contact_routing_040",
+    "domain": "contact_routing",
+    "scenario": "mailing_update",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "spelled_sequence",
+        "role": "customer_name_spelling",
+        "canonical": "G A L E N H O L T"
+      },
+      {
+        "target_index": 1,
+        "type": "postal_address",
+        "role": "mailing_address",
+        "canonical": "5179 Yarrow Lane, Floor 25, Miami Beach, FL 33139"
+      },
+      {
+        "target_index": 2,
+        "type": "email_address",
+        "role": "confirmation_email",
+        "canonical": "kei-rowe@lumenpost.example.org"
+      },
+      {
+        "target_index": 3,
+        "type": "phone_number",
+        "role": "verification_phone",
+        "canonical": "360-555-0138"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "G A L E N H O L T",
+      "distractors": [
+        "M A R A C L I N E",
+        "T O B I N R E E D",
+        "E L I S A V A N E",
+        "N O R A H P I K E",
+        "C A L E B S T O N E",
+        "I R I S M A R L O W",
+        "D A R I A K E N T",
+        "O W E N B R I G G S",
+        "L I N A F O R D",
+        "P E T R A S L O A N E",
+        "R O W A N H A L E",
+        "S I M O N V A L E",
+        "A M E L I A C R O F T",
+        "J U N E M A R S H",
+        "K I E R A N B L A K E"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "5179 Yarrow Lane, Floor 25, Miami Beach, FL 33139",
+      "distractors": [
+        "1842 Coral Way, Floor 12, Miami, FL 33145",
+        "9021 Bayview Avenue, Unit 4B, Tampa, FL 33602",
+        "7316 Harbor Drive, Suite 300, Fort Lauderdale, FL 33316",
+        "2680 Palmetto Street, Apt 9C, Orlando, FL 32801",
+        "6405 Seagrape Court, Floor 8, Naples, FL 34102",
+        "1198 Meridian Road, Unit 17, Sarasota, FL 34236",
+        "4550 Hibiscus Terrace, Floor 3, Key West, FL 33040",
+        "8237 Mangrove Lane, Suite 210, Boca Raton, FL 33432",
+        "3906 Pelican Boulevard, Apt 14A, Clearwater, FL 33755",
+        "5724 Ocean Palm Drive, Floor 19, Hollywood, FL 33019",
+        "2461 Sandpiper Avenue, Unit 6D, Delray Beach, FL 33483",
+        "6888 Marlin Street, Floor 22, Jacksonville, FL 32202",
+        "1349 Coconut Grove Road, Suite 500, Coral Gables, FL 33134",
+        "7590 Banyan Court, Apt 2E, West Palm Beach, FL 33401",
+        "4217 Gulfstream Lane, Floor 11, St. Petersburg, FL 33701"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "kei-rowe@lumenpost.example.org",
+      "distractors": [
+        "mara-cline@lumenpost.example.org",
+        "tobin.reed@lumenpost.example.org",
+        "elisa-vane@lumenpost.example.org",
+        "norah.pike@lumenpost.example.org",
+        "caleb-stone@lumenpost.example.org",
+        "iris.marlow@lumenpost.example.org",
+        "daria.kent@lumenpost.example.org",
+        "owen-briggs@lumenpost.example.org",
+        "lina.ford@lumenpost.example.org",
+        "petra-sloane@lumenpost.example.org",
+        "rowan.hale@lumenpost.example.org",
+        "simon-vale@lumenpost.example.org",
+        "amelia.croft@lumenpost.example.org",
+        "june-marsh@lumenpost.example.org",
+        "kieran.blake@lumenpost.example.org"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "360-555-0138",
+      "distractors": [
+        "360-555-0101",
+        "360-555-0104",
+        "360-555-0107",
+        "360-555-0110",
+        "360-555-0113",
+        "360-555-0116",
+        "360-555-0119",
+        "360-555-0122",
+        "360-555-0125",
+        "360-555-0128",
+        "360-555-0131",
+        "360-555-0134",
+        "360-555-0141",
+        "360-555-0144",
+        "360-555-0147"
+      ]
+    }
+  ]
+}

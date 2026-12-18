@@ -1,0 +1,144 @@
+{
+  "audio_id": "education_workplace_013",
+  "domain": "education_workplace",
+  "scenario": "course_registration",
+  "workspace_title": "Registrar Course Registration Reference",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 4,
+  "total_distractors": 60,
+  "word_count": 1115,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 945,
+    "completion_tokens": 2189,
+    "total_tokens": 3134,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "education_workplace_013",
+    "domain": "education_workplace",
+    "scenario": "course_registration",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "product_code",
+        "role": "course_code",
+        "canonical": "CHEM-08B"
+      },
+      {
+        "target_index": 1,
+        "type": "reference_id",
+        "role": "registration_id",
+        "canonical": "ADD-DROP-77K"
+      },
+      {
+        "target_index": 2,
+        "type": "account_or_record_number",
+        "role": "student_id",
+        "canonical": "STU-CA-11842"
+      },
+      {
+        "target_index": 3,
+        "type": "date",
+        "role": "term_start",
+        "canonical": "June 2, 2026"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "CHEM-08B",
+      "distractors": [
+        "CHEM-01A",
+        "CHEM-01B",
+        "CHEM-02A",
+        "CHEM-02B",
+        "CHEM-03A",
+        "CHEM-03B",
+        "CHEM-04A",
+        "CHEM-04B",
+        "CHEM-05A",
+        "CHEM-05B",
+        "CHEM-06A",
+        "CHEM-06B",
+        "CHEM-07A",
+        "CHEM-07B",
+        "CHEM-08A"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "ADD-DROP-77K",
+      "distractors": [
+        "ADD-DROP-61A",
+        "ADD-DROP-62B",
+        "ADD-DROP-63C",
+        "ADD-DROP-64D",
+        "ADD-DROP-65E",
+        "ADD-DROP-66F",
+        "ADD-DROP-67G",
+        "ADD-DROP-68H",
+        "ADD-DROP-69J",
+        "ADD-DROP-70K",
+        "ADD-DROP-71L",
+        "ADD-DROP-72M",
+        "ADD-DROP-73N",
+        "ADD-DROP-74P",
+        "ADD-DROP-75Q"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "STU-CA-11842",
+      "distractors": [
+        "STU-CA-11827",
+        "STU-CA-11828",
+        "STU-CA-11829",
+        "STU-CA-11830",
+        "STU-CA-11831",
+        "STU-CA-11832",
+        "STU-CA-11833",
+        "STU-CA-11834",
+        "STU-CA-11835",
+        "STU-CA-11836",
+        "STU-CA-11837",
+        "STU-CA-11838",
+        "STU-CA-11839",
+        "STU-CA-11840",
+        "STU-CA-11841"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "June 2, 2026",
+      "distractors": [
+        "May 18, 2026",
+        "May 20, 2026",
+        "May 22, 2026",
+        "May 25, 2026",
+        "May 27, 2026",
+        "May 29, 2026",
+        "June 1, 2026",
+        "June 3, 2026",
+        "June 5, 2026",
+        "June 8, 2026",
+        "June 10, 2026",
+        "June 12, 2026",
+        "June 15, 2026",
+        "June 17, 2026",
+        "June 19, 2026"
+      ]
+    }
+  ]
+}

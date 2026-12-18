@@ -1,0 +1,225 @@
+{
+  "audio_id": "retail_logistics_order_012",
+  "domain": "retail_logistics_order",
+  "scenario": "subscription_shipment",
+  "workspace_title": "CloudWharf Subscription Shipment Ops",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 7,
+  "total_distractors": 105,
+  "word_count": 1751,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 1085,
+    "completion_tokens": 4056,
+    "total_tokens": 5141,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "retail_logistics_order_012",
+    "domain": "retail_logistics_order",
+    "scenario": "subscription_shipment",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "postal_address",
+        "role": "ship_to_address",
+        "canonical": "7774 Oakmere Plaza, Suite 181, El Paso, TX 79912"
+      },
+      {
+        "target_index": 1,
+        "type": "url",
+        "role": "subscription_url",
+        "canonical": "https://subscriptions.cloudwharf.example.org/accounts/box-714/window"
+      },
+      {
+        "target_index": 2,
+        "type": "acronym_or_initialism",
+        "role": "shipping_method",
+        "canonical": "EXP"
+      },
+      {
+        "target_index": 3,
+        "type": "plain_number",
+        "role": "box_count",
+        "canonical": "714"
+      },
+      {
+        "target_index": 4,
+        "type": "spelled_sequence",
+        "role": "recipient_name_spelling",
+        "canonical": "T E S S M A R L"
+      },
+      {
+        "target_index": 5,
+        "type": "measurement",
+        "role": "package_weight",
+        "canonical": "18.6 lb"
+      },
+      {
+        "target_index": 6,
+        "type": "time",
+        "role": "delivery_window",
+        "canonical": "7:18-8:18 AM MT"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "7774 Oakmere Plaza, Suite 181, El Paso, TX 79912",
+      "distractors": [
+        "7712 Oakmere Plaza, Suite 104, El Paso, TX 79912",
+        "7728 Oakmere Plaza, Suite 116, El Paso, TX 79912",
+        "7736 Oakmere Plaza, Suite 122, El Paso, TX 79912",
+        "7741 Oakmere Plaza, Suite 137, El Paso, TX 79912",
+        "7750 Oakmere Plaza, Suite 142, El Paso, TX 79912",
+        "7759 Oakmere Plaza, Suite 155, El Paso, TX 79912",
+        "7763 Oakmere Plaza, Suite 168, El Paso, TX 79912",
+        "7782 Oakmere Plaza, Suite 193, El Paso, TX 79912",
+        "7795 Oakmere Plaza, Suite 207, El Paso, TX 79912",
+        "7804 Oakmere Plaza, Suite 214, El Paso, TX 79912",
+        "7816 Oakmere Plaza, Suite 229, El Paso, TX 79912",
+        "7827 Oakmere Plaza, Suite 236, El Paso, TX 79912",
+        "7839 Oakmere Plaza, Suite 248, El Paso, TX 79912",
+        "7846 Oakmere Plaza, Suite 259, El Paso, TX 79912",
+        "7858 Oakmere Plaza, Suite 266, El Paso, TX 79912"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "https://subscriptions.cloudwharf.example.org/accounts/box-714/window",
+      "distractors": [
+        "https://subscriptions.cloudwharf.example.org/accounts/box-699/window",
+        "https://subscriptions.cloudwharf.example.org/accounts/box-702/window",
+        "https://subscriptions.cloudwharf.example.org/accounts/box-705/window",
+        "https://subscriptions.cloudwharf.example.org/accounts/box-708/window",
+        "https://subscriptions.cloudwharf.example.org/accounts/box-711/window",
+        "https://subscriptions.cloudwharf.example.org/accounts/box-717/window",
+        "https://subscriptions.cloudwharf.example.org/accounts/box-720/window",
+        "https://subscriptions.cloudwharf.example.org/accounts/box-723/window",
+        "https://subscriptions.cloudwharf.example.org/accounts/box-726/window",
+        "https://subscriptions.cloudwharf.example.org/accounts/box-729/window",
+        "https://subscriptions.cloudwharf.example.org/accounts/box-732/window",
+        "https://subscriptions.cloudwharf.example.org/accounts/box-735/window",
+        "https://subscriptions.cloudwharf.example.org/accounts/box-738/window",
+        "https://subscriptions.cloudwharf.example.org/accounts/box-741/window",
+        "https://subscriptions.cloudwharf.example.org/accounts/box-744/window"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "EXP",
+      "distractors": [
+        "STD",
+        "ECO",
+        "PRM",
+        "NXT",
+        "TWO",
+        "SAT",
+        "SIG",
+        "HAZ",
+        "COL",
+        "BUL",
+        "LTL",
+        "RUR",
+        "URB",
+        "RET",
+        "INT"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "714",
+      "distractors": [
+        "699",
+        "702",
+        "705",
+        "708",
+        "711",
+        "717",
+        "720",
+        "723",
+        "726",
+        "729",
+        "732",
+        "735",
+        "738",
+        "741",
+        "744"
+      ]
+    },
+    {
+      "target_index": 4,
+      "canonical": "T E S S M A R L",
+      "distractors": [
+        "T E S S M A R A",
+        "T E S S M A R B",
+        "T E S S M A R C",
+        "T E S S M A R D",
+        "T E S S M A R E",
+        "T E S S M A R F",
+        "T E S S M A R G",
+        "T E S S M A R H",
+        "T E S S M A R J",
+        "T E S S M A R K",
+        "T E S S M A R M",
+        "T E S S M A R N",
+        "T E S S M A R P",
+        "T E S S M A R R",
+        "T E S S M A R S"
+      ]
+    },
+    {
+      "target_index": 5,
+      "canonical": "18.6 lb",
+      "distractors": [
+        "17.1 lb",
+        "17.4 lb",
+        "17.7 lb",
+        "18.0 lb",
+        "18.3 lb",
+        "18.9 lb",
+        "19.2 lb",
+        "19.5 lb",
+        "19.8 lb",
+        "20.1 lb",
+        "20.4 lb",
+        "20.7 lb",
+        "21.0 lb",
+        "21.3 lb",
+        "21.6 lb"
+      ]
+    },
+    {
+      "target_index": 6,
+      "canonical": "7:18-8:18 AM MT",
+      "distractors": [
+        "6:48-7:48 AM MT",
+        "6:54-7:54 AM MT",
+        "7:00-8:00 AM MT",
+        "7:06-8:06 AM MT",
+        "7:12-8:12 AM MT",
+        "7:24-8:24 AM MT",
+        "7:30-8:30 AM MT",
+        "7:36-8:36 AM MT",
+        "7:42-8:42 AM MT",
+        "7:48-8:48 AM MT",
+        "7:54-8:54 AM MT",
+        "8:00-9:00 AM MT",
+        "8:06-9:06 AM MT",
+        "8:12-9:12 AM MT",
+        "8:18-9:18 AM MT"
+      ]
+    }
+  ]
+}

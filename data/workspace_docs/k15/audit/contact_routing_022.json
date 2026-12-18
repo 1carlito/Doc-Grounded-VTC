@@ -1,0 +1,144 @@
+{
+  "audio_id": "contact_routing_022",
+  "domain": "contact_routing",
+  "scenario": "mailing_update",
+  "workspace_title": "CedarPost Contact Routing Reference",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 4,
+  "total_distractors": 60,
+  "word_count": 1319,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 966,
+    "completion_tokens": 3165,
+    "total_tokens": 4131,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "contact_routing_022",
+    "domain": "contact_routing",
+    "scenario": "mailing_update",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "spelled_sequence",
+        "role": "customer_name_spelling",
+        "canonical": "V E D A C A D E"
+      },
+      {
+        "target_index": 1,
+        "type": "postal_address",
+        "role": "mailing_address",
+        "canonical": "3103 Larkspur Road, Unit T7, Tampa, FL 33602"
+      },
+      {
+        "target_index": 2,
+        "type": "email_address",
+        "role": "confirmation_email",
+        "canonical": "zev-cairn@cedarpost.example.org"
+      },
+      {
+        "target_index": 3,
+        "type": "phone_number",
+        "role": "verification_phone",
+        "canonical": "480-555-0120"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "V E D A C A D E",
+      "distractors": [
+        "M A R I N E L L A",
+        "C A L D E R O N",
+        "T E R A V I N E",
+        "L A R K S P U R",
+        "N O V A C A R E",
+        "B E L L A M Y",
+        "R O S E M A R Y",
+        "D A V E N P O R T",
+        "C E D A R P O S T",
+        "A V E R I L L",
+        "S O L A N D E R",
+        "P E N D E R G A S T",
+        "K I N S L E Y",
+        "O R T E G A",
+        "H A R B O R V I E W"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "3103 Larkspur Road, Unit T7, Tampa, FL 33602",
+      "distractors": [
+        "1180 Cedar Glen Avenue, Unit B4, Tampa, FL 33602",
+        "3108 Larkspur Road, Unit T8, Tampa, FL 33602",
+        "4021 Harbor Pine Drive, Apt 12C, Tampa, FL 33607",
+        "77 Bayshore Landing, Suite 5, Tampa, FL 33606",
+        "9012 Palm Vista Lane, Unit 3A, Tampa, FL 33609",
+        "1440 Orange Blossom Trail, Apt 2D, Tampa, FL 33604",
+        "620 Magnolia Crest Court, Unit H2, Tampa, FL 33603",
+        "2550 Willow Bend Road, Unit T9, Tampa, FL 33602",
+        "3103 Larkspur Court, Unit T7, Tampa, FL 33602",
+        "3103 Larkspur Road, Unit P7, Tampa, FL 33602",
+        "3103 Larkspur Road, Unit T17, Tampa, FL 33602",
+        "3103 Larkspur Road, Apt T7, Tampa, FL 33602",
+        "3103 Larkspur Road, Unit T7, Temple Terrace, FL 33617",
+        "3103 Larkspur Road, Unit T7, Tampa, FL 33603",
+        "3105 Larkspur Road, Unit T7, Tampa, FL 33602"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "zev-cairn@cedarpost.example.org",
+      "distractors": [
+        "mara-linden@cedarpost.example.org",
+        "zev-cairns@cedarpost.example.org",
+        "zev.cairn@cedarpost.example.org",
+        "zev-cairn@cedarposts.example.org",
+        "zev-cairn@cedarpost.example.com",
+        "zed-cairn@cedarpost.example.org",
+        "zev-kairn@cedarpost.example.org",
+        "zev-cairn@cedar-mail.example.org",
+        "nova-reed@cedarpost.example.org",
+        "lark-spur@cedarpost.example.org",
+        "tessa-vail@cedarpost.example.org",
+        "orion-bell@cedarpost.example.org",
+        "harbor-view@cedarpost.example.org",
+        "cedar-care@cedarpost.example.org",
+        "vera-cade@cedarpost.example.org"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "480-555-0120",
+      "distractors": [
+        "480-555-0118",
+        "480-555-0119",
+        "480-555-0121",
+        "480-555-0122",
+        "480-555-1020",
+        "408-555-0120",
+        "813-555-0120",
+        "727-555-0120",
+        "602-555-0120",
+        "480-555-0102",
+        "480-555-0210",
+        "480-555-1120",
+        "480-556-0120",
+        "481-555-0120",
+        "480-555-0129"
+      ]
+    }
+  ]
+}

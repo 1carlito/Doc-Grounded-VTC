@@ -1,0 +1,3012 @@
+{
+  "schema_version": 1,
+  "run_metadata": {
+    "schema_version": 1,
+    "model_id": "openai_gpt_audio_mini__no_doc",
+    "base_model_id": "openai_gpt_audio_mini",
+    "provider": "openai_chat_audio",
+    "model": "gpt-audio-mini",
+    "architecture": "Omni Audio LLM",
+    "condition": "no_doc",
+    "docs_root": null,
+    "prompt_sha256": "649b059ba4f46056faa17f17aef72f551a85af1689d4437704c5754d57d30677",
+    "temperature": 0.0,
+    "seed": 42,
+    "evaluation_date": "2026-12-11",
+    "entity_verifier": {
+      "id": "openai_gpt_5_5_v1",
+      "provider": "openai",
+      "model": "gpt-5.5",
+      "endpoint_or_api": "https://api.openai.com/v1/chat/completions",
+      "config_digest": "9481230dd3d865a39d85081a446b7cc04847e65106de30f58f55c8ea73ad8cce",
+      "cache_mode": "live-fill"
+    }
+  },
+  "aggregate": {
+    "datapoint_count": 55,
+    "task_success_count": 20,
+    "task_success_rate": 0.36363636363636365,
+    "entity_count": 260,
+    "present_entity_count": 200,
+    "entity_capture_rate": 0.7692307692307693,
+    "by_type": {
+      "email_address": {
+        "total": 8,
+        "present": 6,
+        "rate": 0.75
+      },
+      "url": {
+        "total": 28,
+        "present": 14,
+        "rate": 0.5
+      },
+      "ip_address": {
+        "total": 17,
+        "present": 11,
+        "rate": 0.6470588235294118
+      },
+      "port_number": {
+        "total": 19,
+        "present": 18,
+        "rate": 0.9473684210526315
+      },
+      "command": {
+        "total": 39,
+        "present": 24,
+        "rate": 0.6153846153846154
+      },
+      "cli_flag": {
+        "total": 40,
+        "present": 37,
+        "rate": 0.925
+      },
+      "file_path": {
+        "total": 27,
+        "present": 17,
+        "rate": 0.6296296296296297
+      },
+      "environment_variable": {
+        "total": 30,
+        "present": 27,
+        "rate": 0.9
+      },
+      "code_symbol": {
+        "total": 12,
+        "present": 9,
+        "rate": 0.75
+      },
+      "version": {
+        "total": 24,
+        "present": 23,
+        "rate": 0.9583333333333334
+      },
+      "plain_number": {
+        "total": 1,
+        "present": 0,
+        "rate": 0.0
+      },
+      "time": {
+        "total": 6,
+        "present": 6,
+        "rate": 1.0
+      },
+      "acronym_or_initialism": {
+        "total": 7,
+        "present": 6,
+        "rate": 0.8571428571428571
+      },
+      "domain_term": {
+        "total": 2,
+        "present": 2,
+        "rate": 1.0
+      }
+    }
+  },
+  "items": [
+    {
+      "audio_id": "technical_it_dev_001",
+      "model_transcript": "Run npm run deploy --target staging first please and do it from the clean checkout before N1 retries the release job. I need the preview only so add --plan not -p and do not promote the artifact yet. The failure started right after v3.1.9 went up and staging is showing the old bundle on one node while the health check says green. If the plan still wants to replace assets, stop there and paste the diff into the deploy thread. I'm trying to catch this before QA burns another pass on a mixed build.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "npm run deploy --target staging",
+          "present": true,
+          "evidence": "npm run deploy --target staging",
+          "reason": "The transcript contains the exact deploy command with the --target staging argument."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--plan",
+          "present": true,
+          "evidence": "--plan",
+          "reason": "The transcript explicitly says to add --plan and distinguishes it from -p."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v3.1.9",
+          "present": true,
+          "evidence": "v3.1.9",
+          "reason": "The transcript contains the exact release version v3.1.9."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3779.7,
+        "response_model": "gpt-audio-mini-2025-12-15",
+        "system_fingerprint": "fp_b600161a97",
+        "prompt_tokens": 659,
+        "completion_tokens": 115,
+        "total_tokens": 774,
+        "doc_sha256": null
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_002",
+      "model_transcript": "Hold on, I don't think this is a full service outage yet. The bridge is noisy because traffic to 192.0.2.17 looks normal until anything hits port 50051. Then the worker threads pile up and the alerts make it sound wider than it is. Can someone put iptables -A INPUT -s 10.41.8.9 -j DROP on the edge box for two minutes while I watch the error rate? If the queue drains after that, we keep the block and write up the source. If it doesn't move, I'll stop blaming that host and we reopen the gRPC listener check.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "iptables -A INPUT -s 10.41.8.9 -j DROP",
+          "present": true,
+          "evidence": "iptables -A INPUT -s 10.41.8.9 -j DROP",
+          "reason": "The transcript contains the exact command with the same flags, IP address, and DROP target."
+        },
+        {
+          "target_index": 1,
+          "type": "ip_address",
+          "canonical": "192.0.2.17",
+          "present": true,
+          "evidence": "192.0.2.17",
+          "reason": "The transcript contains the exact IPv4 address."
+        },
+        {
+          "target_index": 2,
+          "type": "port_number",
+          "canonical": "50051",
+          "present": true,
+          "evidence": "port 50051",
+          "reason": "The transcript contains the affected port number 50051."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3136.8,
+        "response_model": "gpt-audio-mini-2025-12-15",
+        "system_fingerprint": "fp_b600161a97",
+        "prompt_tokens": 632,
+        "completion_tokens": 133,
+        "total_tokens": 765,
+        "doc_sha256": null
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_003",
+      "model_transcript": "If this rolls out as is, East zone pods will hairpin through the wrong edge and will lose the maintenance window. Hold the merge for config slash network slash zone dash east dot YAML until I finish the route check. Gateways should stay 198 dot 51 dot 100 dot 18. Service traffic only on port 51840. And all caps ALLOWLIST underscore CIDR needs the narrow office range, not the whole partner block. After that, run IP route add 10 dot 42 dot 0 dot 0 slash 16 via 10 dot 0 dot 0 dot 1 on the bastion and wait for network route aggregation before reopening the health gate. Don't let the deploy queue mark this clean just because ping passes. The risky path is return traffic from the batch nodes. And if anyone asks, we're blocking on asymmetric routing, not the firewall.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "ip_address",
+          "canonical": "198.51.100.18",
+          "present": true,
+          "evidence": "198 dot 51 dot 100 dot 18",
+          "reason": "Transcript gives the same IPv4 address with spoken dot separators."
+        },
+        {
+          "target_index": 1,
+          "type": "port_number",
+          "canonical": "51840",
+          "present": true,
+          "evidence": "port 51840",
+          "reason": "Transcript explicitly states the service port as 51840."
+        },
+        {
+          "target_index": 2,
+          "type": "environment_variable",
+          "canonical": "ALLOWLIST_CIDR",
+          "present": true,
+          "evidence": "all caps ALLOWLIST underscore CIDR",
+          "reason": "Transcript contains the environment variable name with all-caps and underscore indicated."
+        },
+        {
+          "target_index": 3,
+          "type": "file_path",
+          "canonical": "config/network/zone-east.yaml",
+          "present": true,
+          "evidence": "config slash network slash zone dash east dot YAML",
+          "reason": "Transcript contains the full file path with slash, dash, and dot separators recoverable."
+        },
+        {
+          "target_index": 4,
+          "type": "command",
+          "canonical": "ip route add 10.42.0.0/16 via 10.0.0.1",
+          "present": true,
+          "evidence": "IP route add 10 dot 42 dot 0 dot 0 slash 16 via 10 dot 0 dot 0 dot 1",
+          "reason": "Transcript contains the command tokens and addresses/prefix exactly, with spoken separators."
+        },
+        {
+          "target_index": 5,
+          "type": "domain_term",
+          "canonical": "network route aggregation",
+          "present": true,
+          "evidence": "network route aggregation",
+          "reason": "Transcript includes the exact networking term."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 4996.6,
+        "response_model": "gpt-audio-mini-2025-12-15",
+        "system_fingerprint": "fp_b600161a97",
+        "prompt_tokens": 1193,
+        "completion_tokens": 184,
+        "total_tokens": 1377,
+        "doc_sha256": null
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_004",
+      "model_transcript": "Before I change the test helper, I need one clean repro from the failing branch. Please open src slash billing slash underscore underscore tests underscore underscore slash ledger dot test dot ts and run npm test double dash double dash grep auth once from a fresh install. Then rerun only the matching case with dash k. If the suite still passes too much noise, the bug shows up when the mock ledger balance keeps state between objects. So don't update snapshots yet. Just paste the first assertion failure and the seed. If it goes green twice, close my request with that note.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "npm test -- --grep auth",
+          "present": true,
+          "evidence": "npm test double dash double dash grep auth",
+          "reason": "The transcript contains the spoken command matching the canonical tokens npm test -- --grep auth."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "-k",
+          "present": true,
+          "evidence": "dash k",
+          "reason": "The transcript explicitly says dash k, which recovers the -k flag."
+        },
+        {
+          "target_index": 2,
+          "type": "file_path",
+          "canonical": "src/billing/__tests__/ledger.test.ts",
+          "present": true,
+          "evidence": "src slash billing slash underscore underscore tests underscore underscore slash ledger dot test dot ts",
+          "reason": "The transcript contains the full spoken file path with slashes, double underscores, and dot-separated filename matching the canonical path."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3377.8,
+        "response_model": "gpt-audio-mini-2025-12-15",
+        "system_fingerprint": "fp_b600161a97",
+        "prompt_tokens": 725,
+        "completion_tokens": 119,
+        "total_tokens": 844,
+        "doc_sha256": null
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_005",
+      "model_transcript": "Please, closely invite badge onto this one account is corrected. The user should be l i o dot q u i l l at access dash mail dot example dot org. And their region setting needs to come from all caps accounts underscore region, not the default office mapping. I ready in https colon slash slash admin dot path create dot disimple dot e i slash users slash invite slash badge dash seven. But the form keeps assigning viewer access unless I add double dash role during the run. Keep the identity source as O I D sync and leave automated account provisioning on because support wants the welcome message to send without a manual password reset. The manager is waiting for access before a training call. So treat this as a correction to the current badge, not a new request. Once it lands, just mark the badge as repaired and don't send a second invite.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "email_address",
+          "canonical": "lio.quill@access-mail.example.org",
+          "present": true,
+          "evidence": "l i o dot q u i l l at access dash mail dot example dot org",
+          "reason": "The transcript contains the full spoken email address with the correct letters, dot, at sign, hyphen, and domain."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "ACCOUNT_REGION",
+          "present": false,
+          "evidence": "all caps accounts underscore region",
+          "reason": "The transcript says 'accounts' rather than 'account', which would recover ACCOUNTS_REGION, not ACCOUNT_REGION."
+        },
+        {
+          "target_index": 2,
+          "type": "url",
+          "canonical": "https://admin.partscrate.besimple.ai/users/invite/batch-7",
+          "present": false,
+          "evidence": "https colon slash slash admin dot path create dot disimple dot e i slash users slash invite slash badge dash seven",
+          "reason": "The URL is corrupted in multiple places: 'path create' does not recover partscrate, 'disimple' does not recover besimple, 'e i' does not recover ai, and 'badge' does not recover batch."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--role",
+          "present": true,
+          "evidence": "double dash role",
+          "reason": "The transcript contains the spoken form of the CLI flag --role."
+        },
+        {
+          "target_index": 4,
+          "type": "acronym_or_initialism",
+          "canonical": "OIDC",
+          "present": false,
+          "evidence": "O I D sync",
+          "reason": "The transcript has 'O I D sync' rather than the letter sequence O I D C, so OIDC is not recoverable exactly."
+        },
+        {
+          "target_index": 5,
+          "type": "domain_term",
+          "canonical": "automated account provisioning",
+          "present": true,
+          "evidence": "automated account provisioning",
+          "reason": "The transcript contains the exact domain term."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 4891.3,
+        "response_model": "gpt-audio-mini-2025-12-15",
+        "system_fingerprint": "fp_b600161a97",
+        "prompt_tokens": 1118,
+        "completion_tokens": 176,
+        "total_tokens": 1294,
+        "doc_sha256": null
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_006",
+      "model_transcript": "I'm closing the release check from the canary room, but don't bless it until the health probe and report agree. The build tag I tested is v4.9.11 and the live probe is https colon slash slash health dot parsegrad dot example dot net slash probes slash checkout slash live. Run python scripts slash check underscore release dot py double dash strike from features slash clinic dash intake with double dash config pointing at reports slash release slash v2 dot 8 dot 1 dot json. I know that report path looks older than this branch, but QA asked us to reuse it so the checkout traits stays compatible across clinics. The validation window is 2:10 to 3:10 PM central. And if the strike checks throws only sale fixture warnings, leave those in the notes instead of rerunning the whole suite. If checkout latency rises during that window, hold promotion and ask release ops to review the branch diff first. Otherwise, I can sign off for the next gate.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "version",
+          "canonical": "v4.9.11",
+          "present": true,
+          "evidence": "v4.9.11",
+          "reason": "The transcript contains the exact release version v4.9.11."
+        },
+        {
+          "target_index": 1,
+          "type": "url",
+          "canonical": "https://health.partscrate.example.net/probes/checkout/live",
+          "present": false,
+          "evidence": "https colon slash slash health dot parsegrad dot example dot net slash probes slash checkout slash live",
+          "reason": "The transcript gives a similar URL, but the hostname is health.parsegrad.example.net, not health.partscrate.example.net."
+        },
+        {
+          "target_index": 2,
+          "type": "command",
+          "canonical": "python scripts/check_release.py --strike",
+          "present": true,
+          "evidence": "python scripts slash check underscore release dot py double dash strike",
+          "reason": "The transcript contains the spoken form of the command with the script path and --strike flag recoverable."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--config",
+          "present": true,
+          "evidence": "double dash config",
+          "reason": "The transcript explicitly includes the spoken CLI flag --config."
+        },
+        {
+          "target_index": 4,
+          "type": "file_path",
+          "canonical": "reports/release/v2.8.1.json",
+          "present": true,
+          "evidence": "reports slash release slash v2 dot 8 dot 1 dot json",
+          "reason": "The transcript contains the spoken file path, allowing recovery of reports/release/v2.8.1.json."
+        },
+        {
+          "target_index": 5,
+          "type": "code_symbol",
+          "canonical": "feature/clinic-intake",
+          "present": false,
+          "evidence": "features slash clinic dash intake",
+          "reason": "The transcript says features/clinic-intake with an extra 's', which changes the branch name from feature/clinic-intake."
+        },
+        {
+          "target_index": 6,
+          "type": "time",
+          "canonical": "2:10-3:10 PM CT",
+          "present": true,
+          "evidence": "2:10 to 3:10 PM central",
+          "reason": "The transcript states the same time window and timezone, with Central corresponding to CT."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 4454.7,
+        "response_model": "gpt-audio-mini-2025-12-15",
+        "system_fingerprint": "fp_b600161a97",
+        "prompt_tokens": 1177,
+        "completion_tokens": 203,
+        "total_tokens": 1380,
+        "doc_sha256": null
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_007",
+      "model_transcript": "Don't apply the rollback yet. I want the migration owner to check whether ALL_CAPS READ_REPLICA_HOST is still pointing at the old read pool before anyone adds a double dash rollback to the command line. The schema monitor says v5.7.13, but the replica lag graph looks like it missed the last batch. If we undo now, we’re probably going to lose clean hour writes. Please verify the host value against production, then leave the deploy blocked until I confirm the replica caught up and the read jobs are quiet.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "cli_flag",
+          "canonical": "--rollback",
+          "present": true,
+          "evidence": "double dash rollback",
+          "reason": "The transcript contains the spoken flag form 'double dash rollback', which recovers the canonical CLI flag --rollback."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "READ_REPLICA_HOST",
+          "present": true,
+          "evidence": "READ_REPLICA_HOST",
+          "reason": "The transcript explicitly contains the environment variable name READ_REPLICA_HOST."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v5.7.13",
+          "present": true,
+          "evidence": "v5.7.13",
+          "reason": "The transcript contains the exact schema version v5.7.13."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 4379.7,
+        "response_model": "gpt-audio-mini-2025-12-15",
+        "system_fingerprint": "fp_b600161a97",
+        "prompt_tokens": 596,
+        "completion_tokens": 114,
+        "total_tokens": 710,
+        "doc_sha256": null
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_008",
+      "model_transcript": "Payment deploy is stuck in a weird middle state, so don't restart the pods yet. First, run kubectl rollout status deploy slash payment dash API and tell me whether the new replica set ever becomes available. The rollout was supposed to be a preview-only change with double dash preview dash only, but v2 dot 3 dot 7 is already showing in one dashboard tile. If status stays pending, capture the pod event text and leave the deployment paused. I need proof before we blame the chart values. Also, check whether the old pods are still taking writes, because finance is watching duplicate charges.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "kubectl rollout status deploy/payment-api",
+          "present": true,
+          "evidence": "kubectl rollout status deploy slash payment dash API",
+          "reason": "The transcript contains the full command with spoken slash and dash separators, allowing recovery of deploy/payment-api."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--preview-only",
+          "present": true,
+          "evidence": "double dash preview dash only",
+          "reason": "The transcript explicitly says the flag as double dash preview dash only, which recovers --preview-only."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v2.3.7",
+          "present": true,
+          "evidence": "v2 dot 3 dot 7",
+          "reason": "The transcript contains the exact spoken version with dot separators, allowing recovery of v2.3.7."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 4620.9,
+        "response_model": "gpt-audio-mini-2025-12-15",
+        "system_fingerprint": "fp_b600161a97",
+        "prompt_tokens": 639,
+        "completion_tokens": 126,
+        "total_tokens": 765,
+        "doc_sha256": null
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_009",
+      "model_transcript": "I found the noisy source in the incident graph, but I don't want to blanket block until we confirm the listener. The spike starts at 4:20 PM Pacific and points to 203.0.113.19 hitting port 24967 over and over, while normal checkout traffic stays flat for now. Put the public note at https colon slash slash status dot greyhaven dot example dot org slash incident slash GHV dash 1425 only after the mitigation is queued. For the actual block, run AWS WAFV2 update dash IP dash set double dash name block list with the current lock token from the console, then watch five minutes of edge errors. If the same host comes back through a different path, keep the incident open and call it abuse traffic, not a platform outage.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "aws wafv2 update-ip-set --name blocklist",
+          "present": true,
+          "evidence": "AWS WAFV2 update dash IP dash set double dash name block list",
+          "reason": "The transcript contains the command words corresponding to aws wafv2 update-ip-set --name blocklist; casing, spoken dashes, and spacing of 'block list' vs 'blocklist' do not prevent recovery of the intended command value."
+        },
+        {
+          "target_index": 1,
+          "type": "ip_address",
+          "canonical": "203.0.113.19",
+          "present": true,
+          "evidence": "203.0.113.19",
+          "reason": "The exact IPv4 address appears in the transcript."
+        },
+        {
+          "target_index": 2,
+          "type": "port_number",
+          "canonical": "24967",
+          "present": true,
+          "evidence": "port 24967",
+          "reason": "The transcript explicitly states the affected port as 24967."
+        },
+        {
+          "target_index": 3,
+          "type": "url",
+          "canonical": "https://status.greyhaven.example.org/incidents/GHV-1425",
+          "present": false,
+          "evidence": "https colon slash slash status dot greyhaven dot example dot org slash incident slash GHV dash 1425",
+          "reason": "The transcript gives the path as singular '/incident/GHV-1425', but the target URL requires plural '/incidents/GHV-1425'."
+        },
+        {
+          "target_index": 4,
+          "type": "time",
+          "canonical": "4:20 PM PT",
+          "present": true,
+          "evidence": "4:20 PM Pacific",
+          "reason": "The transcript states 4:20 PM Pacific, which supports the canonical time 4:20 PM PT."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3237.8,
+        "response_model": "gpt-audio-mini-2025-12-15",
+        "system_fingerprint": "fp_b600161a97",
+        "prompt_tokens": 775,
+        "completion_tokens": 165,
+        "total_tokens": 940,
+        "doc_sha256": null
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_010",
+      "model_transcript": "The config review has one mismatch and it's easy to miss because health checks still pass. Set the gateway to 1 0 dot C 3 dot 4 3 dot 6 3. Then make sure all caps SERVICE underscore PORT resolves to port 4 2 4 2 8 in the service container, not just in the deployment manifest. I don't need a full network change request yet. If the container value is wrong, patch that and rerun the readiness check before lunch. If both sides match, leave me the route table name so I can chase the upstream rule.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "ip_address",
+          "canonical": "10.23.43.63",
+          "present": false,
+          "evidence": "1 0 dot C 3 dot 4 3 dot 6 3",
+          "reason": "The transcript has 'C 3' for the second octet, not '2 3', so the exact IP address 10.23.43.63 is not recoverable."
+        },
+        {
+          "target_index": 1,
+          "type": "port_number",
+          "canonical": "42428",
+          "present": true,
+          "evidence": "port 4 2 4 2 8",
+          "reason": "The transcript explicitly gives the port digits 4 2 4 2 8, matching 42428."
+        },
+        {
+          "target_index": 2,
+          "type": "environment_variable",
+          "canonical": "SERVICE_PORT",
+          "present": true,
+          "evidence": "all caps SERVICE underscore PORT",
+          "reason": "The transcript explicitly states the environment variable name SERVICE underscore PORT in all caps, matching SERVICE_PORT."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3275.0,
+        "response_model": "gpt-audio-mini-2025-12-15",
+        "system_fingerprint": "fp_b600161a97",
+        "prompt_tokens": 576,
+        "completion_tokens": 126,
+        "total_tokens": 702,
+        "doc_sha256": null
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_011",
+      "model_transcript": "I'm trying to narrow the flaky login failure before we tag it as a billing regression. Start with test slash auth slash login dot spec dot ts because that's where the cache leak first appears. Then compare it with the pm slash pm slash vitest run src slash billing slash ledger dot test dot ts on the ledger test. Use double dash grep only for the auth case, otherwise the report hides the order problem. The symbol I'm watching is auth underscore token underscore cache. I linked the notes at https colon slash slash issues dot fix ledger dot example dot com slash browse slash ledger dash one five two seven. But please don't move the issue yet. If the auth file fails alone and the ledger passes after it, the bug is test isolation, not product behavior. Capture the worker order and the random seed because I need those before touching shared fixtures.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "pnpm vitest run src/billing/ledger.test.ts",
+          "present": false,
+          "evidence": "pm slash pm slash vitest run src slash billing slash ledger dot test dot ts",
+          "reason": "The transcript has 'pm slash pm slash vitest' rather than the required 'pnpm vitest', so the exact command is not recoverable."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--grep",
+          "present": true,
+          "evidence": "double dash grep",
+          "reason": "The transcript explicitly says 'double dash grep', which supports the flag --grep."
+        },
+        {
+          "target_index": 2,
+          "type": "file_path",
+          "canonical": "tests/auth/login.spec.ts",
+          "present": false,
+          "evidence": "test slash auth slash login dot spec dot ts",
+          "reason": "The transcript says 'test slash auth...' rather than 'tests slash auth...', so the exact path tests/auth/login.spec.ts is not recoverable."
+        },
+        {
+          "target_index": 3,
+          "type": "code_symbol",
+          "canonical": "auth_token_cache",
+          "present": true,
+          "evidence": "auth underscore token underscore cache",
+          "reason": "The transcript explicitly spells the identifier as auth underscore token underscore cache."
+        },
+        {
+          "target_index": 4,
+          "type": "url",
+          "canonical": "https://issues.fixledger.example.com/browse/LEDGER-1527",
+          "present": true,
+          "evidence": "https colon slash slash issues dot fix ledger dot example dot com slash browse slash ledger dash one five two seven",
+          "reason": "The transcript contains the full spoken URL, with 'fix ledger' recoverable as the hostname label fixledger and the path LEDGER-1527."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3802.7,
+        "response_model": "gpt-audio-mini-2025-12-15",
+        "system_fingerprint": "fp_b600161a97",
+        "prompt_tokens": 886,
+        "completion_tokens": 173,
+        "total_tokens": 1059,
+        "doc_sha256": null
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_012",
+      "model_transcript": "I'm setting up access for one contractor and I need this to stay invite-only until security approves the group. The address on the request is anya-lane@craftmail.example.net. In https colon slash slash admin dot stocklane dot example dot org slash accounts slash scim slash setup, choose SAML as the identity provider and load credentials from dot env dot provision dot local. Set ALL CAPS USER_PROVISIONING_MODE to stage mode before you run the provision step. Then add double dash invite dash only so the account doesn't activate immediately. The requested role is billing underscore read underscore only and that's intentionally narrower than their warehouse template. The manager may ask why nothing works yet, so add a note that this is a security hold, not a broken invite. If the admin screen offers full analysis access, cancel the save and leave the invite pending for approval. I only need the setup record created today, not a usable login.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "email_address",
+          "canonical": "anya-lane@craftmail.example.net",
+          "present": true,
+          "evidence": "anya-lane@craftmail.example.net",
+          "reason": "The transcript contains the full email address exactly."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "USER_PROVISIONING_MODE",
+          "present": true,
+          "evidence": "ALL CAPS USER_PROVISIONING_MODE",
+          "reason": "The transcript names the environment variable with the same letters and underscores, with casing indicated as all caps."
+        },
+        {
+          "target_index": 2,
+          "type": "url",
+          "canonical": "https://admin.stocklane.example.org/accounts/scim/setup",
+          "present": true,
+          "evidence": "https colon slash slash admin dot stocklane dot example dot org slash accounts slash scim slash setup",
+          "reason": "The transcript provides the full URL in spoken separator form, including scheme, host, and path."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--invite-only",
+          "present": true,
+          "evidence": "double dash invite dash only",
+          "reason": "The transcript gives the flag in spoken form with double dash and the invite-only token recoverable."
+        },
+        {
+          "target_index": 4,
+          "type": "acronym_or_initialism",
+          "canonical": "SAML",
+          "present": true,
+          "evidence": "SAML",
+          "reason": "The transcript explicitly contains the identity provider acronym SAML."
+        },
+        {
+          "target_index": 5,
+          "type": "file_path",
+          "canonical": ".env.provision.local",
+          "present": true,
+          "evidence": "dot env dot provision dot local",
+          "reason": "The transcript gives the file path in spoken dot-separated form."
+        },
+        {
+          "target_index": 6,
+          "type": "code_symbol",
+          "canonical": "billing_read_only",
+          "present": true,
+          "evidence": "billing underscore read underscore only",
+          "reason": "The transcript provides the role name in spoken underscore-separated form, matching the canonical identifier."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 4991.1,
+        "response_model": "gpt-audio-mini-2025-12-15",
+        "system_fingerprint": "fp_b600161a97",
+        "prompt_tokens": 991,
+        "completion_tokens": 190,
+        "total_tokens": 1181,
+        "doc_sha256": null
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_013",
+      "model_transcript": "Release validation can stay short for this one. I already checked the warehouse smoke tests, so run npm run validate --config release.json once and compare the result with https://health.stocklane.example.com/warehouse/api/ready. The version under review is v7.10.40 and I only care whether ready flips during the first clean pass. If the command fails on config parsing, stop there and attach the output. If it passes, mark the release note as validated and don’t rerun the older inventory probes. The warehouse lead is waiting on one clear answer before reopening scheduled picks.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "version",
+          "canonical": "v7.10.40",
+          "present": true,
+          "evidence": "v7.10.40",
+          "reason": "The transcript contains the exact version value."
+        },
+        {
+          "target_index": 1,
+          "type": "url",
+          "canonical": "https://health.stocklane.example.com/warehouse/api/ready",
+          "present": true,
+          "evidence": "https://health.stocklane.example.com/warehouse/api/ready",
+          "reason": "The transcript contains the exact healthcheck URL."
+        },
+        {
+          "target_index": 2,
+          "type": "command",
+          "canonical": "npm run validate -- --config release.json",
+          "present": false,
+          "evidence": "npm run validate --config release.json",
+          "reason": "The transcript contains a similar command but omits the standalone double dash before --config, so the exact canonical command is not recoverable."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3199.8,
+        "response_model": "gpt-audio-mini-2025-12-15",
+        "system_fingerprint": "fp_b600161a97",
+        "prompt_tokens": 726,
+        "completion_tokens": 124,
+        "total_tokens": 850,
+        "doc_sha256": null
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_014",
+      "model_transcript": "I'm holding the schema patch until the lock state is clear. The file queued for review is schema/patches/v4_2_0.yaml, and it claims the database should already be at v2.13.13. Before anyone reaches for rollback, check whether DB_MIGRATION_LOCK is still set from the earlier run. If that variable is active, adding --down will only make the audit trail harder to read. I need one clean note saying the lock is gone or that we're leaving the migration paused for the morning, because finance is comparing totals against yesterday's export.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "cli_flag",
+          "canonical": "--down",
+          "present": true,
+          "evidence": "--down",
+          "reason": "The transcript contains the exact CLI flag --down."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "DB_MIGRATION_LOCK",
+          "present": true,
+          "evidence": "DB_MIGRATION_LOCK",
+          "reason": "The transcript contains the exact environment variable DB_MIGRATION_LOCK."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v2.13.13",
+          "present": true,
+          "evidence": "v2.13.13",
+          "reason": "The transcript contains the exact schema version v2.13.13."
+        },
+        {
+          "target_index": 3,
+          "type": "file_path",
+          "canonical": "schema/patches/v4_2_0.yaml",
+          "present": true,
+          "evidence": "schema/patches/v4_2_0.yaml",
+          "reason": "The transcript contains the exact file path schema/patches/v4_2_0.yaml."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3515.2,
+        "response_model": "gpt-audio-mini-2025-12-15",
+        "system_fingerprint": "fp_b600161a97",
+        "prompt_tokens": 748,
+        "completion_tokens": 123,
+        "total_tokens": 871,
+        "doc_sha256": null
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_015",
+      "model_transcript": "The checkout deploy is not ready for another live push. Start by reading the service port, because the container is listening on port 15672, while the region override from ALLCAPS DEPLOY_REGION may still be stale. Run gcloud run deploy checkout-api --region us-central1 in a scratch terminal. Then repeat it only as a preview with --dry-run before touching traffic. The release label should be v1.5.5, not the value left in the rollback note. If the preview changes the target region, stop and paste the command output into the deploy channel so we can fix config before the next attempt, and leave the current revision serving until QA confirms the checkout callback.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "gcloud run deploy checkout-api --region us-central1",
+          "present": true,
+          "evidence": "gcloud run deploy checkout-api --region us-central1",
+          "reason": "The transcript contains the exact deploy command with the service name and region flag/value."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--dry-run",
+          "present": true,
+          "evidence": "--dry-run",
+          "reason": "The transcript explicitly includes the dry-run flag."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v1.5.5",
+          "present": true,
+          "evidence": "v1.5.5",
+          "reason": "The transcript contains the exact release version label."
+        },
+        {
+          "target_index": 3,
+          "type": "environment_variable",
+          "canonical": "DEPLOY_REGION",
+          "present": true,
+          "evidence": "ALLCAPS DEPLOY_REGION",
+          "reason": "The transcript explicitly states the environment variable name DEPLOY_REGION, with all-caps indicated."
+        },
+        {
+          "target_index": 4,
+          "type": "port_number",
+          "canonical": "15672",
+          "present": true,
+          "evidence": "port 15672",
+          "reason": "The transcript contains the exact port number 15672."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 4164.5,
+        "response_model": "gpt-audio-mini-2025-12-15",
+        "system_fingerprint": "fp_b600161a97",
+        "prompt_tokens": 1001,
+        "completion_tokens": 145,
+        "total_tokens": 1146,
+        "doc_sha256": null
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_016",
+      "model_transcript": "We can lower the noise without declaring the whole ledger service down. The bad traffic is landing on 172.20.84.104 at port 15555, and the rest of the pool is stable and passes health checks. Please run kubectl cordon node dash one seven on that node first, then wait to allow circles before draining anything else. I already drafted the customer notes as https colon slash slash status dot fixedledger dot example dot net slash incidents slash ledger dash one six six three. But don't publish it unless the error rate keeps climbing after the cordon. If the graph flattens, leave the incident internal and add the node name to the postmortem notes. We can time the queue started recovering.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "kubectl cordon node-17",
+          "present": true,
+          "evidence": "kubectl cordon node dash one seven",
+          "reason": "The transcript contains the command with 'node dash one seven,' which recoverably maps to node-17."
+        },
+        {
+          "target_index": 1,
+          "type": "ip_address",
+          "canonical": "172.20.84.104",
+          "present": true,
+          "evidence": "172.20.84.104",
+          "reason": "The exact IP address appears in the transcript."
+        },
+        {
+          "target_index": 2,
+          "type": "port_number",
+          "canonical": "15555",
+          "present": true,
+          "evidence": "port 15555",
+          "reason": "The transcript states the affected port as 15555."
+        },
+        {
+          "target_index": 3,
+          "type": "url",
+          "canonical": "https://status.fixledger.example.net/incidents/LEDGER-1663",
+          "present": false,
+          "evidence": "https colon slash slash status dot fixedledger dot example dot net slash incidents slash ledger dash one six six three",
+          "reason": "The transcript has 'fixedledger' rather than the required hostname 'fixledger,' so the exact URL is not recoverable."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 4129.0,
+        "response_model": "gpt-audio-mini-2025-12-15",
+        "system_fingerprint": "fp_b600161a97",
+        "prompt_tokens": 902,
+        "completion_tokens": 152,
+        "total_tokens": 1054,
+        "doc_sha256": null
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_017",
+      "model_transcript": "I'm not asking for a firewall change yet. First, fix the tenant router record in ops slash router dot d slash tenant dash 7 dot json, because its gateway value should be 192 dot 0 dot 2 dot 22, and the service should stay pinned to port 1 1 0 7 5. The confusing part is that all caps AGE underscore GATEWAY underscore IP looks right in the deployment notes, but the pod is dissolving an older AGE. Run dig AGE dot internal dot atlas plus short from inside the same namespace after the file is updated. If the answer still points away from the gateway, leave the release blocked and send me the resolver output, not just a screenshot of the configuration. That will tell us whether this is bad data or a cached route.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "ip_address",
+          "canonical": "192.0.2.22",
+          "present": true,
+          "evidence": "192 dot 0 dot 2 dot 22",
+          "reason": "The transcript contains the IP address with dot separators, recoverable as 192.0.2.22."
+        },
+        {
+          "target_index": 1,
+          "type": "port_number",
+          "canonical": "11075",
+          "present": true,
+          "evidence": "port 1 1 0 7 5",
+          "reason": "The transcript states the service is pinned to port 11075 with digits spoken individually."
+        },
+        {
+          "target_index": 2,
+          "type": "environment_variable",
+          "canonical": "EDGE_GATEWAY_IP",
+          "present": false,
+          "evidence": "all caps AGE underscore GATEWAY underscore IP",
+          "reason": "The transcript says AGE_GATEWAY_IP, missing the 'ED' needed to recover EDGE_GATEWAY_IP."
+        },
+        {
+          "target_index": 3,
+          "type": "file_path",
+          "canonical": "ops/router.d/tenant-7.json",
+          "present": true,
+          "evidence": "ops slash router dot d slash tenant dash 7 dot json",
+          "reason": "The transcript contains the file path with spoken separators, recoverable exactly as ops/router.d/tenant-7.json."
+        },
+        {
+          "target_index": 4,
+          "type": "command",
+          "canonical": "dig edge.internal.atlas +short",
+          "present": false,
+          "evidence": "dig AGE dot internal dot atlas plus short",
+          "reason": "The command in the transcript uses AGE.internal.atlas rather than edge.internal.atlas, so the exact command is not recoverable."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3621.7,
+        "response_model": "gpt-audio-mini-2025-12-15",
+        "system_fingerprint": "fp_b600161a97",
+        "prompt_tokens": 910,
+        "completion_tokens": 167,
+        "total_tokens": 1077,
+        "doc_sha256": null
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_018",
+      "model_transcript": "Sorry, I gave you the wrong repo order earlier. Start with the tests slash cleaning slash referral underscore test dot py, because the referral test is where Pascal case user invite flow gets a stale invite state. To run, pytest tests slash claims slash test underscore parser dot py dash k denial from a clean checkout and compare the denial output before changing fixtures. If you need to narrow it to the JavaScript side, use double dash test name pattern with the same case name, but don't mix it into the Python run. The ticket with the note is https colon slash slash issues dot brightforge dot example dot org slash tickets slash FF dash 1765. And the package under review is v1 dot 0 dot 0. Also check all caps app underscore runtime underscore mode before rerunning, since local mode hides the failure. I only want the first failing assertion and the runtime value, not a snapshot update. If both commands pass, close my request as under reproduced and leave the issue in a triage for tomorrow.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "pytest tests/claims/test_parser.py -k denial",
+          "present": true,
+          "evidence": "pytest tests slash claims slash test underscore parser dot py dash k denial",
+          "reason": "The transcript contains the full spoken command with the same path and -k denial filter."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--testNamePattern",
+          "present": true,
+          "evidence": "double dash test name pattern",
+          "reason": "The transcript gives the double-dash flag name as test name pattern; casing and spacing differences still allow recovery of --testNamePattern."
+        },
+        {
+          "target_index": 2,
+          "type": "file_path",
+          "canonical": "test/clinic/referral_test.py",
+          "present": false,
+          "evidence": "tests slash cleaning slash referral underscore test dot py",
+          "reason": "The transcript has a different path, with tests/cleaning rather than test/clinic."
+        },
+        {
+          "target_index": 3,
+          "type": "code_symbol",
+          "canonical": "UserInviteFlow",
+          "present": true,
+          "evidence": "Pascal case user invite flow",
+          "reason": "The transcript explicitly says Pascal case user invite flow, which recovers UserInviteFlow."
+        },
+        {
+          "target_index": 4,
+          "type": "url",
+          "canonical": "https://issues.freightforge.example.org/tickets/FF-1765",
+          "present": false,
+          "evidence": "https colon slash slash issues dot brightforge dot example dot org slash tickets slash FF dash 1765",
+          "reason": "The URL in the transcript uses brightforge instead of freightforge, so the canonical hostname is not supported."
+        },
+        {
+          "target_index": 5,
+          "type": "version",
+          "canonical": "v1.0.0",
+          "present": true,
+          "evidence": "v1 dot 0 dot 0",
+          "reason": "The transcript contains the exact spoken version v1.0.0."
+        },
+        {
+          "target_index": 6,
+          "type": "environment_variable",
+          "canonical": "APP_RUNTIME_MODE",
+          "present": true,
+          "evidence": "all caps app underscore runtime underscore mode",
+          "reason": "The transcript explicitly spells the environment variable name with all caps and underscores, matching APP_RUNTIME_MODE."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 10826.8,
+        "response_model": "gpt-audio-mini-2025-12-15",
+        "system_fingerprint": "fp_b600161a97",
+        "prompt_tokens": 1363,
+        "completion_tokens": 210,
+        "total_tokens": 1573,
+        "doc_sha256": null
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_019",
+      "model_transcript": "Please treat this as a correction to the SCIM setup, not a second invite. The user address is samir.a.ops+scim@bench.besimple.com and I need their base endpoint taken from all caps SCRIM_BASE_URL before the tenant screen saves. I'm looking at https colon slash slash admin dot polargate dot example dot com slash tenants slash northstar slash scim now, but the admin form keeps leaving the account staged unless the run includes double dash provision dash user. Once the provision call finishes, check that the identity row exists and stop there. Don't send a welcome email yet, because security still has to approve the group mapping. The manager only needs proof that the directory record is ready.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "email_address",
+          "canonical": "samira.ops+scim@bench.besimple.com",
+          "present": false,
+          "evidence": "samir.a.ops+scim@bench.besimple.com",
+          "reason": "Transcript contains a similar email, but it is recoverable as samir.a.ops+scim@bench.besimple.com, not samira.ops+scim@bench.besimple.com."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "SCRIM_BASE_URL",
+          "present": true,
+          "evidence": "SCRIM_BASE_URL",
+          "reason": "The transcript explicitly contains the environment variable SCRIM_BASE_URL."
+        },
+        {
+          "target_index": 2,
+          "type": "url",
+          "canonical": "https://admin.polargate.example.com/tenants/northstar/scim",
+          "present": true,
+          "evidence": "https colon slash slash admin dot polargate dot example dot com slash tenants slash northstar slash scim",
+          "reason": "The spoken URL in the transcript directly recovers the canonical URL, including scheme, host, path, and scim segment."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--provision-user",
+          "present": true,
+          "evidence": "double dash provision dash user",
+          "reason": "The transcript contains the spoken form of the CLI flag --provision-user."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3722.3,
+        "response_model": "gpt-audio-mini-2025-12-15",
+        "system_fingerprint": "fp_b600161a97",
+        "prompt_tokens": 874,
+        "completion_tokens": 152,
+        "total_tokens": 1026,
+        "doc_sha256": null
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_020",
+      "model_transcript": "I can sign off the admin release if the two checks agree. The build I'm reviewing is v3.18.28 and its readiness probe is https colon slash slash health dot polargate dot example dot net slash probe slash admin slash ready. Run curl dash f https colon slash slash status dot atlas dot com slash health once from the release shell, then repeat the validation only if the response changes after you pass double dash settings dash file to the config loader. If the command fails before it reaches the health endpoint, leave the releasing waiting and attach the parser output. If both checks return clear, mark the gate ready and don't rerun the older smoke pack. Product only needs this one answer today.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "version",
+          "canonical": "v3.18.28",
+          "present": true,
+          "evidence": "v3.18.28",
+          "reason": "The transcript contains the exact release version v3.18.28."
+        },
+        {
+          "target_index": 1,
+          "type": "url",
+          "canonical": "https://health.polargate.example.net/probes/admin/ready",
+          "present": false,
+          "evidence": "https colon slash slash health dot polargate dot example dot net slash probe slash admin slash ready",
+          "reason": "The transcript supports the same host but says 'slash probe' singular, not the required 'slash probes' path segment."
+        },
+        {
+          "target_index": 2,
+          "type": "command",
+          "canonical": "curl -f https://status.atlas.com/health",
+          "present": true,
+          "evidence": "curl dash f https colon slash slash status dot atlas dot com slash health",
+          "reason": "The transcript contains the command with curl, the -f flag, and the exact health URL."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--settings-file",
+          "present": true,
+          "evidence": "double dash settings dash file",
+          "reason": "The transcript contains the spoken form of the CLI flag --settings-file."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3545.0,
+        "response_model": "gpt-audio-mini-2025-12-15",
+        "system_fingerprint": "fp_b600161a97",
+        "prompt_tokens": 773,
+        "completion_tokens": 146,
+        "total_tokens": 919,
+        "doc_sha256": null
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_021",
+      "model_transcript": "Hold the payroll audit migration until we verify which database URL the worker picked up. The migration file is db/migrate/1842_create_payroll_audit.rb and it should move the schema marker to v6.1.1. Before you run rails db:migrate version equals 2022060506124, print all caps DATABASE_URL, that is URL, at the end from the same shell that will execute it. If that value points at the reporting replica, don't try to fix it with double dash revert dash slash. Leave the deploy pause and send the variable output to the data channel. If it points at primary, run the migration once and keep the rollback flag unused unless the audit table fails to create. I need the log line before payroll starts: it's nightly export.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "cli_flag",
+          "canonical": "--revert-last",
+          "present": false,
+          "evidence": "double dash revert dash slash",
+          "reason": "Transcript says the flag as 'revert-slash' rather than 'revert-last', so the exact canonical flag is not recoverable."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "DATABASE_URL",
+          "present": true,
+          "evidence": "all caps DATABASE_URL, that is URL, at the end",
+          "reason": "Transcript explicitly contains the environment variable DATABASE_URL with URL clarified."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v6.1.1",
+          "present": true,
+          "evidence": "v6.1.1",
+          "reason": "Transcript contains the exact schema version v6.1.1."
+        },
+        {
+          "target_index": 3,
+          "type": "file_path",
+          "canonical": "db/migrate/1842_create_payroll_audit.rb",
+          "present": true,
+          "evidence": "db/migrate/1842_create_payroll_audit.rb",
+          "reason": "Transcript contains the exact migration file path."
+        },
+        {
+          "target_index": 4,
+          "type": "command",
+          "canonical": "rails db:migrate VERSION=20260506124",
+          "present": false,
+          "evidence": "rails db:migrate version equals 2022060506124",
+          "reason": "The command text is present, but the VERSION value in the transcript is 2022060506124, not the target 20260506124."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3119.9,
+        "response_model": "gpt-audio-mini-2025-12-15",
+        "system_fingerprint": "fp_b600161a97",
+        "prompt_tokens": 879,
+        "completion_tokens": 163,
+        "total_tokens": 1042,
+        "doc_sha256": null
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_022",
+      "model_transcript": "This staging deploy should stay a reversal until we know which release channel the job is reading. Run npm run deploy --target staging --change-ticket CHG-2620 from the clean workspace, but add --dry-run so it cannot publish the bundle. The version in the change note is v5.7.3 and the channel key to check is RELEASE_CHANNEL. If the dry run still tries to touch production assets, cancel the job and paste the resolved environment into the thread. If it targets staging cleanly, leave the actual deploy queued for release ops. I want it in a state caught before the change ticket gets approved.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "npm run deploy -- --target staging --change-ticket CHG-2620",
+          "present": false,
+          "evidence": "npm run deploy --target staging --change-ticket CHG-2620",
+          "reason": "Transcript contains the deploy command but omits the standalone `--` separator after `deploy`, so the exact command is not recoverable."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--dry-run",
+          "present": true,
+          "evidence": "--dry-run",
+          "reason": "The transcript explicitly includes the exact dry-run flag."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v5.7.3",
+          "present": true,
+          "evidence": "v5.7.3",
+          "reason": "The transcript explicitly includes the release version."
+        },
+        {
+          "target_index": 3,
+          "type": "environment_variable",
+          "canonical": "RELEASE_CHANNEL",
+          "present": true,
+          "evidence": "RELEASE_CHANNEL",
+          "reason": "The transcript explicitly includes the environment variable name."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3861.2,
+        "response_model": "gpt-audio-mini-2025-12-15",
+        "system_fingerprint": "fp_b600161a97",
+        "prompt_tokens": 805,
+        "completion_tokens": 132,
+        "total_tokens": 937,
+        "doc_sha256": null
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_023",
+      "model_transcript": "The depot incident started at 8:50 PM Pacific, and the noisy source is now red. Then the alert title makes it sound: traffic from 198.51.100.23 keeps hitting port 4614, while the rest of the edge pool is mostly steady. Update https colon slash slash status dot depot mesh dot example dot com slash incidents slash depot slash 1901 only after the block is staged, because support is watching that page for customer warning. The command I want is iptables dash A INPUT dash s 10 dot 41 dot 8 dot 9 dash j DROP dash m comment double dash comment INC dash 8141, and it should be applied on the inbound rule set, not the service container. After it lands, watch five minutes of connection resets. If the same address comes back through another route, keep the incident open as abuse traffic and leave platform outage out of the summary.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "iptables -A INPUT -s 10.41.8.9 .j DROP -m comment --comment INC-8141",
+          "present": false,
+          "evidence": "iptables dash A INPUT dash s 10 dot 41 dot 8 dot 9 dash j DROP dash m comment double dash comment INC dash 8141",
+          "reason": "The transcript supports '-j DROP', not the canonical '.j DROP' token."
+        },
+        {
+          "target_index": 1,
+          "type": "ip_address",
+          "canonical": "198.51.100.23",
+          "present": true,
+          "evidence": "198.51.100.23",
+          "reason": "The exact IP address appears in the transcript."
+        },
+        {
+          "target_index": 2,
+          "type": "port_number",
+          "canonical": "6143",
+          "present": false,
+          "evidence": "port 4614",
+          "reason": "The transcript says port 4614, not 6143."
+        },
+        {
+          "target_index": 3,
+          "type": "url",
+          "canonical": "https://status.depotmesh.example.com/incidents/DEPOT-1901",
+          "present": false,
+          "evidence": "https colon slash slash status dot depot mesh dot example dot com slash incidents slash depot slash 1901",
+          "reason": "The transcript gives the path as incidents/depot/1901, not incidents/DEPOT-1901."
+        },
+        {
+          "target_index": 4,
+          "type": "time",
+          "canonical": "8:50 PM PT",
+          "present": true,
+          "evidence": "8:50 PM Pacific",
+          "reason": "The transcript contains the same time with Pacific indicating PT."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 5197.2,
+        "response_model": "gpt-audio-mini-2025-12-15",
+        "system_fingerprint": "fp_b600161a97",
+        "prompt_tokens": 1201,
+        "completion_tokens": 191,
+        "total_tokens": 1392,
+        "doc_sha256": null
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_024",
+      "model_transcript": "Before the tenant route job runs, I need one more check from the edge shell. Use double dash config dash file with config slash edge slash tenant dash routes dot yaml. Then confirm all caps ROUTER underscore CIDR underscore BLOCK CIDR all letters still resolves to the office block we approved. Gateway stays 0 2 3 dot 0 dot 1 1 3 dot 2 4 and service listener should only answer on port 5 9 6 6 3 for the LAN side. If the table is missing, run IP route add 10 dot 4 2 dot 0 dot 0 slash 1 6 via 10 dot 0 dot 0 dot 1 table edge dash blue once and capture the route output before restarting anything. The last deploy passed health checks while return traffic went the wrong way. So don't close this as a firewall issue. I also want the old route left in place until the new one is visible from a pod because a brief success from the bastion fooled us last night. Leave the release paused until the route table and config file agree.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "ip_address",
+          "canonical": "203.0.113.24",
+          "present": false,
+          "evidence": "0 2 3 dot 0 dot 1 1 3 dot 2 4",
+          "reason": "The transcript gives the first octet as 023, not the target 203, so the exact IP address is not recoverable."
+        },
+        {
+          "target_index": 1,
+          "type": "port_number",
+          "canonical": "59663",
+          "present": true,
+          "evidence": "port 5 9 6 6 3",
+          "reason": "The transcript contains the service port digits 59663."
+        },
+        {
+          "target_index": 2,
+          "type": "environment_variable",
+          "canonical": "ROUTER_CIDR_BLOCK",
+          "present": true,
+          "evidence": "all caps ROUTER underscore CIDR underscore BLOCK",
+          "reason": "The transcript explicitly names ROUTER_CIDR_BLOCK with underscores and all-caps casing."
+        },
+        {
+          "target_index": 3,
+          "type": "file_path",
+          "canonical": "config/edge/tenant-routes.yaml",
+          "present": true,
+          "evidence": "config slash edge slash tenant dash routes dot yaml",
+          "reason": "The transcript contains the full path with slashes, dash, and .yaml extension."
+        },
+        {
+          "target_index": 4,
+          "type": "command",
+          "canonical": "ip route add 10.42.0.0/16 via 10.0.0.1 table edge-blue",
+          "present": true,
+          "evidence": "IP route add 10 dot 4 2 dot 0 dot 0 slash 1 6 via 10 dot 0 dot 0 dot 1 table edge dash blue",
+          "reason": "The transcript contains the complete command tokens and values; casing difference in IP/ip does not change the command value."
+        },
+        {
+          "target_index": 5,
+          "type": "acronym_or_initialism",
+          "canonical": "LAN",
+          "present": true,
+          "evidence": "LAN side",
+          "reason": "The transcript contains the acronym LAN."
+        },
+        {
+          "target_index": 6,
+          "type": "cli_flag",
+          "canonical": "--config-file",
+          "present": true,
+          "evidence": "double dash config dash file",
+          "reason": "The transcript contains the spoken form of the CLI flag --config-file."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 4909.5,
+        "response_model": "gpt-audio-mini-2025-12-15",
+        "system_fingerprint": "fp_b600161a97",
+        "prompt_tokens": 1201,
+        "completion_tokens": 231,
+        "total_tokens": 1432,
+        "doc_sha256": null
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_025",
+      "model_transcript": "I'm looking at the password reset repro now, and the failure is narrower than the ticket title. Open tests slash auth slash password dash reset dot spec dot ts first and check the branch around camel case parse claim ID, because the parser only breaks when the claim value comes back empty. Run npm test double dash double dash grep auth double dash run in band once from a clean install. Then use double dash grep only if the full auth path gets buried by unrelated sign up tests. Please don't update snapshots or rename the helper yet. I need the first stack line, the seed, and whether the same case fails when the reset token is created by the fixture instead of the API.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "npm test -- --grep auth --runInBand",
+          "present": true,
+          "evidence": "npm test double dash double dash grep auth double dash run in band",
+          "reason": "The transcript gives the full command with spoken separators and the final flag recoverable as --runInBand."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--grep",
+          "present": true,
+          "evidence": "double dash grep",
+          "reason": "The spoken flag 'double dash grep' directly supports --grep."
+        },
+        {
+          "target_index": 2,
+          "type": "file_path",
+          "canonical": "tests/auth/password-reset.spec.ts",
+          "present": true,
+          "evidence": "tests slash auth slash password dash reset dot spec dot ts",
+          "reason": "The transcript contains the complete file path with spoken slashes, dash, and dots."
+        },
+        {
+          "target_index": 3,
+          "type": "code_symbol",
+          "canonical": "parseClaimId",
+          "present": true,
+          "evidence": "camel case parse claim ID",
+          "reason": "The transcript explicitly indicates the camel-case symbol parseClaimId."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3687.1,
+        "response_model": "gpt-audio-mini-2025-12-15",
+        "system_fingerprint": "fp_b600161a97",
+        "prompt_tokens": 900,
+        "completion_tokens": 141,
+        "total_tokens": 1041,
+        "doc_sha256": null
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_026",
+      "model_transcript": "For Riverbend, don't let this provision save as an active login yet. The request is for D I M A dash Y O S T at patchbay dot example dot net, and I'm already on H T T P S colon slash slash admin dot pinevector dot b simple dot com slash orgs slash Riverbend slash users with the user row half created. Before you press save, set all caps S C I M underscore invite underscore mode to staged invite mode and include double dash invite dash only on the provisioning run. The admin page may still show a welcome email preview, but that is fine as long as credentials aren't usable. After the directory row appears, stop and leave a note that access is waiting on manager approval, not on a broken S C I M sync.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "email_address",
+          "canonical": "dima-yost@patchbay.example.net",
+          "present": true,
+          "evidence": "D I M A dash Y O S T at patchbay dot example dot net",
+          "reason": "Transcript spells the local part with dash and includes the domain patchbay dot example dot net, allowing recovery of the exact email address."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "SCIM_INVITE_MODE",
+          "present": true,
+          "evidence": "all caps S C I M underscore invite underscore mode",
+          "reason": "Transcript explicitly states the all-caps environment variable with underscores as SCIM_INVITE_MODE."
+        },
+        {
+          "target_index": 2,
+          "type": "url",
+          "canonical": "https://admin.pinevector.besimple.com/orgs/riverbend/users",
+          "present": true,
+          "evidence": "H T T P S colon slash slash admin dot pinevector dot b simple dot com slash orgs slash Riverbend slash users",
+          "reason": "Transcript provides the full URL structure; 'b simple' supports the besimple host label and Riverbend casing does not change the recoverable URL value."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--invite-only",
+          "present": true,
+          "evidence": "double dash invite dash only",
+          "reason": "Transcript explicitly includes the spoken CLI flag double dash invite dash only, recoverable as --invite-only."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 4229.8,
+        "response_model": "gpt-audio-mini-2025-12-15",
+        "system_fingerprint": "fp_b600161a97",
+        "prompt_tokens": 1006,
+        "completion_tokens": 161,
+        "total_tokens": 1167,
+        "doc_sha256": null
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_027",
+      "model_transcript": "Search canary isn't ready for a blanket pass yet. The version in review is v2.5.25 and the only live input I trust right now is https colon slash slash health dot pinevector dot example dot org slash probes slash search slash ready. Run python scripts slash check underscore release dot py double dash strict double dash channel canary from the release shell, then add double dash strict dash config only for the second pass so we can tell config errors apart from probe drift. The report should land at reports slash releases slash canary dash summary dot json. If readiness is green but the report shows stale shard counts, leave the gate waiting and paste both values into the release thread. If they match on the first clean pass, mark search ready and skip the older browser smoke pack.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "version",
+          "canonical": "v2.5.25",
+          "present": true,
+          "evidence": "v2.5.25",
+          "reason": "Transcript contains the exact version value."
+        },
+        {
+          "target_index": 1,
+          "type": "url",
+          "canonical": "https://health.pinevector.example.org/probes/search/ready",
+          "present": true,
+          "evidence": "https colon slash slash health dot pinevector dot example dot org slash probes slash search slash ready",
+          "reason": "Spoken URL contains all protocol, host, path, and separators needed to recover the canonical URL."
+        },
+        {
+          "target_index": 2,
+          "type": "command",
+          "canonical": "python scripts/check_release.py --strict --channel canary",
+          "present": true,
+          "evidence": "python scripts slash check underscore release dot py double dash strict double dash channel canary",
+          "reason": "Transcript contains the full command with the script path and both flags in order."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--strict-config",
+          "present": true,
+          "evidence": "double dash strict dash config",
+          "reason": "Transcript contains the spoken form of the exact CLI flag."
+        },
+        {
+          "target_index": 4,
+          "type": "file_path",
+          "canonical": "reports/release/canary-summary.json",
+          "present": false,
+          "evidence": "reports slash releases slash canary dash summary dot json",
+          "reason": "Transcript says 'reports/releases/canary-summary.json' with 'releases' plural, which does not match the canonical singular 'release' path."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3352.5,
+        "response_model": "gpt-audio-mini-2025-12-15",
+        "system_fingerprint": "fp_b600161a97",
+        "prompt_tokens": 932,
+        "completion_tokens": 163,
+        "total_tokens": 1095,
+        "doc_sha256": null
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_028",
+      "model_transcript": "Please hold the claim index migration for one check, because the worker may still be reading from the last night's replica shard. The file queued is migration slash 20220605 underscore add underscore claim underscore index dot sql, and it should move the schema marker to v5 dot 8 dot 48. Before anyone adds double dash rollback, print all caps LEDGER underscore REPLICA underscore HOST from the same terminal that will run the migration. If the host is a replica, leave the deploy post and send me the value instead of trying to repair it in place. If it points at primary, run the migration once and keep the rollback flag unused unless the index creation fails.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "cli_flag",
+          "canonical": "--rollback",
+          "present": true,
+          "evidence": "double dash rollback",
+          "reason": "The transcript explicitly says the flag as 'double dash rollback', which recovers --rollback."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "LEDGER_REPLICA_HOST",
+          "present": true,
+          "evidence": "all caps LEDGER underscore REPLICA underscore HOST",
+          "reason": "The transcript spells the environment variable with the correct tokens and underscores."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v5.8.48",
+          "present": true,
+          "evidence": "v5 dot 8 dot 48",
+          "reason": "The transcript contains the exact spoken version value."
+        },
+        {
+          "target_index": 3,
+          "type": "file_path",
+          "canonical": "migrations/20260506_add_claim_index.sql",
+          "present": false,
+          "evidence": "migration slash 20220605 underscore add underscore claim underscore index dot sql",
+          "reason": "The closest transcript substring has 'migration' instead of 'migrations' and the date-like number 20220605 instead of 20260506, so the exact file path is not recoverable."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3480.9,
+        "response_model": "gpt-audio-mini-2025-12-15",
+        "system_fingerprint": "fp_b600161a97",
+        "prompt_tokens": 808,
+        "completion_tokens": 141,
+        "total_tokens": 949,
+        "doc_sha256": null
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_029",
+      "model_transcript": "Payment API is half rolled out, so please don't bounce the pods just to make the dashboard look clean. First, check whether ALL CAPS SERVICE_TIER is still choosing the premium tier while the container listens on port 37271. The release label should read v4.9.1, not yesterday's rollback tag. Run kubectl rollout status deploy/payment-api --timeout=90s and keep the output. Then repeat the deploy plan with --preview-only before anyone shifts traffic. If the preview tries to replace the service tier or the port, stop there and paste both resolved values into the deploy room. If it only reports pending replicas, leave the current revision serving and ask QA for one checkout callback before the next push.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "kubectl rollout status deploy/payment-api --timeout=90s",
+          "present": true,
+          "evidence": "kubectl rollout status deploy/payment-api --timeout=90s",
+          "reason": "The transcript contains the exact command with the deploy target and timeout value."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--preview-only",
+          "present": true,
+          "evidence": "--preview-only",
+          "reason": "The transcript contains the exact CLI flag."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v4.9.1",
+          "present": true,
+          "evidence": "v4.9.1",
+          "reason": "The transcript contains the exact release version."
+        },
+        {
+          "target_index": 3,
+          "type": "environment_variable",
+          "canonical": "SERVICE_TIER",
+          "present": true,
+          "evidence": "ALL CAPS SERVICE_TIER",
+          "reason": "The transcript explicitly includes the environment variable name SERVICE_TIER."
+        },
+        {
+          "target_index": 4,
+          "type": "port_number",
+          "canonical": "37271",
+          "present": true,
+          "evidence": "port 37271",
+          "reason": "The transcript contains the exact port number."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3663.8,
+        "response_model": "gpt-audio-mini-2025-12-15",
+        "system_fingerprint": "fp_b600161a97",
+        "prompt_tokens": 935,
+        "completion_tokens": 151,
+        "total_tokens": 1086,
+        "doc_sha256": null
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_030",
+      "model_transcript": "I'm calling this a P1 for the bridge but not a full platform outage yet. The bad pattern starts at 10:40 PM Central with 1.0.28.48.68 hammering port 54731 while normal tenant traffic is still clearing. Put the customer wording at https colon slash slash status dot skyline ops dot example dot org slash incidents slash sky dash 2139 only after mitigation is staged because support will mirror whatever we publish. For the block, run AWS WAF V2 update dash IP dash set double dash name block list double dash lock dash token WAF dash 9729 from the incident shell and do not add double dash drain dash node unless the node keeps queuing new connections after the WAF change. I want five quiet minutes before we lower severity and someone should keep packet samples open during that wait. If the source shifts to another listener, keep the bridge open, call it targeted abuse, and leave the status note in investigating instead of resolved.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "aws wafv2 update-ip-set --name blocklist --lock-token WAF-9729",
+          "present": true,
+          "evidence": "AWS WAF V2 update dash IP dash set double dash name block list double dash lock dash token WAF dash 9729",
+          "reason": "Transcript contains the command tokens, with spoken separators and casing differences that still recover the canonical command."
+        },
+        {
+          "target_index": 1,
+          "type": "ip_address",
+          "canonical": "10.28.48.68",
+          "present": false,
+          "evidence": "1.0.28.48.68",
+          "reason": "Transcript shows 1.0.28.48.68, which has an extra separator and does not recover the canonical IPv4 address 10.28.48.68."
+        },
+        {
+          "target_index": 2,
+          "type": "port_number",
+          "canonical": "54731",
+          "present": true,
+          "evidence": "port 54731",
+          "reason": "Transcript explicitly contains the affected port number 54731."
+        },
+        {
+          "target_index": 3,
+          "type": "url",
+          "canonical": "https://status.skylineops.example.org/incidents/SKY-2139",
+          "present": true,
+          "evidence": "https colon slash slash status dot skyline ops dot example dot org slash incidents slash sky dash 2139",
+          "reason": "Transcript contains the full URL in spoken form; spacing and case differences do not change the recoverable canonical URL."
+        },
+        {
+          "target_index": 4,
+          "type": "time",
+          "canonical": "10:40 PM CT",
+          "present": true,
+          "evidence": "10:40 PM Central",
+          "reason": "Transcript contains the time 10:40 PM and Central, which supports CT."
+        },
+        {
+          "target_index": 5,
+          "type": "acronym_or_initialism",
+          "canonical": "P1",
+          "present": true,
+          "evidence": "P1",
+          "reason": "Transcript explicitly contains the severity acronym P1."
+        },
+        {
+          "target_index": 6,
+          "type": "cli_flag",
+          "canonical": "--drain-node",
+          "present": true,
+          "evidence": "double dash drain dash node",
+          "reason": "Transcript contains the CLI flag in spoken form, recoverable as --drain-node."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 5030.5,
+        "response_model": "gpt-audio-mini-2025-12-15",
+        "system_fingerprint": "fp_b600161a97",
+        "prompt_tokens": 1135,
+        "completion_tokens": 204,
+        "total_tokens": 1339,
+        "doc_sha256": null
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_031",
+      "model_transcript": "The proxy change can go forward once one container check matches the file. In /etc/edge/proxy.toml, the gateway should be 172.25.89.109 and the listener should stay on port 50251. What worries me is ALL CAPS EDGE_PROXY_TARGET because the deploying node showed the right value but yesterday's pod kept another target after reload. Please read the variable from inside the running container before you merge. If it matches the file, add the route table name to the ticket and let release continue. If it doesn't, patch the environment first and leave the network request in draft.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "ip_address",
+          "canonical": "172.25.89.109",
+          "present": true,
+          "evidence": "172.25.89.109",
+          "reason": "The transcript contains the exact IP address 172.25.89.109."
+        },
+        {
+          "target_index": 1,
+          "type": "port_number",
+          "canonical": "50251",
+          "present": true,
+          "evidence": "port 50251",
+          "reason": "The transcript contains the service port as port 50251."
+        },
+        {
+          "target_index": 2,
+          "type": "environment_variable",
+          "canonical": "EDGE_PROXY_TARGET",
+          "present": true,
+          "evidence": "ALL CAPS EDGE_PROXY_TARGET",
+          "reason": "The transcript explicitly includes the environment variable EDGE_PROXY_TARGET."
+        },
+        {
+          "target_index": 3,
+          "type": "file_path",
+          "canonical": "/etc/edge/proxy.toml",
+          "present": true,
+          "evidence": "/etc/edge/proxy.toml",
+          "reason": "The transcript contains the exact file path /etc/edge/proxy.toml."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3414.9,
+        "response_model": "gpt-audio-mini-2025-12-15",
+        "system_fingerprint": "fp_b600161a97",
+        "prompt_tokens": 714,
+        "completion_tokens": 128,
+        "total_tokens": 842,
+        "doc_sha256": null
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_032",
+      "model_transcript": "Actually, start with the invoice file, not the broad ledger suit. Open src slash billing slash __tests__ slash invoice dash ledger dot test dot ts and look at the calls into camelCase reconcileLedgerEntry, because the balance only drifts after an invoice with a manual credit. Run pnpm vitest run src slash billing slash ledger dot test dot ts double dash coverage one so we will have coverage output. Then re-run the single failing name with double dash test name pattern if the report is too crowded. Don't rewrite fixtures yet. I need the before and after ledger amounts plus whether the same entry reconciles when coverage is off. If both runs pass, mark this as order dependent and leave the billing ticket in triage.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "pnpm vitest run src/billing/ledger.test.ts --coverage",
+          "present": true,
+          "evidence": "pnpm vitest run src slash billing slash ledger dot test dot ts double dash coverage",
+          "reason": "The transcript contains the command tokens with the file path and --coverage flag recoverable; the following word 'one' appears outside the matched command substring."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--testNamePattern",
+          "present": true,
+          "evidence": "double dash test name pattern",
+          "reason": "The transcript contains the double-dash flag name words, allowing recovery of --testNamePattern despite spacing/casing differences."
+        },
+        {
+          "target_index": 2,
+          "type": "file_path",
+          "canonical": "src/billing/__tests__/invoice-ledger.test.ts",
+          "present": true,
+          "evidence": "src slash billing slash __tests__ slash invoice dash ledger dot test dot ts",
+          "reason": "The transcript contains the full file path components, including __tests__ and invoice-ledger.test.ts."
+        },
+        {
+          "target_index": 3,
+          "type": "code_symbol",
+          "canonical": "reconcileLedgerEntry",
+          "present": true,
+          "evidence": "camelCase reconcileLedgerEntry",
+          "reason": "The transcript explicitly contains the camelCase symbol reconcileLedgerEntry."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 4100.8,
+        "response_model": "gpt-audio-mini-2025-12-15",
+        "system_fingerprint": "fp_b600161a97",
+        "prompt_tokens": 1010,
+        "completion_tokens": 152,
+        "total_tokens": 1162,
+        "doc_sha256": null
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_033",
+      "model_transcript": "Flee West needs the row record corrected before the invite goes out. I'm on https colon slash slash admin dot gearout dot example dot com slash workspaces slash flee west slash rows. In the row for D E V O N dot K L I N E plus I D P at technical mail dot example dot org is currently trying to use the default S S O mapping. Set the provider to L D A P. Then make sure all caps S A M L underscore callback underscore U R L points back to the workspace callback we approved. When you run provisioning, include double dash role with the dispatch analyst role, but don't grant a broader admin group. If the page complains that the callback is missing, cancel the save and leave the user staged. If it accepts the row, record the provider, note the approval source, and stops before sending a welcome email.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "email_address",
+          "canonical": "devon.kline+idp@technicalmail.example.org",
+          "present": true,
+          "evidence": "D E V O N dot K L I N E plus I D P at technical mail dot example dot org",
+          "reason": "The transcript spells the full email address with the same local part, plus tag, domain, and separators."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "SAML_CALLBACK_URL",
+          "present": true,
+          "evidence": "all caps S A M L underscore callback underscore U R L",
+          "reason": "The transcript explicitly spells SAML, callback, and URL with underscores, matching the environment variable."
+        },
+        {
+          "target_index": 2,
+          "type": "url",
+          "canonical": "https://admin.gearroute.example.com/workspaces/fleetwest/roles",
+          "present": false,
+          "evidence": "https colon slash slash admin dot gearout dot example dot com slash workspaces slash flee west slash rows",
+          "reason": "The transcript has a corrupted URL: gearout instead of gearroute, flee west instead of fleetwest, and rows instead of roles."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--role",
+          "present": true,
+          "evidence": "double dash role",
+          "reason": "The transcript states the CLI flag as double dash role, which recovers --role."
+        },
+        {
+          "target_index": 4,
+          "type": "acronym_or_initialism",
+          "canonical": "LDAP",
+          "present": true,
+          "evidence": "L D A P",
+          "reason": "The transcript spells the acronym LDAP exactly."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 4072.3,
+        "response_model": "gpt-audio-mini-2025-12-15",
+        "system_fingerprint": "fp_b600161a97",
+        "prompt_tokens": 868,
+        "completion_tokens": 179,
+        "total_tokens": 1047,
+        "doc_sha256": null
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_034",
+      "model_transcript": "Before the orders release gets a pass, I want one stage to validation that proves the config loader is reading the same path as the probe. The build on my sheet is vcs.starting.starting. Run npm run validate double dash config release dot json double dash profile staging first from the staging share. Then compare its results with https colon slash slash health dot gearro ute dot example dot com slash probes slash orders slash live. If the command asks for double dash config dash path, don't guess from the last week's notes. Use the release path attached to this change. A clean probe is enough for me today. If either side disagrees, leave the gate waiting and paste only the config error.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "version",
+          "canonical": "v6.13.13",
+          "present": false,
+          "evidence": "vcs.starting.starting",
+          "reason": "The transcript does not contain a recoverable spoken form of v6.13.13; the closest substring is corrupted."
+        },
+        {
+          "target_index": 1,
+          "type": "url",
+          "canonical": "https://health.gearroute.example.com/probes/orders/live",
+          "present": true,
+          "evidence": "https colon slash slash health dot gearro ute dot example dot com slash probes slash orders slash live",
+          "reason": "The transcript provides the URL with spoken separators, and 'gearro ute' is recoverable as gearroute."
+        },
+        {
+          "target_index": 2,
+          "type": "command",
+          "canonical": "npm run validate -- --config release.json --profile staging",
+          "present": false,
+          "evidence": "npm run validate double dash config release dot json double dash profile staging",
+          "reason": "The transcript omits the standalone double dash separator after validate, so the exact command cannot be recovered."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--config-path",
+          "present": true,
+          "evidence": "double dash config dash path",
+          "reason": "The transcript contains the spoken form of the flag --config-path."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 4657.1,
+        "response_model": "gpt-audio-mini-2025-12-15",
+        "system_fingerprint": "fp_b600161a97",
+        "prompt_tokens": 1009,
+        "completion_tokens": 145,
+        "total_tokens": 1154,
+        "doc_sha256": null
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_035",
+      "model_transcript": "The claim status backfill shouldn't move until the batch size is visible in the migration shell. Open migrations slash 2026 underscore 05 underscore add underscore claim underscore status dot yaml and confirm it expects schema marker v1 dot 16 dot 36. Then print all caps DB underscore backfill underscore batch before running anything. If the value is empty, don't repair it with double dash down because a rollback would hide whether the first chunk ever started. When the variable is set correctly, run alembic upgrade head once and watch the first claim page only before the afternoon export starts. I need the row count and whether the status column accepts null claims. Stop after that note even if the rest of the backfill looks ready.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "cli_flag",
+          "canonical": "--down",
+          "present": true,
+          "evidence": "double dash down",
+          "reason": "The transcript explicitly says 'double dash down', which is the spoken form of --down."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "DB_BACKFILL_BATCH",
+          "present": true,
+          "evidence": "all caps DB underscore backfill underscore batch",
+          "reason": "The transcript provides the environment variable name with DB and underscores, recoverable as DB_BACKFILL_BATCH."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v1.16.36",
+          "present": true,
+          "evidence": "v1 dot 16 dot 36",
+          "reason": "The transcript contains the exact spoken version value v1 dot 16 dot 36."
+        },
+        {
+          "target_index": 3,
+          "type": "file_path",
+          "canonical": "migrations/2026_05_add_claim_status.yaml",
+          "present": true,
+          "evidence": "migrations slash 2026 underscore 05 underscore add underscore claim underscore status dot yaml",
+          "reason": "The transcript contains the full spoken file path with slash, underscores, and dot yaml."
+        },
+        {
+          "target_index": 4,
+          "type": "command",
+          "canonical": "alembic upgrade head",
+          "present": true,
+          "evidence": "alembic upgrade head",
+          "reason": "The transcript contains the exact command phrase 'alembic upgrade head'."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 4379.2,
+        "response_model": "gpt-audio-mini-2025-12-15",
+        "system_fingerprint": "fp_b600161a97",
+        "prompt_tokens": 937,
+        "completion_tokens": 151,
+        "total_tokens": 1088,
+        "doc_sha256": null
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_036",
+      "model_transcript": "Something in the canary deploy is choosing the wrong drink, so keep traffic pinned while we inspect it. From the host at 192.0.2.27, check whether DEPLOY_RING results to the canary lane and whether the container still listens on port 27859. The branch label should be hotfix/billing-ledger with release v3.1.19, not the stale billing patch from yesterday. Run gcloud run deploy checkout-api --region us-central1 --tag canary only with --no-promote added. Then read the results service before any promotion. Also keep the old revision serving during this check, because checkout callbacks are still landing from the overnight queue. If the preview changes region or port, stop and paste those two values. If it only creates a tagged revision with no traffic, leave it queued for QA and don’t retry the live command.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "gcloud run deploy checkout-api --region us-central1 --tag canary",
+          "present": true,
+          "evidence": "gcloud run deploy checkout-api --region us-central1 --tag canary",
+          "reason": "The transcript contains the exact deploy command with the expected service name, region, and tag."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--no-promote",
+          "present": true,
+          "evidence": "--no-promote",
+          "reason": "The transcript explicitly includes the flag --no-promote."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v3.1.19",
+          "present": true,
+          "evidence": "v3.1.19",
+          "reason": "The transcript contains the exact release version v3.1.19."
+        },
+        {
+          "target_index": 3,
+          "type": "environment_variable",
+          "canonical": "DEPLOY_RING",
+          "present": true,
+          "evidence": "DEPLOY_RING",
+          "reason": "The transcript contains the exact environment variable DEPLOY_RING."
+        },
+        {
+          "target_index": 4,
+          "type": "port_number",
+          "canonical": "27859",
+          "present": true,
+          "evidence": "port 27859",
+          "reason": "The transcript states the service listens on port 27859, matching the canonical port."
+        },
+        {
+          "target_index": 5,
+          "type": "ip_address",
+          "canonical": "192.0.2.27",
+          "present": true,
+          "evidence": "192.0.2.27",
+          "reason": "The transcript contains the exact IPv4 address 192.0.2.27."
+        },
+        {
+          "target_index": 6,
+          "type": "code_symbol",
+          "canonical": "hotfix/billing-ledger",
+          "present": true,
+          "evidence": "hotfix/billing-ledger",
+          "reason": "The transcript contains the exact branch label hotfix/billing-ledger."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3925.3,
+        "response_model": "gpt-audio-mini-2025-12-15",
+        "system_fingerprint": "fp_b600161a97",
+        "prompt_tokens": 830,
+        "completion_tokens": 184,
+        "total_tokens": 1014,
+        "doc_sha256": null
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_037",
+      "model_transcript": "Please keep the public incident note drafted but unpublished for a few more minutes this hour. The noisy node is reachable at 198.51.100.28 and failures are concentrated on port 23378, not across the whole cluster. Run kubectl cordon node-17 --dry-run=server as a server-side check first, then tell me whether the cordon would touch any active checkout pods. The customer page is https://status.cobaltgrid.example.net/incidents/cobalt-2377, but don't update it unless the dry run says the node is actually schedulable. If it is already cordoned, close this as a stale alert and leave the bridge internal.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "kubectl cordon node-17 --dry-run=server",
+          "present": true,
+          "evidence": "kubectl cordon node-17 --dry-run=server",
+          "reason": "The transcript contains the exact command with the node name and dry-run flag/value recoverable."
+        },
+        {
+          "target_index": 1,
+          "type": "ip_address",
+          "canonical": "198.51.100.28",
+          "present": true,
+          "evidence": "198.51.100.28",
+          "reason": "The transcript contains the exact IPv4 address."
+        },
+        {
+          "target_index": 2,
+          "type": "port_number",
+          "canonical": "23378",
+          "present": true,
+          "evidence": "port 23378",
+          "reason": "The transcript contains the specified port number."
+        },
+        {
+          "target_index": 3,
+          "type": "url",
+          "canonical": "https://status.cobaltgrid.example.net/incidents/COBALT-2377",
+          "present": true,
+          "evidence": "https://status.cobaltgrid.example.net/incidents/cobalt-2377",
+          "reason": "The transcript contains the same URL; casing difference in the incident path does not prevent recovery of the canonical value."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3182.1,
+        "response_model": "gpt-audio-mini-2025-12-15",
+        "system_fingerprint": "fp_b600161a97",
+        "prompt_tokens": 814,
+        "completion_tokens": 143,
+        "total_tokens": 957,
+        "doc_sha256": null
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_038",
+      "model_transcript": "I found the WIS gateway file that doesn't match what the ports are using. In config slash gateways slash wis dash region dot json, set the gateway address to 203 dot 0 dot 11 dot 3 dot 29 and keep the listener on port 18898. What I need to check is all caps BGP underscore peer underscore ASN because the runtime value may still point to the old peer even after the file sync. Don't open a firewall request yet. Read that variable from a running pod, then compare it with the file. If they differ, patch the deployment environment and leave the root change post. If they match, send me the pod name and I can clear the network relay.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "ip_address",
+          "canonical": "203.0.113.29",
+          "present": false,
+          "evidence": "203 dot 0 dot 11 dot 3 dot 29",
+          "reason": "The transcript gives 203.0.11.3.29, not the target IP 203.0.113.29."
+        },
+        {
+          "target_index": 1,
+          "type": "port_number",
+          "canonical": "18898",
+          "present": true,
+          "evidence": "port 18898",
+          "reason": "The transcript explicitly states the listener is on port 18898."
+        },
+        {
+          "target_index": 2,
+          "type": "environment_variable",
+          "canonical": "BGP_PEER_ASN",
+          "present": true,
+          "evidence": "all caps BGP underscore peer underscore ASN",
+          "reason": "The transcript contains the exact environment variable name BGP_PEER_ASN."
+        },
+        {
+          "target_index": 3,
+          "type": "file_path",
+          "canonical": "config/gateways/west-region.json",
+          "present": false,
+          "evidence": "config slash gateways slash wis dash region dot json",
+          "reason": "The transcript gives config/gateways/wis-region.json, which differs from the target west-region.json path."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3340.4,
+        "response_model": "gpt-audio-mini-2025-12-15",
+        "system_fingerprint": "fp_b600161a97",
+        "prompt_tokens": 698,
+        "completion_tokens": 147,
+        "total_tokens": 845,
+        "doc_sha256": null
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_039",
+      "model_transcript": "I'm not ready to call the denial parser fix just because the broad claims run is green. Open test slash claims slash denial underscore parser underscore test dot py and look at the branch around camel case parse null code. Then run py test test slash claims slash test underscore parser dot py dash k denial double dash max fail equals one from a clean checkout. Use dash k only for the denial case if the first failure is buried by setup noise. The issue notes live at https colon slash slash issues dot tool harm dot example dot org slash browse slash tools dash 2479 but don't move that ticket yet. I need the first failing value and whether the parser treats an empty denial code differently from a missing field in the fixture. If it passes twice, mark the report order as suspect and leave the issue in triage.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "pytest tests/claims/test_parser.py -k denial --maxfail=1",
+          "present": false,
+          "evidence": "py test test slash claims slash test underscore parser dot py dash k denial double dash max fail equals one",
+          "reason": "The command is close, but the transcript indicates the path as test/claims/test_parser.py rather than tests/claims/test_parser.py, so the exact canonical command is not recoverable."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "-k",
+          "present": true,
+          "evidence": "dash k",
+          "reason": "The transcript explicitly says 'dash k', which supports the -k flag."
+        },
+        {
+          "target_index": 2,
+          "type": "file_path",
+          "canonical": "tests/claims/denial_parser_test.py",
+          "present": false,
+          "evidence": "test slash claims slash denial underscore parser underscore test dot py",
+          "reason": "The transcript gives test/claims/denial_parser_test.py, missing the plural 'tests' directory required by the canonical path."
+        },
+        {
+          "target_index": 3,
+          "type": "code_symbol",
+          "canonical": "parseDenialCode",
+          "present": false,
+          "evidence": "camel case parse null code",
+          "reason": "The transcript says parse null code, not parse denial code, so parseDenialCode is not recoverable."
+        },
+        {
+          "target_index": 4,
+          "type": "url",
+          "canonical": "https://issues.toolharbor.example.org/browse/TOOLS-2479",
+          "present": false,
+          "evidence": "https colon slash slash issues dot tool harm dot example dot org slash browse slash tools dash 2479",
+          "reason": "The hostname in the transcript is issues.toolharm.example.org, not issues.toolharbor.example.org, so the canonical URL is not supported."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3635.5,
+        "response_model": "gpt-audio-mini-2025-12-15",
+        "system_fingerprint": "fp_b600161a97",
+        "prompt_tokens": 820,
+        "completion_tokens": 168,
+        "total_tokens": 988,
+        "doc_sha256": null
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_040",
+      "model_transcript": "Lyndon's SSO row is almost ready, but I don't want the group sync to run from the default window. In https colon slash slash admin dot shell logic dot example dot org slash accounts slash lyndon slash SSO, find A R U N dot P A T E L plus O P S at ops mail dot example dot net and set ALL CAPS USER underscore SYNC underscore WINDOW to the maintenance value from today's request before provisioning. Add double dash sync dash groups only after the user record shows the right tenant and the group preview finishes. If the screen tries to send a welcome message, leave it disabled for now. The goal is a synced account with no duplicate invite, so stop once the group list appears and note the window that you used.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "email_address",
+          "canonical": "arun.patel+ops@opsmail.example.net",
+          "present": true,
+          "evidence": "A R U N dot P A T E L plus O P S at ops mail dot example dot net",
+          "reason": "Transcript provides the spelled local part, plus tag, at sign, and domain needed to recover the exact email address."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "USER_SYNC_WINDOW",
+          "present": true,
+          "evidence": "ALL CAPS USER underscore SYNC underscore WINDOW",
+          "reason": "Transcript explicitly states the all-caps environment variable with underscores, matching the canonical value."
+        },
+        {
+          "target_index": 2,
+          "type": "url",
+          "canonical": "https://admin.shelflogic.example.org/accounts/linden/sso",
+          "present": false,
+          "evidence": "https colon slash slash admin dot shell logic dot example dot org slash accounts slash lyndon slash SSO",
+          "reason": "The transcript contains a corrupted URL: it says 'shell logic' and 'lyndon' rather than the canonical 'shelflogic' and 'linden', so the exact URL is not recoverable."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--sync-groups",
+          "present": true,
+          "evidence": "double dash sync dash groups",
+          "reason": "Transcript explicitly says the CLI flag in spoken form, which recovers --sync-groups exactly."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3534.2,
+        "response_model": "gpt-audio-mini-2025-12-15",
+        "system_fingerprint": "fp_b600161a97",
+        "prompt_tokens": 867,
+        "completion_tokens": 158,
+        "total_tokens": 1025,
+        "doc_sha256": null
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_041",
+      "model_transcript": "Inventory readiness is giving us mixed signals, so I want to be sure to check before any release. The version is v2.1.1 and the live probe to compare is https colon slash slash health dot shelf logic dot example dot com slash probes slash inventory slash ready. Run curl dash f https colon slash slash dash dot atlas dot com slash health double dash retry 3 once and save summary to artifacts slash health check slash summary dot csv. If the command asks for double dash config, use the release config from this build and not the shared staging one. A green pearl by itself isn't enough right now, especially with the morning import still settling and warehouse checks already queued. If the summary shows stale counts, leave the gate waiting and pace the process outside the report path.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "version",
+          "canonical": "v2.1.1",
+          "present": true,
+          "evidence": "v2.1.1",
+          "reason": "The transcript contains the exact version value."
+        },
+        {
+          "target_index": 1,
+          "type": "url",
+          "canonical": "https://health.shelflogic.example.com/probes/inventory/ready",
+          "present": true,
+          "evidence": "https colon slash slash health dot shelf logic dot example dot com slash probes slash inventory slash ready",
+          "reason": "The spoken URL components recover the canonical URL; the split 'shelf logic' still supports the host label 'shelflogic'."
+        },
+        {
+          "target_index": 2,
+          "type": "command",
+          "canonical": "curl -f https://status.atlas.com/health --retry 3",
+          "present": false,
+          "evidence": "curl dash f https colon slash slash dash dot atlas dot com slash health double dash retry 3",
+          "reason": "The command structure and retry flag are present, but the URL host is corrupted as 'dash dot atlas dot com' instead of 'status dot atlas dot com', so the exact command is not recoverable."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--config",
+          "present": true,
+          "evidence": "double dash config",
+          "reason": "The transcript explicitly says 'double dash config', which recovers the flag --config."
+        },
+        {
+          "target_index": 4,
+          "type": "file_path",
+          "canonical": "artifacts/healthcheck/summary.csv",
+          "present": true,
+          "evidence": "artifacts slash health check slash summary dot csv",
+          "reason": "The transcript gives the path components and filename; 'health check' supports the intended path segment 'healthcheck' despite spacing in transcription."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 5071.1,
+        "response_model": "gpt-audio-mini-2025-12-15",
+        "system_fingerprint": "fp_b600161a97",
+        "prompt_tokens": 1025,
+        "completion_tokens": 161,
+        "total_tokens": 1186,
+        "doc_sha256": null
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_042",
+      "model_transcript": "Payroll asked for one more migration check before the lock window closes. The migration name is Pascal case create payroll audit table and the file under review is db slash migrate slash 20220605 06 underscore add underscore payroll underscore code dot rb. Before rails db colon migrate version equals 20220605 061204 scope equals payroll runs, verify all caps schema underscore lock underscore owner belongs to our deploy shell and that the schema marker is still v5 dot 4 dot 24. Watch https colon slash slash console dot summit desk dot example dot com slash dashboard dash url slash 2649 while the first table create starts and keep the payroll export worker stopped until that page shows a fresh row count. If the owner is somebody else, don't add double dash revert dash last because that would make the lock history harder to explain. Leave the migration paused and send the owner value to payroll ops. If it is ours, run it once, copy the final migration log line and stop cleanly after the audit table appears.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "code_symbol",
+          "canonical": "CreatePayrollAuditTable",
+          "present": true,
+          "evidence": "Pascal case create payroll audit table",
+          "reason": "The transcript explicitly gives the migration name in Pascal case, allowing recovery of CreatePayrollAuditTable."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "SCHEMA_LOCK_OWNER",
+          "present": true,
+          "evidence": "all caps schema underscore lock underscore owner",
+          "reason": "The transcript contains the environment variable spelled with all caps and underscores."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v5.4.24",
+          "present": true,
+          "evidence": "v5 dot 4 dot 24",
+          "reason": "The transcript contains the exact version components v5.4.24."
+        },
+        {
+          "target_index": 3,
+          "type": "file_path",
+          "canonical": "db/migrate/20260506_add_payroll_code.rb",
+          "present": false,
+          "evidence": "db slash migrate slash 20220605 06 underscore add underscore payroll underscore code dot rb",
+          "reason": "The path structure and filename are similar, but the date/number portion is corrupted and does not recover 20260506 exactly."
+        },
+        {
+          "target_index": 4,
+          "type": "command",
+          "canonical": "rails db:migrate VERSION=202605061204 SCOPE=payroll",
+          "present": false,
+          "evidence": "rails db colon migrate version equals 20220605 061204 scope equals payroll",
+          "reason": "The command text is similar, but the VERSION value is corrupted and does not match 202605061204."
+        },
+        {
+          "target_index": 5,
+          "type": "cli_flag",
+          "canonical": "--revert-last",
+          "present": true,
+          "evidence": "double dash revert dash last",
+          "reason": "The transcript contains the flag spoken as double dash revert dash last, matching --revert-last."
+        },
+        {
+          "target_index": 6,
+          "type": "url",
+          "canonical": "https://console.summitdesk.example.com/dashboard-url/2649",
+          "present": true,
+          "evidence": "https colon slash slash console dot summit desk dot example dot com slash dashboard dash url slash 2649",
+          "reason": "The transcript contains the URL components, including protocol, host, path, and numeric suffix, allowing recovery of the canonical URL."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 5907.4,
+        "response_model": "gpt-audio-mini-2025-12-15",
+        "system_fingerprint": "fp_b600161a97",
+        "prompt_tokens": 1385,
+        "completion_tokens": 208,
+        "total_tokens": 1593,
+        "doc_sha256": null
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_043",
+      "model_transcript": "Hold the staging deploy at the planning step until the approver value is visible. The release notes says v2.3.17 but the job may still be reading yesterday's ALL CAPS RELEASE_APPROVER. Run npm run deploy --target staging --change-ticket CHG-8443 with --plan-only so it only prints the plan. If the resolved approver is blank, cancel there and leave the change ticket untouched. If it matches the release from, attach the plan output and let ops decide when to run the live deploy. I don't need pod restarts and don't change the serving revision today during this check.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "npm run deploy -- --target staging --change-ticket CHG-8443",
+          "present": false,
+          "evidence": "npm run deploy --target staging --change-ticket CHG-8443",
+          "reason": "The transcript contains the deploy command but omits the standalone double-dash separator after deploy, so the exact command is not recoverable."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--plan-only",
+          "present": true,
+          "evidence": "--plan-only",
+          "reason": "The exact CLI flag appears in the transcript."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v2.3.17",
+          "present": true,
+          "evidence": "v2.3.17",
+          "reason": "The exact release version appears in the transcript."
+        },
+        {
+          "target_index": 3,
+          "type": "environment_variable",
+          "canonical": "RELEASE_APPROVER",
+          "present": true,
+          "evidence": "ALL CAPS RELEASE_APPROVER",
+          "reason": "The transcript explicitly provides the environment variable name with casing indicated as all caps."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 2855.2,
+        "response_model": "gpt-audio-mini-2025-12-15",
+        "system_fingerprint": "fp_b600161a97",
+        "prompt_tokens": 732,
+        "completion_tokens": 129,
+        "total_tokens": 861,
+        "doc_sha256": null
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_044",
+      "model_transcript": "Don't push the tower about page yet. The only thing I tried from the graph is 1.0.33.5.3.7.3 keeps opening sessions on port 13966 and the worker pool recovers whenever that source backs off. Put in table dash A input dash S 10 to 41.A.9 dash J drop dash M command double dash command INC dash 4964 on the inbound rule for a short watch. Then compare errors before touching any pods. I need the mitigation log as temporary because support is asking whether this is a customer visible outage or a single noisy host. If the block holds for two alert cycles, update https colon slash slash status dot toolhub dot example dot net slash incidents slash tools dash 2615 with a narrow investigation note. If this doesn't, leave the customer page quiet and bring the bridge back to listener tracing.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "iptables -A INPUT -s 10.41.8.9 -j DROP -m comment --comment INC-4964",
+          "present": false,
+          "evidence": "Put in table dash A input dash S 10 to 41.A.9 dash J drop dash M command double dash command INC dash 4964",
+          "reason": "The transcript has a corrupted command: 'in table' instead of 'iptables', the source IP is not recoverable as 10.41.8.9, and it says 'command' instead of 'comment'."
+        },
+        {
+          "target_index": 1,
+          "type": "ip_address",
+          "canonical": "10.33.53.73",
+          "present": false,
+          "evidence": "1.0.33.5.3.7.3",
+          "reason": "The transcript contains the same digits but with dots in the wrong places, yielding 1.0.33.5.3.7.3 rather than the recoverable IPv4 address 10.33.53.73."
+        },
+        {
+          "target_index": 2,
+          "type": "port_number",
+          "canonical": "13966",
+          "present": true,
+          "evidence": "port 13966",
+          "reason": "The transcript explicitly includes the affected port number 13966."
+        },
+        {
+          "target_index": 3,
+          "type": "url",
+          "canonical": "https://status.toolharbor.example.net/incidents/TOOLS-2615",
+          "present": false,
+          "evidence": "https colon slash slash status dot toolhub dot example dot net slash incidents slash tools dash 2615",
+          "reason": "The hostname in the transcript is status.toolhub.example.net, not status.toolharbor.example.net, so the exact URL is not recoverable."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 5057.2,
+        "response_model": "gpt-audio-mini-2025-12-15",
+        "system_fingerprint": "fp_b600161a97",
+        "prompt_tokens": 1195,
+        "completion_tokens": 182,
+        "total_tokens": 1377,
+        "doc_sha256": null
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_045",
+      "model_transcript": "I'm stopping the loose zone change until the route table name is proven from the same router shell. In config slash router slash blue dash zone dot yaml, the gateway should be 172 dot 30 dot 94 dot 114, and the listener is only supposed to answer on port 9486. What worries me is all caps RUT underscore TABLE underscore NAME, because yesterday's pod kept a stale table even after the file locked write. Read that value first, then run ip route add 10 dot 42 dot 0 dot 0 slash 16 via 10 dot 0 dot 0 dot 1 table claims dash east only if the file has runtime agree. If the command adds a route but return traffic still spins, leave the deploy path and send the route output, not a screenshot. If everything matches, note the table name and let network review close the change.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "ip_address",
+          "canonical": "172.30.94.114",
+          "present": true,
+          "evidence": "172 dot 30 dot 94 dot 114",
+          "reason": "The transcript contains the IP address with the same octets spoken using dot separators."
+        },
+        {
+          "target_index": 1,
+          "type": "port_number",
+          "canonical": "9486",
+          "present": true,
+          "evidence": "port 9486",
+          "reason": "The transcript explicitly states the service port as 9486."
+        },
+        {
+          "target_index": 2,
+          "type": "environment_variable",
+          "canonical": "ROUTE_TABLE_NAME",
+          "present": false,
+          "evidence": "all caps RUT underscore TABLE underscore NAME",
+          "reason": "The transcript gives RUT_TABLE_NAME, missing the O in ROUTE, so the exact environment variable is not recoverable."
+        },
+        {
+          "target_index": 3,
+          "type": "file_path",
+          "canonical": "config/router/blue-zone.yaml",
+          "present": true,
+          "evidence": "config slash router slash blue dash zone dot yaml",
+          "reason": "The transcript contains the full path with slash, dash, and dot components matching the canonical file path."
+        },
+        {
+          "target_index": 4,
+          "type": "command",
+          "canonical": "ip route add 10.42.0.0/16 via 10.0.0.1 table claims-east",
+          "present": true,
+          "evidence": "ip route add 10 dot 42 dot 0 dot 0 slash 16 via 10 dot 0 dot 0 dot 1 table claims dash east",
+          "reason": "The transcript contains the full command with the destination CIDR, gateway IP, table keyword, and table name matching the canonical command."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 4162.1,
+        "response_model": "gpt-audio-mini-2025-12-15",
+        "system_fingerprint": "fp_b600161a97",
+        "prompt_tokens": 1054,
+        "completion_tokens": 184,
+        "total_tokens": 1238,
+        "doc_sha256": null
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_046",
+      "model_transcript": "Actually, don't start with the full auth folder. Open tests/auth/session-expiry.spec.ts and look at the branch where the camel case refresh session token is refreshed after expiry, because that is where the token looks valid but the cookie is already gone. Run npm test -- --grep auth --watch=false once from a clean install so we have the normal failure text. If too many cases show up, use --change-since for the second pass and keep the output narrower. Please don't rename the helper yet. I need the first assertion line, the seed, and whether the same case fails when watch mode is off.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "npm test -- --grep auth --watch=false",
+          "present": true,
+          "evidence": "npm test -- --grep auth --watch=false",
+          "reason": "The transcript contains the exact command with the grep and watch flag values recoverable."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--changedSince",
+          "present": false,
+          "evidence": "--change-since",
+          "reason": "The transcript contains a different flag spelling, '--change-since', not the target camel-case '--changedSince'."
+        },
+        {
+          "target_index": 2,
+          "type": "file_path",
+          "canonical": "tests/auth/session-expiry.spec.ts",
+          "present": true,
+          "evidence": "tests/auth/session-expiry.spec.ts",
+          "reason": "The transcript contains the exact file path."
+        },
+        {
+          "target_index": 3,
+          "type": "code_symbol",
+          "canonical": "refreshSessionToken",
+          "present": true,
+          "evidence": "camel case refresh session token",
+          "reason": "The transcript explicitly gives the symbol words with 'camel case', allowing recovery of refreshSessionToken."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 2877.0,
+        "response_model": "gpt-audio-mini-2025-12-15",
+        "system_fingerprint": "fp_b600161a97",
+        "prompt_tokens": 725,
+        "completion_tokens": 130,
+        "total_tokens": 855,
+        "doc_sha256": null
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_047",
+      "model_transcript": "Caroline's user record is half saved, so treat this as a clean-up of the current setup, not a fresh invite. The address should be veda.rowe@inbox-route.example.net and the provider stays SAML even though the admin page is nudging the default directory. I'm on https colon slash slash admin dot signalpost dot besimple dot ai slash orgs slash caroline slash scim but it won't complete unless all caps OIDC underscore CLIENT underscore SECRET is present in the provisioning shell. Add double dash provision dash user only after the secret is loaded. Then stop when the identity row appears. If the screen offers a welcome email, leave it off. The team needs access staged for tomorrow's call but security still wants one more group check before anyone signs in.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "email_address",
+          "canonical": "veda.rowe@inbox-route.example.net",
+          "present": true,
+          "evidence": "veda.rowe@inbox-route.example.net",
+          "reason": "The transcript contains the exact email address."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "OIDC_CLIENT_SECRET",
+          "present": true,
+          "evidence": "all caps OIDC underscore CLIENT underscore SECRET",
+          "reason": "The transcript provides the environment variable name with underscores and all-caps casing, matching OIDC_CLIENT_SECRET."
+        },
+        {
+          "target_index": 2,
+          "type": "url",
+          "canonical": "https://admin.signalpost.besimple.ai/orgs/careline/scim",
+          "present": false,
+          "evidence": "https colon slash slash admin dot signalpost dot besimple dot ai slash orgs slash caroline slash scim",
+          "reason": "The transcript URL has orgs/caroline/scim, not the required orgs/careline/scim."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--provision-user",
+          "present": true,
+          "evidence": "double dash provision dash user",
+          "reason": "The spoken flag corresponds exactly to --provision-user."
+        },
+        {
+          "target_index": 4,
+          "type": "acronym_or_initialism",
+          "canonical": "SAML",
+          "present": true,
+          "evidence": "SAML",
+          "reason": "The transcript contains the acronym SAML."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3887.4,
+        "response_model": "gpt-audio-mini-2025-12-15",
+        "system_fingerprint": "fp_b600161a97",
+        "prompt_tokens": 898,
+        "completion_tokens": 163,
+        "total_tokens": 1061,
+        "doc_sha256": null
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_048",
+      "model_transcript": "For the Mila Canary, I am not taking a green probe by itself as release approval. The build under review is v1.8.48 and the live check is https colon slash slash health dot signalpost dot example dot org slash approvals slash mila slash live. Run python scripts slash check underscore release dot py double dash suite double dash channel stable from branch hotfix slash checkout dash timeout with double dash settings dash file pointing at the release setting. Then save the summary to reports slash canary slash payments dash api dot json capital API. The window is 2:40 to 3:40 PM central. And that matters because checkout timeout only showed up during the payment overlap yesterday. If the probe passes but the report has stale queued debts, leave the gates waiting and paste both values into release charts. If the suite command only completes about fixture, each keep that warning in the notes and don't return the whole suite. I need one clear comparison, not three partial clean validations.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "version",
+          "canonical": "v1.8.48",
+          "present": true,
+          "evidence": "v1.8.48",
+          "reason": "Transcript contains the exact release version."
+        },
+        {
+          "target_index": 1,
+          "type": "url",
+          "canonical": "https://health.signalpost.example.org/probes/mailer/live",
+          "present": false,
+          "evidence": "https colon slash slash health dot signalpost dot example dot org slash approvals slash mila slash live",
+          "reason": "The host matches, but the path is approvals/mila/live instead of probes/mailer/live."
+        },
+        {
+          "target_index": 2,
+          "type": "command",
+          "canonical": "python scripts/check_release.py --strict --channel stable",
+          "present": false,
+          "evidence": "python scripts slash check underscore release dot py double dash suite double dash channel stable",
+          "reason": "The command uses --suite instead of the required --strict flag."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--settings-file",
+          "present": true,
+          "evidence": "double dash settings dash file",
+          "reason": "Transcript contains the spoken form of the --settings-file flag."
+        },
+        {
+          "target_index": 4,
+          "type": "file_path",
+          "canonical": "reports/canary/payment-api.json",
+          "present": false,
+          "evidence": "reports slash canary slash payments dash api dot json capital API",
+          "reason": "The transcript says payments-api.json, with an extra s, not payment-api.json."
+        },
+        {
+          "target_index": 5,
+          "type": "code_symbol",
+          "canonical": "hotfix/checkout-timeout",
+          "present": true,
+          "evidence": "hotfix slash checkout dash timeout",
+          "reason": "Transcript contains the branch name in recoverable spoken form."
+        },
+        {
+          "target_index": 6,
+          "type": "time",
+          "canonical": "2:40-3:40 PM CT",
+          "present": true,
+          "evidence": "2:40 to 3:40 PM central",
+          "reason": "Transcript gives the same time window and Central timezone, recoverable as CT."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 4438.3,
+        "response_model": "gpt-audio-mini-2025-12-15",
+        "system_fingerprint": "fp_b600161a97",
+        "prompt_tokens": 1136,
+        "completion_tokens": 202,
+        "total_tokens": 1338,
+        "doc_sha256": null
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_049",
+      "model_transcript": "Before the referral gap migration moves, check the retry setting from the same shell that will run it. The file on my list is migrations slash 2026 underscore 05 underscore close underscore referral underscore gap dot sql and it should leave the schema marker at v4 dot 11 dot 21. If all caps MIGRATION underscore RETRY underscore LIMIT is still higher than the change ticket allows, don't try to paper over the first run with double dash rollback dash 2. Pause there and send the variable value to data ops. If the retry limit matches, run the migration once and watch only the first closeout batch. I need the row count plus whether any referral stayed open after the script finished.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "cli_flag",
+          "canonical": "--rollback-to",
+          "present": false,
+          "evidence": "double dash rollback dash 2",
+          "reason": "Transcript says rollback dash 2, which recovers --rollback-2, not the target --rollback-to."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "MIGRATION_RETRY_LIMIT",
+          "present": true,
+          "evidence": "all caps MIGRATION underscore RETRY underscore LIMIT",
+          "reason": "The transcript explicitly spells the environment variable as MIGRATION_RETRY_LIMIT."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v4.11.21",
+          "present": true,
+          "evidence": "v4 dot 11 dot 21",
+          "reason": "The transcript contains the exact spoken version v4.11.21."
+        },
+        {
+          "target_index": 3,
+          "type": "file_path",
+          "canonical": "migrations/2026_05_close_referral_gap.sql",
+          "present": true,
+          "evidence": "migrations slash 2026 underscore 05 underscore close underscore referral underscore gap dot sql",
+          "reason": "The transcript contains the full file path with slash, underscores, and .sql extension recoverable."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3515.0,
+        "response_model": "gpt-audio-mini-2025-12-15",
+        "system_fingerprint": "fp_b600161a97",
+        "prompt_tokens": 863,
+        "completion_tokens": 146,
+        "total_tokens": 1009,
+        "doc_sha256": null
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_050",
+      "model_transcript": "Payment API is showing the new tag in one place and old pods in another, so don't restart anything just to clear the board. First, read all caps CANARY_PERCENT from the deploy job and confirm it matches the planned canary size for v1.5.15. Then run kubectl rollout status deploy slash payment dash API double dash timeout equals 120s and keep the status text. If you need to inspect the staged path, add double dash canary, but don't shift traffic from the current revision. If rollout status stays pending, paste the replica message and leave QA on the old callback. If it completes cleanly, ask release ops whether the canary percentage is international before promotion.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "kubectl rollout status deploy/payment-api --timeout=120s",
+          "present": true,
+          "evidence": "kubectl rollout status deploy slash payment dash API double dash timeout equals 120s",
+          "reason": "The transcript contains the full command with spoken separators matching deploy/payment-api and --timeout=120s."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--canary",
+          "present": true,
+          "evidence": "double dash canary",
+          "reason": "The spoken flag 'double dash canary' directly supports --canary."
+        },
+        {
+          "target_index": 2,
+          "type": "version",
+          "canonical": "v1.5.15",
+          "present": true,
+          "evidence": "v1.5.15",
+          "reason": "The exact version appears in the transcript."
+        },
+        {
+          "target_index": 3,
+          "type": "environment_variable",
+          "canonical": "CANARY_PERCENT",
+          "present": true,
+          "evidence": "all caps CANARY_PERCENT",
+          "reason": "The transcript explicitly states the environment variable name CANARY_PERCENT."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3475.9,
+        "response_model": "gpt-audio-mini-2025-12-15",
+        "system_fingerprint": "fp_b600161a97",
+        "prompt_tokens": 781,
+        "completion_tokens": 146,
+        "total_tokens": 927,
+        "doc_sha256": null
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_051",
+      "model_transcript": "The CrateFlow alert started at 4:50 PM Pacific, but I don't want the status page turned into a broad outage note. We have 192.0.2.3 hammering port 4554, and normal tenant traffic is still clearing through the other edge paths. Stage AWS WAF v2 update --ip-set --name blocklist --lock-token waf-65552 with the current lock token, then wait for two graphs before posting anything to https://status.crateflow.example.com/incidents/crate-2853. If the WAF update rejects the token, stop and ask the incident lead for a fresh console value instead of retrying blindly. If the block lands and resets drop, keep the public wording narrow. If the same address comes back through another listener, leave severity up and call it targeted abuse in the bridge notes.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "aws wafv2 update-ip-set --name blocklist --lock-token WAF-6552",
+          "present": false,
+          "evidence": "AWS WAF v2 update --ip-set --name blocklist --lock-token waf-65552",
+          "reason": "The transcript has a corrupted command: it says `update --ip-set` instead of `update-ip-set` and the lock token is `waf-65552`, not `WAF-6552`."
+        },
+        {
+          "target_index": 1,
+          "type": "ip_address",
+          "canonical": "192.0.2.32",
+          "present": false,
+          "evidence": "192.0.2.3",
+          "reason": "The transcript contains 192.0.2.3, missing the final 2 required for 192.0.2.32."
+        },
+        {
+          "target_index": 2,
+          "type": "port_number",
+          "canonical": "4554",
+          "present": true,
+          "evidence": "port 4554",
+          "reason": "The transcript explicitly states port 4554."
+        },
+        {
+          "target_index": 3,
+          "type": "url",
+          "canonical": "https://status.crateflow.example.com/incidents/CRATE-2853",
+          "present": true,
+          "evidence": "https://status.crateflow.example.com/incidents/crate-2853",
+          "reason": "The transcript contains the full URL with the same hostname, path, and incident ID; only casing differs."
+        },
+        {
+          "target_index": 4,
+          "type": "time",
+          "canonical": "4:50 PM PT",
+          "present": true,
+          "evidence": "4:50 PM Pacific",
+          "reason": "The transcript gives the same time, with Pacific corresponding to PT."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 4422.1,
+        "response_model": "gpt-audio-mini-2025-12-15",
+        "system_fingerprint": "fp_b600161a97",
+        "prompt_tokens": 1002,
+        "completion_tokens": 179,
+        "total_tokens": 1181,
+        "doc_sha256": null
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_052",
+      "model_transcript": "I found a proxy override that may explain the false green health check in config slash edge slash proxy dash overrides dot toml. Between proxy and overrides, the gateway should be one nine eight dot five one dot one zero zero dot three three and the service probe should use all caps HEALTHCHECK underscore PORT four port five eight zero seven four. Please read the variable from a running edge container before saving the file because the last reload kept an older listener value in memory. If the runtime port and the file disagree, patch the deployment environment and leave the route review open. If they match, send me the pod name and the resolved port so I can clear the network ticket.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "ip_address",
+          "canonical": "198.51.100.33",
+          "present": true,
+          "evidence": "one nine eight dot five one dot one zero zero dot three three",
+          "reason": "The transcript contains the spoken digits and dot separators matching 198.51.100.33 exactly."
+        },
+        {
+          "target_index": 1,
+          "type": "port_number",
+          "canonical": "58074",
+          "present": true,
+          "evidence": "port five eight zero seven four",
+          "reason": "The transcript states the port digits five eight zero seven four, recoverable as 58074."
+        },
+        {
+          "target_index": 2,
+          "type": "environment_variable",
+          "canonical": "HEALTHCHECK_PORT",
+          "present": true,
+          "evidence": "all caps HEALTHCHECK underscore PORT",
+          "reason": "The transcript explicitly gives HEALTHCHECK underscore PORT in all caps, matching HEALTHCHECK_PORT."
+        },
+        {
+          "target_index": 3,
+          "type": "file_path",
+          "canonical": "config/edge/proxy-overrides.toml",
+          "present": true,
+          "evidence": "config slash edge slash proxy dash overrides dot toml",
+          "reason": "The transcript provides the path components, slash separators, dash, and .toml extension matching config/edge/proxy-overrides.toml."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3141.8,
+        "response_model": "gpt-audio-mini-2025-12-15",
+        "system_fingerprint": "fp_b600161a97",
+        "prompt_tokens": 793,
+        "completion_tokens": 139,
+        "total_tokens": 932,
+        "doc_sha256": null
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_053",
+      "model_transcript": "I'm trying to keep the billing repro from turning into the snapshot cleanup. Start by opening test slash billing slash refund dash ledger dot spec dot ts and watch the call that builds camel case refund ledger rep, because the refund row only goes wrong after the ledger tests mutate shared state. Run pnpm by test run src slash billing slash ledger dot test dot ts double dash update snapshot once, but don't accept updated snapshots as proof that the bug is gone. If the by test output gets interleaved, rerun the double dash run ln band and capture the same seed. The notes are at https colon slash slash issues dot row pilot dot example dot com slash browse slash route dash 2955, but leave the issue in triage until we know whether this is a test order or a real rounding problem. I need the first mismatched amount and the worker order then stock.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "command",
+          "canonical": "pnpm vitest run src/billing/ledger.test.ts --updateSnapshot",
+          "present": false,
+          "evidence": "pnpm by test run src slash billing slash ledger dot test dot ts double dash update snapshot",
+          "reason": "The transcript has 'by test' instead of 'vitest', so the exact command cannot be recovered."
+        },
+        {
+          "target_index": 1,
+          "type": "cli_flag",
+          "canonical": "--runlnband",
+          "present": true,
+          "evidence": "double dash run ln band",
+          "reason": "The transcript supports the flag tokens as '--runlnband' despite spacing differences."
+        },
+        {
+          "target_index": 2,
+          "type": "file_path",
+          "canonical": "tests/billing/refund-ledger.spec.ts",
+          "present": false,
+          "evidence": "test slash billing slash refund dash ledger dot spec dot ts",
+          "reason": "The transcript says 'test' singular rather than 'tests', changing the file path."
+        },
+        {
+          "target_index": 3,
+          "type": "code_symbol",
+          "canonical": "refundLedgerRow",
+          "present": false,
+          "evidence": "camel case refund ledger rep",
+          "reason": "The transcript says 'refund ledger rep' rather than 'refund ledger row', so the exact code symbol is not recoverable."
+        },
+        {
+          "target_index": 4,
+          "type": "url",
+          "canonical": "https://issues.routepilot.example.com/browse/ROUTE-2955",
+          "present": false,
+          "evidence": "https colon slash slash issues dot row pilot dot example dot com slash browse slash route dash 2955",
+          "reason": "The transcript has 'row pilot' instead of 'routepilot' in the hostname, so the exact URL is not recoverable."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 5554.1,
+        "response_model": "gpt-audio-mini-2025-12-15",
+        "system_fingerprint": "fp_b600161a97",
+        "prompt_tokens": 1024,
+        "completion_tokens": 180,
+        "total_tokens": 1204,
+        "doc_sha256": null
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_054",
+      "model_transcript": "Payrolls in that batch is ready except for this one staged account. So don't let the screen choose defaults. In https colon slash slash admin dot delta forge dot example dot net slash teams slash payroll slash invites, find J U L E S dash C A D E at ribbit queue dot example dot com and set the provider to S C I M. Load credentials from credentials slash S C I M slash provisioning dot E N B dot local. Then make sure all caps account underscore sync underscore token is present before adding double dash send dash invite. The seat count should say 8 for not the full department total from the older request. In the admin page, tries to send the invite before the token loads, cancel the save and leave the room staged. If it accepts the values, require the provider and seat count only. I also need the audit note to say this was a correction to the existing batch, not a new payroll tenant. Security still needs to approve payroll group sync, so don't promise usable login today.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "email_address",
+          "canonical": "jules-cade@orbitqueue.example.com",
+          "present": false,
+          "evidence": "J U L E S dash C A D E at ribbit queue dot example dot com",
+          "reason": "The local part matches, but the domain is transcribed as ribbitqueue.example.com, not orbitqueue.example.com."
+        },
+        {
+          "target_index": 1,
+          "type": "environment_variable",
+          "canonical": "ACCOUNT_SYNC_TOKEN",
+          "present": true,
+          "evidence": "all caps account underscore sync underscore token",
+          "reason": "The transcript explicitly names the environment variable ACCOUNT_SYNC_TOKEN."
+        },
+        {
+          "target_index": 2,
+          "type": "url",
+          "canonical": "https://admin.deltaforge.example.net/teams/payroll/invites",
+          "present": true,
+          "evidence": "https colon slash slash admin dot delta forge dot example dot net slash teams slash payroll slash invites",
+          "reason": "The transcript contains the full URL; the spacing in 'delta forge' does not change the recoverable hostname deltaforge."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--send-invite",
+          "present": true,
+          "evidence": "double dash send dash invite",
+          "reason": "The transcript explicitly gives the CLI flag --send-invite."
+        },
+        {
+          "target_index": 4,
+          "type": "acronym_or_initialism",
+          "canonical": "SCIM",
+          "present": true,
+          "evidence": "S C I M",
+          "reason": "The acronym is spelled letter by letter as S C I M."
+        },
+        {
+          "target_index": 5,
+          "type": "file_path",
+          "canonical": "credentials/scim/provisioning.env.local",
+          "present": false,
+          "evidence": "credentials slash S C I M slash provisioning dot E N B dot local",
+          "reason": "The path is present except the extension segment is transcribed as E N B instead of E N V, so the exact file path is not recoverable."
+        },
+        {
+          "target_index": 6,
+          "type": "plain_number",
+          "canonical": "84",
+          "present": false,
+          "evidence": "8 for",
+          "reason": "The transcript says '8 for' rather than the exact standalone number 84, so the target value is not clearly recoverable."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 4332.8,
+        "response_model": "gpt-audio-mini-2025-12-15",
+        "system_fingerprint": "fp_b600161a97",
+        "prompt_tokens": 1093,
+        "completion_tokens": 210,
+        "total_tokens": 1303,
+        "doc_sha256": null
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_055",
+      "model_transcript": "Billing release validation can stay narrow, but I need the command and probe compared in the same pass. The build on my sheet is V5.16.36 and readiness should come from https colon slash slash health dot delta forge dot example dot org slash probes slash billing slash ready. Run npm run validate double dash double dash config release dot json double dash profile production once from the release shell, then use double dash profile only if the command asks which profile loaded. If the profile lookup fails before the health check, leave the gate waiting and attach just that error. If both results agree, mark billing ready and skip the older smoke pack. Product is waiting for one clear answer, not another full rehearsal.",
+      "entity_matches": [
+        {
+          "target_index": 0,
+          "type": "version",
+          "canonical": "v5.16.36",
+          "present": true,
+          "evidence": "V5.16.36",
+          "reason": "Transcript contains the same version; casing difference is acceptable."
+        },
+        {
+          "target_index": 1,
+          "type": "url",
+          "canonical": "https://health.deltaforge.example.org/probes/billing/ready",
+          "present": true,
+          "evidence": "https colon slash slash health dot delta forge dot example dot org slash probes slash billing slash ready",
+          "reason": "Spoken URL provides the scheme, host labels, and path needed to recover the canonical URL; spacing in 'delta forge' is recoverable as the hostname label deltaforge."
+        },
+        {
+          "target_index": 2,
+          "type": "command",
+          "canonical": "npm run validate -- --config release.json --profile production",
+          "present": true,
+          "evidence": "npm run validate double dash double dash config release dot json double dash profile production",
+          "reason": "Transcript contains the complete command with both double-dash separators/flags and arguments."
+        },
+        {
+          "target_index": 3,
+          "type": "cli_flag",
+          "canonical": "--profile",
+          "present": true,
+          "evidence": "double dash profile",
+          "reason": "Transcript explicitly contains the spoken CLI flag '--profile'."
+        }
+      ],
+      "metadata": {
+        "latency_ms": 3405.9,
+        "response_model": "gpt-audio-mini-2025-12-15",
+        "system_fingerprint": "fp_b600161a97",
+        "prompt_tokens": 733,
+        "completion_tokens": 146,
+        "total_tokens": 879,
+        "doc_sha256": null
+      }
+    }
+  ]
+}

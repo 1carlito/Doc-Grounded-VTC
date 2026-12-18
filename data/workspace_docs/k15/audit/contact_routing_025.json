@@ -1,0 +1,144 @@
+{
+  "audio_id": "contact_routing_025",
+  "domain": "contact_routing",
+  "scenario": "callback_instructions",
+  "workspace_title": "SpringDesk Contact Routing Directory",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 4,
+  "total_distractors": 60,
+  "word_count": 1292,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 955,
+    "completion_tokens": 2786,
+    "total_tokens": 3741,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "contact_routing_025",
+    "domain": "contact_routing",
+    "scenario": "callback_instructions",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "person_or_team_name",
+        "role": "requesting_organization_or_team",
+        "canonical": "WeWork Responses"
+      },
+      {
+        "target_index": 1,
+        "type": "phone_number",
+        "role": "callback_number",
+        "canonical": "323-555-0123"
+      },
+      {
+        "target_index": 2,
+        "type": "spelled_sequence",
+        "role": "requester_name_spelling",
+        "canonical": "F A Y E N O L L"
+      },
+      {
+        "target_index": 3,
+        "type": "email_address",
+        "role": "callback_email",
+        "canonical": "hana-dale@springdesk.example.org"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "WeWork Responses",
+      "distractors": [
+        "WorkWell Responses",
+        "WeWork Response",
+        "WeWorks Responses",
+        "WeWork Responders",
+        "WeWork Reception",
+        "WeWork Resolutions",
+        "WeWork Requests",
+        "WeWork Returns",
+        "WeWork Renewals",
+        "WeWork Remote Responses",
+        "WeWork Regional Responses",
+        "WeWork Resident Responses",
+        "WeWork Rapid Responses",
+        "WeWork Resource Responses",
+        "WeWork Room Responses"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "323-555-0123",
+      "distractors": [
+        "323-555-0108",
+        "323-555-0109",
+        "323-555-0110",
+        "323-555-0111",
+        "323-555-0112",
+        "323-555-0113",
+        "323-555-0114",
+        "323-555-0115",
+        "323-555-0116",
+        "323-555-0117",
+        "323-555-0118",
+        "323-555-0119",
+        "323-555-0120",
+        "323-555-0121",
+        "323-555-0122"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "F A Y E N O L L",
+      "distractors": [
+        "F A Y E N E L L",
+        "F A Y E N O E L",
+        "F A Y E N O L E",
+        "F A Y E N A L L",
+        "F A Y E N U L L",
+        "F A Y E N I L L",
+        "F A Y E M O L L",
+        "F A Y E R O L L",
+        "F A Y E K O L L",
+        "F A Y E N O L D",
+        "F A Y E N O L S",
+        "F A Y E N O L T",
+        "F A Y E N O L M",
+        "F A Y E N O L N",
+        "F A Y E N O L R"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "hana-dale@springdesk.example.org",
+      "distractors": [
+        "hannah-dale@springdesk.example.org",
+        "hana-dales@springdesk.example.org",
+        "hana-dell@springdesk.example.org",
+        "hana-daleh@springdesk.example.org",
+        "hana-doyle@springdesk.example.org",
+        "hana-dayle@springdesk.example.org",
+        "hanna-dale@springdesk.example.org",
+        "hana-dale-team@springdesk.example.org",
+        "hana.dale@springdesk.example.org",
+        "hana_dale@springdesk.example.org",
+        "hana-dale@springdesk.example.com",
+        "hana-dale@springdesk.example.net",
+        "hana-dale@springdesk.example.co",
+        "hana-dale@springdesk.example.io",
+        "hana-dale@springdesk.example.us"
+      ]
+    }
+  ]
+}

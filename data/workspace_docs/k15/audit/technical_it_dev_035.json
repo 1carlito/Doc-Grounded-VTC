@@ -1,0 +1,171 @@
+{
+  "audio_id": "technical_it_dev_035",
+  "domain": "technical_it_dev",
+  "scenario": "database_migration",
+  "workspace_title": "Claims Ledger Migration Kit",
+  "num_distractors_per_entity": 15,
+  "target_entity_count": 5,
+  "total_distractors": 75,
+  "word_count": 1089,
+  "model": "gpt-5.5-2026-04-23",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 981,
+    "completion_tokens": 2987,
+    "total_tokens": 3968,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "blind_input": {
+    "audio_id": "technical_it_dev_035",
+    "domain": "technical_it_dev",
+    "scenario": "database_migration",
+    "target_entities": [
+      {
+        "target_index": 0,
+        "type": "cli_flag",
+        "role": "rollback_flag",
+        "canonical": "--down"
+      },
+      {
+        "target_index": 1,
+        "type": "environment_variable",
+        "role": "database_env_var",
+        "canonical": "DB_BACKFILL_BATCH"
+      },
+      {
+        "target_index": 2,
+        "type": "version",
+        "role": "schema_version",
+        "canonical": "v1.16.36"
+      },
+      {
+        "target_index": 3,
+        "type": "file_path",
+        "role": "migration_file",
+        "canonical": "migrations/2026_05_add_claim_status.yaml"
+      },
+      {
+        "target_index": 4,
+        "type": "command",
+        "role": "migration_command",
+        "canonical": "alembic upgrade head"
+      }
+    ]
+  },
+  "entity_audit": [
+    {
+      "target_index": 0,
+      "canonical": "--down",
+      "distractors": [
+        "--plan",
+        "--apply",
+        "--dry-run",
+        "--check",
+        "--status",
+        "--verbose",
+        "--quiet",
+        "--force",
+        "--lock",
+        "--unlock",
+        "--tenant",
+        "--schema",
+        "--revision",
+        "--from",
+        "--to"
+      ]
+    },
+    {
+      "target_index": 1,
+      "canonical": "DB_BACKFILL_BATCH",
+      "distractors": [
+        "DB_HOST",
+        "DB_PORT",
+        "DB_NAME",
+        "DB_USER",
+        "DB_PASSWORD",
+        "DB_SSLMODE",
+        "DB_POOL_SIZE",
+        "DB_POOL_TIMEOUT",
+        "DB_CONNECT_RETRIES",
+        "DB_MIGRATION_LOCK_TIMEOUT",
+        "DB_STATEMENT_TIMEOUT",
+        "DB_BACKFILL_SLEEP_MS",
+        "DB_BACKFILL_MAX_RETRIES",
+        "DB_SCHEMA_SEARCH_PATH",
+        "DB_AUDIT_SCHEMA"
+      ]
+    },
+    {
+      "target_index": 2,
+      "canonical": "v1.16.36",
+      "distractors": [
+        "v1.16.28",
+        "v1.16.29",
+        "v1.16.30",
+        "v1.16.31",
+        "v1.16.32",
+        "v1.16.33",
+        "v1.16.34",
+        "v1.16.35",
+        "v1.16.37",
+        "v1.16.38",
+        "v1.16.39",
+        "v1.16.40",
+        "v1.16.41",
+        "v1.16.42",
+        "v1.16.43"
+      ]
+    },
+    {
+      "target_index": 3,
+      "canonical": "migrations/2026_05_add_claim_status.yaml",
+      "distractors": [
+        "migrations/2026_04_add_claim_notes.yaml",
+        "migrations/2026_04_add_claim_flags.yaml",
+        "migrations/2026_04_add_claim_events.yaml",
+        "migrations/2026_04_add_claim_sources.yaml",
+        "migrations/2026_05_add_claim_priority.yaml",
+        "migrations/2026_05_add_claim_owner.yaml",
+        "migrations/2026_05_add_claim_review.yaml",
+        "migrations/2026_05_add_claim_queue.yaml",
+        "migrations/2026_06_add_claim_resolution.yaml",
+        "migrations/2026_06_add_claim_escalation.yaml",
+        "migrations/2026_06_add_claim_attachment.yaml",
+        "migrations/2026_06_add_claim_comment.yaml",
+        "migrations/2026_07_add_claim_reopen.yaml",
+        "migrations/2026_07_add_claim_archive.yaml",
+        "migrations/2026_07_add_claim_export.yaml"
+      ]
+    },
+    {
+      "target_index": 4,
+      "canonical": "alembic upgrade head",
+      "distractors": [
+        "alembic current",
+        "alembic history",
+        "alembic heads",
+        "alembic branches",
+        "alembic show head",
+        "alembic check",
+        "alembic revision --autogenerate -m add_claim_field",
+        "alembic revision -m add_claim_index",
+        "alembic upgrade +1",
+        "alembic upgrade v1.16.36",
+        "alembic downgrade -1",
+        "alembic downgrade base",
+        "alembic stamp head",
+        "alembic stamp base",
+        "alembic merge heads -m merge_claim_heads"
+      ]
+    }
+  ]
+}

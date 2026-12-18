@@ -1,0 +1,357 @@
+{
+  "schema_version": 1,
+  "run_metadata": {
+    "schema_version": 1,
+    "model_id": "granite_speech_4_1_2b__k15_doc",
+    "base_model_id": "granite_speech_4_1_2b",
+    "provider": "huggingface_local_gpu",
+    "model": "ibm-granite/granite-speech-4.1-2b",
+    "leaderboard_rank": 46,
+    "condition": "k15_doc",
+    "system_prompt": "/home/ubuntu/asr-bench/prompts/transcribe_v2_shared.txt",
+    "prompt_sha256": "e23a271e3a7c4c62724eae4e485e78ab3cbc3a6de4f51ee29d2dc9e4863a9c02",
+    "context_doc": null,
+    "context_doc_sha256": null,
+    "docs_root": "/home/ubuntu/asr-bench/data/workspace_docs/k15",
+    "dtype": "float16",
+    "input_mode": "granite_chat_template",
+    "doc_token_delta_clip1": 2680,
+    "max_new_tokens": 448,
+    "evaluation_date": "2026-12-15"
+  },
+  "aggregate": {
+    "datapoint_count": 22
+  },
+  "items": [
+    {
+      "audio_id": "technical_it_dev_001",
+      "model_transcript": "run `npm run deploy` to deploy the staging-queue to the staging-queue-queue.",
+      "metadata": {
+        "latency_ms": 1621.7,
+        "response_model": "ibm-granite/granite-speech-4.1-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3164,
+        "completion_tokens": 21,
+        "total_tokens": 3185,
+        "peak_vram_mb": 4803.6,
+        "doc_sha256": "0854f994f6043eefe43bc721af4842c4c44979578b17dec88fdc164405f08e75"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_002",
+      "model_transcript": "",
+      "metadata": {
+        "latency_ms": 565.0,
+        "response_model": "ibm-granite/granite-speech-4.1-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2507,
+        "completion_tokens": 1,
+        "total_tokens": 2508,
+        "peak_vram_mb": 4842.8,
+        "doc_sha256": "380c12aa1cb0418617027b201b3cb2fe399f58bda3d02d73c98e962e0dadb8b4"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_003",
+      "model_transcript": "if this rolls out as is, east zone pods will hairpin through the east edge gateway.",
+      "metadata": {
+        "latency_ms": 1795.4,
+        "response_model": "ibm-granite/granite-speech-4.1-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3184,
+        "completion_tokens": 20,
+        "total_tokens": 3204,
+        "peak_vram_mb": 4842.8,
+        "doc_sha256": "968b4af856ccb5c69994d223e0052a6eb572e7ba6f15196b8111c12827be7fae"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_004",
+      "model_transcript": "",
+      "metadata": {
+        "latency_ms": 604.9,
+        "response_model": "ibm-granite/granite-speech-4.1-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2455,
+        "completion_tokens": 1,
+        "total_tokens": 2456,
+        "peak_vram_mb": 4842.8,
+        "doc_sha256": "ace4517dc6dcd88cd60b972769b822a20b9ea940f3ea9cda063c2312825e9b20"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_005",
+      "model_transcript": "# Admin invite batch-7\nThe following invite batch-7 is a test case for the new invite-queue. The admin-queue is a test case for the new invite-queue. The admin-queue is a test case for the new invite-queue. The admin-queue is a test case for the new invite-queue. The admin-queue is a test case for the new invite-queue. The admin-queue is a test case for the new invite-queue. The admin-queue is a test case for the new invite-queue. The admin-queue is a test case for the new invite-queue. The admin-queue is a test case for the new invite-queue. The admin-queue is a test case for the new invite-queue. The admin-queue is a test case for the new invite-queue. The admin-queue is a test case for the new invite-queue. The admin-queue is a test case for the new invite-queue. The admin-queue is a test case for the new invite-queue. The admin-queue is a test case for the new invite-queue. The admin-queue is a test case for the new invite-queue. The admin-queue is a test case for the new invite-queue. The admin-queue is a test case for the new invite-queue. The admin-queue is a test case for the new invite-queue. The admin-queue is a test case for the new invite-queue. The admin-queue is a test case for the new invite-queue. The admin-queue is a test case for the new invite-queue. The admin-queue is a test case for the new invite-queue. The admin-queue is a test case for the new invite-queue. The admin-queue is a test case for the new invite-queue. The admin-queue is a test case for the new invite-queue. The admin-queue is a test case for the new invite-queue. The admin-queue is a test case for the new invite-queue. The admin-queue is a test case for the new invite-queue. The admin-queue",
+      "metadata": {
+        "latency_ms": 21880.4,
+        "response_model": "ibm-granite/granite-speech-4.1-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3258,
+        "completion_tokens": 448,
+        "total_tokens": 3706,
+        "peak_vram_mb": 4842.8,
+        "doc_sha256": "96d0785ce4d811df1706b9b9c4f1e420278773c65dad37add01f024b7519aa48"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_006",
+      "model_transcript": "i'm closing the release check from the canary room, but don't bless it until the health probe and report report. the health probe and report report. the health probe and report report. the health probe and report report. the health probe and report report. the health probe and report report. the health probe and report report. the health probe and report report. the health probe and report report. the health probe and report report. the health probe and report report. the health probe and report report. the health probe and report report. the health probe and report report. the health probe and report report. the health probe and report report. the health probe and report report. the health probe and report report. the health probe and report report. the health probe and report report. the health probe and report report. the health probe and report report. the health probe and report report. the health probe and report report. the health probe and report report. the health probe and report report. the health probe and report report. the health probe and report report. the health probe and report report. the health probe and report report. the health probe and report report. the health probe and report report. the health probe and report report. the health probe and report report. the health probe and report report. the health probe and report report. the health probe and report report. the health probe and report report. the health probe and report report. the health probe and report report. the health probe and report report. the health probe and report report. the health probe and report report. the health probe and report report. the health probe and report report. the health probe and report report. the health probe and report report. the health probe and report report. the health probe and report report. the health probe and report report. the health probe and report report. the health probe and report report. the health probe and report report. the health probe and report report. the health probe and report report. the health probe and report report. the health probe and report report. the health probe and report report. the health probe and report report. the health probe and report report. the health probe and report report. the health probe",
+      "metadata": {
+        "latency_ms": 20756.9,
+        "response_model": "ibm-granite/granite-speech-4.1-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3328,
+        "completion_tokens": 448,
+        "total_tokens": 3776,
+        "peak_vram_mb": 4842.8,
+        "doc_sha256": "4bfd9bd827856605a8cda67d692dee00f027e5d22ee5de60f7044beed637b16b"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_007",
+      "model_transcript": "the schema version manifest is stored in the database.",
+      "metadata": {
+        "latency_ms": 1119.4,
+        "response_model": "ibm-granite/granite-speech-4.1-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3039,
+        "completion_tokens": 11,
+        "total_tokens": 3050,
+        "peak_vram_mb": 4842.8,
+        "doc_sha256": "daa033c2599ffc37114975482c8dac7084e93ceeac0f5065fe1f95239cfdb3a1"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_008",
+      "model_transcript": "payment-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-portal-",
+      "metadata": {
+        "latency_ms": 22440.4,
+        "response_model": "ibm-granite/granite-speech-4.1-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2975,
+        "completion_tokens": 448,
+        "total_tokens": 3423,
+        "peak_vram_mb": 4842.8,
+        "doc_sha256": "d519bedb564fcbf03f55dce7a54e5fa5d7ebc14ecdc2bd990acb1d00a0f188ea"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_009",
+      "model_transcript": "",
+      "metadata": {
+        "latency_ms": 836.3,
+        "response_model": "ibm-granite/granite-speech-4.1-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3329,
+        "completion_tokens": 1,
+        "total_tokens": 3330,
+        "peak_vram_mb": 4842.8,
+        "doc_sha256": "d970c9effbdf48d6da3975e8131618eabd995ffba26dca090ea6b8b44a72f5f2"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_010",
+      "model_transcript": "the relay gateway is configured to accept incoming connections on port 42420.",
+      "metadata": {
+        "latency_ms": 1490.4,
+        "response_model": "ibm-granite/granite-speech-4.1-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3076,
+        "completion_tokens": 16,
+        "total_tokens": 3092,
+        "peak_vram_mb": 4842.8,
+        "doc_sha256": "49c685d9081039b4e59fe98aa6e7389592630600ba558f8001599e37776327e1"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_011",
+      "model_transcript": "i'm trying to narrow the flaky login failure before we tag it as a billing regression. start with test slash auth slash login dot spec. ts because that's where the auth fail first appears. then compare it to the ledger issue. test run.",
+      "metadata": {
+        "latency_ms": 3435.9,
+        "response_model": "ibm-granite/granite-speech-4.1-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2815,
+        "completion_tokens": 52,
+        "total_tokens": 2867,
+        "peak_vram_mb": 4842.8,
+        "doc_sha256": "b4c9cf8aaa0074dede4b737a4fdab8a9c6131777dc0db73fea4f0b3df4a2a91d"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_012",
+      "model_transcript": "",
+      "metadata": {
+        "latency_ms": 842.3,
+        "response_model": "ibm-granite/granite-speech-4.1-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3026,
+        "completion_tokens": 1,
+        "total_tokens": 3027,
+        "peak_vram_mb": 4842.8,
+        "doc_sha256": "2e5b15da2ef70551e979b8e07937a46c7b84f73c1489405a863fd59d7da87c3e"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_013",
+      "model_transcript": "release validation artifacts are stored under `release/` and the deployment controller consumes the tag in the container image label `com. stocklane. release`.",
+      "metadata": {
+        "latency_ms": 2293.8,
+        "response_model": "ibm-granite/granite-speech-4.1-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2930,
+        "completion_tokens": 31,
+        "total_tokens": 2961,
+        "peak_vram_mb": 4842.8,
+        "doc_sha256": "efd3edcc973f82949744dcfd3802e66d44bdf83505904f825fda1bb4e40b9a53"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_014",
+      "model_transcript": "i'm holding the schema patch until the lock state is clear. the lock state is clear, but the lock file is locked. the lock file is locked. the lock file is locked. the lock file is locked. the lock file is locked. the lock file is locked. the lock file is locked. the lock file is locked. the lock file is locked. the lock file is locked. the lock file is locked. the lock file is locked. the lock file is locked. the lock file is locked. the lock file is locked. the lock file is locked. the lock file is locked. the lock file is locked. the lock file is locked. the lock file is locked. the lock file is locked. the lock file is locked. the lock file is locked. the lock file is locked. the lock file is locked. the lock file is locked. the lock file is locked. the lock file is locked. the lock file is locked. the lock file is locked. the lock file is locked. the lock file is locked. the lock file is locked. the lock file is locked. the lock file is locked. the lock file is locked. the lock file is locked. the lock file is locked. the lock file is locked. the lock file is locked. the lock file is locked. the lock file is locked. the lock file is locked. the lock file is locked. the lock file is locked. the lock file is locked. the lock file is locked. the lock file is locked. the lock file is locked. the lock file is locked. the lock file is locked. the lock file is locked. the lock file is locked. the lock file is locked. the lock file is locked. the lock file is locked. the lock file is locked. the lock file is locked. the lock file is locked. the lock file is locked. the lock file is locked. the lock file is locked. the lock file is locked. the lock file is locked. the lock file is locked. the lock file is locked. the lock file is locked. the lock file is locked. the lock file is locked. the lock file is locked. the lock file is locked. the lock",
+      "metadata": {
+        "latency_ms": 21596.7,
+        "response_model": "ibm-granite/granite-speech-4.1-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2898,
+        "completion_tokens": 448,
+        "total_tokens": 3346,
+        "peak_vram_mb": 4842.8,
+        "doc_sha256": "21f26b4b2be783abc0932ffa1ac717853089070696d4048218c10a655fdb089e"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_015",
+      "model_transcript": "the release runner will deploy the latest revision to the production environment.",
+      "metadata": {
+        "latency_ms": 1480.4,
+        "response_model": "ibm-granite/granite-speech-4.1-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3468,
+        "completion_tokens": 14,
+        "total_tokens": 3482,
+        "peak_vram_mb": 4842.8,
+        "doc_sha256": "b12d30335e47e721de893a6683913132d9fece89cc2255109aaba547341244bb"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_016",
+      "model_transcript": "",
+      "metadata": {
+        "latency_ms": 865.1,
+        "response_model": "ibm-granite/granite-speech-4.1-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3244,
+        "completion_tokens": 1,
+        "total_tokens": 3245,
+        "peak_vram_mb": 4842.8,
+        "doc_sha256": "01ecfad2a81dfb4d9c9730148681597322e02473d8e8c8c1796ac5b09a2b3939"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_017",
+      "model_transcript": "the following steps are not documented in the documentation.",
+      "metadata": {
+        "latency_ms": 1244.3,
+        "response_model": "ibm-granite/granite-speech-4.1-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2916,
+        "completion_tokens": 11,
+        "total_tokens": 2927,
+        "peak_vram_mb": 4842.8,
+        "doc_sha256": "eb9688e72c12fb5d105ab1f6694ffbfe843903aca7649d8bd5e8dbbbaac2e926"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_018",
+      "model_transcript": "the support harness should use the same command strings recorded in CI annotations. the claim parser suite is split by keyword filters through the wrapper in `tools/test-console`. the wrapper normalizes the following flags: --runInBand --watchAll --testNamePattern --testPathPattern --updateSnapshot --findRelatedTests --findRelatedTests --findRelatedTests --findRelatedTests --findRelatedTests --findRelatedTests --findRelatedTests --findRelatedTests --findRelatedTests --findRelatedTests --findRelatedTests --findRelatedTests --findRelatedTests --findRelatedTests --findRelatedTests --findRelatedTests --findRelatedTests --findRelatedTests --findRelatedTests --findRelatedTests --findRelatedTests --findRelatedTests --findRelatedTests --findRelatedTests --findRelatedTests --findRelatedTests --findRelatedTests --findRelatedTests --findRelatedTests --findRelatedTests --findRelatedTests --findRelatedTests --findRelatedTests --findRelatedTests --findRelatedTests --findRelatedTests --findRelatedTests --findRelatedTests --findRelatedTests --findRelatedTests --findRelatedTests --findRelatedTests --findRelatedTests --findRelatedTests --findRelatedTests --findRelatedTests --findRelatedTests --findRelatedTests --findRelatedTests --findRelatedTests --findRelatedTests --findRelatedTests --findRelatedTests --findRelatedTests --findRelatedTests --findRelatedTests --findRelatedTests --findRelatedtests --findRelatedtests --findRelatedtests --findRelatedtests --findRelatedtests --findRelatedtests --findRelatedtests --findRelatedtests --findRelatedtests --findRelatedtests --findRelatedtests --findRelatedtests --findRelatedtests --findRelatedtests --findRelatedtests --findRelatedtests --findRelatedtests --findRelatedtests --findRelatedtests --findRelatedtests --findRelatedtests --findRelatedtests --findRelatedtests --findRelatedtests --findRelatedtests --findRelatedtests --findRelatedtests --findRelatedtests --findRelatedtests --findRelatedtests --findRelatedtests --findRelatedtests --findRelatedtests --findRelatedtests --findRelatedtests --findRelatedtests --findRelatedtests --findRelatedtests --findRelatedtests --findRelatedtests",
+      "metadata": {
+        "latency_ms": 21627.5,
+        "response_model": "ibm-granite/granite-speech-4.1-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3643,
+        "completion_tokens": 448,
+        "total_tokens": 4091,
+        "peak_vram_mb": 4866.6,
+        "doc_sha256": "db645417638cceaf9955426b2f167d39781677bf9bf0def77e84726a35d57191"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_019",
+      "model_transcript": "the tenant-locked tenant-uuid is the tenant-uuid returned by the tenant-locked scim-tenant-uuid.",
+      "metadata": {
+        "latency_ms": 2077.4,
+        "response_model": "ibm-granite/granite-speech-4.1-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 3566,
+        "completion_tokens": 26,
+        "total_tokens": 3592,
+        "peak_vram_mb": 4866.6,
+        "doc_sha256": "d127abec7048ce5c07e2d3deee1e9bc86e53a7ac4ab0aa58a266b06db9005bea"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_020",
+      "model_transcript": "",
+      "metadata": {
+        "latency_ms": 744.8,
+        "response_model": "ibm-granite/granite-speech-4.1-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2885,
+        "completion_tokens": 1,
+        "total_tokens": 2886,
+        "peak_vram_mb": 4866.6,
+        "doc_sha256": "46aca2cb16a129abf244ae4b838ef3fc0a9e004d026e2703516474b648c68237"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_021",
+      "model_transcript": "# LedgerRail Migration\n# Database Schema\n# Schema version ledger is the primary connection string used by ActiveRecord for schema changes. Replica, archive, and reporting URLs are not used for write migrations unless a task explicitly switches connection handlers. Replica, archive, and reporting URLs are not used for write migrations unless a task explicitly switches connection handlers.",
+      "metadata": {
+        "latency_ms": 3730.6,
+        "response_model": "ibm-granite/granite-speech-4.1-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2902,
+        "completion_tokens": 68,
+        "total_tokens": 2970,
+        "peak_vram_mb": 4866.6,
+        "doc_sha256": "6c7c0041c46fa5f3121cf55d028a2054dae5557e21a66a5875bfc81e742691f7"
+      }
+    },
+    {
+      "audio_id": "technical_it_dev_022",
+      "model_transcript": "the staging and production examples share the same key names so that the deploy wrapper can validate required configuration before contacting the platform API.",
+      "metadata": {
+        "latency_ms": 1796.1,
+        "response_model": "ibm-granite/granite-speech-4.1-2b",
+        "dtype": "float16",
+        "input_mode": "granite_chat_template",
+        "prompt_tokens": 2686,
+        "completion_tokens": 26,
+        "total_tokens": 2712,
+        "peak_vram_mb": 4866.6,
+        "doc_sha256": "a61fcb9dca5c1628765034d79d48802d766ace78cf0d1d5e0c27976aa3363e5f"
+      }
+    }
+  ]
+}
