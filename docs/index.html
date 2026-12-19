@@ -14,57 +14,66 @@
     :root {
       --bg: #FFFFFF;
       --surface: #FFFFFF;
-      --surface-subtle: #F7F8FA;
-      --border: #E5E7EB;
-      --border-strong: #D1D5DB;
+      --dropdown-bg: #FFFFFF;
+      --surface-subtle: #F6F7F9;
+      --code-bg: #F4F5F7;
+      --row-hover: rgba(15, 23, 42, 0.024);
+      --rule: #E5E7EB;
+      --rule-subtle: #EFF1F4;
+      --rule-header: #D1D5DB;
       --text: #111827;
       --text-secondary: #374151;
       --text-muted: #6B7280;
       --accent: #0F766E;
       --accent-fill: #0D9488;
-      --accent-soft: #CCFBF1;
-      --accent-soft-text: #115E59;
+      --accent-soft: rgba(13, 148, 136, 0.11);
+      --accent-soft-text: #0F766E;
       --blue-fill: #2563EB;
-      --blue-soft: #DBEAFE;
-      --blue-text: #1E40AF;
+      --blue-text: #1D4ED8;
       --bar-nodoc: #CBD5E1;
-      --bar-tier1: #64748B;
+      --bar-tier1: #94A3B8;
       --warn: #B45309;
-      --warn-soft: #FEF3C7;
       --danger: #B91C1C;
-      --danger-soft: #FEE2E2;
       --ok: #047857;
-      --ok-soft: #D1FAE5;
-      --code-bg: #F3F4F6;
-      --menu-shadow: 0 10px 25px -5px rgba(17, 24, 39, 0.12), 0 4px 10px -4px rgba(17, 24, 39, 0.06);
+      --menu-shadow: 0 12px 28px -6px rgba(15, 23, 42, 0.12), 0 4px 10px -4px rgba(15, 23, 42, 0.06);
+
+      /* Strict 8px spacing system */
+      --s-1: 4px;
+      --s-2: 8px;
+      --s-3: 12px;
+      --s-4: 16px;
+      --s-5: 24px;
+      --s-6: 32px;
+      --s-7: 48px;
+      --s-8: 64px;
+      --s-9: 96px;
     }
 
     html.dark {
       --bg: #0B0D10;
-      --surface: #12161C;
-      --surface-subtle: #181D25;
-      --border: #262C37;
-      --border-strong: #363F4E;
+      --surface: #0B0D10;
+      --dropdown-bg: #141820;
+      --surface-subtle: #13171F;
+      --code-bg: #13171F;
+      --row-hover: rgba(255, 255, 255, 0.026);
+      --rule: #222833;
+      --rule-subtle: #171C24;
+      --rule-header: #2E3644;
       --text: #F3F4F6;
-      --text-secondary: #C2C8D1;
-      --text-muted: #858E9E;
+      --text-secondary: #C4CAD4;
+      --text-muted: #848E9E;
       --accent: #2DD4BF;
       --accent-fill: #14B8A6;
       --accent-soft: rgba(20, 184, 166, 0.16);
       --accent-soft-text: #5EEAD4;
       --blue-fill: #3B82F6;
-      --blue-soft: rgba(59, 130, 246, 0.18);
       --blue-text: #93C5FD;
-      --bar-nodoc: #374151;
-      --bar-tier1: #6B7280;
+      --bar-nodoc: #2D3544;
+      --bar-tier1: #556072;
       --warn: #F59E0B;
-      --warn-soft: rgba(245, 158, 11, 0.15);
       --danger: #F87171;
-      --danger-soft: rgba(239, 68, 68, 0.16);
       --ok: #34D399;
-      --ok-soft: rgba(16, 185, 129, 0.16);
-      --code-bg: #1E2430;
-      --menu-shadow: 0 12px 28px rgba(0, 0, 0, 0.5);
+      --menu-shadow: 0 14px 32px rgba(0, 0, 0, 0.55);
     }
 
     * { box-sizing: border-box; }
@@ -75,27 +84,27 @@
       color: var(--text);
       font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
       font-size: 16px;
-      line-height: 1.68;
+      line-height: 1.7;
       -webkit-font-smoothing: antialiased;
     }
 
     .container {
-      max-width: 1240px;
+      max-width: 1120px;
       margin: 0 auto;
-      padding: 26px 36px 92px;
+      padding: 36px 40px 112px;
     }
     @media (max-width: 680px) {
-      .container { padding: 20px 18px 64px; }
+      .container { padding: 24px 20px 72px; }
     }
 
     code, .mono {
       font-family: "JetBrains Mono", "SFMono-Regular", ui-monospace, Menlo, Consolas, monospace;
       font-variant-numeric: tabular-nums;
     }
-    p code, li code, td code {
-      font-size: 0.88em;
+    p code, li code, td code, .table-note code, .footnote-body code {
+      font-size: 0.875em;
       background: var(--code-bg);
-      padding: 1.5px 5px;
+      padding: 2px 5px;
       border-radius: 4px;
     }
     .tabular { font-variant-numeric: tabular-nums; }
@@ -103,7 +112,8 @@
     a.inline-link {
       color: var(--accent);
       text-decoration: underline;
-      text-underline-offset: 2px;
+      text-underline-offset: 3px;
+      text-decoration-thickness: 1px;
     }
 
     /* Minimal Unboxed Top Navigation */
@@ -111,10 +121,10 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 20px;
-      padding-bottom: 18px;
-      border-bottom: 1px solid var(--border);
-      margin-bottom: 42px;
+      gap: var(--s-5);
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--rule);
+      margin-bottom: var(--s-8);
       flex-wrap: wrap;
     }
     .brand {
@@ -132,7 +142,7 @@
     .top-nav {
       display: flex;
       align-items: center;
-      gap: 22px;
+      gap: var(--s-5);
       flex-wrap: wrap;
     }
     .nav-link {
@@ -142,7 +152,7 @@
       padding: 0;
       margin: 0;
       font-family: inherit;
-      font-size: 14px;
+      font-size: 13.5px;
       font-weight: 500;
       color: var(--text-secondary);
       text-decoration: none;
@@ -158,7 +168,7 @@
       text-underline-offset: 4px;
     }
 
-    /* People Icon & Contact Dropdown */
+    /* People Icon & Floating Contact Popover */
     .people-menu-wrap {
       position: relative;
       display: inline-flex;
@@ -168,8 +178,8 @@
       appearance: none;
       border: none;
       background: none;
-      padding: 4px;
-      margin: -4px;
+      padding: 5px;
+      margin: -5px;
       color: var(--text-secondary);
       cursor: pointer;
       display: inline-flex;
@@ -187,10 +197,9 @@
       position: absolute;
       top: calc(100% + 10px);
       right: 0;
-      min-width: 265px;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 10px;
+      min-width: 260px;
+      background: var(--dropdown-bg);
+      border-radius: 8px;
       padding: 8px;
       box-shadow: var(--menu-shadow);
       display: none;
@@ -201,7 +210,7 @@
     }
     .people-header {
       padding: 6px 10px 8px;
-      border-bottom: 1px solid var(--border);
+      border-bottom: 1px solid var(--rule-subtle);
       margin-bottom: 4px;
     }
     .people-name {
@@ -219,7 +228,7 @@
       align-items: center;
       gap: 9px;
       padding: 8px 10px;
-      border-radius: 7px;
+      border-radius: 6px;
       font-size: 13px;
       font-weight: 500;
       color: var(--text-secondary);
@@ -240,40 +249,43 @@
 
     /* Typography & Editorial Prose */
     h1 {
-      font-size: clamp(32px, 3.8vw, 44px);
-      line-height: 1.14;
-      letter-spacing: -0.028em;
+      font-size: clamp(32px, 3.6vw, 42px);
+      line-height: 1.15;
+      letter-spacing: -0.03em;
       font-weight: 700;
-      margin: 0 0 20px;
+      margin: 0 0 var(--s-5);
+      max-width: 820px;
       color: var(--text);
     }
     .intro {
-      max-width: 1060px;
-      font-size: 17px;
-      line-height: 1.68;
+      font-size: 16.5px;
+      line-height: 1.72;
       color: var(--text-secondary);
-      margin-bottom: 44px;
-      padding-bottom: 36px;
-      border-bottom: 1px solid var(--border);
+      margin-bottom: var(--s-8);
+      padding-bottom: var(--s-7);
+      border-bottom: 1px solid var(--rule);
     }
-    .intro p { margin: 0 0 16px; }
+    .intro p {
+      max-width: 780px;
+      margin: 0 0 18px;
+    }
     .intro p:last-child { margin-bottom: 0; }
 
     .prose {
-      max-width: 1040px;
+      max-width: 760px;
       color: var(--text-secondary);
       font-size: 16px;
-      line-height: 1.7;
-      margin-bottom: 22px;
+      line-height: 1.72;
+      margin-bottom: var(--s-6);
     }
-    .prose p { margin: 0 0 14px; }
+    .prose p { margin: 0 0 16px; }
     .prose p:last-child { margin-bottom: 0; }
     .prose ul, .prose ol {
-      margin: 12px 0 18px;
+      margin: 14px 0 20px;
       padding-left: 22px;
     }
     .prose li {
-      margin-bottom: 9px;
+      margin-bottom: 10px;
     }
     .prose li:last-child {
       margin-bottom: 0;
@@ -282,90 +294,91 @@
       font-size: 17.5px;
       font-weight: 650;
       color: var(--text);
-      margin: 24px 0 6px;
-      letter-spacing: -0.01em;
+      margin: var(--s-6) 0 var(--s-2);
+      letter-spacing: -0.012em;
     }
 
-    /* Sections */
+    /* Generous Section & Figure Spacing (Zero Card Containers) */
     section {
-      margin-bottom: 56px;
+      margin-bottom: var(--s-9);
+    }
+    .subsection {
+      margin-top: var(--s-8);
+    }
+    .figure-block {
+      margin: 0;
     }
     .section-head {
       display: flex;
       align-items: flex-end;
       justify-content: space-between;
-      gap: 16px;
+      gap: var(--s-5);
       flex-wrap: wrap;
-      margin-bottom: 16px;
+      margin-bottom: var(--s-5);
     }
     h2 {
-      font-size: clamp(23px, 2.4vw, 28px);
+      font-size: clamp(22px, 2.3vw, 27px);
       font-weight: 700;
-      letter-spacing: -0.02em;
+      letter-spacing: -0.022em;
       line-height: 1.25;
       margin: 0;
+      color: var(--text);
+    }
+    .sub-heading {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 650;
+      letter-spacing: -0.015em;
+      line-height: 1.3;
       color: var(--text);
     }
     .section-sub {
       font-size: 14px;
       color: var(--text-muted);
-      margin: 4px 0 0;
-    }
-    .jump-link {
-      appearance: none;
-      border: none;
-      background: none;
-      padding: 0;
-      font-family: inherit;
-      font-size: 14px;
-      font-weight: 600;
-      color: var(--accent);
-      cursor: pointer;
-      text-decoration: none;
-    }
-    .jump-link:hover {
-      text-decoration: underline;
-      text-underline-offset: 3px;
+      margin: 6px 0 0;
+      max-width: 680px;
+      line-height: 1.5;
     }
 
-    /* Pill Switchers */
+    /* Minimal Underline Tabs (Replaces Boxed Pill Switchers) */
     .segmented {
       display: inline-flex;
-      background: var(--surface-subtle);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 3px;
-      gap: 2px;
+      align-items: center;
+      gap: 20px;
+      border-bottom: 1px solid var(--rule);
+      padding: 0;
       overflow-x: auto;
       max-width: 100%;
     }
     .seg-btn {
+      appearance: none;
       border: none;
+      border-bottom: 2px solid transparent;
+      margin-bottom: -1px;
       background: transparent;
-      color: var(--text-secondary);
-      font-size: 12.5px;
+      color: var(--text-muted);
+      font-family: inherit;
+      font-size: 13px;
       font-weight: 500;
-      padding: 5px 12px;
-      border-radius: 6px;
+      padding: 6px 0 10px;
       cursor: pointer;
       white-space: nowrap;
+      transition: color 0.15s ease, border-color 0.15s ease;
+    }
+    .seg-btn:hover {
+      color: var(--text);
     }
     .seg-btn.active {
-      background: var(--surface);
       color: var(--text);
       font-weight: 600;
-      box-shadow: 0 1px 2px rgba(0,0,0,0.06);
+      border-bottom-color: var(--accent);
     }
 
-    .figure-box {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 20px;
+    /* Borderless Flush Tables */
+    .table-wrap {
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
     }
-
-    /* Tables */
-    .table-wrap { overflow-x: auto; }
     table {
       width: 100%;
       border-collapse: collapse;
@@ -373,152 +386,224 @@
     }
     th {
       text-align: left;
-      font-size: 11.5px;
+      font-size: 11px;
       font-weight: 600;
       text-transform: uppercase;
-      letter-spacing: 0.04em;
+      letter-spacing: 0.055em;
       color: var(--text-muted);
-      padding: 11px 12px;
-      border-bottom: 1px solid var(--border-strong);
+      padding: 10px 16px 12px;
+      border-bottom: 1px solid var(--rule-header);
       white-space: nowrap;
       user-select: none;
     }
-    th.sortable { cursor: pointer; }
+    th:first-child, td:first-child { padding-left: 0; }
+    th:last-child, td:last-child { padding-right: 0; }
+    th.sortable { cursor: pointer; transition: color 0.12s ease; }
     th.sortable:hover { color: var(--text); }
+    th.sorted { color: var(--text); }
     th.num, td.num { text-align: right; white-space: nowrap; }
     td {
-      padding: 11px 12px;
-      border-bottom: 1px solid var(--border);
+      padding: 14px 16px;
+      border-bottom: 1px solid var(--rule-subtle);
       vertical-align: middle;
     }
-    tr:last-child td { border-bottom: none; }
-    tr.highlight-row {
-      background: rgba(13, 148, 136, 0.06);
-    }
-    html.dark tr.highlight-row {
-      background: rgba(20, 184, 166, 0.09);
-    }
+    tbody tr:last-child td { border-bottom: none; }
+    tbody tr:hover td { background: var(--row-hover); }
 
-    .badge {
-      display: inline-block;
-      font-size: 11.5px;
-      font-weight: 600;
-      padding: 2px 8px;
-      border-radius: 999px;
-      background: var(--surface-subtle);
+    /* Quiet Inline Metadata & Semantic Dots (Replaces Pastel Pill Confetti) */
+    .meta-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 12.5px;
+      font-weight: 500;
       color: var(--text-secondary);
       white-space: nowrap;
     }
-    .badge.omni { background: var(--accent-soft); color: var(--accent-soft-text); }
-    .badge.open { background: var(--blue-soft); color: var(--blue-text); }
-    .badge.deaf { background: var(--warn-soft); color: var(--warn); }
-    .badge.ok { background: var(--ok-soft); color: var(--ok); }
-    .badge.miss { background: var(--danger-soft); color: var(--danger); }
+    .dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      flex-shrink: 0;
+      background: var(--bar-tier1);
+    }
+    .dot.omni { background: var(--accent-fill); }
+    .dot.open { background: var(--blue-fill); }
+    .dot.deaf { background: var(--warn); }
+    .dot.raw { background: transparent; box-shadow: inset 0 0 0 1.5px var(--text-muted); }
+
+    .cell-sub {
+      display: block;
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-top: 2px;
+      line-height: 1.4;
+    }
+    .outcome-primary {
+      font-weight: 600;
+      color: var(--text);
+    }
     .delta-pos { color: var(--ok); font-weight: 600; }
     .delta-neg { color: var(--danger); font-weight: 600; }
     .delta-flat { color: var(--text-muted); }
 
-    /* Grouped Chart */
-    .legend {
+    /* Open-Canvas 3-Tier Bar Chart (Zero Card Wrapper, Zero Trough Boxes) */
+    .chart-header-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      font-size: 12.5px;
+      color: var(--text-secondary);
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--rule);
+      flex-wrap: wrap;
+    }
+    .legend-items {
       display: flex;
       align-items: center;
       gap: 18px;
-      font-size: 13px;
-      color: var(--text-secondary);
-      margin-bottom: 16px;
       flex-wrap: wrap;
     }
     .swatch {
       display: inline-block;
-      width: 11px;
-      height: 11px;
-      border-radius: 3px;
+      width: 10px;
+      height: 10px;
+      border-radius: 2px;
       margin-right: 6px;
       vertical-align: -1px;
     }
-    .chart-row {
+    .chart-axis-row {
       display: grid;
-      grid-template-columns: 225px 1fr;
+      grid-template-columns: 230px 1fr 140px;
       gap: 20px;
       align-items: center;
-      padding: 12px 0;
-      border-top: 1px solid var(--border);
+      padding: 12px 0 6px;
+      font-size: 11px;
+      color: var(--text-muted);
     }
-    .chart-row:first-of-type { border-top: none; }
-    @media (max-width: 640px) {
-      .chart-row { grid-template-columns: 1fr; gap: 6px; }
+    .axis-ticks {
+      position: relative;
+      height: 15px;
     }
-    .model-title { font-size: 14px; font-weight: 600; }
-    .model-meta { font-size: 12.5px; color: var(--text-muted); }
-    .bars-stack { display: flex; flex-direction: column; gap: 5px; }
-    .bar-line {
+    .axis-ticks span {
+      position: absolute;
+      top: 0;
+      transform: translateX(-50%);
+      white-space: nowrap;
+    }
+    .axis-ticks span:first-child { transform: none; }
+    .axis-ticks span:last-child { transform: translateX(-100%); }
+    .chart-row {
+      display: grid;
+      grid-template-columns: 230px 1fr 140px;
+      gap: 20px;
+      align-items: center;
+      padding: 16px 0;
+      border-bottom: 1px solid var(--rule-subtle);
+    }
+    .chart-row:last-child { border-bottom: none; }
+    .model-title { font-size: 13.5px; font-weight: 600; color: var(--text); }
+    .model-meta { font-size: 12px; color: var(--text-muted); margin-top: 2px; }
+    .bars-canvas {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      padding: 2px 0;
+      border-left: 1px solid var(--rule-header);
+      background-image: linear-gradient(
+        to right,
+        transparent calc(25% - 1px), var(--rule-subtle) calc(25% - 1px), var(--rule-subtle) 25%,
+        transparent 25%, transparent calc(50% - 1px), var(--rule-subtle) calc(50% - 1px), var(--rule-subtle) 50%,
+        transparent 50%, transparent calc(75% - 1px), var(--rule-subtle) calc(75% - 1px), var(--rule-subtle) 75%,
+        transparent 75%, transparent calc(100% - 1px), var(--rule-subtle) calc(100% - 1px), var(--rule-subtle) 100%
+      );
+    }
+    .bar-slot {
+      height: 13px;
+      display: flex;
+      align-items: center;
+    }
+    .bar-fill {
+      height: 7px;
+      border-radius: 0 2px 2px 0;
+      transition: width 0.35s ease;
+    }
+    .bar-fill.primary {
+      height: 10px;
+    }
+    .vals-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      padding: 2px 0;
+    }
+    .bar-val {
+      height: 13px;
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      font-size: 12.5px;
+      text-align: right;
+      white-space: nowrap;
+      color: var(--text-muted);
+    }
+    .bar-val strong { color: var(--text); font-weight: 600; }
+    @media (max-width: 680px) {
+      .chart-axis-row { display: none; }
+      .chart-row {
+        grid-template-columns: 1fr 126px;
+        gap: 8px 12px;
+        padding: 14px 0;
+      }
+      .chart-model-col {
+        grid-column: 1 / -1;
+      }
+    }
+
+    /* Unboxed Controls & Entity Recall Table */
+    .control-row {
       display: flex;
       align-items: center;
       gap: 10px;
     }
-    .bar-track {
-      flex: 1;
-      background: var(--surface-subtle);
-      height: 16px;
-      border-radius: 4px;
-      overflow: hidden;
-      position: relative;
-    }
-    .bar-fill {
-      height: 100%;
-      border-radius: 4px;
-      transition: width 0.35s ease;
-    }
-    .bar-val {
-      width: 136px;
-      font-size: 12.5px;
-      text-align: right;
-      white-space: nowrap;
-      color: var(--text-secondary);
-    }
-    .bar-val strong { color: var(--text); }
-
-    /* Entity Recall Table & Select Control */
-    .control-row {
-      display: flex;
-      align-items: center;
-      gap: 9px;
-    }
     .control-label {
-      font-size: 12px;
+      font-size: 11.5px;
       font-weight: 600;
       text-transform: uppercase;
-      letter-spacing: 0.04em;
+      letter-spacing: 0.05em;
       color: var(--text-muted);
       white-space: nowrap;
     }
     .model-select {
       appearance: none;
       -webkit-appearance: none;
-      background-color: var(--surface);
+      background-color: var(--surface-subtle);
       background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%236B7280' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
       background-repeat: no-repeat;
       background-position: right 10px center;
-      border: 1px solid var(--border-strong);
-      border-radius: 7px;
+      border: none;
+      border-radius: 6px;
       color: var(--text);
       font-size: 13px;
       font-weight: 500;
-      padding: 6px 32px 6px 11px;
+      padding: 7px 32px 7px 12px;
       cursor: pointer;
       min-width: 220px;
-      transition: border-color 0.15s ease;
+      transition: background-color 0.15s ease;
     }
     .model-select:hover, .model-select:focus {
-      border-color: var(--accent);
+      background-color: var(--code-bg);
       outline: none;
     }
     .entity-table td {
-      padding: 9px 12px;
+      padding: 11px 16px;
     }
+    .entity-table td:first-child { padding-left: 0; }
+    .entity-table td:last-child { padding-right: 0; }
     .range-cell {
-      width: 200px;
-      min-width: 180px;
+      width: 210px;
+      min-width: 184px;
     }
     .range-svg {
       display: block;
@@ -537,129 +622,68 @@
       color: var(--text-muted);
     }
 
-    /* Interactive Audio Diff Player */
-    .audio-bar {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 14px;
-      flex-wrap: wrap;
-      padding: 12px 14px;
-      background: var(--surface-subtle);
-      border-radius: 9px;
-      margin-bottom: 16px;
-    }
-    audio { height: 36px; flex: 1; min-width: 240px; }
-    .diff-cols {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 14px;
-    }
-    @media (max-width: 880px) {
-      .diff-cols { grid-template-columns: 1fr; }
-    }
-    .diff-pane {
-      border: 1px solid var(--border);
-      border-radius: 9px;
-      padding: 15px;
-      background: var(--surface-subtle);
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-    }
-    .diff-pane.winner {
-      border-color: var(--accent-fill);
-      background: var(--surface);
-    }
-    .diff-head {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      font-size: 12.5px;
-      font-weight: 600;
-      margin-bottom: 9px;
-      padding-bottom: 7px;
-      border-bottom: 1px solid var(--border);
-    }
-    .diff-text {
-      font-size: 13px;
-      line-height: 1.58;
-      color: var(--text-secondary);
-      margin-bottom: 12px;
-    }
-    .ent-chips {
-      display: flex;
-      flex-direction: column;
-      gap: 5px;
-      border-top: 1px dashed var(--border);
-      padding-top: 9px;
-    }
-    .chip {
-      font-size: 11.5px;
-      padding: 3.5px 8px;
-      border-radius: 5px;
-      overflow-wrap: anywhere;
-    }
-    .chip.ok { background: var(--ok-soft); color: var(--ok); }
-    .chip.miss { background: var(--danger-soft); color: var(--danger); }
-
+    /* Unboxed Expandable Footnote */
     details.doc-drawer {
-      margin-top: 14px;
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      background: var(--surface-subtle);
-      padding: 10px 14px;
+      margin-top: var(--s-4);
+      max-width: 820px;
     }
     details.doc-drawer summary {
       cursor: pointer;
-      font-size: 13px;
-      font-weight: 600;
-      color: var(--text-secondary);
+      font-size: 12.5px;
+      font-weight: 500;
+      color: var(--text-muted);
+      transition: color 0.15s ease;
     }
-    details.doc-drawer .footnote-body {
-      margin-top: 8px;
-      font-size: 12.8px;
-      line-height: 1.58;
-      color: var(--text-secondary);
-    }
-    details.doc-drawer pre {
-      margin: 10px 0 2px;
-      padding: 12px;
-      border-radius: 6px;
-      background: var(--code-bg);
-      font-size: 12px;
-      line-height: 1.55;
-      overflow-x: auto;
-      max-height: 320px;
+    details.doc-drawer summary:hover {
       color: var(--text);
     }
+    details.doc-drawer .footnote-body {
+      margin-top: 10px;
+      font-size: 12.5px;
+      line-height: 1.65;
+      color: var(--text-muted);
+    }
 
-    /* k15 Workspace Document Inspector */
+    /* Borderless Document & Skill Inspectors */
     .doc-toolbar {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 12px;
+      gap: var(--s-4);
       flex-wrap: wrap;
-      padding-bottom: 12px;
-      border-bottom: 1px solid var(--border);
-      margin-bottom: 10px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--rule);
+      margin-bottom: 14px;
+    }
+    .doc-toolbar--tabs {
+      padding-bottom: 0;
+      align-items: flex-end;
+    }
+    .doc-toolbar--tabs .segmented {
+      border-bottom: none;
+    }
+    .doc-toolbar--tabs .seg-btn {
+      padding: 6px 0 12px;
+      margin-bottom: -1px;
+    }
+    .doc-toolbar--tabs .doc-actions {
+      padding-bottom: 8px;
     }
     .doc-actions {
       display: flex;
       align-items: center;
-      gap: 8px;
+      gap: var(--s-2);
       flex-wrap: wrap;
     }
     .action-btn {
       appearance: none;
-      border: 1px solid var(--border-strong);
-      background: var(--surface);
+      border: none;
+      background: var(--surface-subtle);
       color: var(--text-secondary);
       font-family: inherit;
       font-size: 12.5px;
       font-weight: 500;
-      padding: 5px 11px;
+      padding: 6px 12px;
       border-radius: 6px;
       cursor: pointer;
       text-decoration: none;
@@ -667,50 +691,48 @@
       align-items: center;
       gap: 5px;
       white-space: nowrap;
-      transition: border-color 0.15s ease, color 0.15s ease, background 0.15s ease;
+      transition: color 0.15s ease, background 0.15s ease;
     }
     .action-btn:hover {
-      border-color: var(--accent);
       color: var(--text);
-      background: var(--surface-subtle);
+      background: var(--code-bg);
     }
     .action-btn.active {
-      border-color: var(--accent);
-      color: var(--accent);
+      color: var(--accent-soft-text);
       background: var(--accent-soft);
+      font-weight: 600;
     }
     .doc-meta-strip {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 12px;
+      gap: var(--s-3);
       flex-wrap: wrap;
       font-size: 12px;
       color: var(--text-muted);
-      margin-bottom: 10px;
+      margin-bottom: 12px;
     }
     .doc-targets-row {
       display: flex;
       flex-wrap: wrap;
       gap: 6px;
-      margin-bottom: 10px;
+      margin-bottom: 14px;
     }
     .target-tag {
       font-size: 11.5px;
-      padding: 2px 7px;
+      padding: 3px 8px;
       border-radius: 4px;
       background: var(--surface-subtle);
-      border: 1px solid var(--border);
       color: var(--text-secondary);
     }
     .k15-pre {
       margin: 0;
-      padding: 14px 16px;
-      border-radius: 7px;
-      background: var(--code-bg);
-      border: 1px solid var(--border);
+      padding: 18px 20px;
+      border-radius: 6px;
+      background: var(--surface-subtle);
+      border: none;
       font-size: 12px;
-      line-height: 1.56;
+      line-height: 1.6;
       overflow: auto;
       max-height: 420px;
       color: var(--text);
@@ -734,28 +756,29 @@
     }
 
     .table-note {
-      margin-top: 12px;
+      margin-top: var(--s-4);
+      max-width: 820px;
       font-size: 12.5px;
-      line-height: 1.58;
+      line-height: 1.65;
       color: var(--text-muted);
     }
 
     footer {
-      margin-top: 60px;
-      padding-top: 20px;
-      border-top: 1px solid var(--border);
+      margin-top: var(--s-9);
+      padding-top: var(--s-5);
+      border-top: 1px solid var(--rule);
       font-size: 13px;
       color: var(--text-muted);
       display: flex;
       justify-content: space-between;
       flex-wrap: wrap;
-      gap: 12px;
+      gap: var(--s-3);
     }
 
     @media print {
-      .top-nav, .audio-bar, .jump-link { display: none !important; }
+      .top-nav { display: none !important; }
       body { background: #fff; color: #000; }
-      .figure-box { break-inside: avoid; }
+      .figure-block { break-inside: avoid; }
     }
   </style>
 </head>
@@ -838,7 +861,7 @@
           <button class="seg-btn" data-filter="gpu" id="tabGpuBtn">Open-Weight GPU (15)</button>
         </div>
       </div>
-      <div class="figure-box" style="padding: 8px 18px 14px; margin-bottom: 32px;">
+      <div class="figure-block">
         <div class="table-wrap">
           <table id="mainTable">
             <thead id="tableHead"></thead>
@@ -848,37 +871,39 @@
         <div class="table-note" id="tableFootnote"></div>
       </div>
 
-      <div class="section-head" style="margin-bottom: 12px;">
-        <div>
-          <h3 style="margin:0;font-size:18px;font-weight:700;letter-spacing:-0.01em;">Entity Recall by Token Category</h3>
-          <p class="section-sub">Per-category canonical recovery across <code>No Doc</code>, <code>Static CS Guide</code>, and <code>Repo Entity Doc</code> (categories with <code>n ≥ 6</code>)</p>
+      <div class="subsection">
+        <div class="section-head">
+          <div>
+            <h3 class="sub-heading">Entity Recall by Token Category</h3>
+            <p class="section-sub">Per-category canonical recovery across <code>No Doc</code>, <code>Static CS Guide</code>, and <code>Repo Entity Doc</code> (categories with <code>n ≥ 6</code>)</p>
+          </div>
+          <div class="control-row">
+            <label class="control-label" for="entityModelSelect">Model</label>
+            <select class="model-select mono" id="entityModelSelect"></select>
+          </div>
         </div>
-        <div class="control-row">
-          <label class="control-label" for="entityModelSelect">Model</label>
-          <select class="model-select mono" id="entityModelSelect"></select>
-        </div>
-      </div>
-      <div class="figure-box" style="padding: 8px 18px 12px;">
-        <div class="table-wrap">
-          <table class="entity-table">
-            <thead>
-              <tr>
-                <th>Token Category</th>
-                <th class="num">Targets</th>
-                <th class="num">No Doc</th>
-                <th class="num">Static CS Guide</th>
-                <th class="num">Repo Entity Doc</th>
-                <th class="num">Δ Lift</th>
-                <th class="range-cell">
-                  <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
-                    <span>0–100% Profile</span>
-                    <span class="range-legend"><span>○ No Doc</span><span>∣ CS</span><span>● Repo</span></span>
-                  </div>
-                </th>
-              </tr>
-            </thead>
-            <tbody id="entityTableBody"></tbody>
-          </table>
+        <div class="figure-block">
+          <div class="table-wrap">
+            <table class="entity-table">
+              <thead>
+                <tr>
+                  <th>Token Category</th>
+                  <th class="num">Targets</th>
+                  <th class="num">No Doc</th>
+                  <th class="num">Static CS Guide</th>
+                  <th class="num">Repo Entity Doc</th>
+                  <th class="num">Δ Lift</th>
+                  <th class="range-cell">
+                    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
+                      <span>0–100% Profile</span>
+                      <span class="range-legend"><span>○ No Doc</span><span>∣ CS</span><span>● Repo</span></span>
+                    </div>
+                  </th>
+                </tr>
+              </thead>
+              <tbody id="entityTableBody"></tbody>
+            </table>
+          </div>
         </div>
       </div>
     </section>
@@ -898,7 +923,7 @@
         </p>
       </div>
 
-      <div class="figure-box" style="padding: 12px 20px; margin-bottom: 28px;">
+      <div class="figure-block">
         <div class="table-wrap">
           <table>
             <thead>
@@ -911,45 +936,45 @@
               </tr>
             </thead>
             <tbody>
-              <tr class="highlight-row">
-                <td><strong class="mono">gpt-audio-mini</strong> + Repo Doc<br><span style="font-size:12px;color:var(--text-muted)">Was 38.2% TSR without doc</span></td>
-                <td><strong class="mono">openai/gpt-live-transcribe</strong><br><span style="font-size:12px;color:var(--text-muted)">#1 Official VCB Raw-Audio Baseline</span></td>
-                <td class="num mono"><strong>83.6%</strong> vs. 50.9%<br><span class="delta-pos">+32.7 pts</span></td>
+              <tr>
+                <td><strong class="mono">gpt-audio-mini</strong> + Repo Doc<span class="cell-sub">Was 38.2% TSR without doc</span></td>
+                <td><strong class="mono">openai/gpt-live-transcribe</strong><span class="cell-sub">#1 Official VCB Raw-Audio Baseline</span></td>
+                <td class="num mono"><strong>83.6%</strong> vs. 50.9%<span class="cell-sub delta-pos">+32.7 pts</span></td>
                 <td class="num mono"><strong>~$0.45</strong> vs. $1.02</td>
-                <td><span class="badge ok">44% of cost (&lt;1/2 price)</span></td>
+                <td><span class="outcome-primary">44% of cost</span> <span style="color:var(--text-muted)">(&lt;1/2 price)</span></td>
               </tr>
-              <tr class="highlight-row">
-                <td><strong class="mono">gpt-audio-mini</strong> + Repo Doc<br><span style="font-size:12px;color:var(--text-muted)">46/55 clips completely exact</span></td>
-                <td><strong class="mono">gpt-audio-1.5</strong> (No Doc)<br><span style="font-size:12px;color:var(--text-muted)">OpenAI Flagship Multimodal</span></td>
-                <td class="num mono"><strong>83.6%</strong> vs. 50.9%<br><span class="delta-pos">+32.7 pts</span></td>
+              <tr>
+                <td><strong class="mono">gpt-audio-mini</strong> + Repo Doc<span class="cell-sub">46/55 clips completely exact</span></td>
+                <td><strong class="mono">gpt-audio-1.5</strong> (No Doc)<span class="cell-sub">OpenAI Flagship Multimodal</span></td>
+                <td class="num mono"><strong>83.6%</strong> vs. 50.9%<span class="cell-sub delta-pos">+32.7 pts</span></td>
                 <td class="num mono"><strong>~$0.45</strong> vs. ~$1.27</td>
-                <td><span class="badge ok">36% of cost (~1/3 price)</span></td>
+                <td><span class="outcome-primary">36% of cost</span> <span style="color:var(--text-muted)">(~1/3 price)</span></td>
               </tr>
               <tr>
-                <td><strong class="mono">gemini-3.5-flash</strong> + Repo Doc<br><span style="font-size:12px;color:var(--text-muted)">Was 41.8% TSR without doc (2.30× lift)</span></td>
-                <td><strong class="mono">gpt-audio-1.5</strong> (No Doc / + Doc)<br><span style="font-size:12px;color:var(--text-muted)">50.9% no-doc · 96.4% with doc</span></td>
-                <td class="num mono"><strong>96.4%</strong> vs. 50.9%<br><span class="delta-pos">+45.5 pts vs. no-doc</span></td>
+                <td><strong class="mono">gemini-3.5-flash</strong> + Repo Doc<span class="cell-sub">Was 41.8% TSR without doc (2.30× lift)</span></td>
+                <td><strong class="mono">gpt-audio-1.5</strong> (No Doc / + Doc)<span class="cell-sub">50.9% no-doc · 96.4% with doc</span></td>
+                <td class="num mono"><strong>96.4%</strong> vs. 50.9%<span class="cell-sub delta-pos">+45.5 pts vs. no-doc</span></td>
                 <td class="num mono"><strong>~$1.09</strong> vs. ~$1.27 / $1.54</td>
-                <td><span class="badge omni">Beats no-doc &amp; ties doc for ~30% less</span></td>
+                <td><span class="outcome-primary">Beats no-doc &amp; ties doc</span> <span style="color:var(--text-muted)">(~30% less)</span></td>
               </tr>
               <tr>
-                <td><strong class="mono">oruk/oruk-fourier-2b</strong> + Repo Doc<br><span style="font-size:12px;color:var(--text-muted)">Open 2B on single T4 GPU (9 GB VRAM)</span></td>
-                <td><strong class="mono">gpt-live-transcribe</strong> &amp; <strong class="mono">gpt-audio-1.5</strong><br><span style="font-size:12px;color:var(--text-muted)">Every ungrounded commercial API tested</span></td>
-                <td class="num mono"><strong>56.4%</strong> vs. 50.9%<br><span class="delta-pos">+5.5 pts</span></td>
+                <td><strong class="mono">oruk/oruk-fourier-2b</strong> + Repo Doc<span class="cell-sub">Open 2B on single T4 GPU (9 GB VRAM)</span></td>
+                <td><strong class="mono">gpt-live-transcribe</strong> &amp; <strong class="mono">gpt-audio-1.5</strong><span class="cell-sub">Every ungrounded commercial API tested</span></td>
+                <td class="num mono"><strong>56.4%</strong> vs. 50.9%<span class="cell-sub delta-pos">+5.5 pts</span></td>
                 <td class="num mono"><strong>~$0.09</strong> vs. $1.02–$1.27</td>
-                <td><span class="badge open">&lt;1/11th cost (11×–14× cheaper)</span></td>
+                <td><span class="outcome-primary">&lt;1/11th cost</span> <span style="color:var(--text-muted)">(11×–14× cheaper)</span></td>
               </tr>
               <tr>
-                <td><strong class="mono">gemini-3.5-flash-lite</strong> + Repo Doc<br><span style="font-size:12px;color:var(--text-muted)">Was 23.6% TSR without doc (1.92× lift)</span></td>
-                <td><strong class="mono">gpt-transcribe</strong>, <strong class="mono">nova-3</strong>, <strong class="mono">scribe_v2</strong><br><span style="font-size:12px;color:var(--text-muted)">Dedicated Batch STT Leaderboard APIs</span></td>
-                <td class="num mono"><strong>45.5%</strong> vs. 40.0%–41.8%<br><span class="delta-pos">+3.7 to +5.5 pts</span></td>
+                <td><strong class="mono">gemini-3.5-flash-lite</strong> + Repo Doc<span class="cell-sub">Was 23.6% TSR without doc (1.92× lift)</span></td>
+                <td><strong class="mono">gpt-transcribe</strong>, <strong class="mono">nova-3</strong>, <strong class="mono">scribe_v2</strong><span class="cell-sub">Dedicated Batch STT Leaderboard APIs</span></td>
+                <td class="num mono"><strong>45.5%</strong> vs. 40.0%–41.8%<span class="cell-sub delta-pos">+3.7 to +5.5 pts</span></td>
                 <td class="num mono"><strong>~$0.09</strong> vs. $0.22–$0.27</td>
-                <td><span class="badge ok">~1/3 of dedicated STT cost</span></td>
+                <td><span class="outcome-primary">~1/3 of dedicated STT cost</span></td>
               </tr>
             </tbody>
           </table>
         </div>
-        <details class="doc-drawer" style="margin-top: 12px;">
+        <details class="doc-drawer">
           <summary>*How hourly costs are calculated from logged token usage &amp; published API rates</summary>
           <div class="footnote-body">
             All figures are uncached rates computed directly from logged token counts and wall-clock runtimes across the 55-clip, 1.074-hour (64.4-minute) benchmark:
@@ -961,26 +986,31 @@
       </div>
 
       <!-- Interactive 3-Tier Context Ladder Chart -->
-      <div class="section-head">
-        <div>
-          <h3 style="margin:0;font-size:18px;font-weight:700;letter-spacing:-0.01em;">3-Tier Context Ladder Across Architectures</h3>
-          <p class="section-sub" id="chartDirectionSub">Compare No Doc vs. Static Coding Guide vs. Repo Entity Doc across all 55 clips (higher is better ↑)</p>
+      <div class="subsection">
+        <div class="section-head">
+          <div>
+            <h3 class="sub-heading">3-Tier Context Ladder Across Architectures</h3>
+            <p class="section-sub" id="chartDirectionSub">Compare No Doc vs. Static Coding Guide vs. Repo Entity Doc across all 55 clips (higher is better ↑)</p>
+          </div>
+          <div class="segmented" id="metricSwitch">
+            <button class="seg-btn active" data-metric="tsr">Task Success (TSR ↑)</button>
+            <button class="seg-btn" data-metric="ctem">Entity Match (CTEM ↑)</button>
+            <button class="seg-btn" data-metric="wer">Word Error Rate (WER ↓)</button>
+          </div>
         </div>
-        <div class="segmented" id="metricSwitch">
-          <button class="seg-btn active" data-metric="tsr">Task Success (TSR ↑)</button>
-          <button class="seg-btn" data-metric="ctem">Entity Match (CTEM ↑)</button>
-          <button class="seg-btn" data-metric="wer">Word Error Rate (WER ↓)</button>
+        <div class="figure-block">
+          <div class="chart-header-bar" id="chartLegend">
+            <div class="legend-items">
+              <span><i class="swatch" style="background:var(--bar-nodoc)"></i>No Doc</span>
+              <span><i class="swatch" style="background:var(--bar-tier1)"></i>Static Coding Guide</span>
+              <span><i class="swatch" id="swatchApi" style="background:var(--accent-fill)"></i>Repo Entity Doc (Multimodal API)</span>
+              <span><i class="swatch" id="swatchOpen" style="background:var(--blue-fill)"></i>Repo Entity Doc (Open Speech-LLM)</span>
+            </div>
+            <span style="color:var(--text-muted)">Best VCB Raw-Audio STT Baseline: <code id="baselineRefNote">openai/gpt-live-transcribe (50.9% TSR)</code></span>
+          </div>
+          <div class="chart-axis-row mono" id="chartAxisRow"></div>
+          <div id="chartContainer"></div>
         </div>
-      </div>
-      <div class="figure-box">
-        <div class="legend" id="chartLegend">
-          <span><i class="swatch" style="background:var(--bar-nodoc)"></i>No Doc</span>
-          <span><i class="swatch" style="background:var(--bar-tier1)"></i>Static Coding Guide</span>
-          <span><i class="swatch" id="swatchApi" style="background:var(--accent-fill)"></i>Repo Entity Doc (Multimodal API)</span>
-          <span><i class="swatch" id="swatchOpen" style="background:var(--blue-fill)"></i>Repo Entity Doc (Open Speech-LLM)</span>
-          <span style="margin-left:auto;font-size:12.5px;">Best VCB Raw-Audio STT Baseline: <code id="baselineRefNote">openai/gpt-live-transcribe (50.9% TSR)</code></span>
-        </div>
-        <div id="chartContainer"></div>
       </div>
     </section>
 
@@ -1005,27 +1035,29 @@
         </ol>
       </div>
 
-      <div class="section-head" style="margin-bottom: 12px;">
-        <div>
-          <h3 style="margin:0;font-size:18px;font-weight:700;letter-spacing:-0.01em;">Inspect the 55 Transcript-Blind <code>k15</code> Workspace Documents</h3>
-          <p class="section-sub">Generated verbatim by <code>gpt-5.5</code> (<code>temperature=0</code>, <code>seed=42</code>) from target entity lists alone—never seeing the spoken transcript</p>
-        </div>
-      </div>
-      <div class="figure-box" id="sec-k15-docs" style="padding: 14px 18px 16px;">
-        <div class="doc-toolbar">
-          <div class="control-row" style="flex:1;min-width:260px;">
-            <label class="control-label" for="k15DocSelect">Recording</label>
-            <select class="model-select mono" id="k15DocSelect" style="flex:1;max-width:540px;"></select>
-          </div>
-          <div class="doc-actions">
-            <button class="action-btn active" type="button" id="k15HighlightBtn">Highlight Targets &amp; 15× Traps</button>
-            <button class="action-btn" type="button" id="k15CopyBtn">Copy .md</button>
-            <a class="action-btn" href="data/k15_workspace_docs_55.zip" download>Download All 55 (.zip)</a>
+      <div class="subsection">
+        <div class="section-head">
+          <div>
+            <h3 class="sub-heading">Inspect the 55 Transcript-Blind <code>k15</code> Workspace Documents</h3>
+            <p class="section-sub">Generated verbatim by <code>gpt-5.5</code> (<code>temperature=0</code>, <code>seed=42</code>) from target entity lists alone—never seeing the spoken transcript</p>
           </div>
         </div>
-        <div class="doc-meta-strip mono" id="k15MetaStrip"></div>
-        <div class="doc-targets-row" id="k15TargetsRow"></div>
-        <pre class="k15-pre"><code id="k15ViewerCode"></code></pre>
+        <div class="figure-block" id="sec-k15-docs">
+          <div class="doc-toolbar">
+            <div class="control-row" style="flex:1;min-width:260px;">
+              <label class="control-label" for="k15DocSelect">Recording</label>
+              <select class="model-select mono" id="k15DocSelect" style="flex:1;max-width:540px;"></select>
+            </div>
+            <div class="doc-actions">
+              <button class="action-btn active" type="button" id="k15HighlightBtn">Highlight Targets &amp; 15× Traps</button>
+              <button class="action-btn" type="button" id="k15CopyBtn">Copy .md</button>
+              <a class="action-btn" href="data/k15_workspace_docs_55.zip" download>Download All 55 (.zip)</a>
+            </div>
+          </div>
+          <div class="doc-meta-strip mono" id="k15MetaStrip"></div>
+          <div class="doc-targets-row" id="k15TargetsRow"></div>
+          <pre class="k15-pre"><code id="k15ViewerCode"></code></pre>
+        </div>
       </div>
     </section>
 
@@ -1042,7 +1074,7 @@
           Many production voice tools are already wired to a streaming or batch audio-only STT engine that cannot ingest a Markdown workspace document in Pass 1. To test whether a lightweight Pass-2 repair skill (<code>prompts/pass2_repair_skill_v1.txt</code>) can rescue frozen audio-only output—and why naive LLM post-editing breaks developer commands—we ran <code>claude-haiku-4-5</code> across the same three context conditions on top of <code>deepgram/nova-3</code>'s frozen raw transcripts:
         </p>
       </div>
-      <div class="figure-box" style="padding: 8px 18px 14px; margin-bottom: 22px;">
+      <div class="figure-block" style="margin-bottom: var(--s-6);">
         <div class="table-wrap">
           <table>
             <thead>
@@ -1060,7 +1092,7 @@
             <tbody>
               <tr>
                 <td class="mono" style="white-space:nowrap"><strong>deepgram/nova-3</strong></td>
-                <td><span class="badge">Pass-1 Audio</span></td>
+                <td><span class="meta-tag"><i class="dot raw"></i>Pass-1 Audio</span></td>
                 <td class="num mono">41.8%</td>
                 <td class="num mono delta-flat">baseline</td>
                 <td class="num mono">76.5%</td>
@@ -1070,7 +1102,7 @@
               </tr>
               <tr>
                 <td class="mono" style="white-space:nowrap"><span style="color:var(--text-muted)">↳</span> + <strong>claude-haiku-4-5</strong></td>
-                <td><span class="badge">No Doc</span></td>
+                <td><span class="meta-tag"><i class="dot"></i>No Doc</span></td>
                 <td class="num mono">23.6%</td>
                 <td class="num mono delta-neg">-18.2 <span style="font-weight:400;font-size:11.5px;color:var(--text-muted)">(+1/-11)</span></td>
                 <td class="num mono">66.9%</td>
@@ -1080,7 +1112,7 @@
               </tr>
               <tr>
                 <td class="mono" style="white-space:nowrap"><span style="color:var(--text-muted)">↳</span> + <strong>claude-haiku-4-5</strong></td>
-                <td><span class="badge">Static CS Guide</span></td>
+                <td><span class="meta-tag"><i class="dot"></i>Static CS Guide</span></td>
                 <td class="num mono">23.6%</td>
                 <td class="num mono delta-neg">-18.2 <span style="font-weight:400;font-size:11.5px;color:var(--text-muted)">(+1/-11)</span></td>
                 <td class="num mono">65.4%</td>
@@ -1088,9 +1120,9 @@
                 <td class="num mono">0.03% <span style="font-size:11.5px;color:var(--text-muted)">(1/3900)</span></td>
                 <td class="num mono">+1.75s · ~$0.45/hr</td>
               </tr>
-              <tr class="highlight-row">
+              <tr>
                 <td class="mono" style="white-space:nowrap"><span style="color:var(--text-muted)">↳</span> + <strong>claude-haiku-4-5</strong></td>
-                <td><span class="badge omni">Repo Entity Doc</span></td>
+                <td><span class="meta-tag" style="color:var(--text);font-weight:600"><i class="dot omni"></i>Repo Entity Doc</span></td>
                 <td class="num mono"><strong>81.8%</strong></td>
                 <td class="num mono delta-pos">+40.0 <span style="font-weight:400;font-size:11.5px;color:var(--text-muted)">(+23/-1)</span></td>
                 <td class="num mono"><strong>95.0%</strong></td>
@@ -1152,8 +1184,8 @@
         </ol>
       </div>
 
-      <div class="figure-box" style="padding: 14px 18px 16px;">
-        <div class="doc-toolbar">
+      <div class="figure-block" style="margin-top: var(--s-6);">
+        <div class="doc-toolbar doc-toolbar--tabs">
           <div class="segmented" id="skillSwitch">
             <button class="seg-btn active" type="button" data-skill="single_pass">1. Single-Pass Multimodal Skill</button>
             <button class="seg-btn" type="button" data-skill="pass2_repair">2. Pass-2 Post-ASR Repair Skill</button>
@@ -1270,6 +1302,7 @@
     /* 1. Render Chart */
     function renderChart() {
       const box = document.getElementById("chartContainer");
+      const axisRow = document.getElementById("chartAxisRow");
       const isWer = activeMetric === "wer";
       const chartModels = DATA.evaluated_models.filter(m => m.conditions.no_doc.tsr >= 18 || m.access === "API");
       const maxObservedWer = Math.max(...chartModels.flatMap(m => [
@@ -1277,14 +1310,22 @@
         m.conditions.tier1_doc.wer,
         m.conditions.k15_doc.wer
       ]));
-      const maxScale = isWer ? Math.max(12, Math.ceil(maxObservedWer)) : 100;
+      const maxScale = isWer ? Math.max(12, Math.ceil(maxObservedWer / 4) * 4) : 100;
       const bestBase = DATA.vcb_baselines[0];
+
+      if (axisRow) {
+        const ticks = [0, 0.25, 0.5, 0.75, 1].map(f => {
+          const val = maxScale * f;
+          return `<span style="left:${f * 100}%">${Number.isInteger(val) ? val : val.toFixed(1)}%</span>`;
+        }).join("");
+        axisRow.innerHTML = `<div></div><div class="axis-ticks">${ticks}</div><div></div>`;
+      }
 
       document.getElementById("chartDirectionSub").textContent = isWer
         ? "Compare No Doc vs. Static Coding Guide vs. Repo Entity Doc across all 55 clips (lower Word Error Rate / shorter bar is better ↓)"
         : "Compare No Doc vs. Static Coding Guide vs. Repo Entity Doc across all 55 clips (higher is better ↑)";
       document.getElementById("swatchApi").style.background = isWer ? "var(--warn)" : "var(--accent-fill)";
-      document.getElementById("swatchOpen").style.background = isWer ? "var(--blue-fill)" : "var(--blue-fill)";
+      document.getElementById("swatchOpen").style.background = "var(--blue-fill)";
       document.getElementById("baselineRefNote").textContent =
         activeMetric === "tsr" ? `${bestBase.name} (${bestBase.tsr.toFixed(1)}% TSR)` :
         activeMetric === "ctem" ? `${bestBase.name} (${bestBase.ctem.toFixed(1)}% CTEM)` :
@@ -1305,23 +1346,19 @@
           : (delta > 0.05 ? "var(--ok)" : (delta < -0.05 ? "var(--danger)" : "var(--text-muted)"));
         return `
           <div class="chart-row">
-            <div>
+            <div class="chart-model-col">
               <div class="model-title mono">${m.name}</div>
               <div class="model-meta">${m.vendor} · ${cleanArch(m.architecture)}</div>
             </div>
-            <div class="bars-stack">
-              <div class="bar-line">
-                <div class="bar-track"><div class="bar-fill" style="width:${Math.min(100, cNo / maxScale * 100)}%;background:var(--bar-nodoc)"></div></div>
-                <div class="bar-val mono">${cNo.toFixed(1)}%</div>
-              </div>
-              <div class="bar-line">
-                <div class="bar-track"><div class="bar-fill" style="width:${Math.min(100, cT1 / maxScale * 100)}%;background:var(--bar-tier1)"></div></div>
-                <div class="bar-val mono">${cT1.toFixed(1)}%</div>
-              </div>
-              <div class="bar-line">
-                <div class="bar-track"><div class="bar-fill" style="width:${Math.min(100, cK15 / maxScale * 100)}%;background:${k15Color}"></div></div>
-                <div class="bar-val mono"><strong>${cK15.toFixed(1)}%</strong> <span style="color:${deltaColor}">(${multStr})</span></div>
-              </div>
+            <div class="bars-canvas">
+              <div class="bar-slot"><div class="bar-fill" style="width:${Math.min(100, cNo / maxScale * 100)}%;background:var(--bar-nodoc)"></div></div>
+              <div class="bar-slot"><div class="bar-fill" style="width:${Math.min(100, cT1 / maxScale * 100)}%;background:var(--bar-tier1)"></div></div>
+              <div class="bar-slot"><div class="bar-fill primary" style="width:${Math.min(100, cK15 / maxScale * 100)}%;background:${k15Color}"></div></div>
+            </div>
+            <div class="vals-stack mono">
+              <div class="bar-val">${cNo.toFixed(1)}%</div>
+              <div class="bar-val">${cT1.toFixed(1)}%</div>
+              <div class="bar-val"><strong>${cK15.toFixed(1)}%</strong>&nbsp;<span style="color:${deltaColor}">(${multStr})</span></div>
             </div>
           </div>
         `;
@@ -1329,6 +1366,11 @@
     }
 
     /* 2. Render Table 1 */
+    function sortMark(key) {
+      if (sortKey !== key) return "";
+      return sortAsc ? " ↑" : " ↓";
+    }
+
     function renderTable() {
       const head = document.getElementById("tableHead");
       const body = document.getElementById("tableBody");
@@ -1356,7 +1398,7 @@
               <td class="num mono">${g.conditions.no_doc.tsr.toFixed(1)}%</td>
               <td class="num mono">${g.conditions.tier1_doc.tsr.toFixed(1)}%</td>
               <td class="num mono"><strong>${g.conditions.k15_doc.tsr.toFixed(1)}%</strong></td>
-              <td class="num"><span class="badge open">Scored</span></td>
+              <td class="num"><span class="meta-tag"><i class="dot open"></i>Scored</span></td>
             </tr>`;
           }
           const pNo = g.partial_conditions && g.partial_conditions.no_doc ? `${g.partial_conditions.no_doc.tsr.toFixed(1)}%` : "—";
@@ -1368,7 +1410,7 @@
             <td class="num mono" style="color:var(--text-muted)">${pNo}</td>
             <td class="num mono" style="color:var(--text-muted)">${pT1}</td>
             <td class="num mono" style="color:var(--text-muted)">—</td>
-            <td class="num"><span class="badge deaf">${g.status_note || g.status}</span></td>
+            <td class="num"><span class="meta-tag" style="color:var(--text-muted)"><i class="dot deaf"></i>${g.status_note || g.status}</span></td>
           </tr>`;
         }).join("");
         foot.innerHTML = `Roster selected from all ≤4B open-weight Speech-LLMs on the HF Open ASR Leaderboard <code>v1.18.0</code> snapshot (77 models); parenthetical ranks reflect <code>v1.19.1</code> (Dec 15, 2026, 85 models, which added <code>#9 AISpeech/aispeech-ASR-1206-hf</code> and <code>#16 SperoAI/odesa-1-mini</code>). Note: HF's <code>VoiceCodeBench Entity Match</code> column scores all 300 clips across 8 domains with <code>Qwen/Qwen3.8-27B</code> and Whisper WER, whereas our benchmark scores the hardest 55-clip <code>technical_it_dev</code> split using VoiceCodeBench's official <code>gpt-5.5</code> verifier and format-invariant lattice WER. Under single-pass unchunked evaluation, <code>MOSS-Transcribe-Diarize</code> includes inline <code>[t0-t1]</code> diarization tags (11.3% <code>No Doc</code> WER once stripped), <code>ARK-ASR-0.6B</code> uses a 30s audio window without 30s chunking, and <code>Rumble-2-Flash</code> echoes the shared JSON prompt on 31/55 <code>No Doc</code> clips.`;
@@ -1377,14 +1419,14 @@
 
       head.innerHTML = `
         <tr>
-          <th class="sortable" onclick="setSort('name')">Model</th>
+          <th class="sortable ${sortKey === 'name' ? 'sorted' : ''}" onclick="setSort('name')">Model${sortMark('name')}</th>
           <th>Architecture</th>
-          <th class="num sortable" onclick="setSort('no_tsr')">No Doc TSR</th>
-          <th class="num sortable" onclick="setSort('t1_tsr')">Static CS Guide</th>
-          <th class="num sortable" onclick="setSort('k15_tsr')">Repo Entity Doc</th>
-          <th class="num sortable" onclick="setSort('delta')">Δ TSR (Flips)</th>
-          <th class="num sortable" onclick="setSort('ctem')">Entity Match</th>
-          <th class="num sortable" onclick="setSort('wer')">WER</th>
+          <th class="num sortable ${sortKey === 'no_tsr' ? 'sorted' : ''}" onclick="setSort('no_tsr')">No Doc TSR${sortMark('no_tsr')}</th>
+          <th class="num sortable ${sortKey === 't1_tsr' ? 'sorted' : ''}" onclick="setSort('t1_tsr')">Static CS Guide${sortMark('t1_tsr')}</th>
+          <th class="num sortable ${sortKey === 'k15_tsr' ? 'sorted' : ''}" onclick="setSort('k15_tsr')">Repo Entity Doc${sortMark('k15_tsr')}</th>
+          <th class="num sortable ${sortKey === 'delta' ? 'sorted' : ''}" onclick="setSort('delta')">Δ TSR (Flips)${sortMark('delta')}</th>
+          <th class="num sortable ${sortKey === 'ctem' ? 'sorted' : ''}" onclick="setSort('ctem')">Entity Match${sortMark('ctem')}</th>
+          <th class="num sortable ${sortKey === 'wer' ? 'sorted' : ''}" onclick="setSort('wer')">WER${sortMark('wer')}</th>
           <th class="num">Distractor Hits</th>
         </tr>`;
 
@@ -1439,9 +1481,9 @@
 
       body.innerHTML = rows.map(r => {
         if (r.kind === "base") {
-          return `<tr style="opacity:0.86">
-            <td class="mono">${r.name}</td>
-            <td><span class="badge">${r.arch}</span></td>
+          return `<tr>
+            <td class="mono" style="color:var(--text-secondary)">${r.name}</td>
+            <td><span class="meta-tag" style="color:var(--text-muted)"><i class="dot raw"></i>${r.arch}</span></td>
             <td class="num mono">${r.no_tsr.toFixed(1)}%</td>
             <td class="num mono" style="color:var(--text-muted)">—</td>
             <td class="num mono" style="color:var(--text-muted)">—</td>
@@ -1451,19 +1493,19 @@
             <td class="num mono" style="color:var(--text-muted)">—</td>
           </tr>`;
         }
-        const badgeCls = r.isDeaf ? "deaf" : (r.isOpen ? "open" : "omni");
+        const dotCls = r.isDeaf ? "deaf" : (r.isOpen ? "open" : "omni");
         const deltaCls = r.delta > 5 ? "delta-pos" : (r.delta < -5 ? "delta-neg" : "delta-flat");
         const sign = r.delta >= 0 ? "+" : "";
         return `<tr>
           <td class="mono"><strong>${r.name}</strong></td>
-          <td><span class="badge ${badgeCls}">${r.arch}</span></td>
+          <td><span class="meta-tag"><i class="dot ${dotCls}"></i>${r.arch}</span></td>
           <td class="num mono">${r.no_tsr.toFixed(1)}%</td>
           <td class="num mono">${r.t1_tsr.toFixed(1)}%</td>
           <td class="num mono"><strong>${r.k15_tsr.toFixed(1)}%</strong></td>
           <td class="num mono ${deltaCls}">${sign}${r.delta.toFixed(1)} <span style="font-weight:400;font-size:11.5px;color:var(--text-muted)">(${r.flips})</span></td>
-          <td class="num mono">${r.no_ctem.toFixed(1)} → <strong>${r.ctem.toFixed(1)}%</strong></td>
-          <td class="num mono">${r.no_wer.toFixed(1)} → <strong>${r.wer.toFixed(1)}%</strong></td>
-          <td class="num mono">${r.dhr}</td>
+          <td class="num mono"><span style="color:var(--text-muted)">${r.no_ctem.toFixed(1)} →</span> <strong>${r.ctem.toFixed(1)}%</strong></td>
+          <td class="num mono"><span style="color:var(--text-muted)">${r.no_wer.toFixed(1)} →</span> <strong>${r.wer.toFixed(1)}%</strong></td>
+          <td class="num mono" style="color:var(--text-secondary)">${r.dhr}</td>
         </tr>`;
       }).join("");
 
@@ -1507,14 +1549,14 @@
             <td class="num mono ${diffCls}">${diffStr}</td>
             <td class="range-cell">
               <svg class="range-svg" viewBox="0 0 172 18" aria-hidden="true">
-                <line x1="4" y1="9" x2="168" y2="9" stroke="var(--border)" stroke-width="1.5" stroke-linecap="round" />
-                <line x1="45" y1="6.5" x2="45" y2="11.5" stroke="var(--border)" stroke-width="1" />
-                <line x1="86" y1="6.5" x2="86" y2="11.5" stroke="var(--border)" stroke-width="1" />
-                <line x1="127" y1="6.5" x2="127" y2="11.5" stroke="var(--border)" stroke-width="1" />
+                <line x1="4" y1="9" x2="168" y2="9" stroke="var(--rule)" stroke-width="1.25" stroke-linecap="round" />
+                <line x1="45" y1="6.5" x2="45" y2="11.5" stroke="var(--rule)" stroke-width="1" />
+                <line x1="86" y1="6.5" x2="86" y2="11.5" stroke="var(--rule)" stroke-width="1" />
+                <line x1="127" y1="6.5" x2="127" y2="11.5" stroke="var(--rule)" stroke-width="1" />
                 <line x1="${xNo}" y1="9" x2="${xK15}" y2="9" stroke="${lineColor}" stroke-width="2" stroke-linecap="round" />
-                <line x1="${xT1}" y1="4.5" x2="${xT1}" y2="13.5" stroke="var(--bar-tier1)" stroke-width="1.6" stroke-linecap="round" />
-                <circle cx="${xNo}" cy="9" r="3.3" fill="var(--surface)" stroke="var(--text-muted)" stroke-width="1.6" />
-                <circle cx="${xK15}" cy="9" r="3.7" fill="${dotColor}" />
+                <line x1="${xT1}" y1="4.5" x2="${xT1}" y2="13.5" stroke="var(--bar-tier1)" stroke-width="1.5" stroke-linecap="round" />
+                <circle cx="${xNo}" cy="9" r="3.2" fill="var(--bg)" stroke="var(--text-muted)" stroke-width="1.5" />
+                <circle cx="${xK15}" cy="9" r="3.6" fill="${dotColor}" />
               </svg>
             </td>
           </tr>`;

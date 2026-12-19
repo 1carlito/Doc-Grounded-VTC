@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
   <rect width="1200" height="630" fill="#FFFFFF"/>
-  <rect x="34" y="34" width="1132" height="562" rx="16" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+  <line x1="76" y1="192" x2="1124" y2="192" stroke="#EFF1F4" stroke-width="1"/>
   <text x="76" y="88" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="14" font-weight="600" fill="#0F766E" letter-spacing="1.3">TECHNICAL REPORT · BUILT ON BESIMPLE AI'S VOICECODEBENCH (55 CLIPS · 260 ENTITIES)</text>
   <text x="76" y="138" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="38" font-weight="700" fill="#111827">Document-Grounded Voice-to-Code</text>
   <text x="76" y="176" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="19" fill="#4A4640">Static coding prompts add ~0%. Single-pass repo grounding lifts TSR 2.2x–2.3x—and lets Mini beat Flagship at ~1/3 the cost.</text>
