@@ -69,16 +69,16 @@ Selected across leading batch and streaming endpoints from the 23 raw-audio base
 
 Giving a multimodal audio model a compact repository entity doc shifts technical dictation from coin-flip reliability (~38%–51% TSR) to production reliability (83.6%–96.4% TSR)—and allows smaller, cheaper models to outperform flagship ungrounded systems.
 
-| System & Context Condition | TSR (Clips Exact) | Lift vs. Own No-Doc | Entity Match (CTEM) | Est. Cost / Audio Hr\* |
+| System & Context Condition | TSR | Lift vs. Own No-Doc | Entity Match (CTEM) | Est. Cost / Audio Hr\* |
 | :--- | :---: | :---: | :---: | :---: |
-| `gemini-3.5-flash` + Repo Entity Doc | 96.4% (53/55) | 2.30× (+54.5 pts) | 98.8% | ~$1.09 / hr |
-| `gpt-audio-1.5` + Repo Entity Doc | 96.4% (53/55) | 1.89× (+45.5 pts) | 99.2% | ~$1.54 / hr |
-| `gpt-audio-mini` + Repo Entity Doc | 83.6% (46/55) | 2.19× (+45.5 pts) | 96.2% | ~$0.45 / hr |
-| `oruk/oruk-fourier-2b` (Open 2B, T4) + Repo Doc | 56.4% (31/55) | 1.29× (+12.7 pts) | 87.3% | ~$0.09 / hr |
-| `gpt-audio-1.5` (No Doc) | 50.9% (28/55) | 1.00× (baseline) | 83.1% | ~$1.27 / hr |
-| `openai/gpt-live-transcribe` (VCB #1 Raw STT) | 50.9% (28/55) | — (audio-only API) | 85.8% | $1.02 / hr |
-| `gemini-3.5-flash-lite` + Repo Entity Doc | 45.5% (25/55) | 1.92× (+21.8 pts) | 83.8% | ~$0.09 / hr |
-| `openai/gpt-transcribe` / `deepgram/nova-3` (Raw STT) | 41.8% (23/55) | — (audio-only API) | 81.9% / 76.5% | $0.27 / $0.26 / hr |
+| `gemini-3.5-flash` + Repo Entity Doc | 96.4% | 2.30× (+54.5 pts) | 98.8% | ~$1.09/hr |
+| `gpt-audio-1.5` + Repo Entity Doc | 96.4% | 1.89× (+45.5 pts) | 99.2% | ~$1.54/hr |
+| `gpt-audio-mini` + Repo Entity Doc | 83.6% | 2.19× (+45.5 pts) | 96.2% | ~$0.45/hr |
+| `oruk/oruk-fourier-2b` (Open 2B, T4) + Repo Doc | 56.4% | 1.29× (+12.7 pts) | 87.3% | ~$0.09/hr |
+| `gpt-audio-1.5` (No Doc) | 50.9% | 1.00× (baseline) | 83.1% | ~$1.27/hr |
+| `openai/gpt-live-transcribe` (VCB #1 Raw STT) | 50.9% | — (audio-only API) | 85.8% | $1.02/hr |
+| `gemini-3.5-flash-lite` + Repo Entity Doc | 45.5% | 1.92× (+21.8 pts) | 83.8% | ~$0.09/hr |
+| `openai/gpt-transcribe` / `deepgram/nova-3` (Raw STT) | 41.8% | — (audio-only API) | 81.9% / 76.5% | $0.27 / $0.26/hr |
 
 *\*Uncached API and compute costs calculated directly from logged token usage and wall-clock runtimes across the 55-clip, 1.074-hour benchmark: OpenAI `gpt-audio-1.5` ($32/1M audio in, $2.50/1M text in, $10/1M text out) and `gpt-audio-mini` ($10/1M audio in, $0.60/1M text in, $2.40/1M text out) over 38.7k audio tokens + 132.5k `k15` prompt/doc text tokens + ~8.5k output tokens; Google `gemini-3.5-flash` (which resolved to live snapshot `gemini-3.6-flash` on 2026-12-14; $1.50/1M standard multimodal in, $9.00/1M out+thinking over 246.1k input and 89.1k output+thinking tokens) and `gemini-3.5-flash-lite` ($0.30/1M in, $2.50/1M out); `gpt-live-transcribe` ($0.017/min), `gpt-transcribe` ($0.0045/min), `deepgram/nova-3` ($0.0043/min batch); and `oruk-fourier-2b` running 10.4 GPU minutes on an on-demand AWS `g4dn.xlarge` NVIDIA T4 ($0.526/hr). With prompt caching enabled on a static repository document during an active coding session, the extra text-token cost drops by 80%–90%.*
 
@@ -108,14 +108,12 @@ Each model is evaluated across three paired conditions on the same 55 recordings
 
 Many production voice tools are already wired to an audio-only STT engine (such as `deepgram/nova-3`) that cannot ingest a Markdown workspace document in Pass 1. To test whether a lightweight Pass-2 text repair skill ([prompts/pass2_repair_skill_v1.txt](prompts/pass2_repair_skill_v1.txt)) can rescue a frozen audio-only transcript—and why naive LLM post-editing often breaks developer commands—we ran `claude-haiku-4-5` across the same three context tiers on top of `deepgram/nova-3`'s frozen raw transcripts (`scripts/run_pass2_eval.py`):
 
-| Pipeline & Context Condition | TSR (Clips Exact) | Δ vs. Raw Pass-1 *(Flips)* | Entity Match (CTEM) | WER | Distractor Hits (`DHR`) | Latency / Est. Cost |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| Pass-1 `deepgram/nova-3` *(Raw Audio-Only)* | 41.8% (23/55) | baseline | 76.5% (199/260) | 9.9% | 0.00% (0/3900) | 1 hop · ~$0.26 / hr |
-| Pass-2 `+ claude-haiku-4-5` (`No Doc`) | 23.6% (13/55) | -18.2 pts *(+1/-11)* | 66.9% (174/260) | 5.2% | 0.03% (1/3900) | +1.72s · ~$0.33 / hr |
-| Pass-2 `+ claude-haiku-4-5` (`Static CS Guide`) | 23.6% (13/55) | -18.2 pts *(+1/-11)* | 65.4% (170/260) | 5.4% | 0.03% (1/3900) | +1.75s · ~$0.45 / hr |
-| Pass-2 `+ claude-haiku-4-5` (`Repo Entity Doc`) | 81.8% (45/55) | +40.0 pts *(+23/-1)* | 95.0% (247/260) | 2.9% | 0.10% (4/3900) | +1.73s · ~$0.46 / hr |
-| Single-Pass `gpt-audio-mini` (`Repo Entity Doc`) | 83.6% (46/55) | +45.5 pts *(+25/-0)* | 96.2% (250/260) | 5.1% | 0.00% (0/3900) | 1 hop · ~$0.45 / hr |
-| Single-Pass `gemini-3.5-flash` (`Repo Entity Doc`) | 96.4% (53/55) | +54.5 pts *(+30/-0)* | 98.8% (257/260) | 2.0% | 0.03% (1/3900) | 1 hop · ~$1.09 / hr |
+| Pipeline | Context | TSR | Δ TSR *(Flips)* | Entity Match | WER | Distractor Hits | Latency / Cost |
+| :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| `deepgram/nova-3` | Pass-1 Audio | 41.8% | baseline | 76.5% | 9.9% | 0.00% (0/3900) | 1 hop · ~$0.26/hr |
+| `↳ + claude-haiku-4-5` | No Doc | 23.6% | -18.2 *(+1/-11)* | 66.9% | 5.2% | 0.03% (1/3900) | +1.72s · ~$0.33/hr |
+| `↳ + claude-haiku-4-5` | Static CS Guide | 23.6% | -18.2 *(+1/-11)* | 65.4% | 5.4% | 0.03% (1/3900) | +1.75s · ~$0.45/hr |
+| `↳ + claude-haiku-4-5` | Repo Entity Doc | 81.8% | +40.0 *(+23/-1)* | 95.0% | 2.9% | 0.10% (4/3900) | +1.73s · ~$0.46/hr |
 
 Two practical lessons emerge from the two-pass experiment:
 
