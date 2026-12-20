@@ -847,7 +847,6 @@
       <div class="section-head">
         <div>
           <h2>3-Tier Context Benchmark Leaderboard</h2>
-          <p class="section-sub">Click any column header to sort across No Doc, Static Coding Guide, and Repo Entity Doc conditions on all 55 developer recordings.</p>
         </div>
         <div class="segmented" id="tableFilter">
           <button class="seg-btn active" data-filter="evaluated" id="tabEvalBtn">3-Tier Evaluated</button>
@@ -869,7 +868,6 @@
         <div class="section-head">
           <div>
             <h3 class="sub-heading">Entity Recall by Token Category</h3>
-            <p class="section-sub">Per-category canonical recovery across <code>No Doc</code>, <code>Static CS Guide</code>, and <code>Repo Entity Doc</code> (categories with <code>n ≥ 6</code>)</p>
           </div>
           <div class="control-row">
             <label class="control-label" for="entityModelSelect">Model</label>
@@ -909,12 +907,6 @@
           <h2>Cheaper Models + Repo Context Beat Expensive Leaderboard Models</h2>
           <p class="section-sub">Five direct head-to-head matchups from our 55-clip run where a lower-cost model given a repository entity doc outperforms higher-ranked, pricier ungrounded systems.</p>
         </div>
-      </div>
-
-      <div class="prose">
-        <p>
-          Without repository context, cheaper models sit near the bottom of the leaderboard: <code>gpt-audio-mini</code> scores 38.2% TSR, <code>gemini-3.5-flash</code> scores 41.8%, and <code>gemini-3.5-flash-lite</code> scores just 23.6%. Adding a compact workspace entity document in the same inference call flips the cost-performance curve across every tier—commercial flagship, mid-tier API, ultra-low-cost API, and self-hosted open weights:
-        </p>
       </div>
 
       <div class="figure-block">
@@ -1008,50 +1000,29 @@
       </div>
     </section>
 
-    <!-- Section 3: Experimental Design -->
+    <!-- Section 3: k15 Workspace Documents -->
     <section id="sec-design">
       <div class="section-head">
         <div>
-          <h2>Single-Pass Protocol: Testing Context Without Post-ASR Rewriting</h2>
+          <h2>Inspect the 55 Transcript-Blind <code>k15</code> Workspace Documents</h2>
+          <p class="section-sub">Generated verbatim by <code>gpt-5.5</code> (<code>temperature=0</code>, <code>seed=42</code>) from target entity lists alone—never seeing the spoken transcript</p>
         </div>
       </div>
-      <div class="prose">
-        <p>
-          A common workaround in voice coding tools is a two-stage pipeline: run a standard STT engine, then ask a separate text LLM to clean up the transcript against the repo. That adds a second network round-trip, obscures whether the speech model itself resolved the audio, and frequently rewrites spoken intent when the developer intentionally dictates an unusual identifier.
-        </p>
-        <p>
-          We enforce a strict single-pass protocol: every model in our context track natively accepts <code>(audio.wav + text context)</code> in one call under the exact same leak-free transcription skill (<code>prompts/transcribe_v2_shared.txt</code>, zero entity overlap with the test set). The instruction tells the model to trust the audio first, consult context strictly to disambiguate spelling and casing of acoustically consistent tokens, and never insert unspoken items. Each model is tested under three paired conditions on the same 55 recordings:
-        </p>
-        <ol>
-          <li>No Doc (Audio + Shared Skill Instruction): Raw developer audio plus the shared transcription instruction only.</li>
-          <li>Static Coding Guide (1,075 words): Audio plus a general software engineering reference (<code>context_tier1_general_cs_v1.md</code>) covering spoken punctuation rules (<code>--</code>, <code>snake_case</code>, <code>PascalCase</code>), Git commands, CLI flags, networking terms, and common CS homophones (<code>JSON</code> vs. <em>Jason</em>, <code>async</code> vs. <em>a sink</em>). Contains zero test entities.</li>
-          <li>Noisy Repo Entity Doc (1,064 words median across the 55 developer clips, range 814–1,470 words; 15× look-alike distractors): Audio plus a per-clip workspace Markdown file (directory tree, <code>.env</code> keys, CLI commands, internal URLs) generated transcript-blind without seeing the spoken transcript. Every true spoken entity is buried among 15 structurally matched look-alike siblings in random order (3,900 total traps across 55 clips), preventing models from succeeding by guessing or dumping the file.</li>
-        </ol>
-      </div>
-
-      <div class="subsection">
-        <div class="section-head">
-          <div>
-            <h3 class="sub-heading">Inspect the 55 Transcript-Blind <code>k15</code> Workspace Documents</h3>
-            <p class="section-sub">Generated verbatim by <code>gpt-5.5</code> (<code>temperature=0</code>, <code>seed=42</code>) from target entity lists alone—never seeing the spoken transcript</p>
+      <div class="figure-block" id="sec-k15-docs">
+        <div class="doc-toolbar">
+          <div class="control-row" style="flex:1;min-width:260px;">
+            <label class="control-label" for="k15DocSelect">Recording</label>
+            <select class="model-select mono" id="k15DocSelect" style="flex:1;max-width:540px;"></select>
+          </div>
+          <div class="doc-actions">
+            <button class="action-btn active" type="button" id="k15HighlightBtn">Highlight Targets &amp; 15× Traps</button>
+            <button class="action-btn" type="button" id="k15CopyBtn">Copy .md</button>
+            <a class="action-btn" href="data/k15_workspace_docs_55.zip" download>Download All 55 (.zip)</a>
           </div>
         </div>
-        <div class="figure-block" id="sec-k15-docs">
-          <div class="doc-toolbar">
-            <div class="control-row" style="flex:1;min-width:260px;">
-              <label class="control-label" for="k15DocSelect">Recording</label>
-              <select class="model-select mono" id="k15DocSelect" style="flex:1;max-width:540px;"></select>
-            </div>
-            <div class="doc-actions">
-              <button class="action-btn active" type="button" id="k15HighlightBtn">Highlight Targets &amp; 15× Traps</button>
-              <button class="action-btn" type="button" id="k15CopyBtn">Copy .md</button>
-              <a class="action-btn" href="data/k15_workspace_docs_55.zip" download>Download All 55 (.zip)</a>
-            </div>
-          </div>
-          <div class="doc-meta-strip mono" id="k15MetaStrip"></div>
-          <div class="doc-targets-row" id="k15TargetsRow"></div>
-          <pre class="k15-pre"><code id="k15ViewerCode"></code></pre>
-        </div>
+        <div class="doc-meta-strip mono" id="k15MetaStrip"></div>
+        <div class="doc-targets-row" id="k15TargetsRow"></div>
+        <pre class="k15-pre"><code id="k15ViewerCode"></code></pre>
       </div>
     </section>
 
@@ -1138,24 +1109,12 @@
       </div>
     </section>
 
-    <!-- Section 5: Three Surprising Findings -->
-    <section id="sec-findings">
-      <h2>Three Findings That Surprised Us</h2>
-      <div class="prose">
-        <h3>1. Generic "how to transcribe code" prompts did nothing</h3>
-        <p>
-          When teams notice speech models mangling CLI commands, the default reaction is prompt engineering: writing out spoken symbol conventions and developer vocabulary. Across all 19 models tested on <code>No Doc</code> vs. <code>Static CS Guide</code>, our 1,075-word general CS guide produced zero statistically significant TSR improvement (<code>gpt-audio-1.5</code> stayed at 50.9% with +3 clips fixed and -3 broken; <code>gpt-audio-mini</code> moved from 38.2% to 36.4%, while three narrow open-weight fine-tunes degraded significantly). Modern models already know what <code>pytest</code> and <code>camelCase</code> sound like—they fail on arbitrary project-specific names.
-        </p>
-
-        <h3>2. 3,900 look-alike distractors caused zero clip regressions on multimodal models</h3>
-        <p>
-          Stuffing 15 look-alike sibling paths, URLs, and flags per target entity into the prompt could easily have triggered hallucinated filenames, a common failure mode with distractor lists in Contextual Earnings-22. Instead, all four full multimodal models (<code>gpt-audio-1.5</code>, <code>gpt-audio</code>, <code>gemini-3.5-flash</code>, <code>gpt-audio-mini</code>) recorded zero clip regressions (+25/-0 to +30/-0) and only 0 to 3 distractor hits out of 3,900—matching the background rate when the document was not even shown.
-        </p>
-
-        <h3>3. The final 2/55 misses came from language priors overriding anomalous flags and digit sequences</h3>
-        <p>
-          Three frontier multimodal models (<code>gpt-audio-1.5</code>, <code>gemini-3.5-flash</code>, and Gen-1 <code>gpt-audio</code>) topped out at 53/55 clips (96.4% TSR). Both <code>gpt-audio-1.5</code> and <code>gemini-3.5-flash</code> missed the exact same two recordings: <code>technical_it_dev_023</code>, where the speaker dictates an anomalous dot flag <code>iptables ... .j DROP</code> that both models rewrote to <code>-j DROP</code> (<code>gemini-3.5-flash</code> also misheard <code>8:50 PM PT</code> as <code>8:41 PM Pacific</code>), and <code>technical_it_dev_053</code>, where the speaker dictates <code>--runlnband</code> (with a lowercase <code>l</code>) that both models rewrote to Jest's <code>--runInBand</code>. Gen-1 <code>gpt-audio</code> actually preserved <code>--runlnband</code> on <code>053</code>, instead missing <code>023</code> (<code>.j DROP</code>) and <code>024</code> (<code>203.0.113.24</code> transcribed as <code>zero two three...</code>). Even when both the audio and the workspace document agreed on an unusual flag spelling, pretrained priors still occasionally overrode them.
-        </p>
+    <!-- Section 5: Limitations -->
+    <section id="sec-limitations">
+      <div class="section-head">
+        <div>
+          <h2>Limitations</h2>
+        </div>
       </div>
     </section>
 
@@ -1599,9 +1558,10 @@
     }
 
     function renderK15Inspector() {
-      if (!K15_DOCS.length) return;
+      const metaEl = document.getElementById("k15MetaStrip");
+      if (!K15_DOCS.length || !metaEl) return;
       const docObj = K15_DOCS.find(d => d.audio_id === activeK15Id) || K15_DOCS[0];
-      document.getElementById("k15MetaStrip").innerHTML = `
+      metaEl.innerHTML = `
         <span>Generator: ${escapeHtml(docObj.generator_model)} (transcript-blind, temp=0, seed=42) · ${docObj.words} words · ${docObj.lines} lines</span>
         <span><mark class="k15-target">${docObj.target_count} spoken targets</mark> &nbsp;·&nbsp; <mark class="k15-trap">${docObj.distractor_count} sibling traps (15×)</mark></span>`;
       document.getElementById("k15TargetsRow").innerHTML = docObj.targets.map(t =>
