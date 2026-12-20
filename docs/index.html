@@ -1036,17 +1036,17 @@
       </div>
     </section>
 
-    <!-- Section 4: Two-Pass Post-ASR Repair vs. Single-Pass Grounding -->
+    <!-- Section 4: 2-Pass Post-ASR Repair vs. Single-Pass Grounding -->
     <section id="sec-pass2">
       <div class="section-head">
         <div>
-          <h2>Two-Pass Post-ASR Repair vs. Single-Pass Grounding</h2>
-          <p class="section-sub">Testing whether a Pass-2 text repair skill (<code>claude-haiku-4-5</code>) can rescue an audio-only recognizer (<code>deepgram/nova-3</code>) across all three context tiers.</p>
+          <h2>2-Pass Post-ASR Repair vs. Single-Pass Grounding</h2>
+          <p class="section-sub">Testing whether a 2-pass text repair skill (<code>claude-haiku-4-5</code>) can rescue an audio-only recognizer (<code>deepgram/nova-3</code>) across all three context tiers.</p>
         </div>
       </div>
       <div class="prose">
         <p>
-          Many production voice tools are already wired to a streaming or batch audio-only STT engine that cannot ingest a Markdown workspace document in Pass 1. To test whether a lightweight Pass-2 repair skill (<code>prompts/pass2_repair_skill_v1.txt</code>) can rescue frozen audio-only output—and why naive LLM post-editing breaks developer commands—we ran <code>claude-haiku-4-5</code> across the same three context conditions on top of <code>deepgram/nova-3</code>'s frozen raw transcripts:
+          Many production voice tools are already wired to a streaming or batch audio-only STT engine that cannot ingest a Markdown workspace document in Pass 1. To test whether a lightweight 2-pass repair skill (<code>prompts/pass2_repair_skill_v1.txt</code>) can rescue frozen audio-only output—and why naive LLM post-editing breaks developer commands—we ran <code>claude-haiku-4-5</code> across the same three context conditions on top of <code>deepgram/nova-3</code>'s frozen raw transcripts:
         </p>
       </div>
       <div class="figure-block" style="margin-bottom: var(--s-6);">
@@ -1114,7 +1114,7 @@
       </div>
       <div class="prose">
         <p>
-          Without repository context (<code>No Doc</code> or <code>Static CS Guide</code>), Pass-2 LLM cleanup makes Word Error Rate look nearly twice as good (9.9% → 5.2%) while crashing Task Success Rate from 41.8% down to 23.6% (+1 fixed, -11 broken), because the text model rewrites ambiguous tokens into plausible wrong guesses. Supplying the <code>k15</code> repository entity doc lifts <code>deepgram/nova-3 + claude-haiku-4-5</code> to 81.8% TSR (45/55, +23/-1), offering a practical drop-in path for audio-only STT stacks—while native single-pass multimodal models retain the accuracy ceiling (96.4% TSR) and zero-regression stability because they hear the raw audio directly.
+          Without repository context (<code>No Doc</code> or <code>Static CS Guide</code>), 2-pass LLM cleanup makes Word Error Rate look nearly twice as good (9.9% → 5.2%) while crashing Task Success Rate from 41.8% down to 23.6% (+1 fixed, -11 broken), because the text model rewrites ambiguous tokens into plausible wrong guesses. Supplying the <code>k15</code> repository entity doc lifts <code>deepgram/nova-3 + claude-haiku-4-5</code> to 81.8% TSR (45/55, +23/-1), offering a practical drop-in path for audio-only STT stacks, while native single-pass multimodal models retain the accuracy ceiling (96.4% TSR) and zero-regression stability because they hear the raw audio directly.
         </p>
       </div>
     </section>
@@ -1143,13 +1143,13 @@
     <section id="sec-recipe">
       <div class="section-head">
         <div>
-          <h2>Shipping This in Production — Copyable Skills</h2>
+          <h2>Example Skills</h2>
           <p class="section-sub">Drop-in transcription and post-ASR disambiguation skills evaluated in this benchmark.</p>
         </div>
       </div>
       <div class="prose">
         <p>
-          Doubling spoken command accuracy in an IDE, terminal, or coding agent requires pairing a compact repository entity snapshot with a strict disambiguation skill—either in a single multimodal call or as a Pass-2 layer over an audio-only STT engine:
+          Doubling spoken command accuracy in an IDE, terminal, or coding agent requires pairing a compact repository entity snapshot with a strict disambiguation skill—either in a single multimodal call or as a 2-pass layer over an audio-only STT engine:
         </p>
         <ol>
           <li>Auto-extract a compact (~1–3k-token) repo entity doc instead of writing static coding rules. Pull open editor tab paths, a shallow <code>git ls-files</code> directory skeleton, <code>.env.example</code> variable names, <code>package.json</code> / <code>Makefile</code> script targets, and recent git branch or release tags.</li>
