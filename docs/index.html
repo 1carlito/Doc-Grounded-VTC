@@ -1132,7 +1132,7 @@
         </p>
         <ol>
           <li>Auto-extract a compact (~1–3k-token) repo entity doc instead of writing static coding rules. Pull open editor tab paths, a shallow <code>git ls-files</code> directory skeleton, <code>.env.example</code> variable names, <code>package.json</code> / <code>Makefile</code> script targets, and recent git branch or release tags.</li>
-          <li>Pair it with the Single-Pass Multimodal Skill (when routing to <code>gemini-3.5-flash</code>, <code>gpt-audio-1.5</code>, <code>gpt-audio-mini</code>, or <code>oruk/oruk-fourier-2b</code> on a T4 GPU, where multi-utterance GPU serving throughput can be paired with context-aware interleaved batching techniques studied for WhisperX in our <a class="inline-link" href="https://arxiv.org/abs/2608.31170" target="_blank" rel="noopener">other work, arXiv:2608.31170</a>) or the Pass-2 Post-ASR Repair Skill (when repairing output from an audio-only recognizer such as <code>deepgram/nova-3</code>).</li>
+          <li>Pair it with the Single-Pass Multimodal Skill (when routing to <code>gemini-3.5-flash</code>, <code>gpt-audio-1.5</code>, <code>gpt-audio-mini</code>, or <code>oruk/oruk-fourier-2b</code> on a T4 GPU, where multi-utterance GPU serving throughput can be paired with context-aware interleaved batching techniques studied for WhisperX in our <a class="inline-link" href="https://arxiv.org/abs/2608.31170" target="_blank" rel="noopener">other work, arXiv:2608.31170</a>) or the 2-Pass Repair Skill (when repairing output from an audio-only recognizer such as <code>deepgram/nova-3</code>).</li>
           <li>Cache the entity doc across turns: Because a workspace's file tree and environment keys rarely change from one spoken command to the next, provider prompt caching cuts the ~2,000-token context overhead by 80%–90%—adding less than a couple of cents per hour of active dictation.</li>
         </ol>
       </div>
@@ -1141,7 +1141,7 @@
         <div class="doc-toolbar doc-toolbar--tabs">
           <div class="segmented" id="skillSwitch">
             <button class="seg-btn active" type="button" data-skill="single_pass">1. Single-Pass Multimodal Skill</button>
-            <button class="seg-btn" type="button" data-skill="pass2_repair">2. Pass-2 Post-ASR Repair Skill</button>
+            <button class="seg-btn" type="button" data-skill="pass2_repair">2. 2-Pass Repair Skill</button>
             <button class="seg-btn" type="button" data-skill="repo_extractor">3. Repo Entity Extractor (.sh)</button>
           </div>
           <div class="doc-actions">
