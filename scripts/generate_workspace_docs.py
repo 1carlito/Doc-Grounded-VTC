@@ -420,6 +420,11 @@ def main(argv: list[str] | None = None) -> int:
         encoding="utf-8",
     )
 
+    try:
+        rel_tpl = str(args.prompt_template.resolve().relative_to(REPO_ROOT))
+    except ValueError:
+        rel_tpl = args.prompt_template.name
+
     manifest = {
         "created_at_utc": datetime.now(timezone.utc).isoformat(),
         "model": args.model,
@@ -429,7 +434,7 @@ def main(argv: list[str] | None = None) -> int:
         "seed": args.seed,
         "num_distractors": args.num_distractors,
         "word_budget": {"min_words": min_words, "max_words": max_words},
-        "prompt_template_path": str(args.prompt_template),
+        "prompt_template_path": rel_tpl,
         "rendered_system_prompt_sha256": prompt_sha256,
         "rendered_system_prompt": system_prompt,
         "selected_count": len(rows),

@@ -48,8 +48,7 @@ DEFAULT_METADATA = VCB_ROOT / "data" / "metadata.jsonl"
 DEFAULT_DOCS_ROOT = REPO_ROOT / "data" / "workspace_docs" / "k15"
 DEFAULT_SECRET_PATH = REPO_ROOT / ".env"
 DEFAULT_VERIFIER_CACHE = REPO_ROOT / "data" / "verifier_cache.json"
-PROMPT_NO_DOC_PATH = REPO_ROOT / "prompts" / "transcribe_no_doc_v1.txt"
-PROMPT_WITH_DOC_PATH = REPO_ROOT / "prompts" / "transcribe_with_doc_v1.txt"
+DEFAULT_SYSTEM_PROMPT = REPO_ROOT / "prompts" / "transcribe_v2_shared.txt"
 
 RETRYABLE_HTTP_CODES = {408, 409, 429, 500, 502, 503, 504}
 
@@ -74,25 +73,31 @@ class EvalModelSpec:
 REGISTERED_MODELS: dict[str, EvalModelSpec] = {
     m.id: m
     for m in (
-        EvalModelSpec("openai_gpt_audio_1_5", "openai_chat_audio", "gpt-audio-1.5", "Omni Audio LLM"),
-        EvalModelSpec("openai_gpt_audio", "openai_chat_audio", "gpt-audio", "Omni Audio LLM"),
-        EvalModelSpec("openai_gpt_audio_mini", "openai_chat_audio", "gpt-audio-mini", "Omni Audio LLM"),
-        EvalModelSpec("gemini_3_5_transcribe", "gemini", "gemini-3.5-transcribe", "Speech-LLM"),
-        EvalModelSpec("gemini_transcribe_1", "gemini", "gemini-transcribe-1", "Speech-LLM"),
-        EvalModelSpec("gemini_3_5_flash", "gemini", "gemini-3.5-flash", "True Omni"),
-        EvalModelSpec("gemini_3_5_flash_lite", "gemini", "gemini-3.5-flash-lite", "True Omni"),
-        EvalModelSpec("gemini_3_8_flash", "gemini", "gemini-3.8-flash", "True Omni"),
-        EvalModelSpec("gemini_omni_1_2_flash", "gemini", "gemini-omni-1.2-flash", "True Omni"),
-        EvalModelSpec("gemini_3_1_pro", "gemini", "gemini-3.1-pro-preview", "True Omni"),
+        EvalModelSpec("openai_gpt_audio_1_5", "openai_chat_audio", "gpt-audio-1.5", "Multimodal"),
+        EvalModelSpec("openai_gpt_audio", "openai_chat_audio", "gpt-audio", "Multimodal (Gen-1)"),
+        EvalModelSpec("openai_gpt_audio_mini", "openai_chat_audio", "gpt-audio-mini", "Multimodal (Mini)"),
+        EvalModelSpec("gemini_transcribe_1", "gemini", "gemini-transcribe-1", "Dedicated Speech-LLM"),
+        EvalModelSpec("gemini_3_5_flash", "gemini", "gemini-3.5-flash", "Multimodal"),
+        EvalModelSpec("gemini_3_5_flash_lite", "gemini", "gemini-3.5-flash-lite", "Multimodal (Lite)"),
     )
 }
 
 DEFAULT_MODEL_IDS = (
     "openai_gpt_audio_1_5,"
+    "openai_gpt_audio,"
     "openai_gpt_audio_mini,"
     "gemini_transcribe_1,"
-    "gemini_3_5_flash"
+    "gemini_3_5_flash,"
+    "gemini_3_5_flash_lite"
 )
+
+
+def rel_repo_path(path: Path) -> str:
+    resolved = path.resolve()
+    try:
+        return str(resolved.relative_to(REPO_ROOT))
+    except ValueError:
+        return path.name
 
 
 def build_parser() -> argparse.ArgumentParser:
@@ -101,7 +106,7 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--docs-root", type=Path, default=DEFAULT_DOCS_ROOT, help="Path to data/workspace_docs/k<K>")
     p.add_argument("--secret-path", type=Path, default=DEFAULT_SECRET_PATH)
     p.add_argument("--verifier-cache", type=Path, default=DEFAULT_VERIFIER_CACHE)
-    p.add_argument("--output-dir", type=Path, default=REPO_ROOT / "eval_results" / "phase1_k15")
+    p.add_argument("--output-dir", type=Path, default=REPO_ROOT / "eval_results" / "helper_doc_eval")
     p.add_argument(
         "--models",
         default=DEFAULT_MODEL_IDS,
@@ -137,9 +142,8 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument(
         "--system-prompt",
         type=Path,
-        default=None,
-        help="Single shared system prompt used for BOTH conditions (e.g. prompts/transcribe_v2_shared.txt). "
-        "Default: legacy v1 no_doc/with_doc prompt pair.",
+        default=DEFAULT_SYSTEM_PROMPT,
+        help="Shared system prompt used across conditions (default: prompts/transcribe_v2_shared.txt).",
     )
     p.add_argument(
         "--context-doc",
@@ -487,8 +491,8 @@ def run_model_condition(
         "model": spec.api_model,
         "architecture": spec.architecture,
         "condition": cond_tag,
-        "docs_root": (str(args.docs_root) if condition == "with_doc" and not args.context_doc else None),
-        "context_doc": (str(args.context_doc) if condition == "with_doc" and args.context_doc else None),
+        "docs_root": (rel_repo_path(args.docs_root) if condition == "with_doc" and not args.context_doc else None),
+        "context_doc": (rel_repo_path(args.context_doc) if condition == "with_doc" and args.context_doc else None),
         "context_doc_sha256": (
             sha256_text(args.context_doc.read_text(encoding="utf-8"))
             if condition == "with_doc" and args.context_doc
@@ -543,9 +547,7 @@ def run_model_condition(
         audio_b64 = base64.b64encode(audio_bytes).decode("ascii")
 
         doc_hash: str | None = None
-        if condition == "with_doc" and (args.context_doc or args.system_prompt):
-            # v2 protocol: identical system prompt AND identical wrapper for every context type;
-            # only the document content differs (static general doc vs. per-clip k15 doc).
+        if condition == "with_doc":
             if args.context_doc:
                 doc_text = args.context_doc.read_text(encoding="utf-8")
             else:
@@ -556,18 +558,6 @@ def run_model_condition(
                 "--- BEGIN REFERENCE CONTEXT ---\n"
                 f"{doc_text}\n"
                 "--- END REFERENCE CONTEXT ---\n\n"
-                "Transcribe the attached audio recording verbatim following the system instructions. "
-                'Return JSON {"transcript": "..."}.'
-            )
-        elif condition == "with_doc":
-            doc_path = args.docs_root / "docs" / f"{audio_id}.md"
-            doc_text = doc_path.read_text(encoding="utf-8")
-            doc_hash = sha256_text(doc_text)
-            user_text = (
-                "WORKSPACE REFERENCE DOCUMENT (static pre-existing context; contains non-spoken distractors):\n"
-                "--- BEGIN WORKSPACE DOCUMENT ---\n"
-                f"{doc_text}\n"
-                "--- END WORKSPACE DOCUMENT ---\n\n"
                 "Transcribe the attached audio recording verbatim following the system instructions. "
                 'Return JSON {"transcript": "..."}.'
             )
@@ -906,11 +896,7 @@ def main(argv: list[str] | None = None) -> int:
             unknown = [m for m in model_ids if m not in REGISTERED_MODELS]
             if unknown:
                 raise SystemExit(f"Unknown API model IDs: {unknown}. Choose from: {list(REGISTERED_MODELS)}")
-            if args.system_prompt:
-                sys_no_doc = sys_with_doc = args.system_prompt.read_text(encoding="utf-8").strip()
-            else:
-                sys_no_doc = PROMPT_NO_DOC_PATH.read_text(encoding="utf-8").strip()
-                sys_with_doc = PROMPT_WITH_DOC_PATH.read_text(encoding="utf-8").strip()
+            sys_no_doc = sys_with_doc = args.system_prompt.read_text(encoding="utf-8").strip()
         for mid in model_ids:
             for cond in conditions:
                 cond_tag = docs_tag if cond == "with_doc" else "no_doc"

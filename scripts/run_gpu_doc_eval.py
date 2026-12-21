@@ -21,7 +21,7 @@ Safety checks:
   - Purges each model's Hugging Face cache after use so the 125 GB NVMe never fills.
 
 Output: VoiceCodeBench-compatible transcripts.json files in eval_results/helper_doc_eval_gpu/,
-scored later on the Mac with:
+scored with:
   ./run_eval.sh --score-only --models auto --output-dir eval_results/helper_doc_eval_gpu
 """
 
@@ -141,6 +141,14 @@ def sha256_text(text: str) -> str:
     return hashlib.sha256(text.encode("utf-8")).hexdigest()
 
 
+def rel_repo_path(path: Path) -> str:
+    resolved = path.resolve()
+    try:
+        return str(resolved.relative_to(REPO_ROOT))
+    except ValueError:
+        return path.name
+
+
 def select_datapoints(args: argparse.Namespace) -> tuple[list[dict[str, Any]], dict[str, int]]:
     all_rows = [json.loads(line) for line in args.metadata.read_text(encoding="utf-8").splitlines() if line.strip()]
     global_order = {r["audio_id"]: idx for idx, r in enumerate(all_rows)}
@@ -186,13 +194,6 @@ class ConditionPlan:
 
     def user_text(self, doc_text: str | None) -> str:
         return CLOSING_LINE if doc_text is None else wrap_context(doc_text)
-
-    def doc_source(self, tag: str) -> str | None:
-        if tag == self.context_tag:
-            return str(self.context_doc_path)
-        if tag == self.k15_tag:
-            return str(self.docs_root)
-        return None
 
 
 def clean_transcript_text(raw: Any) -> str:
@@ -487,11 +488,11 @@ def evaluate_one_gpu_model(spec: GpuModelSpec, tags: list[str], plan: ConditionP
             "model": spec.hf_repo,
             "leaderboard_rank": spec.rank,
             "condition": t,
-            "system_prompt": str(args.system_prompt),
+            "system_prompt": rel_repo_path(args.system_prompt),
             "prompt_sha256": plan.instructions_sha,
-            "context_doc": str(args.context_doc) if t == plan.context_tag else None,
+            "context_doc": rel_repo_path(args.context_doc) if t == plan.context_tag else None,
             "context_doc_sha256": sha256_text(plan.context_doc_text) if t == plan.context_tag else None,
-            "docs_root": str(args.docs_root) if t == plan.k15_tag else None,
+            "docs_root": rel_repo_path(args.docs_root) if t == plan.k15_tag else None,
             "dtype": str(dtype).replace("torch.", ""),
             "input_mode": m_no["input_mode"],
             "doc_token_delta_clip1": doc_delta.get(t),
@@ -556,7 +557,6 @@ def main(argv: list[str] | None = None) -> int:
     args.context_doc = args.context_doc.resolve()
     args.docs_root = args.docs_root.resolve()
     plan = ConditionPlan(args)
-    plan.context_doc_path = args.context_doc
     tags = plan.all_tags if not args.conditions else [c.strip() for c in args.conditions.split(",") if c.strip()]
     bad = [t for t in tags if t not in plan.all_tags]
     if bad:

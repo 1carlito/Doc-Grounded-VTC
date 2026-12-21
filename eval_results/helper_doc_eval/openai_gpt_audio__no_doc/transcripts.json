@@ -6,7 +6,7 @@
     "base_model_id": "openai_gpt_audio",
     "provider": "openai_chat_audio",
     "model": "gpt-audio",
-    "architecture": "Omni Audio LLM",
+    "architecture": "Multimodal",
     "condition": "no_doc",
     "docs_root": null,
     "context_doc": null,

@@ -14,7 +14,6 @@ from pathlib import Path
 import statistics
 import sys
 from typing import Any
-import zipfile
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
 VCB_ROOT = REPO_ROOT / "voice-code-bench"
@@ -26,12 +25,11 @@ from run_gpu_doc_eval import GPU_MODELS  # noqa: E402
 from voice_code_bench.metrics import compute_format_invariant_wer, score_entity_capture  # noqa: E402
 
 API_MODEL_DISPLAY = {
-    "openai_gpt_audio_1_5": ("gpt-audio-1.5", "OpenAI", "True Omni", "API"),
-    "openai_gpt_audio": ("gpt-audio", "OpenAI", "True Omni (Gen-1)", "API"),
-    "openai_gpt_audio_mini": ("gpt-audio-mini", "OpenAI", "True Omni (Mini)", "API"),
-    "gemini_3_1_pro": ("gemini-3.1-pro-preview", "Google", "True Omni (Pro)", "API"),
-    "gemini_3_5_flash": ("gemini-3.5-flash", "Google", "True Omni", "API"),
-    "gemini_3_5_flash_lite": ("gemini-3.5-flash-lite", "Google", "True Omni (Lite)", "API"),
+    "openai_gpt_audio_1_5": ("gpt-audio-1.5", "OpenAI", "Multimodal", "API"),
+    "openai_gpt_audio": ("gpt-audio", "OpenAI", "Multimodal (Gen-1)", "API"),
+    "openai_gpt_audio_mini": ("gpt-audio-mini", "OpenAI", "Multimodal (Mini)", "API"),
+    "gemini_3_5_flash": ("gemini-3.5-flash", "Google", "Multimodal", "API"),
+    "gemini_3_5_flash_lite": ("gemini-3.5-flash-lite", "Google", "Multimodal (Lite)", "API"),
     "gemini_transcribe_1": ("gemini-transcribe-1", "Google", "Dedicated Speech-LLM", "API"),
 }
 
@@ -67,7 +65,7 @@ ENTITY_LABELS = {
     "plain_number": "Number",
 }
 
-SAMPLE_AUDIO_IDS = ["technical_it_dev_018", "technical_it_dev_019", "technical_it_dev_006"]
+EXAMPLE_K15_ID = "technical_it_dev_018"
 
 
 def exact_mcnemar(pass_a: dict[str, bool], pass_b: dict[str, bool]) -> tuple[int, int, float]:
@@ -302,46 +300,23 @@ def main() -> int:
             "wer": round(100.0 * ew / rw, 3),
         })
 
-    # 4. Two-Pass Post-ASR Repair Skill Evaluation & Verbatim Copyable Skills
+    # 4. Two-Pass Post-ASR Repair Skill Evaluation & Copyable Skills
     pass2_summary_path = REPO_ROOT / "eval_results" / "pass2_skill_eval" / "pass2_summary.json"
     pass2_payload: dict[str, Any] = {}
     if pass2_summary_path.is_file():
         pass2_payload = json.loads(pass2_summary_path.read_text(encoding="utf-8"))
 
+    skills_dir = REPO_ROOT / "docs" / "skills"
     skills_payload = {
-        "single_pass": (REPO_ROOT / "prompts" / "transcribe_v2_shared.txt").read_text(encoding="utf-8").strip(),
-        "pass2_repair": (REPO_ROOT / "prompts" / "pass2_repair_skill_v1.txt").read_text(encoding="utf-8").strip(),
-        "repo_extractor": (
-            "#!/usr/bin/env bash\n"
-            "# Generate a compact (~1-3k token) workspace entity reference for voice dictation\n"
-            "{\n"
-            '  echo "# Workspace Entity Reference"\n'
-            '  echo "## Repository Files"\n'
-            '  git ls-files | head -n 250\n'
-            '  if [ -f .env.example ]; then\n'
-            '    echo -e "\\n## Environment Variables"\n'
-            '    grep -E "^[A-Z0-9_]+=" .env.example | cut -d= -f1\n'
-            "  fi\n"
-            '  if [ -f package.json ]; then\n'
-            '    echo -e "\\n## Package Scripts"\n'
-            '    node -e "const p=require(\'./package.json\'); console.log(Object.keys(p.scripts||{}).join(\'\\n\'))"\n'
-            "  fi\n"
-            '  echo -e "\\n## Branches & Tags"\n'
-            "  git for-each-ref --count=20 --sort=-committerdate --format='%(refname:short)' refs/heads refs/tags\n"
-            "} > repo_entities.md"
-        ),
+        "ide_workspace": (skills_dir / "ide_workspace_skill.md").read_text(encoding="utf-8").strip(),
+        "flagged_error_memory": (skills_dir / "flagged_error_memory_skill.md").read_text(encoding="utf-8").strip(),
     }
 
-    # Export standalone static skill files under docs/skills/
-    skills_dir = REPO_ROOT / "docs" / "skills"
-    skills_dir.mkdir(parents=True, exist_ok=True)
-    (skills_dir / "single_pass_skill.txt").write_text(skills_payload["single_pass"] + "\n", encoding="utf-8")
-    (skills_dir / "pass2_repair_skill.txt").write_text(skills_payload["pass2_repair"] + "\n", encoding="utf-8")
-    (skills_dir / "extract_repo_entities.sh").write_text(skills_payload["repo_extractor"] + "\n", encoding="utf-8")
-
-    # 5. Full 55-clip k15 workspace document catalog (generated transcript-blind by gpt-5.5)
+    # 5. Example k15 workspace document displayed on the report site (generated transcript-blind by gpt-5.5)
     k15_catalog: list[dict[str, Any]] = []
     for dp in dps:
+        if dp["audio_id"] != EXAMPLE_K15_ID:
+            continue
         aid = dp["audio_id"]
         doc_path = k15_root / "docs" / f"{aid}.md"
         audit_path = k15_root / "audit" / f"{aid}.json"
@@ -401,17 +376,9 @@ def main() -> int:
         encoding="utf-8",
     )
 
-    k15_zip = out_dir / "k15_workspace_docs_55.zip"
-    with zipfile.ZipFile(k15_zip, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=9) as zf:
-        for dp in dps:
-            aid = dp["audio_id"]
-            zf.write(k15_root / "docs" / f"{aid}.md", arcname=f"k15_docs/{aid}.md")
-            zf.write(k15_root / "audit" / f"{aid}.json", arcname=f"k15_audit/{aid}.json")
-
     print(
-        f"Wrote {out_js.name} ({out_js.stat().st_size / 1024:.1f} KB), "
-        f"{k15_js.name} ({k15_js.stat().st_size / 1024:.1f} KB, {len(k15_catalog)} docs), "
-        f"and {k15_zip.name} ({k15_zip.stat().st_size / 1024:.1f} KB)."
+        f"Wrote {out_js.name} ({out_js.stat().st_size / 1024:.1f} KB) and "
+        f"{k15_js.name} ({k15_js.stat().st_size / 1024:.1f} KB, {len(k15_catalog)} example doc)."
     )
     return 0
 

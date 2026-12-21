@@ -1,18 +1,4 @@
 {
-  "calibration": {
-    "verifier_model": "claude-sonnet-4-6",
-    "reference_verifier": "openai_gpt_5_5_v1",
-    "clips": 55,
-    "entities": 260,
-    "entity_agreement_pct": 94.23,
-    "entity_agreement_count": "245/260",
-    "clip_tsr_agreement_pct": 92.73,
-    "clip_tsr_agreement_count": "51/55",
-    "gpt_5_5_raw_tsr": 41.82,
-    "sonnet_4_6_raw_tsr": 38.18,
-    "gpt_5_5_raw_ctem": 76.54,
-    "sonnet_4_6_raw_ctem": 73.08
-  },
   "pass1_raw": {
     "system": "deepgram_nova3",
     "tsr": 41.82,
@@ -75,6 +61,5 @@
       "completion_tokens": 9118,
       "total_tokens": 180385
     }
-  },
-  "verification_method": "deterministic_canonical_boundary_plus_official_gpt_5_5_evidence_cache"
+  }
 }

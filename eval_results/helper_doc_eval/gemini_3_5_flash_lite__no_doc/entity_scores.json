@@ -6,7 +6,7 @@
     "base_model_id": "gemini_3_5_flash_lite",
     "provider": "gemini",
     "model": "gemini-3.5-flash-lite",
-    "architecture": "True Omni",
+    "architecture": "Multimodal",
     "condition": "no_doc",
     "docs_root": null,
     "context_doc": null,

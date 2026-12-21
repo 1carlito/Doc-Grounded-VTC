@@ -3,12 +3,16 @@
 !.env.example
 .venv/
 .gpu_scratch/
-gpu_bundle_*.tar.gz
+*.tar.gz
+*.zip
 voice-code-bench/
 docs/audio/
 runs/
 logs/
 data/*.lock
+data/verifier_cache.json
+data/workspace_docs/*/metadata.subset.jsonl
+eval_results/*/metadata.active.jsonl
 __pycache__/
 *.pyc
 .DS_Store
