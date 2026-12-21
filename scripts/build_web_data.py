@@ -366,13 +366,13 @@ def main() -> int:
     out_dir.mkdir(parents=True, exist_ok=True)
     out_js = out_dir / "report_data.js"
     out_js.write_text(
-        "window.VCB_REPORT_DATA = " + json.dumps(payload, ensure_ascii=False, indent=2) + ";\n",
+        "window.VCB_REPORT_DATA=" + json.dumps(payload, ensure_ascii=False, separators=(",", ":")) + ";\n",
         encoding="utf-8",
     )
 
     k15_js = out_dir / "k15_docs.js"
     k15_js.write_text(
-        "window.VCB_K15_DOCS = " + json.dumps(k15_catalog, ensure_ascii=False) + ";\n",
+        "window.VCB_K15_DOCS=" + json.dumps(k15_catalog, ensure_ascii=False, separators=(",", ":")) + ";\n",
         encoding="utf-8",
     )
 
