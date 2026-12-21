@@ -1266,7 +1266,7 @@
       </div>
       <div class="prose">
         <p>
-          The main finding is that models improve on entity accuracy by more than double in some cases when they can do retrieval on a document containing entities that the speaker will be saying or referring to in the first pass, and even when the architecture restricts retrieval entirely, a 2-pass rewrite still improves accuracy with access to the repository document.
+          VoiceCodeBench showed that low word error rates do not guarantee usable software input when models transcribe technical speech from raw audio alone. Extending that evaluation to document-grounded transcription, reveals a clear divide between generic instructions and concrete entity context. General coding guides offer virtually no benefit, whereas giving a model access to a document of real project terms can more than double task success, even when spoken identifiers are surrounded by look-alike distractors. On capable multimodal models, this grounding introduces no regressions and allows smaller, lower-cost models to outperform much pricier ungrounded systems. Even when a speech architecture cannot read a document in the first pass, a grounded two-pass rewrite still substantially improves accuracy, hence the shared skills in this report which show a practical way to enhance existing tasks in industry.
         </p>
       </div>
     </section>
