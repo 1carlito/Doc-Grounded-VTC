@@ -1010,27 +1010,20 @@
       </div>
     </section>
 
-    <!-- Section 3: k15 Workspace Documents -->
+    <!-- Section 3: Example k15 Workspace Document -->
     <section id="sec-design">
       <div class="section-head">
         <div>
-          <h2>Inspect the 55 Transcript-Blind <code>k15</code> Workspace Documents</h2>
-          <p class="section-sub">Generated verbatim by <code>gpt-5.5</code> (<code>temperature=0</code>, <code>seed=42</code>) from target entity lists alone—never seeing the spoken transcript</p>
+          <h2>Example <code>k15</code> Workspace Document</h2>
+          <p class="section-sub">Generated verbatim by <code>gpt-5.5</code> (<code>temperature=0</code>, <code>seed=42</code>) from target entity lists alone—never seeing the spoken transcript.</p>
+        </div>
+        <div class="doc-actions">
+          <button class="action-btn active" type="button" id="k15HighlightBtn">Highlight Targets &amp; 15× Traps</button>
+          <button class="action-btn" type="button" id="k15CopyBtn">Copy .md</button>
         </div>
       </div>
       <div class="figure-block" id="sec-k15-docs">
-        <div class="doc-toolbar">
-          <div class="control-row" style="flex:1;min-width:260px;">
-            <label class="control-label" for="k15DocSelect">Recording</label>
-            <select class="model-select mono" id="k15DocSelect" style="flex:1;max-width:540px;"></select>
-          </div>
-          <div class="doc-actions">
-            <button class="action-btn active" type="button" id="k15HighlightBtn">Highlight Targets &amp; 15× Traps</button>
-            <button class="action-btn" type="button" id="k15CopyBtn">Copy .md</button>
-            <a class="action-btn" href="data/k15_workspace_docs_55.zip" download>Download All 55 (.zip)</a>
-          </div>
-        </div>
-        <div class="doc-meta-strip mono" id="k15MetaStrip"></div>
+        <div class="doc-meta-strip mono" id="k15MetaStrip" style="padding-bottom: 12px; border-bottom: 1px solid var(--rule); margin-bottom: 12px;"></div>
         <div class="doc-targets-row" id="k15TargetsRow"></div>
         <pre class="k15-pre"><code id="k15ViewerCode"></code></pre>
       </div>
@@ -1144,12 +1137,10 @@
       <div class="section-head">
         <div>
           <h2>Example Skills</h2>
-          <p class="section-sub">Two production patterns: grounding against an existing IDE workspace vs. building an entity memory from user-flagged errors where no codebase exists.</p>
         </div>
       </div>
       <div class="prose">
         <p>
-          Because generic domain guides add ~0% improvement while a compact ~1–2k-token entity document more than doubles exact task accuracy without distractor regressions, deploying document-grounded transcription breaks cleanly into two patterns depending on whether an explicit workspace already exists:
         </p>
         <ol>
           <li><strong>IDE &amp; Coding-Agent Skill (Pre-Existing Workspace):</strong> Inside an IDE or terminal agent, ground-truth entities already live on disk. The skill compiles a cached workspace snapshot (active editor tabs, shallow file paths, <code>.env.example</code> keys, script targets, and Git refs) and passes it alongside audio in 1 multimodal call—or as a 2-pass repair step over an audio-only STT stream—reusing provider prompt caching across turns to cut context token cost by 80%–90% (and pairing naturally on self-hosted GPUs with context-aware interleaved batching studied for WhisperX in our <a class="inline-link" href="https://arxiv.org/abs/2608.31170" target="_blank" rel="noopener">other work, arXiv:2608.31170</a>).</li>
@@ -1661,21 +1652,12 @@ You are an exact, verbatim dictation and entity disambiguation system.
       if (!K15_DOCS.length || !metaEl) return;
       const docObj = K15_DOCS.find(d => d.audio_id === activeK15Id) || K15_DOCS[0];
       metaEl.innerHTML = `
-        <span>Generator: ${escapeHtml(docObj.generator_model)} (transcript-blind, temp=0, seed=42) · ${docObj.words} words · ${docObj.lines} lines</span>
+        <span>${escapeHtml(docObj.audio_id)}.md · ${escapeHtml(docObj.title)} (${docObj.words} words · ${docObj.lines} lines)</span>
         <span><mark class="k15-target">${docObj.target_count} spoken targets</mark> &nbsp;·&nbsp; <mark class="k15-trap">${docObj.distractor_count} sibling traps (15×)</mark></span>`;
       document.getElementById("k15TargetsRow").innerHTML = docObj.targets.map(t =>
         `<span class="target-tag mono"><span style="color:var(--text-muted)">${escapeHtml(t.type)}:</span> ${escapeHtml(t.canonical)}</span>`
       ).join("");
       document.getElementById("k15ViewerCode").innerHTML = formatK15Markdown(docObj, k15HighlightOn);
-    }
-
-    function openInK15Inspector(audioId) {
-      if (!K15_DOCS.some(d => d.audio_id === audioId)) return;
-      activeK15Id = audioId;
-      const sel = document.getElementById("k15DocSelect");
-      if (sel) sel.value = audioId;
-      renderK15Inspector();
-      document.getElementById("sec-k15-docs").scrollIntoView({ behavior: "smooth" });
     }
 
     /* Wire controls */
@@ -1735,17 +1717,6 @@ You are an exact, verbatim dictation and entity disambiguation system.
           skillCopyBtn.textContent = "Copied Skill";
           setTimeout(() => { skillCopyBtn.textContent = "Copy Skill"; }, 1600);
         } catch (_) {}
-      });
-    }
-
-    const k15Select = document.getElementById("k15DocSelect");
-    if (k15Select && K15_DOCS.length) {
-      k15Select.innerHTML = K15_DOCS.map(d =>
-        `<option value="${d.audio_id}" ${d.audio_id === activeK15Id ? "selected" : ""}>${d.audio_id.slice(-3)} · ${d.title} (${d.target_count} targets · ${d.words}w)</option>`
-      ).join("");
-      k15Select.addEventListener("change", e => {
-        activeK15Id = e.target.value;
-        renderK15Inspector();
       });
     }
 
