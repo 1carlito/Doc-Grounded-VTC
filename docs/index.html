@@ -1224,6 +1224,11 @@
         <p>
           Traditional speech models, including standard acoustic transducers and fixed-prompt models like <code>Whisper</code>, map audio directly to words with little or no room for an external reference file, and therefore require a separate second-pass repair step. Even among newer speech-enabled language models that connect an audio encoder to a text model, narrow training on audio-to-transcript pairs alone often weakens their ability to use long written context. In a single pass, dedicated transcription endpoints such as <code>gemini-transcribe-1</code> ignore the attached document completely and return identical transcripts with or without it. Several smaller open-weight models also break down when given a full project document, repeating prompt instructions, hitting output limits, or copying unspoken distractor terms into the transcript. Reliable single-pass grounding currently depends on multimodal models trained to follow long text context and audio together.
         </p>
+
+        <h3>Offline batch evaluation versus live streaming latency</h3>
+        <p>
+          All experiments in this report run as offline batch requests over complete recordings. We have not measured how transcription latency and second-pass overhead extend to live streaming scenarios, such as an interactive voice coding agent or real-time dictation in a doctor's consultation room.
+        </p>
       </div>
     </section>
 
@@ -1267,7 +1272,7 @@
       <div class="prose">
         <p>
           VoiceCodeBench showed that low word error rates do not guarantee usable software input when models transcribe technical speech from raw audio alone. Extending that evaluation to document-grounded transcription, reveals a clear divide between generic instructions and concrete entity context. General coding guides offer virtually no benefit, whereas giving a model access to a document of real project terms can more than double task success, even when spoken identifiers are surrounded by look-alike distractors.
-          On capable multimodal models, this grounding introduces no regressions and allows smaller, lower-cost models to outperform much pricier ungrounded systems. Even when a speech architecture cannot read a document in the first pass, a grounded two-pass rewrite still substantially improves accuracy, hence the shared skills in this report which show a practical way to enhance existing tasks in industry. I see many more engineers prompting coding tools by voice in the months and years to come, this is a simple but effective approach enhancing Voice to Code.  
+          On capable multimodal models, this grounding introduces no regressions and allows smaller, lower-cost models to outperform much pricier ungrounded systems. Even when a speech architecture cannot read a document in the first pass, a grounded two-pass rewrite still substantially improves accuracy, hence the shared skills in this report which show a practical way to enhance existing tasks in industry. For very large codebases where models can't handle the sheer bulk of entities packed into a single reference document, a natural next step is configuring and evaluating targeted retrieval to shortlist only the most relevant entities during a certain part of transcription. Thanks for reading.
         </p>
       </div>
     </section>
