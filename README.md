@@ -1,4 +1,4 @@
-# Doc-Grounded-VTC — Document-Grounded Voice-to-Code
+# Doc-Grounded-VTC: Document-Grounded Voice-to-Code
 
 Interactive technical report, evaluation suite, frozen `k15` repository entity documents, and copyable dictation skills built on [BeSimple AI's VoiceCodeBench](https://huggingface.co/datasets/besimple-ai/voice-code-bench) (`arXiv:2608.28916v2`).
 
@@ -20,12 +20,12 @@ Interactive technical report, evaluation suite, frozen `k15` repository entity d
 
 ## Repository Layout
 
-* `docs/` — Static web report (`docs/index.html`), precomputed data (`docs/data/`), social preview card (`docs/og-card.png`), Vercel config (`docs/vercel.json`), and copyable skill files (`docs/skills/`).
-* `prompts/` — Single-pass transcription prompt, 2-pass repair prompt, static CS guide, and workspace-doc generator prompt.
-* `data/workspace_docs/k15/` — Transcript-blind `gpt-5.5`-generated `k15` Markdown workspace documents (`docs/`) and per-entity distractor audits (`audit/`) for the 55 `technical_it_dev` recordings.
-* `eval_results/` — Logged transcripts, entity judgments, and leaderboard CSVs across commercial API models (`helper_doc_eval/`), open-weight GPU Speech-LLMs (`helper_doc_eval_gpu/`), and 2-pass post-ASR repair (`pass2_skill_eval/`).
-* `scripts/` — Single-pass API runner (`run_doc_eval.py`), GPU runner (`run_gpu_doc_eval.py`), 2-pass runner (`run_pass2_eval.py`), workspace-doc generator (`generate_workspace_docs.py`), and web data builder (`build_web_data.py`).
-
+* `docs/`: Static web report (`docs/index.html`), precomputed data (`docs/data/`), social preview card (`docs/og-card.png`), Vercel config (`docs/vercel.json`), and copyable skill files (`docs/skills/`).
+* `prompts/`: Single-pass transcription prompt, 2-pass repair prompt, static CS guide, and workspace-doc generator prompt.
+* `data/workspace_docs/k15/`: Transcript-blind `gpt-5.5`-generated `k15` Markdown workspace documents (`docs/`) and per-entity distractor audits (`audit/`) for the 55 `technical_it_dev` recordings.
+* `eval_results/`: Logged transcripts, entity judgments, and leaderboard CSVs across commercial API models (`helper_doc_eval/`), open-weight GPU Speech-LLMs (`helper_doc_eval_gpu/`), and 2-pass post-ASR repair (`pass2_skill_eval/`).
+* `scripts/`: Single-pass API runner (`run_doc_eval.py`), GPU runner (`run_gpu_doc_eval.py`), 2-pass runner (`run_pass2_eval.py`), workspace-doc generator (`generate_workspace_docs.py`), and web data builder (`build_web_data.py`).
+  
 ## Reproducing
 
 1. Copy `.env.example` to `.env` and populate the required API keys, then clone the upstream VoiceCodeBench dataset into `./voice-code-bench`:
