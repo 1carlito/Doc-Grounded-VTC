@@ -239,7 +239,18 @@ def main() -> int:
                 "identical_no_vs_k15": same_55,
             }
             evaluated_models.append(entry)
-            gpu_models_list.append(entry)
+            gpu_models_list.append({
+                "id": mid,
+                "name": spec.hf_repo,
+                "leaderboard_rank": spec.rank,
+                "params_b": spec.approx_params_b,
+                "max_ctx": spec.max_ctx_tokens,
+                "status": "completed",
+                "conditions": {
+                    c: {"tsr": cond_data[c]["tsr"]}
+                    for c in ("no_doc", "tier1_doc", "k15_doc")
+                },
+            })
         else:
             st_info = gpu_status_map.get(mid, {})
             raw_status = st_info.get("status", "not_run")
@@ -254,15 +265,15 @@ def main() -> int:
             gpu_models_list.append({
                 "id": mid,
                 "name": spec.hf_repo,
-                "vendor": spec.hf_repo.split("/")[0],
-                "architecture": "Open Speech-LLM",
-                "access": "Open Weights",
                 "leaderboard_rank": spec.rank,
                 "params_b": spec.approx_params_b,
                 "max_ctx": spec.max_ctx_tokens,
                 "status": raw_status,
                 "status_note": note,
-                "partial_conditions": cond_data,
+                "partial_conditions": {
+                    c: {"tsr": cond_data[c]["tsr"]}
+                    for c in cond_data
+                },
             })
 
     evaluated_models.sort(key=lambda m: (-m["conditions"]["k15_doc"]["tsr"], -m["conditions"]["k15_doc"]["ctem"]))

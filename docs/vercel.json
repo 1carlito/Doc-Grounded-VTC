@@ -1,4 +1,10 @@
 {
   "version": 2,
-  "cleanUrls": true
+  "cleanUrls": true,
+  "rewrites": [
+    {
+      "source": "/og-card.png",
+      "destination": "https://raw.githubusercontent.com/1carlito/Doc-Grounded-VTC/main/docs/og-card.png"
+    }
+  ]
 }
