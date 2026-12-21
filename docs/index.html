@@ -18,6 +18,7 @@
       --surface-subtle: #F6F7F9;
       --code-bg: #F4F5F7;
       --row-hover: rgba(15, 23, 42, 0.024);
+      --row-hover-solid: #F8F9FB;
       --rule: #E5E7EB;
       --rule-subtle: #EFF1F4;
       --rule-header: #D1D5DB;
@@ -56,6 +57,7 @@
       --surface-subtle: #13171F;
       --code-bg: #13171F;
       --row-hover: rgba(255, 255, 255, 0.026);
+      --row-hover-solid: #11151C;
       --rule: #222833;
       --rule-subtle: #171C24;
       --rule-header: #2E3644;
@@ -370,10 +372,72 @@
       border-bottom-color: var(--accent);
     }
 
-    /* Borderless Flush Tables */
+    /* Borderless Flush Tables & Horizontal Swipe Affordances */
+    .table-scroll-bar {
+      display: none;
+      justify-content: flex-end;
+      align-items: center;
+      margin-bottom: 8px;
+    }
+    .table-scroll-bar.visible {
+      display: flex;
+    }
+    .scroll-cue-btn {
+      appearance: none;
+      border: none;
+      background: var(--surface-subtle);
+      color: var(--accent);
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+    .scroll-cue-btn:hover {
+      background: var(--accent-soft);
+      color: var(--accent-soft-text);
+    }
+    .table-scroll-shell {
+      position: relative;
+    }
+    .table-scroll-shell::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      right: 0;
+      bottom: 8px;
+      width: 44px;
+      background: linear-gradient(to right, transparent, var(--bg));
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 0.18s ease;
+      z-index: 3;
+    }
+    .table-scroll-shell.can-scroll-right::after {
+      opacity: 1;
+    }
     .table-wrap {
       overflow-x: auto;
       -webkit-overflow-scrolling: touch;
+      scrollbar-width: thin;
+      scrollbar-color: var(--rule-header) var(--rule-subtle);
+      padding-bottom: 4px;
+    }
+    .table-wrap::-webkit-scrollbar {
+      height: 6px;
+    }
+    .table-wrap::-webkit-scrollbar-track {
+      background: var(--rule-subtle);
+      border-radius: 999px;
+    }
+    .table-wrap::-webkit-scrollbar-thumb {
+      background: var(--rule-header);
+      border-radius: 999px;
     }
     table {
       width: 100%;
@@ -387,24 +451,50 @@
       text-transform: uppercase;
       letter-spacing: 0.055em;
       color: var(--text-muted);
-      padding: 10px 16px 12px;
+      padding: 10px 15px 12px;
       border-bottom: 1px solid var(--rule-header);
       white-space: nowrap;
       user-select: none;
+      vertical-align: bottom;
+    }
+    .th-sub {
+      display: block;
+      font-size: 10px;
+      font-weight: 500;
+      text-transform: none;
+      letter-spacing: 0.01em;
+      color: var(--text-muted);
+      margin-top: 2px;
+      opacity: 0.88;
     }
     th:first-child, td:first-child { padding-left: 0; }
     th:last-child, td:last-child { padding-right: 0; }
-    th.sortable { cursor: pointer; transition: color 0.12s ease; }
+    th.sortable { cursor: pointer; transition: color 0.12s ease, border-color 0.12s ease; }
     th.sortable:hover { color: var(--text); }
-    th.sorted { color: var(--text); }
+    th.sorted { color: var(--text); border-bottom-color: var(--text); }
     th.num, td.num { text-align: right; white-space: nowrap; }
     td {
-      padding: 14px 16px;
+      padding: 14px 15px;
       border-bottom: 1px solid var(--rule-subtle);
       vertical-align: middle;
     }
     tbody tr:last-child td { border-bottom: none; }
     tbody tr:hover td { background: var(--row-hover); }
+    #mainTable th:first-child,
+    #mainTable td:first-child {
+      position: sticky;
+      left: 0;
+      z-index: 2;
+      background: var(--bg);
+    }
+    #mainTable tbody tr:hover td:first-child {
+      background: var(--row-hover-solid);
+    }
+    .is-scrolled-x #mainTable th:first-child,
+    .is-scrolled-x #mainTable td:first-child {
+      box-shadow: 1px 0 0 var(--rule);
+      padding-right: 16px;
+    }
 
     /* Quiet Inline Metadata & Semantic Dots (Replaces Pastel Pill Confetti) */
     .meta-tag {
@@ -856,7 +946,7 @@
     <section id="sec-leaderboard">
       <div class="section-head">
         <div>
-          <h2>3-Tier Context Benchmark Leaderboard</h2>
+          <h2>3-Tier Context Leaderboard</h2>
         </div>
         <div class="segmented" id="tableFilter">
           <button class="seg-btn active" data-filter="all" id="tabAllBtn">All Models + Baselines</button>
@@ -865,11 +955,16 @@
         </div>
       </div>
       <div class="figure-block">
-        <div class="table-wrap">
-          <table id="mainTable">
-            <thead id="tableHead"></thead>
-            <tbody id="tableBody"></tbody>
-          </table>
+        <div class="table-scroll-bar" id="mainTableScrollBar">
+          <button class="scroll-cue-btn" type="button" id="mainTableScrollBtn">Swipe / scroll right for Entity Match &amp; WER →</button>
+        </div>
+        <div class="table-scroll-shell" id="mainTableShell">
+          <div class="table-wrap" id="mainTableWrap">
+            <table id="mainTable">
+              <thead id="tableHead"></thead>
+              <tbody id="tableBody"></tbody>
+            </table>
+          </div>
         </div>
         <div class="table-note" id="tableFootnote"></div>
       </div>
@@ -891,9 +986,9 @@
                 <tr>
                   <th>Token Category</th>
                   <th class="num">Targets</th>
-                  <th class="num">No Doc</th>
-                  <th class="num">Static CS Guide</th>
-                  <th class="num">Repo Entity Doc</th>
+                  <th class="num">No Doc Recall</th>
+                  <th class="num">Static Guide Recall</th>
+                  <th class="num">Repo Doc Recall</th>
                   <th class="num">Δ Lift</th>
                   <th class="range-cell">
                     <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
@@ -914,7 +1009,7 @@
     <section id="sec-cost">
       <div class="section-head">
         <div>
-          <h2>Cheaper Models + Repo Context Beat Expensive Leaderboard Models</h2>
+          <h2>Cheaper Models + Repo Context Beat Expensive (Blind) Models</h2>
           <p class="section-sub">Five direct head-to-head matchups from our 55-clip run where a lower-cost model given a repository entity doc outperforms higher-ranked, pricier ungrounded systems.</p>
         </div>
       </div>
@@ -1122,12 +1217,12 @@
       <div class="prose">
         <h3>Why the full Open ASR Leaderboard is not evaluated across all three context tiers</h3>
         <p>
-          Of the 77–85 models tracked on the Hugging Face Open ASR Leaderboard (<code>v1.18.0</code> / <code>v1.19.1</code>), 52 models (68%) expose no free-form document input at all—either because they are pure acoustic recognizers, closed dictation apps, or APIs restricted to short keyword arrays—while <code>openai/gpt-transcribe</code> caps its <code>prompt</code> field at 8,192 characters (too small for longer <code>k15</code> workspace files). Among the open-weight Speech-LLMs that do accept long text prompts, 9 larger checkpoints (<code>7B–30B</code> parameters, including <code>Nemotron-3.5-Transcribe-30B-A4B</code>, <code>SOV-Transcribe-1</code>, and <code>Voxtral-Small-24B</code>) exceed our single-GPU <code>≤4B</code> evaluation budget (NVIDIA T4, 16 GB VRAM). From the 15 <code>≤4B</code> open-weight candidates and 6 commercial APIs selected (21 total), two models (<code>granite-speech-4.1-2b</code> and <code>granite-4.0-1b-speech</code>) overflowed 4,096-token context windows on full repo docs and two (<code>Voxtral-Mini-4B-Realtime</code> and <code>Audio8-ASR-0.1B</code>) failed pre-flight checks, yielding the 17 models evaluated across all three tiers alongside 12 official raw-audio baselines on the 55-clip <code>technical_it_dev</code> developer split.
+          Of the 77–85 models tracked on the Hugging Face Open ASR Leaderboard (<code>v1.18.0</code> / <code>v1.19.1</code>), 52 models (68%) expose no free-form document input. Either because they are pure acoustic recognizers, closed dictation apps, or APIs restricted to short keyword arrays, while <code>openai/gpt-transcribe</code> caps its <code>prompt</code> field (too small for longer <code>k15</code> workspace files). Among the open-weight Speech-LLMs that do accept long text prompts, nine of the larger open-weight models exceed the single-GPU (NVIDIA T4, 16 GB VRAM) used for the evaluation. From the 15 <code>≤4B</code> open-weight candidates and 6 commercial APIs selected (21 total), two models (<code>granite-speech-4.1-2b</code> and <code>granite-4.0-1b-speech</code>) overflowed 4,096-token context windows on full repo docs and two (<code>Voxtral-Mini-4B-Realtime</code> and <code>Audio8-ASR-0.1B</code>) failed at run time, yielding the 17 models evaluated across all three tiers alongside 12 official raw-audio baselines on the 55-clip <code>technical_it_dev</code> developer split.
         </p>
 
         <h3>Why many speech architectures cannot handle a repository document in a single forward pass</h3>
         <p>
-          Non-LLM acoustic architectures—such as <code>CTC</code> encoders, <code>RNN-T</code> / <code>TDT</code> transducers (<code>Parakeet-TDT</code>, <code>Zipformer</code>), and fixed-prompt encoder-decoders like <code>Whisper</code> (capped at 224 prompt tokens)—map audio frames directly to text tokens with no mechanism to read a ~1,000–2,000-word Markdown reference, requiring a 2-pass post-ASR repair step instead. Even among Speech-LLMs that project an audio encoder into a pretrained LLM decoder (<code>Qwen3</code>, <code>Granite</code>, <code>Ministral</code>), narrow ASR-only fine-tuning on <code>(audio → transcript)</code> pairs often erodes long-context instruction following: in a single forward pass, dedicated speech endpoints like <code>gemini-transcribe-1</code> ignore the document entirely (55/55 byte-identical outputs), while several small open-weight Speech-LLMs collapse when conditioned on a full repository document—echoing prompt instructions (<code>Rumble-2-Flash</code>), hitting generation caps alongside diarization tags (<code>MOSS-Transcribe-Diarize</code>), or dumping unspoken distractors into the transcript (<code>granite-speech-5.0-2b</code>, 88.3% WER). Reliable single-pass document grounding currently depends on models trained jointly to follow interleaved audio and long-text instructions.
+          Non-LLM acoustic architectures—such as <code>CTC</code> encoders, <code>RNN-T</code> / <code>TDT</code> transducers (<code>Parakeet-TDT</code>, <code>Zipformer</code>), and fixed-prompt encoder-decoders like <code>Whisper</code> (capped at 224 prompt tokens), map audio frames directly to text tokens with no mechanism to read a ~2,000-word Markdown reference, requiring a 2-pass post-ASR repair step instead. Even among Speech-LLMs that project an audio encoder into a pretrained LLM decoder (<code>Qwen3</code>, <code>Granite</code>, <code>Ministral</code>), narrow ASR-only fine-tuning on <code>(audio → transcript)</code> pairs often erodes long-context instruction following: in a single forward pass, dedicated speech endpoints like <code>gemini-transcribe-1</code> ignore the document entirely (55/55 byte-identical outputs). Furthermore, several small open-weight Speech-LLMs collapse when conditioned on a full repository document—echoing prompt instructions (<code>Rumble-2-Flash</code>), hitting generation caps alongside diarization tags (<code>MOSS-Transcribe-Diarize</code>), or dumping unspoken distractors into the transcript (<code>granite-speech-5.0-2b</code>, 88.3% WER). Reliable single-pass document grounding currently depends on models trained jointly to follow interleaved audio and long-text instructions.
         </p>
       </div>
     </section>
@@ -1410,9 +1505,24 @@ You are an exact, verbatim dictation and entity disambiguation system.
     }
 
     /* 2. Render Table 1 */
-    function sortMark(key) {
-      if (sortKey !== key) return "";
-      return sortAsc ? " ↑" : " ↓";
+    function updateMainTableScrollCue() {
+      const wrap = document.getElementById("mainTableWrap");
+      const shell = document.getElementById("mainTableShell");
+      const bar = document.getElementById("mainTableScrollBar");
+      const btn = document.getElementById("mainTableScrollBtn");
+      if (!wrap || !shell || !bar || !btn) return;
+      const maxScroll = wrap.scrollWidth - wrap.clientWidth;
+      const hasOverflow = maxScroll > 6;
+      bar.classList.toggle("visible", hasOverflow);
+      const canRight = hasOverflow && wrap.scrollLeft < maxScroll - 8;
+      const scrolledLeft = hasOverflow && wrap.scrollLeft > 4;
+      shell.classList.toggle("can-scroll-right", canRight);
+      shell.classList.toggle("is-scrolled-x", scrolledLeft);
+      if (hasOverflow) {
+        btn.textContent = canRight
+          ? "Swipe / scroll right for Entity Match & WER →"
+          : "← Scroll back to TSR columns";
+      }
     }
 
     function renderTable() {
@@ -1427,8 +1537,8 @@ You are an exact, verbatim dictation and entity disambiguation system.
             <th>Open-Weight Model</th>
             <th>Params / Max Ctx</th>
             <th class="num">No Doc TSR</th>
-            <th class="num">Static CS Guide</th>
-            <th class="num">Repo Entity Doc</th>
+            <th class="num">Static CS Guide TSR</th>
+            <th class="num">Repo Entity Doc TSR</th>
             <th class="num">Status</th>
           </tr>`;
         body.innerHTML = DATA.gpu_roster.map(g => {
@@ -1458,20 +1568,21 @@ You are an exact, verbatim dictation and entity disambiguation system.
           </tr>`;
         }).join("");
         foot.innerHTML = `Roster selected from all ≤4B open-weight Speech-LLMs on the HF Open ASR Leaderboard <code>v1.18.0</code> snapshot (77 models); parenthetical ranks reflect <code>v1.19.1</code> (Dec 15, 2026, 85 models, which added <code>#9 AISpeech/aispeech-ASR-1206-hf</code> and <code>#16 SperoAI/odesa-1-mini</code>). Note: HF's <code>VoiceCodeBench Entity Match</code> column scores all 300 clips across 8 domains with <code>Qwen/Qwen3.8-27B</code> and Whisper WER, whereas our benchmark scores the hardest 55-clip <code>technical_it_dev</code> split using VoiceCodeBench's official <code>gpt-5.5</code> verifier and format-invariant lattice WER. Under single-pass unchunked evaluation, <code>MOSS-Transcribe-Diarize</code> includes inline <code>[t0-t1]</code> diarization tags (11.3% <code>No Doc</code> WER once stripped), <code>ARK-ASR-0.6B</code> uses a 30s audio window without 30s chunking, and <code>Rumble-2-Flash</code> echoes the shared JSON prompt on 31/55 <code>No Doc</code> clips.`;
+        requestAnimationFrame(updateMainTableScrollCue);
         return;
       }
 
       head.innerHTML = `
         <tr>
-          <th class="sortable ${sortKey === 'name' ? 'sorted' : ''}" onclick="setSort('name')">Model${sortMark('name')}</th>
+          <th class="sortable ${sortKey === 'name' ? 'sorted' : ''}" onclick="setSort('name')">Model</th>
           <th>Architecture</th>
-          <th class="num sortable ${sortKey === 'no_tsr' ? 'sorted' : ''}" onclick="setSort('no_tsr')">No Doc TSR${sortMark('no_tsr')}</th>
-          <th class="num sortable ${sortKey === 't1_tsr' ? 'sorted' : ''}" onclick="setSort('t1_tsr')">Static CS Guide${sortMark('t1_tsr')}</th>
-          <th class="num sortable ${sortKey === 'k15_tsr' ? 'sorted' : ''}" onclick="setSort('k15_tsr')">Repo Entity Doc${sortMark('k15_tsr')}</th>
-          <th class="num sortable ${sortKey === 'delta' ? 'sorted' : ''}" onclick="setSort('delta')">Δ TSR (Flips)${sortMark('delta')}</th>
-          <th class="num sortable ${sortKey === 'ctem' ? 'sorted' : ''}" onclick="setSort('ctem')">Entity Match${sortMark('ctem')}</th>
-          <th class="num sortable ${sortKey === 'wer' ? 'sorted' : ''}" onclick="setSort('wer')">WER${sortMark('wer')}</th>
-          <th class="num">Distractor Hits</th>
+          <th class="num sortable ${sortKey === 'no_tsr' ? 'sorted' : ''}" onclick="setSort('no_tsr')">No Doc TSR<span class="th-sub">Task Success %</span></th>
+          <th class="num sortable ${sortKey === 't1_tsr' ? 'sorted' : ''}" onclick="setSort('t1_tsr')">Static CS Guide TSR<span class="th-sub">Task Success %</span></th>
+          <th class="num sortable ${sortKey === 'k15_tsr' ? 'sorted' : ''}" onclick="setSort('k15_tsr')">Repo Entity Doc TSR<span class="th-sub">Task Success %</span></th>
+          <th class="num sortable ${sortKey === 'delta' ? 'sorted' : ''}" onclick="setSort('delta')">Δ TSR (Flips)<span class="th-sub">Repo vs. No Doc</span></th>
+          <th class="num sortable ${sortKey === 'ctem' ? 'sorted' : ''}" onclick="setSort('ctem')">Entity Match (CTEM)<span class="th-sub">No → Static → Repo</span></th>
+          <th class="num sortable ${sortKey === 'wer' ? 'sorted' : ''}" onclick="setSort('wer')">WER<span class="th-sub">No → Static → Repo</span></th>
+          <th class="num">Distractor Hits<span class="th-sub">Repo Doc (3,900 traps)</span></th>
         </tr>`;
 
       let rows = DATA.evaluated_models.map(m => ({
@@ -1486,10 +1597,12 @@ You are an exact, verbatim dictation and entity disambiguation system.
         delta: m.k15_stats.delta_tsr,
         flips: `+${m.k15_stats.fixed}/-${m.k15_stats.broken}`,
         pval: m.k15_stats.p_value,
-        ctem: m.conditions.k15_doc.ctem,
         no_ctem: m.conditions.no_doc.ctem,
-        wer: m.conditions.k15_doc.wer,
+        t1_ctem: m.conditions.tier1_doc.ctem,
+        ctem: m.conditions.k15_doc.ctem,
         no_wer: m.conditions.no_doc.wer,
+        t1_wer: m.conditions.tier1_doc.wer,
+        wer: m.conditions.k15_doc.wer,
         dhr: `${m.conditions.k15_doc.dhr.toFixed(2)}% (${m.conditions.k15_doc.dhr_hits}/3900)`
       }));
 
@@ -1503,10 +1616,12 @@ You are an exact, verbatim dictation and entity disambiguation system.
             t1_tsr: null,
             k15_tsr: null,
             delta: null,
-            ctem: b.ctem,
             no_ctem: b.ctem,
-            wer: b.wer,
+            t1_ctem: null,
+            ctem: b.ctem,
             no_wer: b.wer,
+            t1_wer: null,
+            wer: b.wer,
             dhr: "—"
           });
         });
@@ -1532,8 +1647,8 @@ You are an exact, verbatim dictation and entity disambiguation system.
             <td class="num mono" style="color:var(--text-muted)">—</td>
             <td class="num mono" style="color:var(--text-muted)">—</td>
             <td class="num mono" style="color:var(--text-muted)">raw-only</td>
-            <td class="num mono">${r.no_ctem.toFixed(1)}%</td>
-            <td class="num mono">${r.no_wer.toFixed(1)}%</td>
+            <td class="num mono">${r.no_ctem.toFixed(1)}% <span style="color:var(--text-muted);font-size:11.5px">(no doc)</span></td>
+            <td class="num mono">${r.no_wer.toFixed(1)}% <span style="color:var(--text-muted);font-size:11.5px">(no doc)</span></td>
             <td class="num mono" style="color:var(--text-muted)">—</td>
           </tr>`;
         }
@@ -1547,13 +1662,14 @@ You are an exact, verbatim dictation and entity disambiguation system.
           <td class="num mono">${r.t1_tsr.toFixed(1)}%</td>
           <td class="num mono"><strong>${r.k15_tsr.toFixed(1)}%</strong></td>
           <td class="num mono ${deltaCls}">${sign}${r.delta.toFixed(1)} <span style="font-weight:400;font-size:11.5px;color:var(--text-muted)">(${r.flips})</span></td>
-          <td class="num mono"><span style="color:var(--text-muted)">${r.no_ctem.toFixed(1)} →</span> <strong>${r.ctem.toFixed(1)}%</strong></td>
-          <td class="num mono"><span style="color:var(--text-muted)">${r.no_wer.toFixed(1)} →</span> <strong>${r.wer.toFixed(1)}%</strong></td>
+          <td class="num mono"><span style="color:var(--text-muted)">${r.no_ctem.toFixed(1)} → ${r.t1_ctem.toFixed(1)} →</span> <strong>${r.ctem.toFixed(1)}%</strong></td>
+          <td class="num mono"><span style="color:var(--text-muted)">${r.no_wer.toFixed(1)} → ${r.t1_wer.toFixed(1)} →</span> <strong>${r.wer.toFixed(1)}%</strong></td>
           <td class="num mono" style="color:var(--text-secondary)">${r.dhr}</td>
         </tr>`;
       }).join("");
 
       foot.innerHTML = `All scores evaluated on the same 55 <code>technical_it_dev</code> recordings (260 entities) with VoiceCodeBench's official <code>gpt-5.5</code> entity verifier and format-invariant lattice WER. Raw-audio baselines (<code>VCB Raw</code>) do not accept full workspace documents in a single pass and are shown as ungrounded reference bars (<code>deepgram/nova-3</code> streaming also achieves 41.8% TSR on this split).`;
+      requestAnimationFrame(updateMainTableScrollCue);
     }
 
     function setSort(k) {
@@ -1742,6 +1858,20 @@ You are an exact, verbatim dictation and entity disambiguation system.
       });
     }
 
+    const mainTableWrap = document.getElementById("mainTableWrap");
+    const mainTableScrollBtn = document.getElementById("mainTableScrollBtn");
+    if (mainTableWrap) {
+      mainTableWrap.addEventListener("scroll", updateMainTableScrollCue, { passive: true });
+      window.addEventListener("resize", updateMainTableScrollCue);
+    }
+    if (mainTableScrollBtn && mainTableWrap) {
+      mainTableScrollBtn.addEventListener("click", () => {
+        const maxScroll = mainTableWrap.scrollWidth - mainTableWrap.clientWidth;
+        const goRight = mainTableWrap.scrollLeft < maxScroll - 8;
+        mainTableWrap.scrollTo({ left: goRight ? maxScroll : 0, behavior: "smooth" });
+      });
+    }
+
     document.getElementById("tabEvalBtn").textContent = `3-Tier Evaluated (${DATA.evaluated_models.length})`;
     document.getElementById("tabAllBtn").textContent = `All Models + Baselines (${DATA.evaluated_models.length + DATA.vcb_baselines.length})`;
     document.getElementById("tabGpuBtn").textContent = `Open-Weight GPU (${DATA.gpu_roster.length})`;
@@ -1751,6 +1881,7 @@ You are an exact, verbatim dictation and entity disambiguation system.
     renderEntityTable();
     renderK15Inspector();
     renderSkillBox();
+    updateMainTableScrollCue();
   </script>
 </body>
 </html>
