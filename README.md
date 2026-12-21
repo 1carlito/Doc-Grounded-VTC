@@ -2,7 +2,7 @@
 
 Interactive technical report, evaluation suite, frozen `k15` repository entity documents, and copyable dictation skills built on [BeSimple AI's VoiceCodeBench](https://huggingface.co/datasets/besimple-ai/voice-code-bench) (`arXiv:2608.28916v2`).
 
-* Interactive web report & leaderboard: [docs/index.html](docs/index.html)
+* Live interactive report & leaderboard: https://doc-grounded-vtc.vercel.app (source: [docs/index.html](docs/index.html))
 * Copyable production skills:
   * IDE workspace voice-to-code skill: [docs/skills/ide_workspace_skill.md](docs/skills/ide_workspace_skill.md)
   * Non-IDE flagged-error entity memory skill (clinical OS / desktop dictation): [docs/skills/flagged_error_memory_skill.md](docs/skills/flagged_error_memory_skill.md)
