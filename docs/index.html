@@ -32,6 +32,28 @@
       --accent-soft-text: #0F766E;
       --blue-fill: #2563EB;
       --blue-text: #1D4ED8;
+      --gpt-fill: #4ADE80;
+      --gpt-end: #22C55E;
+      --gpt-fg: #052E16;
+      --gemini-fill: #065F46;
+      --gemini-end: #064E3B;
+      --gemini-fg: #FFFFFF;
+      --anth-fill: #D97757;
+      --anth-end: #C25E3E;
+      --qwen-fill: #6366F1;
+      --qwen-end: #4F46E5;
+      --mistral-fill: #F97316;
+      --mistral-end: #EA580C;
+      --ibm-fill: #0284C7;
+      --ibm-end: #0369A1;
+      --open-fill: #475569;
+      --open-end: #334155;
+      --pill-pos-bg: #ECFDF5;
+      --pill-pos-bd: #6EE7B7;
+      --pill-pos-fg: #052E16;
+      --pill-neg-bg: #FEF2F2;
+      --pill-neg-bd: #FCA5A5;
+      --pill-neg-fg: #7F1D1D;
       --bar-nodoc: #CBD5E1;
       --bar-tier1: #94A3B8;
       --warn: #B45309;
@@ -71,6 +93,28 @@
       --accent-soft-text: #5EEAD4;
       --blue-fill: #3B82F6;
       --blue-text: #93C5FD;
+      --gpt-fill: #4ADE80;
+      --gpt-end: #22C55E;
+      --gpt-fg: #052E16;
+      --gemini-fill: #065F46;
+      --gemini-end: #064E3B;
+      --gemini-fg: #FFFFFF;
+      --anth-fill: #E07A5F;
+      --anth-end: #C85D41;
+      --qwen-fill: #818CF8;
+      --qwen-end: #6366F1;
+      --mistral-fill: #FB923C;
+      --mistral-end: #EA580C;
+      --ibm-fill: #38BDF8;
+      --ibm-end: #0284C7;
+      --open-fill: #64748B;
+      --open-end: #475569;
+      --pill-pos-bg: #064E3B;
+      --pill-pos-bd: #10B981;
+      --pill-pos-fg: #ECFDF5;
+      --pill-neg-bg: #450A0A;
+      --pill-neg-bd: #F87171;
+      --pill-neg-fg: #FEE2E2;
       --bar-nodoc: #2D3544;
       --bar-tier1: #556072;
       --warn: #F59E0B;
@@ -486,22 +530,45 @@
     }
     .sc-point {
       cursor: pointer;
+      transition: opacity 0.16s ease;
+    }
+    .sc-point.dimmed,
+    .sc-label-item.dimmed {
+      opacity: 0.15;
     }
     .sc-point .sc-halo {
       opacity: 0;
       transition: opacity 0.14s ease;
     }
     .sc-point:hover .sc-halo {
-      opacity: 0.24;
+      opacity: 0.26;
     }
     .sc-stem {
-      opacity: 0.16;
+      opacity: 0;
       transition: opacity 0.15s ease, stroke-width 0.15s ease;
       pointer-events: none;
     }
     .sc-stem.active {
-      opacity: 0.88;
+      opacity: 0.9;
       stroke-width: 2px;
+    }
+    .brand-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 3px 9px 3px 5px;
+      border-radius: 999px;
+      background: var(--surface-subtle);
+      color: var(--text-secondary);
+      font-size: 12px;
+      font-weight: 500;
+      cursor: pointer;
+      user-select: none;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+    .brand-chip:hover {
+      background: var(--code-bg);
+      color: var(--text);
     }
     .svg-halo-text {
       paint-order: stroke;
@@ -859,10 +926,7 @@
         Speaking to my IDE can be a frustrating experience. Plain English comes through fine, but the coding tool regularly fails to pick up on technical terms, some of which are already sitting in my repo. When dictating commands, file paths, or variable names, a transcript that sounds mostly right still misses the mark if even one identifier is misspelled. Word error metrics like WER (Word Error Rate) measure total word accuracy, failing to highlight key word errors. To measure whether spoken dictation actually works as software input, two stricter metrics were introduced: <strong>Canonical Token/Entity Match (CTEM)</strong>, the share of target technical terms transcribed in their exact written form, and <strong>Task Success Rate (TSR)</strong>, the share of recordings in which every target term in the clip is captured without error. Left to transcribe speech in isolation, even leading speech recognition models frequently miss unfamiliar project names, flags, and configuration keys.
       </p>
       <p>
-        What makes those misses feel avoidable is that, in real workflows, an editor already holds the active codebase. This report measures how much passing that written context helps by comparing models across three setups: raw audio alone, audio paired with a general coding guide containing no project terms, and audio paired with an unstructured project document where spoken terms are mixed among many look-alike distractors. Generic coding instructions yield virtually no improvement, whereas grounding transcription in a project entity document more than doubles task success on capable multimodal models without regressions. In practice, this allows smaller, lower-cost models to outperform much pricier ungrounded systems at a fraction of the hourly cost.
-      </p>
-      <p>
-        Existing benchmarks, most notably <a class="inline-link" href="https://arxiv.org/abs/2608.28916" target="_blank" rel="noopener">BeSimple AI's VoiceCodeBench</a> (which defined TSR and CTEM) and the Hugging Face Open ASR Leaderboard (which recently added both metrics), evaluate speech models strictly on raw audio without external reference files. As a result, it has remained unclear how well modern speech models can use a document of key entities during transcription and whether look-alike names trip them up. Building on VoiceCodeBench's developer recordings, this report benchmarks commercial multimodal APIs and open-weight speech models across all three context tiers, tests a practical two-pass repair option for audio-only pipelines, and shares reusable skills for both IDE workspaces and general dictation tools.
+        This report measures how much passing that written context helps by comparing models across three setups: raw audio alone, audio paired with a general coding guide containing no project terms, and audio paired with an unstructured project document where spoken terms are mixed among many look-alike distractors. Existing benchmarks, most notably <a class="inline-link" href="https://arxiv.org/abs/2608.28916" target="_blank" rel="noopener">BeSimple AI's VoiceCodeBench</a> (which defined TSR and CTEM) and the Hugging Face Open ASR Leaderboard (which recently added both metrics), evaluate speech models strictly on raw audio without external reference files. Building on VoiceCodeBench's developer recordings, this report benchmarks commercial multimodal APIs and open-weight speech models across all three context tiers, tests a practical two-pass repair option for audio-only pipelines, and shares reusable skills for both IDE workspaces and general dictation tools.
       </p>
     </div>
 
@@ -871,7 +935,7 @@
       <div class="section-head">
         <div>
           <h2>3-Tier Context Leaderboard</h2>
-          <p class="section-sub" id="lbSubtitle">Ungrounded score (X-axis) versus repository-grounded score (Y-axis) across 55 developer recordings. Standout models are labeled; hover any dot for full 3-tier metrics.</p>
+          <p class="section-sub" id="lbSubtitle">Models ranked left to right across 55 developer recordings, showing the jump from blind audio (<span class="mono">No Doc</span>) to grounded (<span class="mono">+ Repo Doc</span>). Standouts are labeled; hover any badge for full 3-tier scores.</p>
         </div>
       </div>
 
@@ -896,30 +960,18 @@
         <div class="svg-plot-wrap" id="lbScatterWrap"></div>
         <div class="table-note" id="tableFootnote"></div>
       </div>
-
-      <div class="subsection">
-        <div class="section-head">
-          <div>
-            <h3 class="sub-heading">Entity Recall by Token Category</h3>
-            <p class="section-sub">Grouped recall by token category across <span class="mono">No Doc</span>, <span class="mono">Static Coding Guide</span>, and <span class="mono">Repo Entity Doc</span>.</p>
-          </div>
-          <div class="control-row">
-            <label class="control-label" for="entityModelSelect">Model</label>
-            <select class="model-select mono" id="entityModelSelect"></select>
-          </div>
-        </div>
-        <div class="figure-block">
-          <div class="svg-plot-wrap" id="entityChartBody"></div>
-        </div>
-      </div>
     </section>
 
-    <!-- Section 2: Beating Stronger, More Expensive Leaderboard Models -->
+    <!-- Section 2: Beating Stronger, More Expensive Leaderboard Models (Moved above Entity Recall) -->
     <section id="sec-cost">
       <div class="section-head">
         <div>
           <h2>Cheaper Models + Repo Context Beat Expensive (Blind) Models</h2>
-          <p class="section-sub">Side-by-side comparison of Task Success Rate (left, longer is better) and estimated cost per audio hour (right, shorter is cheaper) across grounded and ungrounded models.</p>
+          <p class="section-sub" id="costSubtitle">Task Success Rate across grounded and ungrounded systems, annotated with estimated cost per audio hour.</p>
+        </div>
+        <div class="metric-pills" id="costMetricSwitch" role="tablist" aria-label="Cost Chart Metric">
+          <button class="pill-btn active" type="button" data-cmetric="tsr">Task Success (TSR ↑)</button>
+          <button class="pill-btn" type="button" data-cmetric="cost">Hourly Cost ($/hr ↓)</button>
         </div>
       </div>
 
@@ -931,6 +983,23 @@
             Hourly figures reflect standard published API pricing and measured runtime across roughly one hour of recorded benchmark audio. Commercial multimodal costs combine the audio input, the attached project document, and the generated transcript at standard pay-as-you-go rates without prompt caching. Dedicated speech APIs use their published per-minute rates, and open-weight model cost is based on the actual GPU time needed to process the recordings on a single on-demand cloud NVIDIA T4. In everyday use, caching the project document across turns removes most of the repeated text cost.
           </div>
         </details>
+      </div>
+    </section>
+
+    <!-- Section 3: Per-Entity Category Breakdown -->
+    <section id="sec-entities">
+      <div class="section-head">
+        <div>
+          <h2>Entity Recall by Token Category</h2>
+          <p class="section-sub">Vertical bar breakdown by token category across <span class="mono">No Doc</span>, <span class="mono">Static Coding Guide</span>, and <span class="mono">Repo Entity Doc</span>.</p>
+        </div>
+        <div class="control-row">
+          <label class="control-label" for="entityModelSelect">Model</label>
+          <select class="model-select mono" id="entityModelSelect"></select>
+        </div>
+      </div>
+      <div class="figure-block">
+        <div class="svg-plot-wrap" id="entityChartBody"></div>
       </div>
     </section>
 
@@ -969,7 +1038,7 @@
       <div class="figure-block" style="margin-bottom: var(--s-6);">
         <div class="svg-plot-wrap" id="pass2ChartBody"></div>
         <div class="table-note">
-          *Combined uncached cost includes <code>deepgram/nova-3</code> batch ($0.26/hr) plus <code>claude-haiku-4-5</code> ($1/1M text in, $5/1M text out over logged token usage across 1.074 audio hours; drops to ~$0.30/hr total with prompt caching on the workspace document). Hover any point for Entity Match (CTEM), clip flips, and distractor trap counts.
+          *Combined uncached cost includes <code>deepgram/nova-3</code> batch ($0.26/hr) plus <code>claude-haiku-4-5</code> ($1/1M text in, $5/1M text out over logged token usage across 1.074 audio hours; drops to ~$0.30/hr total with prompt caching on the workspace document). Hover any bar for Entity Match (CTEM), clip flips, and distractor trap counts.
         </div>
       </div>
       <div class="prose">
@@ -1256,19 +1325,226 @@ You are an exact, verbatim dictation and entity disambiguation system.
       return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
     }
 
-    /* Simple deterministic collision spreader so tied dots stay individually hoverable */
-    function spreadOverlappingDots(pts, minDist) {
+    /* Cekura-style top-only rounded vertical bar path (flush square bottom on baseline) */
+    function topRoundBar(x, y, w, h, r) {
+      const hh = Math.max(1.5, h);
+      const yy = y + (h - hh);
+      const rr = Math.min(r, w / 2, hh / 2);
+      const bY = yy + hh;
+      return `M ${x.toFixed(1)},${bY.toFixed(1)} L ${x.toFixed(1)},${(yy + rr).toFixed(1)} Q ${x.toFixed(1)},${yy.toFixed(1)} ${(x + rr).toFixed(1)},${yy.toFixed(1)} L ${(x + w - rr).toFixed(1)},${yy.toFixed(1)} Q ${(x + w).toFixed(1)},${yy.toFixed(1)} ${(x + w).toFixed(1)},${(yy + rr).toFixed(1)} L ${(x + w).toFixed(1)},${bY.toFixed(1)} Z`;
+    }
+
+    function svgChartDefs(p = "g") {
+      return `
+        <defs>
+          <linearGradient id="${p}Gpt" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="var(--gpt-fill)" stop-opacity="0.98" />
+            <stop offset="100%" stop-color="var(--gpt-end)" stop-opacity="0.88" />
+          </linearGradient>
+          <linearGradient id="${p}Gemini" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="var(--gemini-fill)" stop-opacity="0.98" />
+            <stop offset="100%" stop-color="var(--gemini-end)" stop-opacity="0.88" />
+          </linearGradient>
+          <linearGradient id="${p}Oruk" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="var(--blue-fill)" stop-opacity="0.96" />
+            <stop offset="100%" stop-color="var(--blue-fill)" stop-opacity="0.78" />
+          </linearGradient>
+          <linearGradient id="${p}Anth" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="var(--anth-fill)" stop-opacity="0.96" />
+            <stop offset="100%" stop-color="var(--anth-end)" stop-opacity="0.82" />
+          </linearGradient>
+          <linearGradient id="${p}Qwen" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="var(--qwen-fill)" stop-opacity="0.96" />
+            <stop offset="100%" stop-color="var(--qwen-end)" stop-opacity="0.80" />
+          </linearGradient>
+          <linearGradient id="${p}Mistral" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="var(--mistral-fill)" stop-opacity="0.96" />
+            <stop offset="100%" stop-color="var(--mistral-end)" stop-opacity="0.82" />
+          </linearGradient>
+          <linearGradient id="${p}Ibm" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="var(--ibm-fill)" stop-opacity="0.96" />
+            <stop offset="100%" stop-color="var(--ibm-end)" stop-opacity="0.80" />
+          </linearGradient>
+          <linearGradient id="${p}Open" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="var(--open-fill)" stop-opacity="0.96" />
+            <stop offset="100%" stop-color="var(--open-end)" stop-opacity="0.80" />
+          </linearGradient>
+          <linearGradient id="${p}Teal" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="var(--gemini-fill)" stop-opacity="0.98" />
+            <stop offset="100%" stop-color="var(--gemini-end)" stop-opacity="0.86" />
+          </linearGradient>
+          <linearGradient id="${p}Blue" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="var(--blue-fill)" stop-opacity="0.96" />
+            <stop offset="100%" stop-color="var(--blue-fill)" stop-opacity="0.76" />
+          </linearGradient>
+          <linearGradient id="${p}Slate" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="var(--bar-nodoc)" stop-opacity="0.96" />
+            <stop offset="100%" stop-color="var(--bar-nodoc)" stop-opacity="0.74" />
+          </linearGradient>
+          <linearGradient id="${p}Tier1" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="var(--bar-tier1)" stop-opacity="0.92" />
+            <stop offset="100%" stop-color="var(--bar-tier1)" stop-opacity="0.70" />
+          </linearGradient>
+          <linearGradient id="${p}Warn" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="var(--warn)" stop-opacity="0.92" />
+            <stop offset="100%" stop-color="var(--warn)" stop-opacity="0.70" />
+          </linearGradient>
+          <linearGradient id="${p}Danger" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="var(--danger)" stop-opacity="0.92" />
+            <stop offset="100%" stop-color="var(--danger)" stop-opacity="0.72" />
+          </linearGradient>
+          <linearGradient id="${p}Ok" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="var(--ok)" stop-opacity="0.92" />
+            <stop offset="100%" stop-color="var(--ok)" stop-opacity="0.72" />
+          </linearGradient>
+        </defs>`;
+    }
+
+    function getBrandPalette(brand) {
+      switch (brand) {
+        case "openai":
+          return { fill: "var(--gpt-fill)", fg: "var(--gpt-fg)", grad: "Gpt", label: "OpenAI (GPT)" };
+        case "google":
+          return { fill: "var(--gemini-fill)", fg: "var(--gemini-fg)", grad: "Gemini", label: "Google (Gemini)" };
+        case "anthropic":
+          return { fill: "var(--anth-fill)", fg: "#FFFFFF", grad: "Anth", label: "Anthropic" };
+        case "oruk":
+          return { fill: "var(--blue-fill)", fg: "#FFFFFF", grad: "Oruk", label: "Oruk" };
+        case "qwen":
+          return { fill: "var(--qwen-fill)", fg: "#FFFFFF", grad: "Qwen", label: "Qwen" };
+        case "mistral":
+          return { fill: "var(--mistral-fill)", fg: "#FFFFFF", grad: "Mistral", label: "Mistral" };
+        case "ibm":
+          return { fill: "var(--ibm-fill)", fg: "#FFFFFF", grad: "Ibm", label: "IBM" };
+        default:
+          return { fill: "var(--open-fill)", fg: "#FFFFFF", grad: "Open", label: "Other Open" };
+      }
+    }
+
+    /* Self-contained crisp inline SVG company/provider marks centered at (0,0) */
+    function getBrandKey(vendor, name) {
+      const v = String(vendor || "").toLowerCase();
+      const n = String(name || "").toLowerCase();
+      if (v.includes("openai") || n.includes("gpt-") || n.includes("whisper")) return "openai";
+      if (v.includes("google") || n.includes("gemini") || n.includes("chirp")) return "google";
+      if (v.includes("anthropic") || n.includes("haiku") || n.includes("claude")) return "anthropic";
+      if (v.includes("mistral") || n.includes("voxtral")) return "mistral";
+      if (v.includes("oruk") || n.startsWith("oruk/")) return "oruk";
+      if (v.includes("qwen") || n.startsWith("qwen/")) return "qwen";
+      if (v.includes("deepgram") || n.includes("nova-3")) return "deepgram";
+      if (v.includes("elevenlabs") || /(^|\/)scribe[_-]/.test(n)) return "elevenlabs";
+      if (v.includes("assemblyai") || n.includes("universal-3")) return "assemblyai";
+      if (v.includes("meta") || n.includes("muse-voice")) return "meta";
+      if (v.includes("xai") || n.includes("grok")) return "xai";
+      if (v.includes("nvidia") || n.includes("parakeet")) return "nvidia";
+      if (v.includes("cartesia") || n.includes("ink-2")) return "cartesia";
+      if (v.includes("ibm") || n.includes("granite")) return "ibm";
+      return "open";
+    }
+
+    function renderBrandGlyph(brand, fg, scale = 1) {
+      const sc = scale !== 1 ? ` transform="scale(${scale})"` : "";
+      switch (brand) {
+        case "openai":
+          return `<g${sc} stroke="${fg}" stroke-width="1.15" fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="0" cy="-2.2" r="2.35" />
+            <circle cx="1.9" cy="-1.1" r="2.35" />
+            <circle cx="1.9" cy="1.1" r="2.35" />
+            <circle cx="0" cy="2.2" r="2.35" />
+            <circle cx="-1.9" cy="1.1" r="2.35" />
+            <circle cx="-1.9" cy="-1.1" r="2.35" />
+          </g>`;
+        case "google":
+          return `<g${sc}><path d="M0,-5.0 Q0.65,-0.65 5.0,0 Q0.65,0.65 0,5.0 Q-0.65,0.65 -5.0,0 Q-0.65,-0.65 0,-5.0 Z" fill="${fg}" /></g>`;
+        case "anthropic":
+          return `<g${sc} stroke="${fg}" stroke-width="1.45" fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M-3.8,3.8 L-0.7,-3.8 L2.4,3.8 M-2.6,1.2 L1.2,1.2 M1.6,-3.8 L4.2,3.8" />
+          </g>`;
+        case "mistral":
+          return `<g${sc} fill="${fg}">
+            <rect x="-4.2" y="-4.0" width="2.2" height="2.2" />
+            <rect x="2.0" y="-4.0" width="2.2" height="2.2" />
+            <rect x="-4.2" y="-1.2" width="3.3" height="2.2" />
+            <rect x="0.9" y="-1.2" width="3.3" height="2.2" />
+            <rect x="-1.1" y="0.2" width="2.2" height="2.0" />
+            <rect x="-4.2" y="1.6" width="2.2" height="2.4" />
+            <rect x="2.0" y="1.6" width="2.2" height="2.4" />
+          </g>`;
+        case "qwen":
+          return `<g${sc} stroke="${fg}" stroke-width="1.35" fill="none" stroke-linejoin="round">
+            <polygon points="0,-4.3 4.3,0 0,4.3 -4.3,0" />
+            <line x1="1.2" y1="1.2" x2="4.1" y2="4.1" stroke-linecap="round" />
+          </g>`;
+        case "deepgram":
+          return `<g${sc} stroke="${fg}" stroke-width="1.5" fill="none" stroke-linecap="round">
+            <path d="M-3.2,-3.8 L-0.2,-3.8 A3.8,3.8 0 0,1 -0.2,3.8 L-3.2,3.8 Z" />
+            <line x1="-0.4" y1="-1.5" x2="-0.4" y2="1.5" />
+          </g>`;
+        case "elevenlabs":
+          return `<g${sc} fill="${fg}">
+            <rect x="-2.8" y="-4.0" width="1.8" height="8.0" rx="0.7" />
+            <rect x="1.0" y="-4.0" width="1.8" height="8.0" rx="0.7" />
+          </g>`;
+        case "assemblyai":
+          return `<g${sc} stroke="${fg}" stroke-width="1.35" fill="none" stroke-linejoin="round">
+            <polygon points="0,-4.2 4.0,3.6 -4.0,3.6" />
+            <line x1="-2.1" y1="1.0" x2="2.1" y2="1.0" />
+          </g>`;
+        case "meta":
+          return `<g${sc} stroke="${fg}" stroke-width="1.4" fill="none" stroke-linecap="round">
+            <path d="M-4.3,0.4 C-4.3,-2.5 -1.4,-2.5 0,0 C1.4,2.5 4.3,2.5 4.3,-0.4 C4.3,-2.5 1.4,-2.5 0,0 C-1.4,2.5 -4.3,2.5 -4.3,0.4 Z" />
+          </g>`;
+        case "xai":
+          return `<g${sc} stroke="${fg}" stroke-width="1.55" fill="none" stroke-linecap="round">
+            <line x1="-3.6" y1="-3.6" x2="3.6" y2="3.6" />
+            <line x1="3.6" y1="-3.6" x2="-3.6" y2="3.6" />
+          </g>`;
+        case "nvidia":
+          return `<g${sc} stroke="${fg}" stroke-width="1.35" fill="none" stroke-linecap="round">
+            <path d="M-4.0,0.4 C-2.2,-3.4 2.6,-3.4 4.2,0.4 C2.4,3.4 -1.6,3.2 -2.4,0.4 C-1.4,-1.4 1.2,-1.4 1.8,0.4" />
+          </g>`;
+        case "cartesia":
+          return `<g${sc} stroke="${fg}" stroke-width="1.45" fill="none" stroke-linecap="round">
+            <path d="M3.0,-2.8 A4.0,4.0 0 1,0 3.0,2.8" />
+            <circle cx="0.6" cy="0" r="1.2" fill="${fg}" stroke="none" />
+          </g>`;
+        case "ibm":
+          return `<g${sc} stroke="${fg}" stroke-width="1.4" stroke-linecap="round">
+            <line x1="-3.6" y1="-2.8" x2="3.6" y2="-2.8" />
+            <line x1="-3.6" y1="0" x2="3.6" y2="0" />
+            <line x1="-3.6" y1="2.8" x2="3.6" y2="2.8" />
+          </g>`;
+        case "oruk":
+          return `<g${sc} stroke="${fg}" stroke-width="1.5" fill="none" stroke-linecap="round">
+            <path d="M-4.4,0.4 C-2.7,-4.2 -0.9,-4.2 0,0 C0.9,4.2 2.7,4.2 4.4,-0.4" />
+          </g>`;
+        default:
+          return `<g${sc} stroke="${fg}" stroke-width="1.5" stroke-linecap="round">
+            <line x1="-3.0" y1="-1.8" x2="-3.0" y2="1.8" />
+            <line x1="0" y1="-3.8" x2="0" y2="3.8" />
+            <line x1="3.0" y1="-1.8" x2="3.0" y2="1.8" />
+          </g>`;
+      }
+    }
+
+    function inlineLogoChipHtml(brand, bgCol, fgCol = "#FFFFFF", borderCss = "none") {
+      return `<span style="display:inline-flex;align-items:center;justify-content:center;width:18px;height:18px;border-radius:50%;background:${bgCol};border:${borderCss};vertical-align:-4px;margin-right:6px;flex-shrink:0"><svg width="12" height="12" viewBox="-6 -6 12 12" aria-hidden="true">${renderBrandGlyph(brand, fgCol, 1)}</svg></span>`;
+    }
+
+    /* Radius-aware deterministic collision spreader so clustered badges never touch */
+    function spreadOverlappingDots(pts, extraGap = 3.5, bounds = null) {
       const n = pts.length;
-      for (let iter = 0; iter < 18; iter++) {
+      for (let iter = 0; iter < 32; iter++) {
         let moved = false;
         for (let i = 0; i < n; i++) {
           for (let j = i + 1; j < n; j++) {
+            const minDist = (pts[i].rad || 8) + (pts[j].rad || 8) + extraGap;
             const dx = pts[j].px - pts[i].px;
             const dy = pts[j].py - pts[i].py;
             const d = Math.hypot(dx, dy);
             if (d < minDist) {
-              const ang = d > 0.01 ? Math.atan2(dy, dx) : ((j - i) * 1.1 + 0.5);
-              const push = (minDist - d) * 0.52;
+              const ang = d > 0.01 ? Math.atan2(dy, dx) : ((j - i) * 1.15 + 0.6);
+              const push = (minDist - d) * 0.53;
               const ux = Math.cos(ang) * push;
               const uy = Math.sin(ang) * push;
               pts[i].px -= ux;
@@ -1279,27 +1555,63 @@ You are an exact, verbatim dictation and entity disambiguation system.
             }
           }
         }
+        if (bounds) {
+          for (let i = 0; i < n; i++) {
+            const r = pts[i].rad || 8;
+            pts[i].px = Math.max(bounds.minX + r, Math.min(bounds.maxX - r, pts[i].px));
+            pts[i].py = Math.max(bounds.minY + r, Math.min(bounds.maxY - r, pts[i].py));
+          }
+        }
         if (!moved) break;
       }
     }
 
-    /* Automatic non-overlapping placement for the ~6 standout labels */
-    function chooseStandoutLabelBoxes(standouts, allDots, bounds) {
-      const placedBoxes = [];
+    /* Strict zero-collision placement for standout labels, with leader-line support */
+    function chooseStandoutLabelBoxes(standouts, allDots, bounds, fixedObstacles = [], stems = []) {
+      const placedBoxes = [...fixedObstacles];
       const candidates = [
-        { dx: -10, dy: 4, anchor: "end" },
-        { dx: 10, dy: 4, anchor: "start" },
-        { dx: 0, dy: -11, anchor: "middle" },
-        { dx: 10, dy: -8, anchor: "start" },
-        { dx: -10, dy: -8, anchor: "end" },
-        { dx: 10, dy: 14, anchor: "start" },
-        { dx: -10, dy: 14, anchor: "end" },
-        { dx: 0, dy: 17, anchor: "middle" }
+        { dx: 15, dy: -8, anchor: "start" },
+        { dx: 15, dy: 4, anchor: "start" },
+        { dx: 4, dy: -17, anchor: "start" },
+        { dx: 0, dy: -17, anchor: "middle" },
+        { dx: 14, dy: -24, anchor: "start" },
+        { dx: 8, dy: -34, anchor: "start" },
+        { dx: 0, dy: -34, anchor: "middle" },
+        { dx: 18, dy: -46, anchor: "start" },
+        { dx: 4, dy: -52, anchor: "start" },
+        { dx: 22, dy: -64, anchor: "start" },
+        { dx: 4, dy: -70, anchor: "start" },
+        { dx: 24, dy: -82, anchor: "start" },
+        { dx: 36, dy: -14, anchor: "start" },
+        { dx: 36, dy: -32, anchor: "start" },
+        { dx: 36, dy: -50, anchor: "start" },
+        { dx: 58, dy: -12, anchor: "start" },
+        { dx: 58, dy: -32, anchor: "start" },
+        { dx: 82, dy: -16, anchor: "start" },
+        { dx: 82, dy: -36, anchor: "start" },
+        { dx: 54, dy: -52, anchor: "start" },
+        { dx: 82, dy: -54, anchor: "start" },
+        { dx: 36, dy: -68, anchor: "start" },
+        { dx: 108, dy: -20, anchor: "start" },
+        { dx: 112, dy: -42, anchor: "start" },
+        { dx: 148, dy: -22, anchor: "start" },
+        { dx: 148, dy: -44, anchor: "start" },
+        { dx: -6, dy: 52, anchor: "end" },
+        { dx: 10, dy: 56, anchor: "middle" },
+        { dx: -15, dy: 4, anchor: "end" },
+        { dx: -14, dy: 20, anchor: "end" },
+        { dx: 0, dy: 26, anchor: "middle" },
+        { dx: 14, dy: 24, anchor: "start" },
+        { dx: -14, dy: 36, anchor: "end" },
+        { dx: 0, dy: 42, anchor: "middle" },
+        { dx: 14, dy: 42, anchor: "start" },
+        { dx: -10, dy: -24, anchor: "end" },
+        { dx: -10, dy: -42, anchor: "end" }
       ];
 
       return standouts.map(st => {
-        const textW = st.labelText.length * 6.7 + 6;
-        const textH = 14;
+        const textW = st.labelText.length * 6.8 + 8;
+        const textH = 15;
         let best = null;
         let bestPenalty = Infinity;
 
@@ -1309,39 +1621,71 @@ You are an exact, verbatim dictation and entity disambiguation system.
           const ty = st.py + c.dy;
           const x0 = c.anchor === "end" ? tx - textW : (c.anchor === "middle" ? tx - textW / 2 : tx);
           const x1 = x0 + textW;
-          const y0 = ty - 11;
+          const y0 = ty - 11.5;
           const y1 = y0 + textH;
 
-          let penalty = 0;
-          if (x0 < bounds.minX) penalty += (bounds.minX - x0) * 12;
-          if (x1 > bounds.maxX) penalty += (x1 - bounds.maxX) * 12;
-          if (y0 < bounds.minY) penalty += (bounds.minY - y0) * 12;
-          if (y1 > bounds.maxY) penalty += (y1 - bounds.maxY) * 12;
+          let penalty = Math.hypot(c.dx, c.dy) * 0.42;
+
+          if (x0 < bounds.minX) penalty += (bounds.minX - x0) * 300 + 25000;
+          if (x1 > bounds.maxX) penalty += (x1 - bounds.maxX) * 300 + 25000;
+          if (y0 < bounds.minY) penalty += (bounds.minY - y0) * 300 + 25000;
+          if (y1 > bounds.maxY) penalty += (y1 - bounds.maxY) * 300 + 25000;
 
           for (const b of placedBoxes) {
             const ox = Math.max(0, Math.min(x1, b.x1) - Math.max(x0, b.x0));
             const oy = Math.max(0, Math.min(y1, b.y1) - Math.max(y0, b.y0));
-            if (ox > 0 && oy > 0) penalty += (ox * oy) * 20 + 1000;
+            if (ox > 0 && oy > 0) penalty += (ox * oy) * 100 + 50000;
           }
           for (const d of allDots) {
-            if (d.key === st.key) continue;
-            if (d.px + 6 > x0 && d.px - 6 < x1 && d.py + 6 > y0 && d.py - 6 < y1) {
-              penalty += 420;
+            const padR = (d.rad || 8) + (d.key === st.key ? 3.5 : 5.5);
+            const cx = Math.max(x0, Math.min(d.px, x1));
+            const cy = Math.max(y0, Math.min(d.py, y1));
+            if (Math.hypot(d.px - cx, d.py - cy) < padR) {
+              penalty += 50000;
+            }
+          }
+          /* Gently avoid crossing vertical lift threads when open space exists */
+          for (const s of stems) {
+            if (s.x > x0 + 2 && s.x < x1 - 2) {
+              const syMin = Math.min(s.y1, s.y2), syMax = Math.max(s.y1, s.y2);
+              if (y1 > syMin && y0 < syMax) penalty += 140;
             }
           }
 
           if (penalty < bestPenalty) {
             bestPenalty = penalty;
-            best = { tx, ty, anchor: c.anchor, box: { x0: x0 - 3, x1: x1 + 3, y0: y0 - 2, y1: y1 + 2 } };
-            if (penalty === 0) break;
+            best = {
+              tx,
+              ty,
+              anchor: c.anchor,
+              dist: Math.hypot(c.dx, c.dy),
+              box: { x0: x0 - 3, x1: x1 + 3, y0: y0 - 2, y1: y1 + 2 }
+            };
           }
         }
         placedBoxes.push(best.box);
-        return { ...st, tx: best.tx, ty: best.ty, anchor: best.anchor };
+
+        const bx0 = best.box.x0 + 3, bx1 = best.box.x1 - 3;
+        const by0 = best.box.y0 + 2, by1 = best.box.y1 - 2;
+        const lx = Math.max(bx0, Math.min(st.px, bx1));
+        const ly = Math.max(by0, Math.min(st.py, by1));
+        const lDist = Math.hypot(lx - st.px, ly - st.py);
+        let leader = null;
+        if (lDist > (st.rad || 9) + 4) {
+          const ux = (lx - st.px) / lDist;
+          const uy = (ly - st.py) / lDist;
+          leader = {
+            x1: st.px + ux * ((st.rad || 9) + 2),
+            y1: st.py + uy * ((st.rad || 9) + 2),
+            x2: lx - ux * 1.5,
+            y2: ly - uy * 1.5
+          };
+        }
+        return { ...st, tx: best.tx, ty: best.ty, anchor: best.anchor, box: best.box, leader };
       });
     }
 
-    /* 1. Figure 1: 3-Tier Context Leaderboard 2D SVG Scatter Plot */
+    /* 1. Figure 1: Simplified Single-Axis Ranked Dot-Lift Leaderboard with Company Logos */
     function renderLeaderboard() {
       const legendBox = document.getElementById("lbLegendItems");
       const refNote = document.getElementById("baselineRefNote");
@@ -1353,23 +1697,16 @@ You are an exact, verbatim dictation and entity disambiguation system.
       const isCtem = activeMetric === "ctem";
       const metricLabel = activeMetric === "tsr" ? "TSR" : (isCtem ? "CTEM" : "WER");
 
-      const W = 860, H = 410;
-      const padL = 56, padR = 32, padT = 26, padB = 48;
+      const W = 860, H = 420;
+      const padL = 52, padR = 24, padT = 48, padB = 38;
       const plotW = W - padL - padR;
       const plotH = H - padT - padB;
+      const baseY = H - padB;
 
-      /* Coordinate mappers (for WER, 14%+ -> 0% so top-right / above diagonal is always better) */
-      const xMax = isWer ? 14 : (isCtem ? 100 : 60);
       const yMax = isWer ? 14 : 100;
-      const xMin = isCtem ? 40 : 0;
       const yMin = isCtem ? 40 : 0;
 
       const clampVal = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
-      const xOf = v => {
-        const cv = clampVal(v, xMin, xMax);
-        const frac = isWer ? (xMax - cv) / (xMax - xMin) : (cv - xMin) / (xMax - xMin);
-        return padL + frac * plotW;
-      };
       const yOf = v => {
         const cv = clampVal(v, yMin, yMax);
         const frac = isWer ? (yMax - cv) / (yMax - yMin) : (cv - yMin) / (yMax - yMin);
@@ -1382,93 +1719,55 @@ You are an exact, verbatim dictation and entity disambiguation system.
       const bestBaseObj = DATA.vcb_baselines.find(b => b[activeMetric] === bestBaseVal) || DATA.vcb_baselines[0];
       const yCeil = yOf(bestBaseVal);
 
-      refNote.innerHTML = `Dashed ceiling: #1 raw baseline (<code>${shortModelName(bestBaseObj.name)}</code> · ${bestBaseVal.toFixed(1)}% ${metricLabel})`;
+      refNote.innerHTML = `<span style="display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--bar-tier1);vertical-align:1px;margin-right:4px"></span>No Doc &rarr; <strong>Company badge = + Repo Doc</strong>`;
 
-      const rawLegend = activeFilter === "all"
-        ? `<span class="lg-item"><i class="swatch-dot raw"></i>Raw-Audio Baseline (12)</span>`
-        : "";
-      const apiLegend = activeFilter !== "gpu"
-        ? `<span class="lg-item"><i class="swatch-dot" style="background:var(--accent-fill)"></i>+ Repo Doc (Multimodal API)</span>`
-        : "";
-      legendBox.innerHTML = `
-        ${apiLegend}
-        <span class="lg-item"><i class="swatch-dot" style="background:var(--blue-fill)"></i>+ Repo Doc (Open Speech-LLM)</span>
-        <span class="lg-item"><i class="swatch-dot guide"></i>+ Static Coding Guide</span>
-        ${rawLegend}
-        <span class="lg-item"><i class="swatch-dot" style="background:var(--danger)"></i>1-Pass Collapse</span>
-      `;
-
-      /* Grid ticks */
-      const xTicks = isWer ? [14, 10.5, 7, 3.5, 0] : (isCtem ? [40, 55, 70, 85, 100] : [0, 15, 30, 45, 60]);
-      const yTicks = isWer ? [14, 10.5, 7, 3.5, 0] : (isCtem ? [40, 55, 70, 85, 100] : [0, 25, 50, 75, 100]);
-
-      const xGridSvg = xTicks.map((v, idx) => {
-        const px = xOf(v).toFixed(1);
-        const lbl = (isWer && idx === 0) ? "14%+" : (isCtem && idx === 0 ? "≤40%" : `${Number.isInteger(v) ? v : v.toFixed(1)}%`);
-        return `
-          <line x1="${px}" y1="${padT}" x2="${px}" y2="${H - padB}" stroke="var(--rule-subtle)" stroke-width="1" />
-          <text x="${px}" y="${H - padB + 18}" text-anchor="middle" fill="var(--text-muted)" font-size="11" class="mono">${lbl}</text>`;
+      /* Self-explanatory provider chips (hover any provider to isolate its models on the chart) */
+      const chipBrands = activeFilter === "gpu"
+        ? ["oruk", "qwen", "mistral", "ibm", "open"]
+        : ["openai", "google", "oruk", "qwen", "mistral", "open"];
+      const chipsHtml = chipBrands.map(br => {
+        const pal = getBrandPalette(br);
+        return `<span class="brand-chip" data-hbrand="${br}">${inlineLogoChipHtml(br, pal.fill, pal.fg)}${escapeHtml(pal.label)}</span>`;
       }).join("");
+      const rawChipHtml = activeFilter === "all"
+        ? `<span class="brand-chip" data-hbrand="__raw__"><span style="display:inline-block;width:13px;height:13px;border-radius:50%;background:var(--bg);border:1.6px solid var(--bar-tier1);margin-right:2px"></span>Blind Audio-Only (12)</span>`
+        : "";
+      legendBox.innerHTML = chipsHtml + rawChipHtml;
 
+      /* Clean horizontal Y-axis gridlines only (no X-axis ticks or diagonal clutter) */
+      const yTicks = isWer ? [14, 10.5, 7, 3.5, 0] : (isCtem ? [40, 55, 70, 85, 100] : [0, 25, 50, 75, 100]);
       const yGridSvg = yTicks.map((v, idx) => {
         const py = yOf(v).toFixed(1);
         const lbl = (isWer && idx === 0) ? "14%+" : (isCtem && idx === 0 ? "≤40%" : `${Number.isInteger(v) ? v : v.toFixed(1)}%`);
         return `
-          <line x1="${padL}" y1="${py}" x2="${W - padR}" y2="${py}" stroke="var(--rule-subtle)" stroke-width="1" />
+          <line x1="${padL}" y1="${py}" x2="${W - padR}" y2="${py}" stroke="var(--rule-subtle)" stroke-width="1" stroke-dasharray="${idx === 0 ? 'none' : '3 3'}" />
           <text x="${padL - 10}" y="${Number(py) + 4}" text-anchor="end" fill="var(--text-muted)" font-size="11" class="mono">${lbl}</text>`;
       }).join("");
 
-      /* Diagonal y = x line (No Lift: Grounded == Ungrounded) */
-      const diagStartVal = isWer ? 14 : xMin;
-      const diagEndVal = isWer ? 0 : Math.min(xMax, yMax);
-      const dx0 = xOf(diagStartVal).toFixed(1), dy0 = yOf(diagStartVal).toFixed(1);
-      const dx1 = xOf(diagEndVal).toFixed(1), dy1 = yOf(diagEndVal).toFixed(1);
-
-      /* Collect points */
-      const evalDots = [];
-      const guideDots = [];
-      const rawDots = [];
-
       const standoutIds = activeFilter === "gpu"
         ? new Set(["oruk_fourier_2b", "musci_asr_qwen", "orukqwen_asr_1_7b", "qwen3_asr_1_7b", "voxtral_mini_3b", "qwen3_asr_0_6b"])
-        : new Set(["openai_gpt_audio_1_5", "openai_gpt_audio", "gemini_3_5_flash", "openai_gpt_audio_mini", "oruk_fourier_2b", "gemini_3_5_flash_lite"]);
+        : new Set(["openai_gpt_audio_1_5", "gemini_3_5_flash", "openai_gpt_audio_mini", "oruk_fourier_2b", "gemini_3_5_flash_lite"]);
 
+      /* Collect & sort models from best (#1 on left) to lowest (on right) */
+      const entries = [];
       DATA.evaluated_models.forEach(m => {
         if (activeFilter === "gpu" && m.access !== "Open Weights") return;
         const noV = m.conditions.no_doc[activeMetric];
-        const t1V = m.conditions.tier1_doc[activeMetric];
         const k15V = m.conditions.k15_doc[activeMetric];
-        const isCollapsed = COLLAPSED_SINGLE_PASS_IDS.has(m.id);
-        const isDeaf = m.identical_no_vs_k15 === 55;
-        const isOpen = m.access === "Open Weights";
-        const col = isCollapsed
-          ? "var(--danger)"
-          : (isDeaf ? "var(--warn)" : (isOpen ? "var(--blue-fill)" : "var(--accent-fill)"));
-
-        const ox = xOf(noV);
-        const oyDiag = yOf(noV);
-        const oyT1 = yOf(t1V);
-        const oyK15 = yOf(k15V);
-
-        guideDots.push({
-          key: m.id,
-          kind: "guide",
-          px: ox,
-          py: oyT1,
-          model: m
-        });
-
-        evalDots.push({
+        const brand = getBrandKey(m.vendor, m.name);
+        const pal = getBrandPalette(brand);
+        const isStandout = standoutIds.has(m.id);
+        entries.push({
           key: m.id,
           kind: "eval",
-          px: ox,
-          py: oyK15,
-          ox,
-          oyDiag,
-          oyT1,
-          col,
-          isStandout: standoutIds.has(m.id),
-          isCollapsed,
+          mainVal: k15V,
+          noVal: noV,
+          col: pal.fill,
+          fg: pal.fg,
+          brand,
+          hgroup: brand === "ibm" ? (activeFilter === "gpu" ? "ibm" : "open") : brand,
+          isStandout,
+          rad: isStandout ? 9.6 : 8.2,
           shortName: shortModelName(m.name),
           scoreStr: `${k15V.toFixed(1)}%`,
           model: m
@@ -1478,12 +1777,16 @@ You are an exact, verbatim dictation and entity disambiguation system.
       if (activeFilter === "all") {
         DATA.vcb_baselines.forEach(b => {
           const v = b[activeMetric];
-          rawDots.push({
+          const isStandout = b.id === bestBaseObj.id;
+          entries.push({
             key: b.id,
             kind: "base",
-            px: xOf(v),
-            py: yOf(v),
-            isStandout: b.id === bestBaseObj.id,
+            mainVal: v,
+            noVal: v,
+            brand: getBrandKey(b.vendor, b.name),
+            hgroup: "__raw__",
+            isStandout,
+            rad: isStandout ? 8.0 : 6.8,
             shortName: shortModelName(b.name),
             scoreStr: `${v.toFixed(1)}%`,
             base: b
@@ -1491,124 +1794,141 @@ You are an exact, verbatim dictation and entity disambiguation system.
         });
       }
 
-      /* Gently separate exact-tie dots so every dot is distinct & hoverable */
-      const primaryDots = [...evalDots, ...rawDots];
-      spreadOverlappingDots(primaryDots, 9.5);
+      entries.sort((a, b) => {
+        const diff = isWer ? (a.mainVal - b.mainVal) : (b.mainVal - a.mainVal);
+        if (Math.abs(diff) > 1e-6) return diff;
+        if (a.kind !== b.kind) return a.kind === "eval" ? -1 : 1;
+        return isWer ? (a.noVal - b.noVal) : (b.noVal - a.noVal);
+      });
 
-      /* Compute clean standout label positions with 0 collisions */
-      const standoutList = [];
-      evalDots.forEach(d => {
-        if (!d.isStandout) return;
-        let pref = null;
-        if (d.key === "gemini_3_5_flash") pref = [{ dx: -10, dy: 4, anchor: "end" }];
-        else if (d.key === "openai_gpt_audio") pref = [{ dx: 0, dy: -11, anchor: "middle" }];
-        else if (d.key === "openai_gpt_audio_1_5") pref = [{ dx: 10, dy: 4, anchor: "start" }, { dx: -10, dy: 15, anchor: "end" }];
-        else if (d.key === "openai_gpt_audio_mini") pref = [{ dx: -10, dy: 4, anchor: "end" }];
-        else if (d.key === "oruk_fourier_2b") pref = [{ dx: -10, dy: -8, anchor: "end" }, { dx: 10, dy: -7, anchor: "start" }];
-        else if (d.key === "gemini_3_5_flash_lite") pref = [{ dx: -10, dy: -7, anchor: "end" }];
-        standoutList.push({
+      const stepX = plotW / Math.max(1, entries.length);
+      entries.forEach((e, idx) => {
+        e.px = padL + stepX * (idx + 0.5);
+        e.py = yOf(e.mainVal);
+        e.oyNo = yOf(e.noVal);
+      });
+
+      /* Include both company badges and small No-Doc starting dots as obstacles so labels stay crystal clear */
+      const allObstacleDots = [...entries];
+      const stemSegments = [];
+      entries.forEach(e => {
+        if (e.kind === "eval" && Math.abs(e.py - e.oyNo) > 6) {
+          allObstacleDots.push({ key: e.key + "__no", px: e.px, py: e.oyNo, rad: 3.5 });
+          stemSegments.push({ x: e.px, y1: e.oyNo, y2: e.py });
+        }
+      });
+
+      const plotBounds = {
+        minX: padL + 4,
+        maxX: W - padR - 4,
+        minY: 14,
+        maxY: baseY - 4
+      };
+
+      /* Top-right ceiling header sits above the 100% line so the entire plot interior stays open */
+      const fixedObstacles = [
+        { x0: W - padR - 340, x1: W - padR, y0: padT - 24, y1: padT - 4 }
+      ];
+
+      const standoutList = entries.filter(e => e.isStandout).map(d => {
+        return {
           key: d.key,
           px: d.px,
           py: d.py,
-          col: "var(--text)",
-          weight: "600",
-          labelText: `${d.shortName} (${d.scoreStr})`,
-          prefCandidates: pref
-        });
-      });
-      rawDots.forEach(r => {
-        if (!r.isStandout) return;
-        standoutList.push({
-          key: r.key,
-          px: r.px,
-          py: r.py,
-          col: "var(--text-secondary)",
-          weight: "500",
-          labelText: `${r.shortName} (${r.scoreStr} raw)`,
-          prefCandidates: [{ dx: 10, dy: 14, anchor: "start" }, { dx: -10, dy: 15, anchor: "end" }]
-        });
+          rad: d.rad,
+          hgroup: d.hgroup,
+          col: d.kind === "base" ? "var(--text-secondary)" : "var(--text)",
+          weight: d.kind === "base" ? "500" : "600",
+          labelText: d.kind === "base" ? `${d.shortName} (${d.scoreStr} blind)` : `${d.shortName} (${d.scoreStr})`,
+          prefCandidates: null
+        };
       });
 
-      const placedLabels = chooseStandoutLabelBoxes(standoutList, primaryDots, {
-        minX: padL + 4,
-        maxX: W - padR - 4,
-        minY: padT + 4,
-        maxY: H - padB - 4
-      });
+      const placedLabels = chooseStandoutLabelBoxes(standoutList, allObstacleDots, plotBounds, fixedObstacles, stemSegments);
 
-      const stemsSvg = evalDots.map(d => `
-        <line class="sc-stem" data-stem="${d.key}" x1="${d.ox.toFixed(1)}" y1="${d.oyDiag.toFixed(1)}" x2="${d.px.toFixed(1)}" y2="${d.py.toFixed(1)}"
-          stroke="${d.col}" stroke-width="1.3" stroke-dasharray="2.5 2.5" />
-      `).join("");
+      /* Subtle No-Doc starting pips + quiet vertical lift threads */
+      const liftsSvg = entries.filter(e => e.kind === "eval").map(d => {
+        const hasSpan = Math.abs(d.py - d.oyNo) > d.rad + 3;
+        return `
+          <g class="sc-label-item" data-hgroup="${d.hgroup}">
+            ${hasSpan ? `<line x1="${d.px.toFixed(1)}" y1="${d.oyNo.toFixed(1)}" x2="${d.px.toFixed(1)}" y2="${d.py.toFixed(1)}" stroke="var(--rule-header)" stroke-width="1.25" stroke-dasharray="2.2 2.4" />` : ""}
+            ${hasSpan ? `<circle cx="${d.px.toFixed(1)}" cy="${d.oyNo.toFixed(1)}" r="2.8" fill="var(--bar-tier1)" opacity="0.72" />` : ""}
+            <line class="sc-stem" data-stem="${d.key}" x1="${d.px.toFixed(1)}" y1="${d.oyNo.toFixed(1)}" x2="${d.px.toFixed(1)}" y2="${d.py.toFixed(1)}" stroke="${d.col}" stroke-width="2.2" />
+          </g>`;
+      }).join("");
 
-      const guideSvg = guideDots.map(g => `
-        <g class="sc-point" data-kind="guide" data-key="${g.key}">
-          <circle cx="${g.px.toFixed(1)}" cy="${g.py.toFixed(1)}" r="8" fill="transparent" />
-          <circle cx="${g.px.toFixed(1)}" cy="${g.py.toFixed(1)}" r="2.9" fill="var(--bar-tier1)" opacity="0.72" />
-        </g>
-      `).join("");
-
-      const rawSvg = rawDots.map(r => `
-        <g class="sc-point" data-kind="base" data-key="${r.key}" data-px="${r.px.toFixed(1)}" data-py="${r.py.toFixed(1)}">
-          <circle class="sc-halo" cx="${r.px.toFixed(1)}" cy="${r.py.toFixed(1)}" r="10.5" fill="var(--text-muted)" />
-          <circle cx="${r.px.toFixed(1)}" cy="${r.py.toFixed(1)}" r="11" fill="transparent" />
-          <circle cx="${r.px.toFixed(1)}" cy="${r.py.toFixed(1)}" r="${r.isStandout ? 5.2 : 4.4}" fill="var(--surface-subtle)" stroke="var(--text-muted)" stroke-width="1.6" stroke-dasharray="2 1.5" />
-        </g>
-      `).join("");
-
-      const evalSvg = evalDots.map(d => `
-        <g class="sc-point" data-kind="eval" data-key="${d.key}" data-px="${d.px.toFixed(1)}" data-py="${d.py.toFixed(1)}">
-          <circle class="sc-halo" cx="${d.px.toFixed(1)}" cy="${d.py.toFixed(1)}" r="11.5" fill="${d.col}" />
-          <circle cx="${d.px.toFixed(1)}" cy="${d.py.toFixed(1)}" r="11" fill="transparent" />
-          <circle cx="${d.px.toFixed(1)}" cy="${d.py.toFixed(1)}" r="${d.isStandout ? 6.0 : 5.0}" fill="${d.col}" stroke="var(--bg)" stroke-width="1.5" />
-        </g>
-      `).join("");
+      const badgesSvg = entries.map(d => {
+        const rad = d.rad;
+        if (d.kind === "base") {
+          const sc = d.isStandout ? 0.86 : 0.74;
+          return `
+            <g class="sc-point" data-kind="base" data-hgroup="${d.hgroup}" data-key="${d.key}" data-px="${d.px.toFixed(1)}" data-py="${d.py.toFixed(1)}" transform="translate(${d.px.toFixed(1)}, ${d.py.toFixed(1)})">
+              <circle class="sc-halo" cx="0" cy="0" r="${rad + 5}" fill="var(--text-muted)" />
+              <circle cx="0" cy="0" r="${rad + 4}" fill="transparent" />
+              <circle cx="0" cy="0" r="${rad}" fill="var(--bg)" stroke="var(--bar-tier1)" stroke-width="1.5" />
+              ${renderBrandGlyph(d.brand, "var(--text-muted)", sc)}
+            </g>`;
+        }
+        const sc = d.isStandout ? 0.96 : 0.82;
+        return `
+          <g class="sc-point" data-kind="eval" data-hgroup="${d.hgroup}" data-key="${d.key}" data-px="${d.px.toFixed(1)}" data-py="${d.py.toFixed(1)}" transform="translate(${d.px.toFixed(1)}, ${d.py.toFixed(1)})">
+            <circle class="sc-halo" cx="0" cy="0" r="${rad + 5.5}" fill="${d.col}" />
+            <circle cx="0" cy="0" r="${rad + 4}" fill="transparent" />
+            <circle cx="0" cy="0" r="${rad}" fill="${d.col}" stroke="var(--bg)" stroke-width="1.7" />
+            ${renderBrandGlyph(d.brand, d.fg, sc)}
+          </g>`;
+      }).join("");
 
       const labelsSvg = placedLabels.map(l => `
-        <text x="${l.tx.toFixed(1)}" y="${l.ty.toFixed(1)}" text-anchor="${l.anchor}" fill="${l.col}" font-size="11.2" font-weight="${l.weight}" class="mono svg-halo-text" style="pointer-events:none">${escapeHtml(l.labelText)}</text>
+        <g class="sc-label-item" data-hgroup="${l.hgroup}" style="pointer-events:none">
+          ${l.leader ? `<line x1="${l.leader.x1.toFixed(1)}" y1="${l.leader.y1.toFixed(1)}" x2="${l.leader.x2.toFixed(1)}" y2="${l.leader.y2.toFixed(1)}" stroke="var(--bar-tier1)" stroke-width="1.1" opacity="0.75" />` : ""}
+          <text x="${l.tx.toFixed(1)}" y="${l.ty.toFixed(1)}" text-anchor="${l.anchor}" fill="${l.col}" font-size="11.2" font-weight="${l.weight}" class="mono svg-halo-text">${escapeHtml(l.labelText)}</text>
+        </g>
       `).join("");
 
-      const xAxisTitle = isWer
-        ? "Ungrounded Word Error Rate (No Doc / Raw Audio, lower error to the right →)"
-        : `Ungrounded ${metricLabel} (No Doc / Raw Audio %)`;
       const yAxisTitle = isWer
-        ? "Grounded WER (+ Repo Doc, lower is higher ↑)"
-        : `Grounded ${metricLabel} (+ Repo Entity Doc %)`;
-
-      const diagAngle = (Math.atan2(Number(dy1) - Number(dy0), Number(dx1) - Number(dx0)) * 180 / Math.PI).toFixed(1);
-      const diagMidX = (Number(dx0) * 0.22 + Number(dx1) * 0.78).toFixed(1);
-      const diagMidY = (Number(dy0) * 0.22 + Number(dy1) * 0.78).toFixed(1);
+        ? "Word Error Rate (%)"
+        : `${metricLabel} (%)`;
 
       wrap.innerHTML = `
-        <svg class="plot-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="3-Tier Context Leaderboard scatter plot">
-          <rect x="${padL}" y="${padT}" width="${plotW}" height="${Math.max(0, yCeil - padT).toFixed(1)}" fill="var(--accent-soft)" opacity="0.28" rx="4" />
-          <text x="${padL + 10}" y="${padT + 16}" fill="var(--accent)" font-size="10.5" font-weight="600" letter-spacing="0.04em">ABOVE #1 RAW-AUDIO BASELINE CEILING</text>
-          ${xGridSvg}
+        <svg class="plot-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="Ranked 3-Tier Context Leaderboard dot plot with provider logos">
+          <rect x="${padL}" y="${padT}" width="${plotW}" height="${Math.max(0, yCeil - padT).toFixed(1)}" fill="var(--accent-soft)" opacity="0.20" rx="4" />
+          <text x="${W - padR - 6}" y="${padT - 9}" text-anchor="end" fill="var(--accent)" font-size="10.5" font-weight="600" letter-spacing="0.03em">SHADED ZONE: ABOVE #1 BLIND BASELINE (${shortModelName(bestBaseObj.name)} · ${bestBaseVal.toFixed(1)}%)</text>
           ${yGridSvg}
-          <line x1="${dx0}" y1="${dy0}" x2="${dx1}" y2="${dy1}" stroke="var(--bar-tier1)" stroke-width="1.3" stroke-dasharray="4 4" opacity="0.75" />
-          <text transform="translate(${diagMidX}, ${diagMidY}) rotate(${diagAngle})" dy="-6" text-anchor="middle" fill="var(--text-muted)" font-size="10" class="mono" opacity="0.85">Zero-lift diagonal</text>
-          <line x1="${padL}" y1="${yCeil.toFixed(1)}" x2="${W - padR}" y2="${yCeil.toFixed(1)}" stroke="var(--text-muted)" stroke-width="1.3" stroke-dasharray="5 4" opacity="0.6" />
-          <line x1="${padL}" y1="${H - padB}" x2="${W - padR}" y2="${H - padB}" stroke="var(--rule-header)" stroke-width="1" />
-          <line x1="${padL}" y1="${padT}" x2="${padL}" y2="${H - padB}" stroke="var(--rule-header)" stroke-width="1" />
-          <text x="${padL + plotW / 2}" y="${H - 8}" text-anchor="middle" fill="var(--text-muted)" font-size="11.5">${xAxisTitle}</text>
-          <text transform="translate(15, ${padT + plotH / 2}) rotate(-90)" text-anchor="middle" fill="var(--text-muted)" font-size="11.5">${yAxisTitle}</text>
+          <line x1="${padL}" y1="${yCeil.toFixed(1)}" x2="${W - padR}" y2="${yCeil.toFixed(1)}" stroke="var(--text-muted)" stroke-width="1.3" stroke-dasharray="5 4" opacity="0.58" />
+          <line x1="${padL}" y1="${baseY}" x2="${W - padR}" y2="${baseY}" stroke="var(--rule-header)" stroke-width="1" />
+          <text x="${padL + 4}" y="${baseY + 22}" text-anchor="start" fill="var(--text-muted)" font-size="11" class="mono">&larr; Higher-ranked models</text>
+          <text x="${W - padR - 4}" y="${baseY + 22}" text-anchor="end" fill="var(--text-muted)" font-size="11" class="mono">Hover any badge for full 3-tier details &rarr;</text>
+          <text transform="translate(14, ${padT + plotH / 2}) rotate(-90)" text-anchor="middle" fill="var(--text-muted)" font-size="11.5">${yAxisTitle}</text>
           <g id="lbCrosshair" style="display:none;pointer-events:none">
-            <line id="lbCrossX" x1="0" y1="${padT}" x2="0" y2="${H - padB}" stroke="var(--text-muted)" stroke-width="1" stroke-dasharray="2 2" opacity="0.45" />
             <line id="lbCrossY" x1="${padL}" y1="0" x2="${W - padR}" y2="0" stroke="var(--text-muted)" stroke-width="1" stroke-dasharray="2 2" opacity="0.45" />
           </g>
-          ${stemsSvg}
-          ${guideSvg}
-          ${rawSvg}
-          ${evalSvg}
+          ${liftsSvg}
+          ${badgesSvg}
           ${labelsSvg}
         </svg>`;
+
+      /* Interactive provider-chip hover highlighting */
+      legendBox.querySelectorAll(".brand-chip").forEach(chip => {
+        chip.addEventListener("mouseenter", () => {
+          const target = chip.dataset.hbrand;
+          wrap.querySelectorAll(".sc-point, .sc-label-item").forEach(el => {
+            el.classList.toggle("dimmed", el.dataset.hgroup !== target);
+          });
+        });
+        chip.addEventListener("mouseleave", () => {
+          wrap.querySelectorAll(".sc-point.dimmed, .sc-label-item.dimmed").forEach(el => {
+            el.classList.remove("dimmed");
+          });
+        });
+      });
 
       if (activeFilter === "gpu") {
         const incomplete = (DATA.gpu_roster || []).filter(g => g.status !== "completed");
         const incStr = incomplete.map(g => `<code>${escapeHtml(shortModelName(g.name))}</code> (${escapeHtml(g.status_note || g.status)})`).join(", ");
         foot.innerHTML = `≤4B open-weight Speech-LLMs from the HF Open ASR Leaderboard evaluated on a single NVIDIA T4 GPU. Not plotted due to architectural or 4k context limits: ${incStr}.`;
       } else {
-        foot.innerHTML = `Points above the diagonal improved with the repository entity document; small grey pips show the generic Static Coding Guide (~0% lift along the diagonal). Hover any dot to inspect its model name, 3-tier scores, clip flips, and distractor trap rate.`;
+        foot.innerHTML = `Each evaluated model shows its blind starting score (small grey dot) connected vertically to its repository-grounded score (colored company badge). Hollow white badges are audio-only baselines without document input.`;
       }
     }
 
@@ -1623,13 +1943,12 @@ You are an exact, verbatim dictation and entity disambiguation system.
         hideTooltip();
         return;
       }
-      if (cross && pt.dataset.px && pt.dataset.py) {
-        const cx = document.getElementById("lbCrossX");
+      if (cross && pt.dataset.py) {
         const cy = document.getElementById("lbCrossY");
-        cx.setAttribute("x1", pt.dataset.px);
-        cx.setAttribute("x2", pt.dataset.px);
-        cy.setAttribute("y1", pt.dataset.py);
-        cy.setAttribute("y2", pt.dataset.py);
+        if (cy) {
+          cy.setAttribute("y1", pt.dataset.py);
+          cy.setAttribute("y2", pt.dataset.py);
+        }
         cross.style.display = "block";
       }
       const key = pt.dataset.key;
@@ -1640,8 +1959,9 @@ You are an exact, verbatim dictation and entity disambiguation system.
       if (kind === "base") {
         const b = DATA.vcb_baselines.find(x => x.id === key);
         if (!b) return;
+        const br = getBrandKey(b.vendor, b.name);
         showTooltip(`
-          <div class="tt-title mono">${escapeHtml(b.name)}</div>
+          <div class="tt-title mono">${inlineLogoChipHtml(br, "var(--surface-subtle)", "var(--text-secondary)", "1px solid var(--bar-tier1)")}${escapeHtml(b.name)}</div>
           <div class="tt-sub">${escapeHtml(b.vendor)} · ${escapeHtml(b.architecture)} (Raw-Audio Baseline)</div>
           <div class="tt-foot mono" style="margin-top:0;padding-top:0;border-top:none">
             <span>TSR: <strong>${b.tsr.toFixed(1)}%</strong></span>
@@ -1656,10 +1976,11 @@ You are an exact, verbatim dictation and entity disambiguation system.
       if (!m) return;
       const c = m.conditions;
       const note = FORWARD_PASS_LIMIT_NOTES[m.id];
-      const tierBadge = kind === "guide" ? " · Static Coding Guide dot" : " · + Repo Entity Doc dot";
+      const br = getBrandKey(m.vendor, m.name);
+      const pal = getBrandPalette(br);
       showTooltip(`
-        <div class="tt-title mono">${escapeHtml(m.name)}</div>
-        <div class="tt-sub">${escapeHtml(m.vendor)} · ${escapeHtml(cleanArch(m.architecture))}${tierBadge}</div>
+        <div class="tt-title mono">${inlineLogoChipHtml(br, pal.fill, pal.fg)}${escapeHtml(m.name)}</div>
+        <div class="tt-sub">${escapeHtml(m.vendor)} · ${escapeHtml(cleanArch(m.architecture))} · 3-Tier Evaluated</div>
         <div class="tt-grid mono">
           <span>Metric</span><span class="tt-head">No Doc</span><span class="tt-head">Guide</span><span class="tt-head">Repo Doc</span>
           <span>TSR</span><span>${c.no_doc.tsr.toFixed(1)}%</span><span>${c.tier1_doc.tsr.toFixed(1)}%</span><span><strong>${c.k15_doc.tsr.toFixed(1)}%</strong></span>
@@ -1680,7 +2001,7 @@ You are an exact, verbatim dictation and entity disambiguation system.
       hideTooltip();
     });
 
-    /* 2. Figure 2: Per-Entity Category Grouped Vertical Column Chart */
+    /* 2. Figure 3 (Section 3): Per-Entity Category Cekura-Style Grouped Vertical Bar Chart */
     function renderEntityTable() {
       const m = DATA.evaluated_models.find(x => x.id === activeEntityModel) || DATA.evaluated_models[0];
       const isOpen = m.access === "Open Weights";
@@ -1704,21 +2025,24 @@ You are an exact, verbatim dictation and entity disambiguation system.
       };
 
       const cats = DATA.entity_types.filter(t => t.count >= 6);
-      const W = 860, H = 315;
-      const padL = 48, padR = 18, padT = 32, padB = 50;
+      const W = 860, H = 342;
+      const padL = 46, padR = 16, padT = 54, padB = 52;
       const plotW = W - padL - padR;
       const plotH = H - padT - padB;
       const stepX = plotW / cats.length;
       const baseY = H - padB;
       const yOf = v => padT + (1 - v / 100) * plotH;
-      const k15Fill = isDeaf ? "var(--bar-tier1)" : (isOpen ? "var(--blue-fill)" : "var(--accent-fill)");
+      const mBrand = getBrandKey(m.vendor, m.name);
+      const mPal = getBrandPalette(mBrand);
+      const k15Swatch = isDeaf ? "var(--bar-tier1)" : mPal.fill;
+      const k15Grad = isDeaf ? "url(#c3Tier1)" : `url(#c3${mPal.grad})`;
 
       const yGrid = [0, 25, 50, 75, 100].map(v => `
-        <line x1="${padL}" y1="${yOf(v).toFixed(1)}" x2="${W - padR}" y2="${yOf(v).toFixed(1)}" stroke="var(--rule-subtle)" stroke-width="1" />
+        <line x1="${padL}" y1="${yOf(v).toFixed(1)}" x2="${W - padR}" y2="${yOf(v).toFixed(1)}" stroke="var(--rule-subtle)" stroke-width="1" stroke-dasharray="${v === 0 ? 'none' : '3 3'}" />
         <text x="${padL - 10}" y="${(yOf(v) + 4).toFixed(1)}" text-anchor="end" fill="var(--text-muted)" font-size="11" class="mono">${v}%</text>
       `).join("");
 
-      const barW = 11.5;
+      const barW = 12;
       const gap = 2.5;
       const grpW = barW * 3 + gap * 2;
 
@@ -1729,24 +2053,35 @@ You are an exact, verbatim dictation and entity disambiguation system.
         const vT1 = m.conditions.tier1_doc.per_type[t.key] ?? 0;
         const vK15 = m.conditions.k15_doc.per_type[t.key] ?? 0;
         const diff = vK15 - vNo;
-        const barCol = diff < -0.05 ? "var(--danger)" : k15Fill;
+        const barFill = diff < -0.05 ? "url(#c3Danger)" : k15Grad;
 
-        const hNo = Math.max(1.5, (vNo / 100) * plotH);
-        const hT1 = Math.max(1.5, (vT1 / 100) * plotH);
-        const hK15 = Math.max(1.5, (vK15 / 100) * plotH);
+        const hNo = (vNo / 100) * plotH;
+        const hT1 = (vT1 / 100) * plotH;
+        const hK15 = (vK15 / 100) * plotH;
 
         const topY = Math.min(baseY - hNo, baseY - hT1, baseY - hK15);
         const showDelta = Math.abs(diff) >= 15;
         const sign = diff > 0 ? "+" : "";
+        const dStr = `${sign}${diff.toFixed(0)}%`;
+        const pillW = dStr.length * 6.4 + 10;
+        const pillH = 16;
+        const pillCx = Math.max(padL + pillW / 2, Math.min(W - padR - pillW / 2, xStart + (barW + gap) * 2 + barW / 2));
+        const pillY = topY - pillH - 5;
+        const pillBg = diff > 0 ? "var(--pill-pos-bg)" : "var(--pill-neg-bg)";
+        const pillBd = diff > 0 ? "var(--pill-pos-bd)" : "var(--pill-neg-bd)";
+        const pillFg = diff > 0 ? "var(--pill-pos-fg)" : "var(--pill-neg-fg)";
 
         return `
           <g class="bar-group-hit" style="cursor:pointer" data-cat="${escapeHtml(t.label)}" data-cnt="${t.count}" data-no="${vNo.toFixed(1)}" data-t1="${vT1.toFixed(1)}" data-k15="${vK15.toFixed(1)}">
-            <rect class="bar-hover-band" x="${(cx - stepX * 0.46).toFixed(1)}" y="${padT}" width="${(stepX * 0.92).toFixed(1)}" height="${plotH}" fill="var(--surface-subtle)" rx="4" />
-            <rect x="${xStart.toFixed(1)}" y="${(baseY - hNo).toFixed(1)}" width="${barW}" height="${hNo.toFixed(1)}" fill="var(--bar-nodoc)" rx="2" />
-            <rect x="${(xStart + barW + gap).toFixed(1)}" y="${(baseY - hT1).toFixed(1)}" width="${barW}" height="${hT1.toFixed(1)}" fill="var(--bar-tier1)" rx="2" />
-            <rect x="${(xStart + (barW + gap) * 2).toFixed(1)}" y="${(baseY - hK15).toFixed(1)}" width="${barW}" height="${hK15.toFixed(1)}" fill="${barCol}" rx="2" />
-            ${showDelta ? `<text x="${(xStart + (barW + gap) * 2 + barW / 2).toFixed(1)}" y="${Math.max(padT + 9, topY - 6).toFixed(1)}" text-anchor="middle" fill="${diff > 0 ? 'var(--ok)' : 'var(--danger)'}" font-size="10" font-weight="650" class="mono">${sign}${diff.toFixed(0)}%</text>` : ""}
-            <text x="${cx.toFixed(1)}" y="${baseY + 18}" text-anchor="middle" fill="var(--text-secondary)" font-size="11" font-weight="500">${escapeHtml(SHORT_CAT[t.label] || t.label)}</text>
+            <rect class="bar-hover-band" x="${(cx - stepX * 0.46).toFixed(1)}" y="${padT - 26}" width="${(stepX * 0.92).toFixed(1)}" height="${plotH + 26}" fill="var(--surface-subtle)" rx="5" />
+            <path d="${topRoundBar(xStart, baseY - hNo, barW, hNo, 3)}" fill="url(#c3Slate)" />
+            <path d="${topRoundBar(xStart + barW + gap, baseY - hT1, barW, hT1, 3)}" fill="url(#c3Tier1)" />
+            <path d="${topRoundBar(xStart + (barW + gap) * 2, baseY - hK15, barW, hK15, 3)}" fill="${barFill}" />
+            ${showDelta ? `
+              <rect x="${(pillCx - pillW / 2).toFixed(1)}" y="${pillY.toFixed(1)}" width="${pillW.toFixed(1)}" height="${pillH}" rx="4" fill="${pillBg}" stroke="${pillBd}" stroke-width="1" />
+              <text x="${pillCx.toFixed(1)}" y="${(pillY + 11.5).toFixed(1)}" text-anchor="middle" fill="${pillFg}" font-size="9.8" font-weight="700" class="mono">${dStr}</text>
+            ` : ""}
+            <text x="${cx.toFixed(1)}" y="${baseY + 18}" text-anchor="middle" fill="var(--text)" font-size="11" font-weight="500">${escapeHtml(SHORT_CAT[t.label] || t.label)}</text>
             <text x="${cx.toFixed(1)}" y="${baseY + 32}" text-anchor="middle" fill="var(--text-muted)" font-size="10" class="mono">n=${t.count}</text>
           </g>`;
       }).join("");
@@ -1756,11 +2091,12 @@ You are an exact, verbatim dictation and entity disambiguation system.
           <div class="legend-items">
             <span class="lg-item"><i class="swatch" style="background:var(--bar-nodoc)"></i>No Doc</span>
             <span class="lg-item"><i class="swatch" style="background:var(--bar-tier1)"></i>Static Coding Guide</span>
-            <span class="lg-item"><i class="swatch" style="background:${k15Fill}"></i>Repo Entity Doc</span>
+            <span class="lg-item"><i class="swatch" style="background:${k15Swatch}"></i>Repo Entity Doc</span>
           </div>
           <span class="mono" style="font-size:11.5px;color:var(--text-muted)">Hover any category group for exact recall</span>
         </div>
         <svg class="plot-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="Grouped vertical bar chart of entity recall by token category">
+          ${svgChartDefs("c3")}
           ${yGrid}
           ${colsSvg}
           <line x1="${padL}" y1="${baseY}" x2="${W - padR}" y2="${baseY}" stroke="var(--rule-header)" stroke-width="1" />
@@ -1781,133 +2117,151 @@ You are an exact, verbatim dictation and entity disambiguation system.
     });
     entBox.addEventListener("mouseleave", hideTooltip);
 
-    /* 3. Figure 3 (Section 2): Dual-Panel Paired Horizontal Bar Chart (Task Success vs. Hourly Cost) */
+    /* 3. Figure 2 (Section 2): Cekura-Style High-Level Vertical Column Chart (Cost vs. Accuracy) */
+    let activeCostMetric = "tsr";
     function renderCostSection() {
       const wrap = document.getElementById("paretoChartWrap");
+      const subEl = document.getElementById("costSubtitle");
       if (!wrap) return;
 
+      const isCostView = activeCostMetric === "cost";
+      if (subEl) {
+        subEl.textContent = isCostView
+          ? "Estimated uncached cost per audio hour, annotated with each system's Task Success Rate."
+          : "Task Success Rate across grounded and ungrounded systems, annotated with estimated cost per audio hour.";
+      }
+
       const items = [
-        { label: "gemini-3.5-flash", tag: "+ Repo Doc", kind: "api", tsr: 96.4, cost: 1.09, note: "2.30x TSR lift (was 41.8% without doc) · ties flagship at ~30% lower cost" },
-        { label: "gpt-audio-1.5", tag: "+ Repo Doc", kind: "api", tsr: 96.4, cost: 1.54, note: "1.89x TSR lift (was 50.9% without doc)" },
-        { label: "gpt-audio-mini", tag: "+ Repo Doc", kind: "api", tsr: 83.6, cost: 0.45, note: "2.19x TSR lift · beats raw gpt-audio-1.5 at 36% of cost & gpt-live-transcribe at 44% of cost" },
-        { label: "nova-3 + haiku-4-5", tag: "2-Pass + Doc", kind: "pass2", tsr: 81.8, cost: 0.46, note: "Audio-only STT + 2-pass grounded repair (+40.0 TSR pts over raw nova-3)" },
-        { label: "oruk-fourier-2b", tag: "+ Repo Doc (T4)", kind: "open", tsr: 56.4, cost: 0.09, note: "Open 2B on single T4 GPU · beats every ungrounded commercial API at <1/11th cost" },
-        { divider: true, label: "Ungrounded Raw-Audio Ceiling (50.9% TSR)" },
-        { label: "gpt-audio-1.5", tag: "No Doc", kind: "raw", tsr: 50.9, cost: 1.27, note: "Ungrounded flagship multimodal API" },
-        { label: "gpt-live-transcribe", tag: "Raw #1 Baseline", kind: "raw", tsr: 50.9, cost: 1.02, note: "#1 official VoiceCodeBench raw-audio streaming baseline" },
-        { label: "gemini-3.5-flash-lite", tag: "+ Repo Doc", kind: "api", tsr: 45.5, cost: 0.09, note: "1.92x TSR lift (was 23.6%) · beats dedicated batch STT APIs at ~1/3 cost" },
-        { label: "nova-3 / gpt-transcribe", tag: "Raw Batch STT", kind: "raw", tsr: 41.8, cost: 0.26, note: "Dedicated raw-audio batch STT APIs ($0.26-$0.27/hr; scribe_v2 is 40.0% at $0.22/hr)" }
+        { short: "gemini-flash", full: "gemini-3.5-flash (+ Repo Doc)", tag: "+ Repo Doc", brand: "google", kind: "api", tsr: 96.4, cost: 1.09, note: "2.30x TSR lift (was 41.8% No Doc) · ties flagship at ~30% lower cost" },
+        { short: "gpt-audio-1.5", full: "gpt-audio-1.5 (+ Repo Doc)", tag: "+ Repo Doc", brand: "openai", kind: "api", tsr: 96.4, cost: 1.54, note: "1.89x TSR lift (was 50.9% No Doc)" },
+        { short: "audio-mini", full: "gpt-audio-mini (+ Repo Doc)", tag: "+ Repo Doc", brand: "openai", kind: "api", tsr: 83.6, cost: 0.45, note: "Beats raw gpt-audio-1.5 at 36% of cost & gpt-live-transcribe at 44% of cost" },
+        { short: "nova-3+haiku", full: "deepgram/nova-3 + claude-haiku-4-5 (+ Repo Doc)", tag: "2-Pass + Doc", brand: "anthropic", kind: "pass2", tsr: 81.8, cost: 0.46, note: "Audio-only STT + 2-pass grounded repair (+40.0 TSR pts over raw nova-3)" },
+        { short: "fourier-2b", full: "oruk/oruk-fourier-2b (+ Repo Doc, T4 GPU)", tag: "Open 2B + Doc", brand: "oruk", kind: "open", tsr: 56.4, cost: 0.09, note: "Single NVIDIA T4 GPU · beats every ungrounded commercial API at <1/11th cost" },
+        { short: "gpt-audio-1.5", full: "gpt-audio-1.5 (No Doc)", tag: "No Doc", brand: "openai", kind: "raw", tsr: 50.9, cost: 1.27, note: "Ungrounded flagship multimodal API" },
+        { short: "gpt-live", full: "openai/gpt-live-transcribe (Raw #1)", tag: "Raw #1", brand: "openai", kind: "raw", tsr: 50.9, cost: 1.02, note: "#1 official VoiceCodeBench raw-audio streaming baseline" },
+        { short: "flash-lite", full: "gemini-3.5-flash-lite (+ Repo Doc)", tag: "+ Repo Doc", brand: "google", kind: "api", tsr: 45.5, cost: 0.09, note: "1.92x TSR lift (was 23.6%) · beats dedicated batch STT APIs at ~1/3 cost" },
+        { short: "nova-3 raw", full: "deepgram/nova-3 & elevenlabs/scribe_v2 (Raw)", tag: "Raw Batch", brand: "deepgram", kind: "raw", tsr: 41.8, cost: 0.25, note: "Dedicated raw-audio batch STT APIs ($0.22–$0.27/hr, 40.0%–41.8% TSR)" }
       ];
 
-      const W = 860;
-      const padT = 34, padB = 26;
-      const rowH = 42;
-      const divH = 26;
-      const totalRowsH = items.reduce((acc, it) => acc + (it.divider ? divH : rowH), 0);
-      const H = padT + totalRowsH + padB;
+      const displayItems = isCostView
+        ? [...items].sort((a, b) => a.cost - b.cost || b.tsr - a.tsr)
+        : items;
 
-      const tsrX0 = 204, tsrW = 304;
-      const costX0 = 594, costW = 186;
-      const maxCost = 1.65;
+      const W = 880, H = 376;
+      const padL = 48, padR = 96, padT = 46, padB = 76;
+      const plotW = W - padL - padR;
+      const plotH = H - padT - padB;
+      const baseY = H - padB;
+      const stepX = plotW / displayItems.length;
+      const colW = 40;
 
-      let curY = padT;
-      const rowsSvg = items.map((it, idx) => {
-        if (it.divider) {
-          const yMid = curY + divH / 2;
-          curY += divH;
-          return `
-            <line x1="0" y1="${yMid}" x2="${W}" y2="${yMid}" stroke="var(--text-muted)" stroke-width="1.2" stroke-dasharray="4 4" opacity="0.55" />
-            <text x="${tsrX0 + 6}" y="${yMid - 5}" fill="var(--text-muted)" font-size="10" font-weight="600" letter-spacing="0.04em" class="mono svg-halo-text">${escapeHtml(it.label.toUpperCase())}</text>`;
+      const maxVal = isCostView ? 1.70 : 100;
+      const yOf = v => padT + (1 - v / maxVal) * plotH;
+
+      const yTicks = isCostView ? [0, 0.4, 0.8, 1.2, 1.6] : [0, 25, 50, 75, 100];
+      const yGrid = yTicks.map(v => `
+        <line x1="${padL}" y1="${yOf(v).toFixed(1)}" x2="${W - padR}" y2="${yOf(v).toFixed(1)}" stroke="var(--rule-subtle)" stroke-width="1" stroke-dasharray="${v === 0 ? 'none' : '3 3'}" />
+        <text x="${padL - 10}" y="${(yOf(v) + 4).toFixed(1)}" text-anchor="end" fill="var(--text-muted)" font-size="11" class="mono">${isCostView ? '$' + v.toFixed(2) : v + '%'}</text>
+      `).join("");
+
+      const colsSvg = displayItems.map((it, i) => {
+        const cx = padL + stepX * (i + 0.5);
+        const val = isCostView ? it.cost : it.tsr;
+        const barH = (val / maxVal) * plotH;
+        const topY = baseY - barH;
+
+        const pal = getBrandPalette(it.brand);
+        let fillGrad = "url(#c2Slate)";
+        let badgeBg = "var(--bg)";
+        let badgeFg = "var(--text-muted)";
+        let badgeBorder = "var(--bar-tier1)";
+        if (it.kind !== "raw") {
+          fillGrad = `url(#c2${pal.grad})`;
+          badgeBg = pal.fill;
+          badgeFg = pal.fg;
+          badgeBorder = "none";
         }
-        const yTop = curY;
-        const cy = yTop + rowH / 2;
-        curY += rowH;
 
-        const barH = 16;
-        const by = cy - barH / 2;
-        const wTsr = Math.max(2, (it.tsr / 100) * tsrW);
-        const wCost = Math.max(3, (it.cost / maxCost) * costW);
-
-        const tsrCol = it.kind === "open"
-          ? "var(--blue-fill)"
-          : (it.kind === "pass2" ? "var(--warn)" : (it.kind === "api" ? "var(--accent-fill)" : "var(--bar-nodoc)"));
-        const costCol = it.kind === "raw"
-          ? "var(--danger)"
-          : (it.cost <= 0.50 ? "var(--ok)" : "var(--bar-tier1)");
-        const costOp = it.kind === "raw" ? "0.68" : "0.82";
-        const tagCol = it.kind === "raw" ? "var(--text-muted)" : (it.kind === "open" ? "var(--blue-text)" : "var(--accent)");
+        const topMain = isCostView ? `~$${it.cost.toFixed(2)}` : `${it.tsr.toFixed(1)}%`;
+        const topSub = isCostView ? `${it.tsr.toFixed(1)}% TSR` : `~$${it.cost.toFixed(2)}/hr`;
+        const subColor = "var(--text-secondary)";
+        const tagColor = it.kind === "raw" ? "var(--text-muted)" : "var(--text)";
 
         return `
-          <g class="bar-group-hit" style="cursor:pointer" data-idx="${idx}">
-            <rect class="bar-hover-band" x="0" y="${yTop + 1}" width="${W}" height="${rowH - 2}" fill="var(--surface-subtle)" rx="6" />
-            <text x="6" y="${cy - 2}" fill="${it.kind === 'raw' ? 'var(--text-secondary)' : 'var(--text)'}" font-size="12.2" font-weight="${it.kind === 'raw' ? '500' : '650'}" class="mono">${escapeHtml(it.label)}</text>
-            <text x="6" y="${cy + 12}" fill="${tagCol}" font-size="10.4" font-weight="600" class="mono">${escapeHtml(it.tag)}</text>
+          <g class="bar-group-hit" style="cursor:pointer" data-idx="${i}">
+            <rect class="bar-hover-band" x="${(cx - stepX * 0.46).toFixed(1)}" y="${padT - 28}" width="${(stepX * 0.92).toFixed(1)}" height="${plotH + 28}" fill="var(--surface-subtle)" rx="6" />
+            <path d="${topRoundBar(cx - colW / 2, topY, colW, barH, 5)}" fill="${fillGrad}" />
+            <text x="${cx.toFixed(1)}" y="${(topY - 19).toFixed(1)}" text-anchor="middle" fill="var(--text)" font-size="11.4" font-weight="650" class="mono">${topMain}</text>
+            <text x="${cx.toFixed(1)}" y="${(topY - 6).toFixed(1)}" text-anchor="middle" fill="${subColor}" font-size="9.6" font-weight="550" class="mono">${topSub}</text>
 
-            <rect x="${tsrX0}" y="${by}" width="${tsrW}" height="${barH}" fill="var(--surface-subtle)" rx="3.5" opacity="0.65" />
-            <rect x="${tsrX0}" y="${by}" width="${wTsr.toFixed(1)}" height="${barH}" fill="${tsrCol}" rx="3.5" />
-            <text x="${(tsrX0 + wTsr + 7).toFixed(1)}" y="${cy + 4}" fill="var(--text)" font-size="11.8" font-weight="650" class="mono">${it.tsr.toFixed(1)}%</text>
-
-            <rect x="${costX0}" y="${by}" width="${costW}" height="${barH}" fill="var(--surface-subtle)" rx="3.5" opacity="0.65" />
-            <rect x="${costX0}" y="${by}" width="${wCost.toFixed(1)}" height="${barH}" fill="${costCol}" opacity="${costOp}" rx="3.5" />
-            <text x="${(costX0 + wCost + 7).toFixed(1)}" y="${cy + 4}" fill="${it.cost <= 0.50 && it.kind !== 'raw' ? 'var(--ok)' : 'var(--text-secondary)'}" font-size="11.5" font-weight="${it.cost <= 0.50 && it.kind !== 'raw' ? '650' : '500'}" class="mono">~$${it.cost.toFixed(2)}/hr</text>
+            <g transform="translate(${cx.toFixed(1)}, ${baseY + 17})">
+              <circle cx="0" cy="0" r="8.2" fill="${badgeBg}" ${badgeBorder !== 'none' ? `stroke="${badgeBorder}" stroke-width="1.4"` : ''} />
+              ${renderBrandGlyph(it.brand, badgeFg, 0.85)}
+            </g>
+            <text x="${cx.toFixed(1)}" y="${baseY + 39}" text-anchor="middle" fill="${it.kind === 'raw' ? 'var(--text-secondary)' : 'var(--text)'}" font-size="9.8" font-weight="${it.kind === 'raw' ? '500' : '650'}" class="mono">${escapeHtml(it.short)}</text>
+            <text x="${cx.toFixed(1)}" y="${baseY + 53}" text-anchor="middle" fill="${tagColor}" font-size="9.4" font-weight="${it.kind === 'raw' ? '500' : '600'}" class="mono">${escapeHtml(it.tag)}</text>
           </g>`;
       }).join("");
 
-      const tsrTicks = [0, 50, 100].map(v => {
-        const px = (tsrX0 + (v / 100) * tsrW).toFixed(1);
-        return `
-          <line x1="${px}" y1="${padT}" x2="${px}" y2="${H - padB}" stroke="var(--rule-subtle)" stroke-width="1" />
-          <text x="${px}" y="${H - 8}" text-anchor="middle" fill="var(--text-muted)" font-size="10.5" class="mono">${v}%</text>`;
-      }).join("");
-
-      const costTicks = [0, 0.5, 1.0, 1.5].map(v => {
-        const px = (costX0 + (v / maxCost) * costW).toFixed(1);
-        return `
-          <line x1="${px}" y1="${padT}" x2="${px}" y2="${H - padB}" stroke="var(--rule-subtle)" stroke-width="1" />
-          <text x="${px}" y="${H - 8}" text-anchor="middle" fill="var(--text-muted)" font-size="10.5" class="mono">$${v.toFixed(2)}</text>`;
-      }).join("");
+      const ceilY = yOf(50.9);
+      const refLineSvg = !isCostView ? `
+        <line x1="${padL}" y1="${ceilY.toFixed(1)}" x2="${W - padR}" y2="${ceilY.toFixed(1)}" stroke="var(--text-muted)" stroke-width="1.3" stroke-dasharray="5 4" opacity="0.6" />
+        <text x="${W - padR + 8}" y="${(ceilY - 2).toFixed(1)}" text-anchor="start" fill="var(--text-secondary)" font-size="9.8" font-weight="600" class="mono">50.9% ceiling</text>
+        <text x="${W - padR + 8}" y="${(ceilY + 11).toFixed(1)}" text-anchor="start" fill="var(--text-muted)" font-size="9.4" class="mono">(best blind)</text>
+      ` : "";
 
       wrap.innerHTML = `
-        <svg class="pareto-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="Paired horizontal bar chart comparing Task Success Rate and hourly cost">
-          <text x="6" y="18" fill="var(--text-muted)" font-size="11" font-weight="600" letter-spacing="0.05em">MODEL &amp; CONDITION</text>
-          <text x="${tsrX0}" y="18" fill="var(--text-muted)" font-size="11" font-weight="600" letter-spacing="0.05em">TASK SUCCESS RATE (TSR ↑, LONGER IS BETTER)</text>
-          <text x="${costX0}" y="18" fill="var(--text-muted)" font-size="11" font-weight="600" letter-spacing="0.05em">COST / AUDIO HR (↓ SHORTER IS CHEAPER)</text>
-          <line x1="0" y1="${padT - 6}" x2="${W}" y2="${padT - 6}" stroke="var(--rule)" stroke-width="1" />
-          ${tsrTicks}
-          ${costTicks}
-          ${rowsSvg}
+        <div class="viz-legend-bar" style="margin-bottom:4px">
+          <div class="legend-items">
+            <span class="lg-item"><i class="swatch" style="background:var(--gemini-fill)"></i>Gemini (+ Repo Doc)</span>
+            <span class="lg-item"><i class="swatch" style="background:var(--gpt-fill)"></i>GPT (+ Repo Doc)</span>
+            <span class="lg-item"><i class="swatch" style="background:var(--anth-fill)"></i>Haiku 2-Pass (+ Repo Doc)</span>
+            <span class="lg-item"><i class="swatch" style="background:var(--blue-fill)"></i>Oruk 2B (+ Repo Doc)</span>
+            <span class="lg-item"><i class="swatch" style="background:var(--bar-nodoc)"></i>Blind (No Doc / Raw)</span>
+          </div>
+        </div>
+        <svg class="pareto-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="Vertical column chart comparing Task Success Rate and hourly cost">
+          ${svgChartDefs("c2")}
+          ${yGrid}
+          ${refLineSvg}
+          ${colsSvg}
+          <line x1="${padL}" y1="${baseY}" x2="${W - padR}" y2="${baseY}" stroke="var(--rule-header)" stroke-width="1" />
         </svg>`;
 
-      wrap.addEventListener("mousemove", e => {
+      wrap.onmousemove = e => {
         const g = e.target.closest(".bar-group-hit");
         if (!g) { hideTooltip(); return; }
-        const it = items[Number(g.dataset.idx)];
-        if (!it || it.divider) return;
+        const it = displayItems[Number(g.dataset.idx)];
+        if (!it) return;
+        const pal = getBrandPalette(it.brand);
+        const chipBg = it.kind === "raw" ? "var(--bg)" : pal.fill;
+        const chipFg = it.kind === "raw" ? "var(--text-muted)" : pal.fg;
+        const chipBd = it.kind === "raw" ? "1.4px solid var(--bar-tier1)" : "none";
         showTooltip(`
-          <div class="tt-title mono">${escapeHtml(it.label)} <span style="font-weight:400;color:var(--text-muted)">(${escapeHtml(it.tag)})</span></div>
+          <div class="tt-title mono">${inlineLogoChipHtml(it.brand, chipBg, chipFg, chipBd)}${escapeHtml(it.full)}</div>
           <div class="tt-sub">${escapeHtml(it.note)}</div>
           <div class="tt-foot mono" style="margin-top:0;padding-top:0;border-top:none">
             <span>Task Success: <strong>${it.tsr.toFixed(1)}%</strong></span>
             <span>Uncached Cost: <strong>~$${it.cost.toFixed(2)}/hr</strong></span>
           </div>
         `, e);
-      });
-      wrap.addEventListener("mouseleave", hideTooltip);
+      };
+      wrap.onmouseleave = hideTooltip;
     }
 
-    /* 4. Figure 4 (Section 4): Side-by-Side Vertical Column Chart (TSR ↑ vs. WER ↓) */
+    /* 4. Figure 4 (Section 5): Cekura-Style Side-by-Side Vertical Column Chart (TSR ↑ vs. WER ↓) */
     function renderPass2Chart() {
       const box = document.getElementById("pass2ChartBody");
       if (!box) return;
       const stages = [
-        { short: "Pass-1 Audio", sub: "nova-3 raw", tsr: 41.8, delta: "baseline", ctem: 76.5, wer: 9.9, traps: "0 / 3,900 (0.00%)", cost: "1 hop · ~$0.26/hr", tsrCol: "var(--bar-nodoc)", werCol: "var(--bar-nodoc)" },
-        { short: "+ No Doc", sub: "Haiku 2-pass", tsr: 23.6, delta: "-18.2", fullDelta: "-18.2 pts (+1/-11)", ctem: 66.9, wer: 5.2, traps: "1 / 3,900 (0.03%)", cost: "+1.72s · ~$0.33/hr", tsrCol: "var(--danger)", werCol: "var(--warn)" },
-        { short: "+ Static CS", sub: "Haiku 2-pass", tsr: 23.6, delta: "-18.2", fullDelta: "-18.2 pts (+1/-11)", ctem: 65.4, wer: 5.4, traps: "1 / 3,900 (0.03%)", cost: "+1.75s · ~$0.45/hr", tsrCol: "var(--danger)", werCol: "var(--warn)" },
-        { short: "+ Repo Doc", sub: "Haiku 2-pass", tsr: 81.8, delta: "+40.0", fullDelta: "+40.0 pts (+23/-1)", ctem: 95.0, wer: 2.9, traps: "4 / 3,900 (0.10%)", cost: "+1.73s · ~$0.46/hr", tsrCol: "var(--accent-fill)", werCol: "var(--accent-fill)" }
+        { short: "Pass-1 Audio", sub: "nova-3 raw", brand: "deepgram", tsr: 41.8, delta: "baseline", ctem: 76.5, wer: 9.9, traps: "0 / 3,900 (0.00%)", cost: "1 hop · ~$0.26/hr", tsrGrad: "url(#c4Slate)", werGrad: "url(#c4Slate)" },
+        { short: "+ No Doc", sub: "Haiku 2-pass", brand: "anthropic", tsr: 23.6, delta: "-18.2", fullDelta: "-18.2 pts (+1/-11)", ctem: 66.9, wer: 5.2, traps: "1 / 3,900 (0.03%)", cost: "+1.72s · ~$0.33/hr", tsrGrad: "url(#c4Danger)", werGrad: "url(#c4Warn)" },
+        { short: "+ Static CS", sub: "Haiku 2-pass", brand: "anthropic", tsr: 23.6, delta: "-18.2", fullDelta: "-18.2 pts (+1/-11)", ctem: 65.4, wer: 5.4, traps: "1 / 3,900 (0.03%)", cost: "+1.75s · ~$0.45/hr", tsrGrad: "url(#c4Danger)", werGrad: "url(#c4Warn)" },
+        { short: "+ Repo Doc", sub: "Haiku 2-pass", brand: "anthropic", tsr: 81.8, delta: "+40.0", fullDelta: "+40.0 pts (+23/-1)", ctem: 95.0, wer: 2.9, traps: "4 / 3,900 (0.10%)", cost: "+1.73s · ~$0.46/hr", tsrGrad: "url(#c4Teal)", werGrad: "url(#c4Teal)" }
       ];
 
-      const W = 860, H = 290;
-      const padT = 38, padB = 48;
+      const W = 860, H = 294;
+      const padT = 40, padB = 50;
       const plotH = H - padT - padB;
       const baseY = H - padB;
 
@@ -1921,50 +2275,51 @@ You are an exact, verbatim dictation and entity disambiguation system.
       const yWer = v => padT + (1 - v / maxWer) * plotH;
 
       const gridA = [0, 25, 50, 75, 100].map(v => `
-        <line x1="${aX0}" y1="${yTsr(v).toFixed(1)}" x2="${aX0 + aW}" y2="${yTsr(v).toFixed(1)}" stroke="var(--rule-subtle)" stroke-width="1" />
+        <line x1="${aX0}" y1="${yTsr(v).toFixed(1)}" x2="${aX0 + aW}" y2="${yTsr(v).toFixed(1)}" stroke="var(--rule-subtle)" stroke-width="1" stroke-dasharray="${v === 0 ? 'none' : '3 3'}" />
         <text x="${aX0 - 8}" y="${(yTsr(v) + 4).toFixed(1)}" text-anchor="end" fill="var(--text-muted)" font-size="10.5" class="mono">${v}%</text>
       `).join("");
 
       const gridB = [0, 3, 6, 9, 12].map(v => `
-        <line x1="${bX0}" y1="${yWer(v).toFixed(1)}" x2="${bX0 + bW}" y2="${yWer(v).toFixed(1)}" stroke="var(--rule-subtle)" stroke-width="1" />
+        <line x1="${bX0}" y1="${yWer(v).toFixed(1)}" x2="${bX0 + bW}" y2="${yWer(v).toFixed(1)}" stroke="var(--rule-subtle)" stroke-width="1" stroke-dasharray="${v === 0 ? 'none' : '3 3'}" />
         <text x="${bX0 - 8}" y="${(yWer(v) + 4).toFixed(1)}" text-anchor="end" fill="var(--text-muted)" font-size="10.5" class="mono">${v}%</text>
       `).join("");
 
       const stepW = aW / stages.length;
-      const colW = 44;
+      const colW = 46;
 
       const barsSvg = stages.map((s, i) => {
         const cxA = aX0 + stepW * (i + 0.5);
         const cxB = bX0 + stepW * (i + 0.5);
-        const hA = Math.max(2, (s.tsr / 100) * plotH);
-        const hB = Math.max(2, (s.wer / maxWer) * plotH);
+        const hA = (s.tsr / 100) * plotH;
+        const hB = (s.wer / maxWer) * plotH;
         const topA = baseY - hA;
         const topB = baseY - hB;
         const dCol = i === 1 || i === 2 ? "var(--danger)" : (i === 3 ? "var(--ok)" : "var(--text-muted)");
 
         return `
           <g class="bar-group-hit" style="cursor:pointer" data-idx="${i}">
-            <rect class="bar-hover-band" x="${(cxA - stepW * 0.45).toFixed(1)}" y="${padT}" width="${(stepW * 0.9).toFixed(1)}" height="${plotH}" fill="var(--surface-subtle)" rx="4" />
-            <rect class="bar-hover-band" x="${(cxB - stepW * 0.45).toFixed(1)}" y="${padT}" width="${(stepW * 0.9).toFixed(1)}" height="${plotH}" fill="var(--surface-subtle)" rx="4" />
+            <rect class="bar-hover-band" x="${(cxA - stepW * 0.45).toFixed(1)}" y="${padT - 12}" width="${(stepW * 0.9).toFixed(1)}" height="${plotH + 12}" fill="var(--surface-subtle)" rx="5" />
+            <rect class="bar-hover-band" x="${(cxB - stepW * 0.45).toFixed(1)}" y="${padT - 12}" width="${(stepW * 0.9).toFixed(1)}" height="${plotH + 12}" fill="var(--surface-subtle)" rx="5" />
 
-            <rect x="${(cxA - colW / 2).toFixed(1)}" y="${topA.toFixed(1)}" width="${colW}" height="${hA.toFixed(1)}" fill="${s.tsrCol}" rx="3.5" />
-            <text x="${cxA.toFixed(1)}" y="${(topA - (i > 0 ? 17 : 7)).toFixed(1)}" text-anchor="middle" fill="var(--text)" font-size="11.5" font-weight="650" class="mono">${s.tsr.toFixed(1)}%</text>
-            ${i > 0 ? `<text x="${cxA.toFixed(1)}" y="${(topA - 5).toFixed(1)}" text-anchor="middle" fill="${dCol}" font-size="10" font-weight="600" class="mono">(${s.delta})</text>` : ""}
-            <text x="${cxA.toFixed(1)}" y="${baseY + 17}" text-anchor="middle" fill="var(--text)" font-size="11" font-weight="600">${escapeHtml(s.short)}</text>
-            <text x="${cxA.toFixed(1)}" y="${baseY + 31}" text-anchor="middle" fill="var(--text-muted)" font-size="10" class="mono">${escapeHtml(s.sub)}</text>
+            <path d="${topRoundBar(cxA - colW / 2, topA, colW, hA, 5)}" fill="${s.tsrGrad}" />
+            <text x="${cxA.toFixed(1)}" y="${(topA - (i > 0 ? 18 : 7)).toFixed(1)}" text-anchor="middle" fill="var(--text)" font-size="11.5" font-weight="650" class="mono">${s.tsr.toFixed(1)}%</text>
+            ${i > 0 ? `<text x="${cxA.toFixed(1)}" y="${(topA - 6).toFixed(1)}" text-anchor="middle" fill="${dCol}" font-size="10" font-weight="600" class="mono">(${s.delta})</text>` : ""}
+            <text x="${cxA.toFixed(1)}" y="${baseY + 18}" text-anchor="middle" fill="var(--text)" font-size="11" font-weight="600">${escapeHtml(s.short)}</text>
+            <text x="${cxA.toFixed(1)}" y="${baseY + 32}" text-anchor="middle" fill="var(--text-muted)" font-size="10" class="mono">${escapeHtml(s.sub)}</text>
 
-            <rect x="${(cxB - colW / 2).toFixed(1)}" y="${topB.toFixed(1)}" width="${colW}" height="${hB.toFixed(1)}" fill="${s.werCol}" opacity="${i === 1 || i === 2 ? '0.75' : '1'}" rx="3.5" />
+            <path d="${topRoundBar(cxB - colW / 2, topB, colW, hB, 5)}" fill="${s.werGrad}" />
             <text x="${cxB.toFixed(1)}" y="${(topB - 7).toFixed(1)}" text-anchor="middle" fill="var(--text)" font-size="11.5" font-weight="650" class="mono">${s.wer.toFixed(1)}%</text>
-            <text x="${cxB.toFixed(1)}" y="${baseY + 17}" text-anchor="middle" fill="var(--text)" font-size="11" font-weight="600">${escapeHtml(s.short)}</text>
-            <text x="${cxB.toFixed(1)}" y="${baseY + 31}" text-anchor="middle" fill="var(--text-muted)" font-size="10" class="mono">${escapeHtml(s.cost.split("·").pop().trim())}</text>
+            <text x="${cxB.toFixed(1)}" y="${baseY + 18}" text-anchor="middle" fill="var(--text)" font-size="11" font-weight="600">${escapeHtml(s.short)}</text>
+            <text x="${cxB.toFixed(1)}" y="${baseY + 32}" text-anchor="middle" fill="var(--text-muted)" font-size="10" class="mono">${escapeHtml(s.cost.split("·").pop().trim())}</text>
           </g>`;
       }).join("");
 
       const yCeilA = yTsr(96.4).toFixed(1);
       box.innerHTML = `
         <svg class="plot-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="Side-by-side vertical bar charts comparing 2-pass Task Success Rate and Word Error Rate">
-          <text x="${aX0}" y="18" fill="var(--text)" font-size="11.5" font-weight="650" letter-spacing="0.03em">A. TASK SUCCESS RATE (TSR ↑, HIGHER IS BETTER)</text>
-          <text x="${bX0}" y="18" fill="var(--text)" font-size="11.5" font-weight="650" letter-spacing="0.03em">B. WORD ERROR RATE (WER ↓, LOWER LOOKS BETTER)</text>
+          ${svgChartDefs("c4")}
+          <text x="${aX0}" y="18" fill="var(--text)" font-size="11.5" font-weight="650" letter-spacing="0.03em">A. TASK SUCCESS RATE (TSR ↑)</text>
+          <text x="${bX0}" y="18" fill="var(--text)" font-size="11.5" font-weight="650" letter-spacing="0.03em">B. WORD ERROR RATE (WER ↓)</text>
           ${gridA}
           ${gridB}
           <line x1="${aX0}" y1="${yCeilA}" x2="${aX0 + aW}" y2="${yCeilA}" stroke="var(--accent-fill)" stroke-width="1.2" stroke-dasharray="4 4" opacity="0.55" />
@@ -1974,13 +2329,16 @@ You are an exact, verbatim dictation and entity disambiguation system.
           <line x1="${bX0}" y1="${baseY}" x2="${bX0 + bW}" y2="${baseY}" stroke="var(--rule-header)" stroke-width="1" />
         </svg>`;
 
-      box.addEventListener("mousemove", e => {
+      box.onmousemove = e => {
         const g = e.target.closest(".bar-group-hit");
         if (!g) { hideTooltip(); return; }
         const s = stages[Number(g.dataset.idx)];
         if (!s) return;
+        const chipBg = s.brand === "deepgram" ? "var(--surface-subtle)" : (s.tsr > 50 ? "var(--accent-fill)" : "var(--danger)");
+        const chipFg = s.brand === "deepgram" ? "var(--text-secondary)" : "#FFFFFF";
+        const chipBd = s.brand === "deepgram" ? "1px solid var(--bar-tier1)" : "none";
         showTooltip(`
-          <div class="tt-title mono">${escapeHtml(s.short)} <span style="font-weight:400;color:var(--text-muted)">(${escapeHtml(s.sub)})</span></div>
+          <div class="tt-title mono">${inlineLogoChipHtml(s.brand, chipBg, chipFg, chipBd)}${escapeHtml(s.short)} <span style="font-weight:400;color:var(--text-muted)">(${escapeHtml(s.sub)})</span></div>
           <div class="tt-sub">${escapeHtml(s.cost)}</div>
           <div class="tt-foot mono" style="margin-top:0;padding-top:0;border-top:none;flex-direction:column;gap:3px">
             <span>Task Success (TSR): <strong>${s.tsr.toFixed(1)}%</strong> (${escapeHtml(s.fullDelta || s.delta)})</span>
@@ -1988,8 +2346,8 @@ You are an exact, verbatim dictation and entity disambiguation system.
             <span>Distractor Trap Hits: ${escapeHtml(s.traps)}</span>
           </div>
         `, e);
-      });
-      box.addEventListener("mouseleave", hideTooltip);
+      };
+      box.onmouseleave = hideTooltip;
     }
 
     function renderSkillBox() {
@@ -2042,6 +2400,18 @@ You are an exact, verbatim dictation and entity disambiguation system.
     }
 
     /* Wire controls */
+    const costSwitchEl = document.getElementById("costMetricSwitch");
+    if (costSwitchEl) {
+      costSwitchEl.addEventListener("click", e => {
+        const btn = e.target.closest(".pill-btn");
+        if (!btn) return;
+        costSwitchEl.querySelectorAll(".pill-btn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        activeCostMetric = btn.dataset.cmetric;
+        renderCostSection();
+      });
+    }
+
     document.getElementById("metricSwitch").addEventListener("click", e => {
       const btn = e.target.closest(".pill-btn");
       if (!btn) return;
