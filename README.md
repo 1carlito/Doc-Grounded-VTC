@@ -4,7 +4,7 @@ Interactive technical report, evaluation suite, frozen `k15` repository entity d
 
 * Live interactive report & leaderboard: https://doc-grounded-vtc.vercel.app (source: [docs/index.html](docs/index.html))
 * Copyable production skills:
-  * IDE workspace voice-to-code skill: [docs/skills/ide_workspace_skill.md](docs/skills/ide_workspace_skill.md)
+  * IDE workspace 2-pass chat voice repair skill: [docs/skills/ide_workspace_skill.md](docs/skills/ide_workspace_skill.md)
   * Non-IDE flagged-error entity memory skill (clinical OS / desktop dictation): [docs/skills/flagged_error_memory_skill.md](docs/skills/flagged_error_memory_skill.md)
 * Benchmark prompts:
   * Single-pass multimodal transcription prompt: [prompts/transcribe_v2_shared.txt](prompts/transcribe_v2_shared.txt)
