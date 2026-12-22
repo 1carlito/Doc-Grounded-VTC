@@ -1092,7 +1092,7 @@
         Speaking to my IDE can be a frustrating experience. Plain English comes through fine, but the coding tool regularly fails to pick up on technical terms, some of which are already sitting in my repo. When dictating commands, file paths, or variable names, a transcript that sounds mostly right still misses the mark if even one identifier is misspelled. Word error metrics like WER (Word Error Rate) measure total word accuracy, failing to highlight key word errors. To measure whether spoken dictation actually works as software input, two stricter metrics were introduced: <strong>Canonical Token/Entity Match (CTEM)</strong>, the share of target technical terms transcribed in their exact written form, and <strong>Task Success Rate (TSR)</strong>, the share of recordings in which every target term in the clip is captured without error. Left to transcribe speech in isolation, even leading speech recognition models frequently miss unfamiliar project names, flags, and configuration keys.
       </p>
       <p>
-        This report measures how much passing that written context helps by comparing models across three setups: raw audio alone, audio paired with a general coding guide containing no project terms, and audio paired with an unstructured project document where spoken terms are mixed among many look-alike distractors. Existing benchmarks, most notably <a class="inline-link" href="https://arxiv.org/abs/2608.28916" target="_blank" rel="noopener">BeSimple AI's VoiceCodeBench</a> (which defined TSR and CTEM) and the Hugging Face Open ASR Leaderboard (which recently added both metrics), evaluate speech models strictly on raw audio without external reference files. Building on VoiceCodeBench's developer recordings, this report benchmarks commercial multimodal APIs and open-weight speech models across all three context tiers, tests a practical two-pass repair option for audio-only pipelines, and shares reusable skills for both IDE workspaces and general dictation tools.
+        This report measures how much passing that written context helps by comparing models across three setups: raw audio alone, audio paired with a general coding guide containing no project terms, and audio paired with an unstructured project document where spoken terms are mixed among many look-alike distractors. Existing benchmarks, most notably <a class="inline-link" href="https://arxiv.org/abs/2608.28916" target="_blank" rel="noopener">BeSimple AI's VoiceCodeBench</a> (which defined TSR and CTEM) and the Hugging Face Open ASR Leaderboard (which recently added CTEM as Entity Match), evaluate speech models strictly on raw audio without external reference files. Building on VoiceCodeBench's developer recordings, this report benchmarks commercial multimodal APIs and open-weight speech models across all three context tiers, tests a practical two-pass repair option for audio-only pipelines, and shares reusable skills for both IDE workspaces and general dictation tools.
       </p>
     </div>
 
@@ -1888,13 +1888,15 @@ You are an exact, verbatim dictation and entity disambiguation system.
         return padT + (1 - frac) * plotH;
       };
 
-      const bestBaseVal = isWer
+      const rawBestVal = isWer
         ? Math.min(...DATA.vcb_baselines.map(b => b.wer))
         : Math.max(...DATA.vcb_baselines.map(b => b[activeMetric]));
-      const bestBaseObj = DATA.vcb_baselines.find(b => b[activeMetric] === bestBaseVal) || DATA.vcb_baselines[0];
+      const bestBaseObj = DATA.vcb_baselines.find(b => b[activeMetric] === rawBestVal) || DATA.vcb_baselines[0];
+      /* On Entity Match (CTEM), reference the 90.0% Otter.ai ceiling from the live HF Open ASR Leaderboard */
+      const bestBaseVal = isCtem ? 90.0 : rawBestVal;
       const yCeil = yOf(bestBaseVal);
 
-      refNote.innerHTML = `<span style="display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--bar-tier1);vertical-align:1px;margin-right:4px"></span>No Doc &rarr; <strong>Company badge = + Repo Doc</strong>`;
+      refNote.innerHTML = `<span style="display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--bar-tier1);vertical-align:1px;margin-right:4px"></span>No Doc &rarr; <strong>Company badge + Repo Doc</strong>`;
 
       /* Self-explanatory provider chips (hover any provider to isolate its models on the chart) */
       const chipBrands = activeFilter === "gpu"
@@ -2028,11 +2030,6 @@ You are an exact, verbatim dictation and entity disambiguation system.
         maxY: baseY - 4
       };
 
-      /* Top-right ceiling header sits above the 100% line so the entire plot interior stays open */
-      const fixedObstacles = [
-        { x0: W - padR - 220, x1: W - padR, y0: padT - 20, y1: padT - 5 }
-      ];
-
       const standoutList = entries.filter(e => e.isStandout).map(d => {
         return {
           key: d.key,
@@ -2047,7 +2044,65 @@ You are an exact, verbatim dictation and entity disambiguation system.
         };
       });
 
-      const placedLabels = chooseStandoutLabelBoxes(standoutList, allObstacleDots, plotBounds, fixedObstacles, stemSegments);
+      const placedLabels = chooseStandoutLabelBoxes(standoutList, allObstacleDots, plotBounds, [], stemSegments);
+
+      /* Place concise dashed-line callout + curved arrow in open sky (above or below line) */
+      const ceilLabelText = isCtem
+        ? "Open-ASR max (Otter.ai 90%)"
+        : (isWer ? "VoiceCodeBench blind best" : "VoiceCodeBench blind max");
+      const ceilLabelW = ceilLabelText.length * 6.6 + 8;
+      let bestCeil = { cx: padL + plotW * 0.45, dir: -1, dist: 24, score: -Infinity };
+      for (const dir of [-1, 1]) {
+        for (const dist of [24, 38, 52]) {
+          const textY = yCeil + dir * dist + (dir > 0 ? 7 : 0);
+          const by0 = textY - 12;
+          const by1 = textY + 4;
+          if (by0 < 12 || by1 > baseY - 6) continue;
+          for (let cx = padL + ceilLabelW / 2 + 10; cx <= W - padR - ceilLabelW / 2 - 10; cx += 6) {
+            const bx0 = cx - ceilLabelW / 2 - 4;
+            const bx1 = cx + ceilLabelW / 2 + 4;
+            const arrowMinY = Math.min(by0, yCeil - 2);
+            const arrowMaxY = Math.max(by1, yCeil + 2);
+
+            let minClear = Infinity;
+            for (const d of allObstacleDots) {
+              /* Check text box */
+              const qx = Math.max(bx0, Math.min(d.px, bx1));
+              const qy = Math.max(by0, Math.min(d.py, by1));
+              const dBox = Math.hypot(d.px - qx, d.py - qy) - (d.rad || 8);
+              /* Also keep arrow shaft clear of badges */
+              const qaY = Math.max(arrowMinY, Math.min(d.py, arrowMaxY));
+              const dShaft = Math.hypot(d.px - cx, d.py - qaY) - (d.rad || 8);
+              minClear = Math.min(minClear, dBox, dShaft);
+            }
+            for (const lb of placedLabels) {
+              const ox = Math.max(0, Math.min(bx1, lb.box.x1) - Math.max(bx0, lb.box.x0));
+              const oy = Math.max(0, Math.min(by1, lb.box.y1) - Math.max(by0, lb.box.y0));
+              if (ox > 0 && oy > 0) {
+                minClear = -500;
+              } else {
+                const dxL = Math.max(0, lb.box.x0 - bx1, bx0 - lb.box.x1);
+                const dyL = Math.max(0, lb.box.y0 - by1, by0 - lb.box.y1);
+                minClear = Math.min(minClear, Math.hypot(dxL, dyL));
+              }
+            }
+            if (minClear < 5) {
+              const lowScore = minClear * 100 - 5000;
+              if (lowScore > bestCeil.score) bestCeil = { cx, dir, dist, textY, score: lowScore };
+              continue;
+            }
+            let stemCrosses = 0;
+            for (const s of stemSegments) {
+              const syMin = Math.min(s.y1, s.y2), syMax = Math.max(s.y1, s.y2);
+              if (s.x >= bx0 && s.x <= bx1 && syMax >= by0 && syMin <= by1) stemCrosses++;
+            }
+            const effective = Math.min(minClear, 32) + (dir < 0 ? 6 : 0) - dist * 0.22 - stemCrosses * 9;
+            if (effective > bestCeil.score) {
+              bestCeil = { cx, dir, dist, textY, score: effective };
+            }
+          }
+        }
+      }
 
       /* Subtle No-Doc starting pips + quiet vertical lift threads */
       const liftsSvg = entries.filter(e => e.kind === "eval").map(d => {
@@ -2093,12 +2148,25 @@ You are an exact, verbatim dictation and entity disambiguation system.
         ? "Word Error Rate (%)"
         : `${metricLabel} (%)`;
 
+      const cDir = bestCeil.dir;
+      const ceilTextY = bestCeil.textY ?? (cDir < 0 ? (yCeil - 24) : (yCeil + 31));
+      const ax0 = bestCeil.cx - 7, ay0 = cDir < 0 ? (ceilTextY + 5) : (ceilTextY - 13);
+      const ax1 = bestCeil.cx + 5, ay1 = cDir < 0 ? (yCeil - 2.5) : (yCeil + 2.5);
+      const ctrlX = bestCeil.cx - 2, ctrlY = (ay0 + ay1) / 2;
+      const angArr = Math.atan2(ay1 - ctrlY, ax1 - ctrlX);
+      const ah1x = ax1 - 5.5 * Math.cos(angArr - 0.55), ah1y = ay1 - 5.5 * Math.sin(angArr - 0.55);
+      const ah2x = ax1 - 5.5 * Math.cos(angArr + 0.55), ah2y = ay1 - 5.5 * Math.sin(angArr + 0.55);
+
       wrap.innerHTML = `
-        <svg class="plot-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="Ranked 3-Tier Context Leaderboard dot plot with provider logos">
-          <rect x="${padL}" y="${padT}" width="${plotW}" height="${Math.max(0, yCeil - padT).toFixed(1)}" fill="var(--accent-soft)" opacity="0.20" rx="4" />
-          <text x="${W - padR - 6}" y="${padT - 9}" text-anchor="end" fill="var(--accent)" font-size="6.6" font-weight="600" letter-spacing="0.03em">SHADED ZONE: ABOVE #1 BLIND BASELINE (${shortModelName(bestBaseObj.name)} · ${bestBaseVal.toFixed(1)}%)</text>
+        <svg class="plot-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="3-Tier Context Leaderboard dot plot with provider logos">
+          <rect x="${padL}" y="${padT}" width="${plotW}" height="${Math.max(0, yCeil - padT).toFixed(1)}" fill="var(--accent-soft)" opacity="0.18" rx="4" />
           ${yGridSvg}
-          <line x1="${padL}" y1="${yCeil.toFixed(1)}" x2="${W - padR}" y2="${yCeil.toFixed(1)}" stroke="var(--text-muted)" stroke-width="1.3" stroke-dasharray="5 4" opacity="0.58" />
+          <line x1="${padL}" y1="${yCeil.toFixed(1)}" x2="${W - padR}" y2="${yCeil.toFixed(1)}" stroke="var(--accent)" stroke-width="1.6" stroke-dasharray="6 4" opacity="0.85" />
+          <g style="pointer-events:none">
+            <text x="${bestCeil.cx.toFixed(1)}" y="${ceilTextY.toFixed(1)}" text-anchor="middle" fill="var(--accent)" font-size="10.6" font-weight="650" class="mono svg-halo-text">${ceilLabelText}</text>
+            <path d="M ${ax0.toFixed(1)},${ay0.toFixed(1)} Q ${ctrlX.toFixed(1)},${ctrlY.toFixed(1)} ${ax1.toFixed(1)},${ay1.toFixed(1)}" fill="none" stroke="var(--accent)" stroke-width="1.45" stroke-linecap="round" />
+            <path d="M ${ah1x.toFixed(1)},${ah1y.toFixed(1)} L ${ax1.toFixed(1)},${ay1.toFixed(1)} L ${ah2x.toFixed(1)},${ah2y.toFixed(1)}" fill="none" stroke="var(--accent)" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" />
+          </g>
           <line x1="${padL}" y1="${baseY}" x2="${W - padR}" y2="${baseY}" stroke="var(--rule-header)" stroke-width="1" />
           <text x="${padL + plotW / 2}" y="${baseY + 22}" text-anchor="middle" fill="var(--text-muted)" font-size="11" class="mono">Hover any company badge for model name &amp; full 3-tier scores</text>
           <text transform="translate(14, ${padT + plotH / 2}) rotate(-90)" text-anchor="middle" fill="var(--text-muted)" font-size="11.5">${yAxisTitle}</text>
