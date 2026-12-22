@@ -124,9 +124,20 @@
     }
 
     * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
+    html {
+      scroll-behavior: smooth;
+      width: 100%;
+      max-width: 100%;
+      overflow-x: hidden;
+      overscroll-behavior-x: none;
+      -webkit-text-size-adjust: 100%;
+    }
     body {
       margin: 0;
+      width: 100%;
+      max-width: 100%;
+      overflow-x: hidden;
+      overscroll-behavior-x: none;
       background: var(--bg);
       color: var(--text);
       font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
@@ -135,13 +146,25 @@
       -webkit-font-smoothing: antialiased;
     }
 
+    .page-wrapper {
+      width: 100%;
+      max-width: 100%;
+      overflow-x: hidden;
+      overflow-x: clip;
+      position: relative;
+    }
+
     .container {
+      width: 100%;
       max-width: 1200px;
       margin: 0 auto;
       padding: 36px 40px 112px;
     }
-    @media (max-width: 680px) {
-      .container { padding: 24px 20px 72px; }
+    @media (max-width: 900px) {
+      .container { padding: 30px 28px 88px; }
+    }
+    @media (max-width: 640px) {
+      .container { padding: 22px 18px 68px; }
     }
 
     code, .mono {
@@ -153,6 +176,16 @@
       background: var(--code-bg);
       padding: 2px 5px;
       border-radius: 4px;
+      overflow-wrap: anywhere;
+      word-break: break-word;
+    }
+    .intro, .prose, .table-note, .footnote-body, .section-sub, .doc-meta-strip, .target-tag, footer {
+      overflow-wrap: anywhere;
+      word-break: break-word;
+    }
+    .section-head > div, .figure-block, footer > div {
+      min-width: 0;
+      max-width: 100%;
     }
     .tabular { font-variant-numeric: tabular-nums; }
 
@@ -244,7 +277,8 @@
       position: absolute;
       top: calc(100% + 10px);
       right: 0;
-      min-width: 260px;
+      min-width: 240px;
+      max-width: calc(100vw - 32px);
       background: var(--dropdown-bg);
       border-radius: 8px;
       padding: 8px;
@@ -519,14 +553,23 @@
     .svg-plot-wrap,
     .pareto-wrap {
       width: 100%;
+      max-width: 100%;
+      overflow: hidden;
       margin-bottom: var(--s-3);
     }
+    /* Reserve exact chart aspect ratios prior to JS hydration so mobile gets zero layout shift (CLS) */
+    #lbScatterWrap:empty { aspect-ratio: 860 / 420; }
+    #paretoChartWrap:empty { aspect-ratio: 880 / 410; }
+    #entityChartBody:empty { aspect-ratio: 860 / 380; }
+    #pass2ChartBody:empty { aspect-ratio: 860 / 294; }
+
     .plot-svg,
     .pareto-svg {
       display: block;
       width: 100%;
+      max-width: 100%;
       height: auto;
-      overflow: visible;
+      overflow: hidden;
     }
     .sc-point {
       cursor: pointer;
@@ -597,7 +640,8 @@
       box-shadow: var(--menu-shadow);
       font-size: 12px;
       line-height: 1.5;
-      max-width: 330px;
+      max-width: min(330px, calc(100vw - 24px));
+      overflow-wrap: anywhere;
       display: none;
     }
     .tt-title {
@@ -817,7 +861,13 @@
       border: none;
       font-size: 12px;
       line-height: 1.6;
-      overflow: auto;
+      max-width: 100%;
+      overflow-y: auto;
+      overflow-x: hidden;
+      overscroll-behavior-x: none;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+      word-break: break-word;
       max-height: 420px;
       color: var(--text);
     }
@@ -858,6 +908,121 @@
       gap: var(--s-3);
     }
 
+    /* Tablet & Mobile Responsive Breakpoints (Strict Vertical-Only Scroll) */
+    @media (max-width: 860px) {
+      .section-head {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: var(--s-3);
+      }
+      .viz-toolbar {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+        padding-bottom: 10px;
+      }
+      .viz-toolbar .metric-pills {
+        margin-bottom: 0;
+      }
+      .viz-legend-bar {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+      }
+      .doc-toolbar,
+      .doc-toolbar--tabs {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+      }
+      .doc-toolbar--tabs {
+        padding-bottom: 10px;
+      }
+      .doc-toolbar--tabs .doc-actions {
+        padding-bottom: 0;
+      }
+      footer {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .topbar {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+        margin-bottom: var(--s-7);
+      }
+      .brand span {
+        display: inline-block;
+        margin-left: 4px;
+      }
+      .top-nav {
+        width: 100%;
+        gap: 10px 16px;
+      }
+      .people-menu-wrap {
+        margin-left: auto;
+      }
+      .segmented {
+        display: flex;
+        flex-wrap: wrap;
+        width: 100%;
+        gap: 4px 16px;
+        overflow-x: visible;
+      }
+      .seg-btn {
+        white-space: normal;
+        text-align: left;
+        padding: 6px 0 8px;
+      }
+      #skillSwitch {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 2px;
+      }
+      .metric-pills {
+        display: flex;
+        flex-wrap: wrap;
+        width: 100%;
+        overflow-x: visible;
+      }
+      .pill-btn {
+        flex: 1 1 auto;
+        text-align: center;
+        font-size: 11.5px;
+        padding: 6px 8px;
+      }
+      .control-row {
+        width: 100%;
+      }
+      .model-select {
+        flex: 1 1 auto;
+        min-width: 0;
+        width: 100%;
+        max-width: 100%;
+        text-overflow: ellipsis;
+      }
+      .legend-items {
+        gap: 8px 10px;
+      }
+      .lg-item {
+        white-space: normal;
+      }
+      .brand-chip {
+        font-size: 11.5px;
+        padding: 3px 8px 3px 4px;
+      }
+      .doc-actions {
+        width: 100%;
+      }
+      .k15-pre {
+        padding: 14px;
+        font-size: 11.5px;
+      }
+    }
+
     @media print {
       .top-nav { display: none !important; }
       body { background: #fff; color: #000; }
@@ -866,6 +1031,7 @@
   </style>
 </head>
 <body>
+  <div class="page-wrapper">
   <div class="container">
     <header class="topbar">
       <div class="brand">
@@ -1125,6 +1291,7 @@
       <div class="mono">55 developer clips · 64.4 min · 260 entities · 3,900 audited distractors</div>
     </footer>
   </div>
+  </div>
 
   <div class="chart-tooltip" id="chartTooltip" role="tooltip"></div>
 
@@ -1301,18 +1468,30 @@ You are an exact, verbatim dictation and entity disambiguation system.
     }
     function moveTooltip(evt) {
       if (!tooltipEl || tooltipEl.style.display === "none") return;
-      const pad = 14;
+      const pad = 12;
+      const vw = document.documentElement.clientWidth || window.innerWidth;
+      const vh = document.documentElement.clientHeight || window.innerHeight;
       const rect = tooltipEl.getBoundingClientRect();
-      let x = evt.clientX + 16;
-      let y = evt.clientY + 16;
-      if (x + rect.width + pad > window.innerWidth) x = Math.max(pad, evt.clientX - rect.width - 14);
-      if (y + rect.height + pad > window.innerHeight) y = Math.max(pad, evt.clientY - rect.height - 14);
+      let x = evt.clientX + 14;
+      let y = evt.clientY + 14;
+      if (x + rect.width + pad > vw) x = evt.clientX - rect.width - 14;
+      if (y + rect.height + pad > vh) y = evt.clientY - rect.height - 14;
+      x = Math.max(pad, Math.min(vw - rect.width - pad, x));
+      y = Math.max(pad, Math.min(vh - rect.height - pad, y));
       tooltipEl.style.left = `${x}px`;
       tooltipEl.style.top = `${y}px`;
     }
     function hideTooltip() {
       if (tooltipEl) tooltipEl.style.display = "none";
     }
+    document.addEventListener("touchstart", e => {
+      if (!e.target.closest(".sc-point, .bar-group-hit")) {
+        hideTooltip();
+        const cross = document.getElementById("lbCrosshair");
+        if (cross) cross.style.display = "none";
+        document.querySelectorAll(".sc-stem.active").forEach(s => s.classList.remove("active"));
+      }
+    }, { passive: true });
 
     function shortModelName(name) {
       const s = String(name || "");
